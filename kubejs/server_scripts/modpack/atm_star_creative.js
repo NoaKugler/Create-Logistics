@@ -103,66 +103,6 @@ ServerEvents.recipes(allthemods => {
             }
         ).id('allthemods:energizing/integrateddynamics_energy_battery_creative')
 
-    //Iron Jetpacks
-
-        allthemods.recipes.kubejs.shaped('ironjetpacks:cell[ironjetpacks:jetpack_id="ironjetpacks:creative",rarity="epic"]',
-            [
-                ' A ',
-                'BCB',
-                ' A ' 
-            ],
-            {
-                A: '#c:storage_blocks/redstone',
-                B: 'allthemodium:unobtainium_block',
-                C: 'powah:battery_nitro' 
-            }
-        ).id('allthemods:ironjetpacks_creative_cell')
-
-        allthemods.recipes.kubejs.shaped('ironjetpacks:thruster[ironjetpacks:jetpack_id="ironjetpacks:creative",rarity="epic"]',
-            [
-                'ABA',
-                'BCB',
-                'ADA' 
-            ],
-            {
-                A: 'allthemodium:unobtainium_block',
-                B: 'powah:nitro_crystal_block',
-                C: 'ironjetpacks:cell[ironjetpacks:jetpack_id="ironjetpacks:creative"]',
-                D: 'ironfurnaces:unobtainium_furnace' 
-            }
-        ).id('allthemods:ironjetpacks_creative_thruster')
-
-        allthemods.recipes.kubejs.shaped('ironjetpacks:capacitor[ironjetpacks:jetpack_id="ironjetpacks:creative",rarity="epic"]',
-            [
-                'ACA',
-                'BDB',
-                'AEA'
-            ],
-            {
-                A: 'allthemodium:unobtainium_block',
-                B: 'mekanism:sps_casing',
-                C: 'powah:reactor_nitro',
-                D: 'mekanism:ultimate_induction_cell',
-                E: 'powah:reactor_nitro'
-            }
-        ).id('allthemods:ironjetpacks_creative_capacator')            
-            
-        allthemods.recipes.kubejs.shaped('ironjetpacks:jetpack[ironjetpacks:jetpack_id="ironjetpacks:creative",rarity="epic"]',
-            [
-                'ACA',
-                'BFB',
-                'DED'
-            ],
-            {
-                A: 'mysticalagradditions:creative_essence',
-                B: 'allthemodium:vibranium_allthemodium_alloy_block',
-                C: 'ironjetpacks:capacitor[ironjetpacks:jetpack_id="ironjetpacks:creative"]',
-                D: 'ironjetpacks:thruster[ironjetpacks:jetpack_id="ironjetpacks:creative"]',
-                E: 'allthetweaks:atm_star',
-                F: 'ironjetpacks:jetpack[ironjetpacks:jetpack_id="ironjetpacks:unobtainium"]'
-            }
-        ).id('allthemods:ironjetpacks_creative_jetpack')
-
     //Mekanism
 
         allthemods.recipes.kubejs.shaped('mekanism:creative_chemical_tank',
