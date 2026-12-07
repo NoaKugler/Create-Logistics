@@ -33,6 +33,8 @@
 /config/jei/world/
 /config/worldedit/sessions/
 /config/litematica/area_selections_per_world/
+/config/litematica/litematica_*.json
+/schematics/uploaded/
 /options.txt
 /emi.json
 /TrashSlotSaveState.json
