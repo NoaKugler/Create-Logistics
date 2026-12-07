@@ -1,0 +1,52 @@
+# Create Logistics — what git does NOT track.
+# Everything not listed here is tracked: mods/, config/, kubejs/, defaultconfigs/,
+# datapacks/, resourcepacks/, shaderpacks/, schematics/, tools/, CLAUDE.md.
+
+# --- Worlds & world backups (protected by tools/backup-world.ps1, never git) ---
+/saves/
+/simplebackups/
+/backups/
+
+# --- Logs & diagnostics ---
+/logs/
+/crash-reports/
+/.mixin.out/
+/screenshots/
+/win_event*.txt
+
+# --- Launcher / mod caches & generated data ---
+/downloads/
+/dynamic-resource-pack-cache/
+/local/
+/moddata/
+/data/
+/patchouli_books/
+/config/brandon3055/ResourceCache/
+
+# --- Account data (Essential stores login/friends info here) ---
+/essential/
+
+# --- Per-player client state (maps, waypoints, keybinds, favorites, undo history) ---
+/xaero/
+/XaeroWaypoints_BACKUP*/
+/config/jei/world/
+/config/worldedit/sessions/
+/config/litematica/area_selections_per_world/
+/options.txt
+/emi.json
+/TrashSlotSaveState.json
+/cherishedworlds-favorites.dat
+/command_history.txt
+/patchouli_data.json
+/observable_announce
+/ops.json
+/whitelist.json
+/usercache.json
+/usernamecache.json
+
+# --- Stray backup files ---
+*.bak
+*.old
+
+# --- Claude Code per-machine settings ---
+/.claude/settings.local.json

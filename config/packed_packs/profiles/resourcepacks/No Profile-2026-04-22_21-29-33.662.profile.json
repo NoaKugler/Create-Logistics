@@ -1,0 +1,32 @@
+{
+  "locked": false,
+  "name": "No Profile-2026-04-22_21-29-33.662",
+  "overrides": {},
+  "packIds": [
+    "file/FA+Player-v1.0.zip",
+    "file/FA+Classic_Horses-v1.5.zip",
+    "file/FA+Details-v2.2.zip",
+    "file/FA+Emissive-v1.5.zip",
+    "file/FA+Quivers-v2.2.zip",
+    "file/FA+Spiders-v2.1.zip",
+    "file/FreshAnimations_v1.10.4.zip",
+    "file/§3Fresh §bFlower Pots.zip",
+    "file/§eTorches§8-§eReimagined§0_§8[v1.7.2]§0.zip",
+    "file/Fancy Crops v1.3.zip",
+    "file/Better-Leaves-9.5.zip",
+    "file/Rad\u0027s Lush Foliage.zip",
+    "file/Icons - Tooltips v.1.2.zip",
+    "file/Icons - Enchantments v.1.2.zip",
+    "file/Icons - Effects v.1.2.zip",
+    "file/VanillaTweaks_r242238_MC1.21.x.zip",
+    "modern_industrialization/generated",
+    "moonlight:merged_pack",
+    "add_xycraft_overrides_glass",
+    "add_xycraft_overrides_metal",
+    "add_xycraft_overrides_stone",
+    "mod_resources",
+    "fabric",
+    "vanilla",
+    "modularbees:dynamic_assets"
+  ]
+}
