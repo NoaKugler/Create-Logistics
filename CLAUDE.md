@@ -14,7 +14,7 @@ Private NeoForge 1.21.1 modpack, played by the author and one friend. Forked fro
 - **Commit every change you make, one logical change per commit**, with a clear message. The author reviews history and reverts in GitHub Desktop, so messages should say what changed in-game terms (e.g. "Restore ATM Star recipe from ATM10 6.x"). **Push to `origin` right after committing** (tags too); the author wants everything on GitHub without doing it by hand.
 - The author doesn't use git commands — explain git steps in GitHub Desktop terms if they need to do something.
 - Mods are added/removed by the author in the Modrinth App (or by dropping a CurseForge jar into `mods/`). After a mod change: launch once (generates configs), then commit everything together.
-- Releases are git tags (`v0.2.2`, `v0.2.3`, …). The folder name has no version. Sharing with the friend happens through the Modrinth App, not git.
+- Releases are git tags (`v0.2.2`, `v0.2.3`, …). The folder name has no version. Sharing with the friend: the author exports an `.mrpack` from the Modrinth App by hand (same folders git tracks; no saves, logs, `options.txt` or per-player data) and sends it via wormhole. Not the Modrinth App's built-in profile sharing (buggy), and not git. The pack version shown in-game is `modpackVersion` in `config/bcc-common.toml`; bump it with each release tag.
 - Testing: `/reload` for `kubejs/server_scripts`, F3+T for `client_scripts`, full restart for `startup_scripts`. Errors show up in `logs/latest.log` and `logs/kubejs/`.
 - Pack-specific KubeJS goes under a `modpack/` folder (e.g. `kubejs/server_scripts/modpack/`), not into the per-mod folders inherited from ATM10.
 
