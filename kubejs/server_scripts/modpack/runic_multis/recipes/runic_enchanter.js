@@ -984,18 +984,6 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.modern_industrialization.runic_enchanter(512, 100)
         .fluidIn(`${500 * 45}x starbunclemania:source_fluid`)
         .fluidIn(`${140 * 45}x #c:experience`)
-        .itemIn('apothic_enchanting:scrap_tome')
-        .itemOut('4x apothic_enchanting:improved_scrap_tome')
-
-    allthemods.recipes.modern_industrialization.runic_enchanter(512, 100)
-        .fluidIn(`${500 * 45}x starbunclemania:source_fluid`)
-        .fluidIn(`${140 * 45}x #c:experience`)
-        .itemIn('apothic_enchanting:improved_scrap_tome')
-        .itemOut('4x apothic_enchanting:extraction_tome')
-
-    allthemods.recipes.modern_industrialization.runic_enchanter(512, 100)
-        .fluidIn(`${500 * 45}x starbunclemania:source_fluid`)
-        .fluidIn(`${140 * 45}x #c:experience`)
         .itemIn('minecraft:echo_shard')
         .itemOut('4x minecraft:echo_shard')
 
@@ -1010,22 +998,4 @@ ServerEvents.recipes(allthemods => {
         .fluidIn(`${140 * 45}x #c:experience`)
         .itemIn('minecraft:amethyst_block')
         .itemOut('minecraft:budding_amethyst')
-
-    allthemods.recipes.modern_industrialization.runic_enchanter(512, 100)
-        .fluidIn(`${500 * 45}x starbunclemania:source_fluid`)
-        .fluidIn(`${140 * 45}x #c:experience`)
-        .itemIn('apothic_enchanting:dormant_deepshelf')
-        .itemOut('apothic_enchanting:deepshelf')
-
-    allthemods.recipes.modern_industrialization.runic_enchanter(512, 100)
-        .fluidIn(`${500 * 45}x starbunclemania:source_fluid`)
-        .fluidIn(`${140 * 45}x #c:experience`)
-        .itemIn('minecraft:dragon_breath')
-        .itemOut('3x apothic_enchanting:infused_breath')
-
-    allthemods.recipes.modern_industrialization.runic_enchanter(512, 100)
-        .fluidIn(`${500 * 45}x starbunclemania:source_fluid`)
-        .fluidIn(`${140 * 45}x #c:experience`)
-        .itemIn('apothic_enchanting:hellshelf')
-        .itemOut('apothic_enchanting:infused_hellshelf')
 })

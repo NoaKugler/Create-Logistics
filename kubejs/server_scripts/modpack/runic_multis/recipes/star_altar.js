@@ -10,7 +10,7 @@ ServerEvents.recipes(allthemods => {
     //Infused Patrick Star
         allthemods.recipes.modern_industrialization.star_altar(2048, 200)
             .itemIn('36x allthetweaks:atm_star_shard')
-            .itemIn('12x apothic_enchanting:infused_breath')
+            .itemIn('12x minecraft:dragon_breath')
             .itemIn('4x minecraft:enchanted_book[stored_enchantments={levels:{"minecraft:mending":1}}]')
             .itemIn('allthemodium:vibranium_allthemodium_alloy_ingot')
             .itemIn('allthemodium:unobtainium_allthemodium_alloy_ingot')

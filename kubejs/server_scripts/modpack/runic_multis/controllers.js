@@ -47,7 +47,7 @@ ServerEvents.recipes(allthemods => {
             souls: 1000,
             xp: 50000,
             main: 'minecraft:enchanting_table',
-            secondary: 'apothic_enchanting:treasure_shelf'
+            secondary: 'create_enchantment_industry:blaze_enchanter'
         }
     ]
 
@@ -221,11 +221,11 @@ ServerEvents.generateData('after_mods', allthemods => {
             xp: 5000,
             in_1: 'minecraft:enchanting_table',
             in_2: 'enderio:z_logic_controller',
-            in_3: 'apothic_enchanting:treasure_shelf',
+            in_3: 'create_enchantment_industry:blaze_enchanter',
             in_4: 'forbidden_arcanus:mundabitur_dust',
             in_5: 'forbidden_arcanus:quantum_injector',
             in_6: 'enderio:z_logic_controller',
-            in_7: 'apothic_enchanting:treasure_shelf',
+            in_7: 'create_enchantment_industry:blaze_enchanter',
             in_8: 'forbidden_arcanus:mundabitur_dust'
         },
         //item input
