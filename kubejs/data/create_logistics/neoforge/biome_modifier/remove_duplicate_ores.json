@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "features": [
+    "tfmg:lead_ore",
+    "tfmg:nickel_ore",
+    "oritech:uranium_patch"
+  ]
+}
