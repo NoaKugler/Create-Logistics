@@ -10,7 +10,7 @@ Private NeoForge 1.21.1 modpack, played by the author and one friend. Forked fro
 
 ## Working in this repo
 
-- **Tracked:** `mods/` (jars committed directly — mods come from Modrinth and from CurseForge downloads), `config/`, `kubejs/`, `defaultconfigs/`, `datapacks/`, `resourcepacks/`, `shaderpacks/`, `schematics/`, `tools/`. Everything else is in `.gitignore` (worlds, backups, logs, caches, per-player files).
+- **Tracked:** `mods/` (jars committed directly — mods come from Modrinth and from CurseForge downloads), `config/`, `kubejs/`, `defaultconfigs/`, `datapacks/`, `resourcepacks/`, `shaderpacks/`, `schematics/`. Everything else is in `.gitignore` (worlds, backups, logs, caches, per-player files).
 - **Commit every change you make, one logical change per commit**, with a clear message. The author reviews history and reverts in GitHub Desktop, so messages should say what changed in-game terms (e.g. "Restore ATM Star recipe from ATM10 6.x").
 - The author doesn't use git commands — explain git steps in GitHub Desktop terms if they need to do something.
 - Mods are added/removed by the author in the Modrinth App (or by dropping a CurseForge jar into `mods/`). After a mod change: launch once (generates configs), then commit everything together.
@@ -21,9 +21,9 @@ Private NeoForge 1.21.1 modpack, played by the author and one friend. Forked fro
 ## Safety — read before risky changes
 
 - **Worlds are not in git.** Main world: `saves/Survival Create`. Reverting a file does not undo what already happened to a world.
-- Before removing mods, changing worldgen, or anything that touches item/block IDs: run `tools/backup-world.ps1` (milestone backup to Desktop\Modpack Backups) and test on a copy made with `tools/make-test-world.ps1`. Removing a mod silently deletes its blocks/items from a world on load — always warn about this.
+- Before removing mods, changing worldgen, or anything that touches item/block IDs: remind the author to back up the world first, and test on a copy of it. Removing a mod silently deletes its blocks/items from a world on load — always warn about this.
 - Changes must stay compatible with the existing world (no breaking item/block IDs or recipes the players' factories depend on) unless the author explicitly agrees.
-- **Minecraft must be closed** before switching branches, reverting mod changes, or running the backup scripts (Windows locks jars and world files).
+- **Minecraft must be closed** before switching branches, reverting mod changes, or copying world folders (Windows locks jars and world files).
 - **Never run `git clean`** — with `-x` it deletes ignored files, i.e. the worlds and backups.
 - Don't rename the profile folder from outside the Modrinth App; the app's database (`ModrinthApp/app.db`, table `instances.path`) points to it.
 

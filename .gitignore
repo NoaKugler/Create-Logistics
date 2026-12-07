@@ -1,8 +1,8 @@
 # Create Logistics — what git does NOT track.
 # Everything not listed here is tracked: mods/, config/, kubejs/, defaultconfigs/,
-# datapacks/, resourcepacks/, shaderpacks/, schematics/, tools/, CLAUDE.md.
+# datapacks/, resourcepacks/, shaderpacks/, schematics/, CLAUDE.md.
 
-# --- Worlds & world backups (protected by tools/backup-world.ps1, never git) ---
+# --- Worlds & world backups (never git) ---
 /saves/
 /simplebackups/
 /backups/
