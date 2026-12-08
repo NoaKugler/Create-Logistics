@@ -168,30 +168,6 @@
 			y: 2.0d
 		}
 		{
-			id: "28E60192912BEBAD"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "7CCFFBC576CC4D3E"
-					table_id: 487623848494439020L
-					type: "loot"
-				}
-				{
-					id: "00E8AD05DE1012D8"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "diamond"
-			tasks: [{
-				id: "157C28027F8EEFFE"
-				item: { components: { "easy_villagers:villager": { } }, count: 1, id: "easy_villagers:villager" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 2.5d
-		}
-		{
 			id: "7A514E27E1A7FE32"
 			rewards: [
 				{
@@ -447,23 +423,10 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["28E60192912BEBAD"]
 			hide_until_deps_complete: true
 			id: "6E17595887A051C2"
 			min_width: 300
 			rewards: [
-				{
-					count: 2
-					id: "41BC2E08BA4E2BC7"
-					item: {
-						components: {
-							"easy_villagers:villager": { }
-						}
-						count: 1
-						id: "easy_villagers:villager"
-					}
-					type: "item"
-				}
 				{
 					exclude_from_claim_all: true
 					id: "3D882840678CDAD4"
