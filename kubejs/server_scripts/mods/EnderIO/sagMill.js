@@ -32,9 +32,6 @@ ServerEvents.recipes(allthemods => {
     sagMill('#c:ores/uraninite_poor', 2400, {item: 'powah:uraninite_raw', count: 2})
     sagMill('#c:ores/uraninite_regular', 2400, {item: 'powah:uraninite_raw', count: 4})
     sagMill('#c:ores/uraninite_dense', 2400, {item: 'powah:uraninite_raw', count: 6})
-    global.xycraftColours.forEach(colour => {
-        sagMill(`#c:ores/xychorium_${colour}`, 2400, {item: `xycraft_world:xychorium_gem_${colour}`, count: 4})
-      })
     allthemods.remove({id: 'enderio:sag_milling/ender_pearl'})
 })
 

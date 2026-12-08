@@ -167,10 +167,6 @@ ServerEvents.recipes(allthemods => {
   mekEnriching({item: 'powah:uraninite_raw', count: 6}, {tag: 'c:ores/uraninite_dense'}, 'uraninite_dense_to_raw')
   mekEnriching({item: 'actuallyadditions:black_quartz', count: 2}, {tag: 'c:ores/black_quartz'}, 'black_quartz_ore_to_black_quartz')
 
-  global.xycraftColours.forEach(colour => {
-    mekEnriching({item: `xycraft_world:xychorium_gem_${colour}`, count: 4}, {tag:`c:ores/xychorium_${colour}`}, `${colour}_xychorium_ore_to_gem`)
-  })
-
   mekOxidizing({item:'mekanism:osmium', count:200}, 'c:ingots/osmium')
   mekOxidizing({item:'mekanism:osmium', count:1800}, 'c:storage_blocks/osmium')
 

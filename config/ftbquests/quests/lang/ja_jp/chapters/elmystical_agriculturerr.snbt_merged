@@ -19,7 +19,6 @@
 	quest.0B37355262121DD5.quest_desc: ["&aInfusion Altar&r はすべての種を作る方法です。まず Altar を設置すると、その後に儀式の台座を配置する場所が表示されます。\n\n注入を開始するには、Altar に&4レッドストーン信号&rが必要です"]
 	quest.0B37355262121DD5.quest_subtitle: "種の作成"
 	quest.0B37355262121DD5.title: "&4Infusion Altar"
-	quest.0BE6CE2C264140AD.quest_subtitle: "ティア: &a2"
 	quest.0E1ABCAA87120367.quest_subtitle: "ティア: &c5"
 	quest.0EFEDB0DD90DFC81.quest_desc: ["Harvester は作物を自動収穫し、再植付けを行います。Harvester が収集したアイテムは内部インベントリに格納されます"]
 	quest.10098A4B38BBF0B1.quest_subtitle: "ティア: &a2"
@@ -248,7 +247,6 @@
 	quest.7D43016926E77150.title: "&9インペリウム アーマー&r"
 	quest.7DFF18CFEB0B8DBE.quest_desc: ["&aInferium&r をできるだけ早く育て始めましょう！\n\nInferium の種を育てるために必須ではありませんが、&eEssence Farmland&r を作ることで種の成長速度を上げることができます。ただし、特定の種は特定の農地でしか育てられないことがあります"]
 	quest.7DFF18CFEB0B8DBE.title: "インフェリウムの栽培"
-	quest.7EFEE009212A4FD4.quest_subtitle: "ティア: &63"
 	task.011F410922A4D859.title: "大鎌"
 	task.0C92F7E44100B2BA.title: "Tertium ツール"
 	task.2DA0BD7B2834A560.title: "ウィザー耐性ブロック"

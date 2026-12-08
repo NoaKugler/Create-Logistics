@@ -19,7 +19,6 @@
 	quest.0B37355262121DD5.quest_desc: ["&aAltar Infus&r adalah cara kamu buat bikin semua benih. Taro dulu Altarnya terus nanti dia bakal nunjukin dimana kamu harus naro Pedestalnya.\\n\\nBiar proses Infus mulai, Altar butuh &4sinyal Redstone&r."]
 	quest.0B37355262121DD5.quest_subtitle: "Bikin Benih"
 	quest.0B37355262121DD5.title: "&4Altar Infus"
-	quest.0BE6CE2C264140AD.quest_subtitle: "Tingkat: &a2"
 	quest.0E1ABCAA87120367.quest_subtitle: "Tingkat: &c5"
 	quest.0EFEDB0DD90DFC81.quest_desc: ["Harvester bisa auto-panen tanaman dan nanem ulang. Item yang dikumpulin Harvester bakal masuk ke inventori internalnya."]
 	quest.10098A4B38BBF0B1.quest_subtitle: "Tingkat: &a2"
@@ -258,7 +257,6 @@
 	quest.7D43016926E77150.title: "&9Armor Imperium&r"
 	quest.7DFF18CFEB0B8DBE.quest_desc: ["Kamu harus mulai nanem &aInferium&r secepat mungkin!\\n\\nWalaupun gak wajib buat nanem benih ini, kamu juga bisa bikin &eLahan Pertanian Essence&r yang bakal nambah kecepatan tumbuh benih (khususnya Benih Inferium). Tapi, benih tertentu bakal butuh lahan pertanian tertentu buat ditanem."]
 	quest.7DFF18CFEB0B8DBE.title: "&aLahan Pertanian Inferium"
-	quest.7EFEE009212A4FD4.quest_subtitle: "Tingkat: &63"
 	task.011F410922A4D859.title: "Sabit"
 	task.0C92F7E44100B2BA.title: "Peralatan Tertium"
 	task.2DA0BD7B2834A560.title: "Blok Witherproof"

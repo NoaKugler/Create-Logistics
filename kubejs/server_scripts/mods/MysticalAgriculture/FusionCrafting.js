@@ -11,7 +11,6 @@ ServerEvents.recipes(allthemods => {
     essenceCircle('allthemodium:allthemodium_nugget', 'allthemodium')
     essenceCircle('allthemodium:vibranium_nugget', 'vibranium')
     essenceCircle('allthemodium:unobtainium_nugget', 'unobtainium')
-    essenceCircle('12x xycraft_world:kivi', 'kivi')
     essenceCircle('12x forbidden_arcanus:darkstone', 'darkstone')
     essenceCircle('3x extendedae:entro_crystal', 'entro')
     essenceCircle('2x megacells:sky_steel_ingot', 'sky_steel')

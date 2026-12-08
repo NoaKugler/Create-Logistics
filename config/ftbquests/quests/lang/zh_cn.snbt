@@ -15,7 +15,6 @@
 	chapter.1BE666F01EFFC00D.title: "技巧与窍门"
 	chapter.1DB294A8F8686321.title: "基础存储"
 	chapter.1FAAEF0B9FD05CB9.title: "丰产树"
-	chapter.219B7A003658D24F.title: "XyCraft"
 	chapter.22C20C1827FE6805.title: "沉浸工程"
 	chapter.23983F4DC524B14B.title: "通用机械"
 	chapter.25344A9254E02C8E.title: "游戏末期"
@@ -316,8 +315,6 @@
 	quest.02F3133A9006BC1E.title: "钢蜜蜂"
 	quest.0306D25C7407FE88.quest_desc: ["启动&c&l聚变反应堆&r所需的另一个部分是&6热量&r！我们可以使用&4激光&r或者将&6热量&r&c导入&r其中。\\n\\n这里我们只使用&4激光&r。更具体地说，是使用&4激光增幅器&r向&c激光聚焦矩阵&r发射一定量的能量。\\n\\n我们需要一个存储了1GFE&a能量&r的&4激光增幅器&r，将其能量射入&c激光聚焦矩阵&r。这听起来需要很多&a能量&r，但别担心，我们会收回成本的！\\n\\n按照&4激光增幅器&r的任务指引，我们需要向&4激光增幅器&r发射&4激光&r。但每个&4激光&r每几秒只能提供约1MFE...\\n\\n与其等上一年，我们可以使用多个&4激光&r射向多个&4激光增幅器&r，而这些增幅器再将能量射向那个瞄准&c激光聚焦矩阵&r的&4激光增幅器&r。\\n\\n放置&4激光增幅器&r时，让它们彼此串联，同时每个增幅器都有4个&4激光&r从其他方向射入！"]
 	quest.0306D25C7407FE88.title: "&c激光聚焦矩阵"
-	quest.030AC1AF8F735550.quest_desc: ["要将液体导入储罐，你需要一些管道。\\n\\n水澜泵可以缓慢地自动将水导入储罐，而且是免费的！"]
-	quest.030AC1AF8F735550.title: "管道"
 	quest.03164C4C7813CE2B.quest_desc: [
 		"量子计算机是一种强大的合成CPU。只要拥有可用的存储空间，它就能运行无限数量的合成任务，并在这些任务间共享并行处理线程。"
 		""
@@ -601,7 +598,6 @@
 	quest.06B6786122F3DAF9.quest_desc: ["影响蜜蜂可以工作的时间段。共有 3 个等级：&a昼行性&r、&d夜行性&r、&c昼夜双行性&r。&a昼行性&r蜜蜂只能在白天工作，&d夜行性&r蜜蜂只能在夜间工作，&c昼夜双行性&r蜜蜂可以在一天中的任何时间工作。&c昼夜双行性&r是我们的目标。BeeBee 天生具有&c昼夜双行性&r特性。如&a&l产量&r任务中所述，这种蜜蜂可在彼界中找到，是一种特别致命的蜜蜂。\\n\\n如果你不想对付那种致命的蜜蜂，还有另一个选择。我们需要在夜间将一些蜜蜂拴在栅栏上使其成为&d夜行性&r，然后在白天将这些蜜蜂留在栅栏上使其成为&c昼夜双行性&r。我们可以用幽灵蜜蜂跳过其中一步，因为它天生具有&d夜行性&r特性。"]
 	quest.06B6786122F3DAF9.quest_subtitle: "睡眠是弱者的专利"
 	quest.06B6786122F3DAF9.title: "&e&l行为"
-	quest.06B85804163DD18B.quest_desc: ["Soaryn盒子（Soaryn是XyCraft的作者）是XyCraft的箱子。\\n\\n它不会因为破坏方块而掉落物品！我想知道它上面的那些方块是做什么的？"]
 	quest.06EA86F9F6C9DECF.quest_subtitle: "李子 + 桃子"
 	quest.06EAA74E0A10CBB6.quest_subtitle: "范围：&b36&r 格"
 	quest.06EAA74E0A10CBB6.title: "&9高级生长加速器"
@@ -726,8 +722,6 @@
 	quest.08DDE018A804BFE7.quest_subtitle: "将原矿粉碎成粉末"
 	quest.08DDE018A804BFE7.title: "&d&l富集仓"
 	quest.08E47A27EFFB7C6B.quest_subtitle: "5个干燥的粉色方块"
-	quest.08E484DD3E751697.quest_subtitle: "RLC中的B"
-	quest.08E484DD3E751697.title: "&b蓝色Xy晶宝石"
 	quest.0903F0D8642449B7.quest_desc: ["从&6模拟电路&r升级后，我们现在可以处理超过2比特的信息。这为一些新机器开启了新的可能性。"]
 	quest.090B564935D7A8F5.quest_desc: ["不喜欢拾取你的&5机器&r来升级它们？为什么不直接使用一个&e物品&r！\\n\\n使用&7等级&r安装器，你可以直接在&5机器&r上使用&e物品&r来升级它们！\\n\\n将&a&l基础等级&r&a安装器&r扔到默认的&5机器&r上，将它们升级到&a&l基础等级&r。\\n\\n不，你不能跳过升级。不能用一个&d安装器&r将&a&l基础&r变成&d&l终极&r。"]
 	quest.090B564935D7A8F5.title: "&l等级&r安装器"
@@ -957,7 +951,6 @@
 	quest.0BD6365534BF04D5.quest_subtitle: "你要呼叫谁？"
 	quest.0BD6365534BF04D5.title: "&a伊哈根奴役术"
 	quest.0BD908937BC6E97B.quest_subtitle: "木棉木 + 玫瑰木"
-	quest.0BE6CE2C264140AD.quest_subtitle: "等级：&a2"
 	quest.0BFAF1499415DD68.quest_subtitle: "银青柠 + 樱花木"
 	quest.0C096EE635645E43.quest_desc: ["水晶弩的制作方式类似于机械弩，只是用水晶代替了木棍。\\n\\n它发射箭矢，伤害与普通弩相同，但这一把会附加晶体感染效果。晶体感染每秒造成1点伤害，并会在目标身上生成水晶！是的，这会杀死它们。"]
 	quest.0C176F04D32B75DD.quest_desc: ["&c龙炎钢&r通过在&c&l龙炎锻炉&r中结合&c火龙血&r和&7铁&r制成。\\n\\n我们可以用它制作武器！这些武器会造成巨额伤害，还能击退生物并点燃它们。\\n\\n除了武器，还有盔甲。这套盔甲提供大量属性，并且外观华丽！此外，它能额外保护我们免受&c龙类元素攻击&r的伤害！\\n\\n为什么只为我们自己打造盔甲呢？我们的&c&l龙&r也需要！虽然成本高昂，但能为你的&c&l龙&r提供大量防护，尤其是对抗其他&c&l龙&r时。"]
@@ -1021,8 +1014,6 @@
 		""
 		"你可以用它来复制建筑或与他人分享！"
 	]
-	quest.0D01524F249E25D7.quest_subtitle: "谁关掉了灯光？"
-	quest.0D01524F249E25D7.title: "&8暗色Xy晶宝石"
 	quest.0D18BBB04693885A.quest_desc: ["斯特里格的高等束缚是&6灌注仪式&r的第二阶。它有许多用途，但我们主要需要的是灌注镐和灰色糨糊。"]
 	quest.0D18BBB04693885A.quest_subtitle: "“万能”仪式"
 	quest.0D18BBB04693885A.title: "&a斯特里格的高等束缚"
@@ -1663,8 +1654,6 @@
 	quest.1540A9CDE2ED77E8.quest_subtitle: "使用充能站制作"
 	quest.1540A9CDE2ED77E8.title: "富生晶体蜜蜂"
 	quest.154D9EA863FD2A32.title: "混沌弹射物穿透模块"
-	quest.15540271BF17C2E4.quest_desc: ["&l欢迎来到XyCraft！&r\\n\\n这个模组系列主要围绕XyCraft：世界和机器！世界模组为我们提供了在采矿时可以找到的宝石。"]
-	quest.15540271BF17C2E4.title: "&lXyCraft"
 	quest.15564C11744D6AA0.quest_desc: ["一旦你获得了一整套所需的&e刻印器压印机&r，就可以开始制作一些&e处理器&f。这些是用于制作大多数ME连接设备的重要合成材料。"]
 	quest.15564C11744D6AA0.title: "处理器"
 	quest.1556777B07BD7C2B.quest_subtitle: "欧洲落叶松 + 糖枫木"
@@ -1767,7 +1756,6 @@
 	quest.16AAC61729C44881.quest_desc: ["此任务由 &6AllTheMods 团队&r 或 &2社区贡献者&r 为 AllTheMods 整合包编写。\\n\\n由于所有 &6AllTheMods&r 整合包均受 &e保留所有权利&r 许可，因此此任务不得在未经 &6AllTheMods 团队&r 明确许可的情况下用于任何非官方发布的整合包。\\n\\n此任务默认隐藏，如果你看到此任务，说明你正在编辑模式。"]
 	quest.16B0C1F7B951C19D.quest_desc: ["现在我们有了&e打包机&r，我们现在可以有&e包裹&r了！\\n\\n有4种变体，但除了外观之外，它们没有任何区别。你得到哪一种完全是随机的。\\n\\n&e包裹&r是&e物品&r，放置在地面上时会变成实体。放置后你可以右键点击它们来拾起，或者破坏它们来取出&e物品&r。你也可以像移动其他实体一样移动它们！\\n\\n&e包裹&r也可以用来与其他&6机器&r交互。比如放置在&8锁链物流线&r或&e传送带&r上！"]
 	quest.16B0C1F7B951C19D.title: "&e纸壳包裹"
-	quest.16B4A00948D1F60D.quest_desc: ["这个任务由&6AllTheMods团队&r或&2社区贡献者&r为AllTheMods模组包编写。\\n\\n由于所有&6AllTheMods&r模组包均受&e保留所有权利&r许可，此任务不得在未经&6AllTheMods团队&r明确许可的情况下用于任何非AllTheMods团队发布的公共模组包。\\n\\n此任务被故意隐藏，如果你看到此任务，说明你正在编辑模式。"]
 	quest.16B88F46021E956D.quest_desc: ["&l&6神通术&r有机器，所以当然需要物流！\\n\\n（查看基础物流页面以了解更多关于物流的信息）。\\n\\n使用&c水银&r，你可以通过&c水银线缆&r和其他物品将物品和流体从一个地方移动到另一个地方！线缆是实际移动物品的工具。"]
 	quest.16B88F46021E956D.title: "使用&c水银&r的物流"
 	quest.16C74B5F99AD6724.quest_desc: ["&8常见&r是最基础的稀有度。这使得它在游戏早期最容易找到，但也最弱。\\n\\n&8常见&r在&l世界层级：&9居所&r中出现最多，并在&l世界层级：&6高峰&r后停止出现。\\n\\n&8神秘废金属&r是通过在&c&l回收台&r中使用&8常见&r&e物品&r制成的。"]
@@ -2125,8 +2113,6 @@
 		"{image:atm:textures/questpics/cataclysm/cataclysm_prison.png width:200 height:100 align:center}"
 	]
 	quest.1A8F438DB8508276.title: "&3苦寒监牢&r：&3&l咒翼灵骸&r之家"
-	quest.1A96C595CBA42840.quest_desc: ["奇异果种子可用于种植奇异果精华，可以制作成奇异果！"]
-	quest.1A96C595CBA42840.title: "奇异果自动化"
 	quest.1AA81C41431FD145.quest_desc: ["拉...！拉...！拉...！\\n\\n拉取器与发送器相反，它会将物品从物品栏中拉入路由器的缓冲区。\\n\\n物品栏必须与路由器相邻。"]
 	quest.1AAF0B31B47AF23D.quest_desc: ["单个ME设备也可以配置为响应红石信号。当升级为&b红石卡&f时，设备可以配置为仅在红石供电时工作，或根据需要工作。\\n\\n这种行为也可以应用于整个&osections&r的ME网络，通过使用&bME切换总线&f。这允许总线另一侧的网络部分在总线被红石供电时上线，或在使用&e反向&f切换总线时下线。"]
 	quest.1AAF0B31B47AF23D.title: "红石控制的ME"
@@ -2337,7 +2323,6 @@
 	quest.1DE0F289821F55D1.title: "&a粉笔进阶"
 	quest.1DF026030780AE96.quest_subtitle: "从蜂巢中的蜜蜂提取基因"
 	quest.1DFC9F33D9FD6357.quest_subtitle: "可可 + 烛果"
-	quest.1E00DBAACDF4404F.quest_desc: ["收集器是一种非常便宜的吸收漏斗。\\n\\n它会收集半径3格内的所有物品，并将其放入下方的库存或自身中。可以通过红石关闭它！"]
 	quest.1E0C6409B2573CCA.quest_desc: [
 		"&l能力类型：&r 主动"
 		""
@@ -2668,8 +2653,6 @@
 		"{image:atm:textures/questpics/allthemodium/all_soul.png width:200 height:100 align:center}"
 	]
 	quest.226B8B60AF864FEF.title: "&3振金锻造模板"
-	quest.2278A98DCDF713D7.quest_desc: ["现在是时候制作储罐了！首先你需要建筑方块和至少1个阀门。玻璃和物品IO是可选的。\\n\\n储罐必须由建筑方块构成框架。建筑方块是任何不透明、不受重力影响或非自然的泥土或草方块。\\n\\n石块、木头或金属必须构成框架和边缘。玻璃、阀门和物品IO必须放置在墙壁上，内部必须是空心的。\\n\\n储罐最大只能是13x13x13。完成所有这些后，右键点击阀门，它会显示“已形成”或告诉你问题所在。"]
-	quest.2278A98DCDF713D7.title: "&l储罐"
 	quest.227BEFEF59977CC4.quest_subtitle: "玫瑰木 + 柚木"
 	quest.227DBA8836021B0B.quest_desc: ["在新生魔艺中，机器的能源系统称为&9魔源&r。\\n\\n要开始收集一些魔源，我们需要一个魔源罐。\\n\\n魔源也可以通过桶移动，或者通过破坏和拾取魔源罐来获取。"]
 	quest.227DBA8836021B0B.quest_subtitle: "存储魔源"
@@ -3193,7 +3176,6 @@
 	quest.2AAE61752728EA8D.title: "挖掘稳定模块"
 	quest.2AB0FA084739827A.quest_desc: ["要实际使用 &9隧道掘进机&r，你需要一个 &9隧道掘进机钻头&r。\\n\\n它们有 4 种不同的样式，并且挖掘方式取决于 &9钻头&r。\\n\\n它可以附魔并有耐久度，所以你最好附魔它！"]
 	quest.2AB0FA084739827A.title: "&9隧道掘进机，钻头"
-	quest.2AC7BC448C007BDB.quest_desc: ["用铝强化奇异果，你将获得机器框架，这是制作机器所必需的。"]
 	quest.2ACFD25B43F0499C.quest_subtitle: "伊佩木 + 运气"
 	quest.2AD68066C1948C90.quest_desc: [
 		"第一个&e魔精碎矿者&r很酷，但如果我告诉你，你可以召唤一个每粉碎一个粗矿石能给你6个粉末的恶魔呢？"
@@ -3260,8 +3242,6 @@
 	quest.2B4D4E741D855B5A.title: "&d深渊锭"
 	quest.2B57C8D2F98A9279.quest_desc: ["&l&7便携式存储&r是一个添加了简单手持存储的模组。\\n\\n右键点击以打开它，你可以放入物品。它们将有一个最大数量，超过这个数量的物品将被虚空吞噬。它还会吸起地面上与其中相同的物品。\\n\\n你还可以将它倒入箱子或快速从箱子中取出。\\n\\n不同的等级，槽位和最大物品数量会更高。"]
 	quest.2B57C8D2F98A9279.title: "&l&7便携式存储"
-	quest.2B5E14A47062F83C.quest_subtitle: "RLC中的R"
-	quest.2B5E14A47062F83C.title: "&c红色Xy晶宝石"
 	quest.2B60D123123A5E8E.quest_desc: ["为什么要设置能量可以去的位置？为什么不放任它自由流动！\\n\\n就像释放一群蜜蜂，能量会几乎瞬间传播到各处（而且几乎没有嗡嗡声）。任何需要能量的方块都会被无线充电。"]
 	quest.2B6D71DAF72EAFA4.quest_desc: ["电容器作为龙之进化的电池。它们需要能量模块来实际存储能量，并记住，“越多越好！”。"]
 	quest.2B6D71DAF72EAFA4.title: "双足飞龙电容"
@@ -3298,14 +3278,10 @@
 	quest.2C2EF4EBB3C9EAE3.quest_subtitle: "等级：&a2"
 	quest.2C4299D33D419AA0.quest_desc: ["将传送垫放置在&2&l主世界中，以前往&7&l采矿维度。"]
 	quest.2C4299D33D419AA0.title: "&2&l主世界"
-	quest.2C4ECA4F5B1639F4.quest_desc: ["光场看起来不怎么亮，但它就像一个巨型火把。\\n\\n怪物不会在它周围一定范围内生成。这个范围大约是32格半径。"]
-	quest.2C4ECA4F5B1639F4.title: "&f光场"
 	quest.2C5D78630C7AD57F.quest_desc: ["增加范围，在不同物品中使用时效果不同。"]
 	quest.2C5D78630C7AD57F.quest_subtitle: "靠近点！"
 	quest.2C73E3C5113BF2AC.quest_desc: ["哔哔我是一只羊"]
 	quest.2C73E3C5113BF2AC.quest_subtitle: "等级：&a2"
-	quest.2C7D62231AD6406A.quest_desc: ["XyCraft有一个很棒的流体储罐多方块结构！"]
-	quest.2C7D62231AD6406A.title: "&b流体存储与操作"
 	quest.2C9C9CB71941DC01.quest_desc: ["这是3级精华，通过将4个初级精华与注魔水晶结合制成。"]
 	quest.2C9C9CB71941DC01.quest_subtitle: "等级：&63"
 	quest.2C9C9CB71941DC01.title: "&c中级精华"
@@ -3859,8 +3835,6 @@
 	quest.352A226915809E1B.quest_desc: ["现在，&#A57DE3打包机&r 允许我们将 &#7DD2E3不锈钢&r、&#B37DE3钨&r 和 &#E37DDB钛锭&r 合并成一种新的 &#3946E3防爆混合锭&r。 "]
 	quest.3543563DF036D461.quest_desc: ["要创造龙晶粉，你需要进行&9修菲斯的倒转之塔&r仪式。然而，要制作品红色粉笔，你还需要一些只能通过&9魔王碎矿者&r获得的材料。"]
 	quest.3543563DF036D461.title: "&#AD00C8品红色粉笔"
-	quest.355244420EA47546.quest_desc: ["合成机是自动合成器。它会从下方的库存中取出物品并制作指定的配方。\\n\\n你可以通过Ctrl点击锁定配方。它需要将合成的物品通过管道输出。"]
-	quest.355244420EA47546.quest_subtitle: "自动合成器"
 	quest.356102D5B5F3CA1E.quest_desc: ["&6&l禁忌与奥秘&r添加的一种合金是&5黑曜石钢&r。\\n\\n它在&l&b炽炉&r中制造，通过结合粗铁和&5黑曜石&r。\\n\\n你需要一个工匠遗物才能实际制造这种合金！\\n\\n此外，你会得到&6铜&r作为残留物，这可能不应该发生……"]
 	quest.356102D5B5F3CA1E.title: "&5黑曜石钢&r"
 	quest.3561A33758A1E8C3.quest_desc: [
@@ -4283,8 +4257,6 @@
 	quest.39C8E1705EF1CD31.title: "&e256B 流体存储元件"
 	quest.39DAC0592300992A.quest_desc: ["&9金属冲压模具蓝图&r可以合成。\\n\\n&7&l金属冲压多方块结构&r将自动化生产&7金属板&r和&e物品&r。\\n\\n要冲压&7金属&r，我们需要模具。\\n\\n为了制作模具，我们将需要这些&9蓝图&r！"]
 	quest.39DAC0592300992A.title: "&9金属冲压模具蓝图"
-	quest.39E4FC9BA89E44BC.quest_desc: ["桩上气球是早期且受限的创造模式飞行来源。\\n\\n放置桩后，你会被连接到一个气球上！双击空格键开始飞行，但不要飞得太远。飞得太远就会脱离并掉落。"]
-	quest.39E4FC9BA89E44BC.quest_subtitle: "向上！"
 	quest.39F142224D5210A9.quest_desc: ["&3生物柴油&r可用于制造&3润滑剂&r和&3熔融塑料&r。"]
 	quest.39F142224D5210A9.quest_subtitle: "生物/柴油"
 	quest.39F142224D5210A9.title: "生物柴油"
@@ -4671,8 +4643,6 @@
 	quest.3E8C2E7769DFBF35.title: "&e电力机车"
 	quest.3E8C7D92F99496BE.quest_desc: ["&5深渊之眼&r会带你到&5沉沦之城&r去对抗&5&l利维坦&r。"]
 	quest.3E8C7D92F99496BE.title: "&5深渊之眼&r"
-	quest.3E970E76372AB094.quest_desc: ["&2加速种植器&r的工作方式与普通农田类似，但有一些变化。\\n\\n它会自动浇水，并且比普通农田更快。"]
-	quest.3E970E76372AB094.title: "&2加速种植器"
 	quest.3E99F4CD379DE9D7.quest_desc: ["此任务由 &6AllTheMods 团队&r 或 &2社区贡献者&r 为 AllTheMods 模组包编写。\\n\\n由于所有 &6AllTheMods&r 包均受 &e保留所有权利&r 许可，此任务不得在未经 &6AllTheMods 团队&r 明确许可的情况下用于任何非 AllTheMods 团队发布的公共包。\\n\\n此任务故意隐藏，如果你看到此任务，说明你正在编辑模式。"]
 	quest.3EA2578C3A56FAE8.quest_desc: ["灵魂提取器允许你通过放入灵魂瓶并使用生物物品来填充它们。例如，添加腐肉将填充一部分僵尸灵魂。"]
 	quest.3EA3A6414AB8A39C.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_flow.png width:100 height:150 align:center}"]
@@ -4738,8 +4708,6 @@
 	quest.3F5B5D6B788E0A73.title: "&4&l邪恶工艺"
 	quest.3F663416E824720C.quest_desc: ["&c铜机壳&r将是大多数涉及&b流体物流&r的机器所需要的。\\n\\n你想放置&9水&r？你需要&c铜机壳&r。你想收集&9水&r？你需要&c铜机壳&r。\\n\\n它们的制作方式就像&8安山岩机壳&r一样，将&c铜锭&r应用于剥皮原木。"]
 	quest.3F663416E824720C.title: "&c铜机壳"
-	quest.3F68BA498E877C8C.quest_subtitle: "Roy Biv的中间名"
-	quest.3F68BA498E877C8C.title: "&a绿色Xy晶宝石"
 	quest.3F8A5CBEAE024748.quest_desc: ["灾厄村民之眼、烈焰之眼和潜影之眼分别用于定位特定结构。"]
 	quest.3F8A5CBEAE024748.quest_subtitle: "我盯上你了"
 	quest.3F8A5CBEAE024748.title: "结构探测器"
@@ -5083,9 +5051,6 @@
 	quest.43EF5513A1C52A37.quest_desc: ["&3热气动加工厂&r将用于制造熔融塑料，只需泵入一些液化石油气、煤炭和热量。"]
 	quest.43EF5513A1C52A37.quest_subtitle: "名称越长越好"
 	quest.43EF5513A1C52A37.title: "热气动加工"
-	quest.43F08B510FC1C06F.quest_desc: ["物品IO让我们能够将物品导入和导出储罐。它们可以切换为输出和输入模式。"]
-	quest.43F08B510FC1C06F.quest_subtitle: "物品的进出"
-	quest.43F08B510FC1C06F.title: "物品IO"
 	quest.4407BD7B5F033765.quest_desc: ["另一本可制作的&e法术书&r，遵循模式，这本更昂贵。需要奥术布、金锭和附魔书。不挑附魔书种类，只需是附魔的！\\n\\n拥有10个&3法术&r槽位，并提供巨额法力加成。"]
 	quest.4407BD7B5F033765.title: "附魔法术书"
 	quest.440B1E1D4951F808.quest_desc: [
@@ -5534,7 +5499,6 @@
 	quest.4A854CD5EC70733E.quest_desc: ["为背包添加一个工作台GUI。"]
 	quest.4A88472F1581EE7E.quest_desc: ["欢迎来到&4&l魔法使&r。\\n\\n不，你无法直接获得&4&l摩根剑&r，需先体验一下模组。\\n\\n首先承受一些伤害。你会获得流血效果。在效果消失前，按住Shift并对实体方块按M键放置第一个&c魔法阵&r。\\n\\n又名&c魔法阵&r！"]
 	quest.4A88472F1581EE7E.title: "&4&l魔法使"
-	quest.4A92237E17ED5F1C.quest_desc: ["虚空容器会将任何库存变成垃圾桶。把它放在库存上方，物品就没了！"]
 	quest.4A99CAB529BB9F75.quest_desc: ["&4极巨成型器&r 有 54 个过滤器插槽，运行速度是普通成型器的 8 倍，并且集成了 &e堆叠升级&r。"]
 	quest.4A99CAB529BB9F75.title: "&4极巨成型器"
 	quest.4A9CB8778D37049F.quest_desc: ["你需要使用觉醒仪式来获取物品，以便在&4终极精华盔甲&r上进行又一次觉醒仪式。\\n\\n我认为这是值得的；这是你能从&2&l神秘农业&r中获得的最好的盔甲！"]
@@ -6997,8 +6961,6 @@
 	quest.5E116409DC7D30BB.quest_subtitle: "配置工具"
 	quest.5E116409DC7D30BB.title: "&5&l通用机械&r物流"
 	quest.5E191081662C2F1A.quest_desc: ["&7&n锻压台&r作为&a现代工业化&r村民的工作台方块。这个村民将为你提供各种有用的交易。"]
-	quest.5E1D4169C083ACEF.quest_desc: ["&c点火板&r在接收到红石信号时会在前方生成火焰。\\n\\n当信号停止时，火焰会熄灭。"]
-	quest.5E1D4169C083ACEF.title: "&c点火板"
 	quest.5E228ACA1B13AD04.quest_desc: ["现在它既能射击又能敲打了！"]
 	quest.5E24012A3D9B72A1.quest_desc: [
 		"物品不是唯一可以存储在ME单元中的东西。&bME流体存储单元&f可以存储液体，如水、岩浆和各种模组中的油和燃料，仅举几例。"
@@ -7291,9 +7253,6 @@
 	quest.623796B1D7981E59.quest_desc: ["'也试试泰拉瑞亚！'\\n\\n装备后你将获得5颗额外的心！或者说整整10点生命值！总生命值默认达到30点。"]
 	quest.623796B1D7981E59.quest_subtitle: "腰带"
 	quest.623796B1D7981E59.title: "&4生命水晶&r"
-	quest.623E6A855B363C8D.quest_desc: ["&9水方块&r就像水一样，但没有流动的部分。\\n\\n可以用它制作圆石生成器，给农田浇水，但你不能用它MLG操作。（鱼也会试图进入它，但仍然会死）。"]
-	quest.623E6A855B363C8D.quest_subtitle: "固态水，冰？"
-	quest.623E6A855B363C8D.title: "&9水方块"
 	quest.6255E2FE6DD4084A.quest_subtitle: "冬青 + 赤杨"
 	quest.6256612D46C88C0C.quest_desc: [
 		"&#723CFA变压器&r可将一种电压范围的电力转换为另一种。"
@@ -7412,9 +7371,6 @@
 		"作为额外的奖励，它还提供自己的小型库存，用于存储&e升级卡&f，当查看任何可升级设备的屏幕时可以访问，以便轻松更换。然而，它不能像普通扳手那样旋转连接到ME网络的方块，只能在潜行时拆除它们。"
 	]
 	quest.6431A384DDFBF439.title: "网络工具"
-	quest.643FB1A3ED0EA9EC.quest_desc: ["阀门是储罐的心脏。这是你用来泵入或通过管道注入流体的地方。"]
-	quest.643FB1A3ED0EA9EC.quest_subtitle: "流体的进出"
-	quest.643FB1A3ED0EA9EC.title: "阀门"
 	quest.6451D5022BCB5E7E.quest_desc: ["永恒牛排，哦，等等，是另一个模组。&c无限火腿&r 可以作为无限的食物来源。把骨头上的肉吃光后，它会在一段时间后再生。你可以升级它来填饱你的肚子更多。\\n \\n&c无限火腿&r 的第二个技能是用药水腌制。当你这样做时，每次吃 &c火腿&r 都会获得药水效果。如果你把所有的肉都吃光了，效果就会消失。"]
 	quest.6451D5022BCB5E7E.quest_subtitle: "可在村庄或前哨站中找到"
 	quest.6451D5022BCB5E7E.title: "&c无限火腿"
@@ -7429,8 +7385,6 @@
 	quest.64B04D1CBC923789.quest_subtitle: "等级：&b4"
 	quest.64C105E1E2F97900.quest_desc: ["道钉锤用于在普通 &6轨道&r 上切换它们的模式。对于尝试制作交叉路口非常有用！"]
 	quest.64C105E1E2F97900.title: "'切换它们'"
-	quest.64D0D69ADB8820DA.quest_desc: ["&8流体虚空&r是一个会阻止所有与之相连的水的方块。\\n\\n无论是水源方块还是流动的水，半径1格内的所有水都会消失。"]
-	quest.64D0D69ADB8820DA.title: "&8流体虚空"
 	quest.64D0E66CB4FBEC82.quest_desc: ["要开始，你需要制作一本&6初级法术书&r！\\n\\n这是你创建和存储法术的地方。\\n\\n按&9C&r键将打开“创建法术”页面。在左侧有几个标签，但主要的 3 个是：法术创建、颜色选择器和随从。\\n\\n这本法术书只能让你创建和使用 1 级符文。要创建更好的法术，你需要升级你的法术书！"]
 	quest.64D0E66CB4FBEC82.quest_subtitle: "我们的第一本法术书"
 	quest.64D0E66CB4FBEC82.title: "法术书"
@@ -7817,8 +7771,6 @@
 	quest.69B7DE2283B4EE6C.quest_subtitle: "下载更多CPU核心"
 	quest.69EE22CB4FF1E591.quest_desc: ["&a动态结构&r非常难以理解，但基本上它是将不同的方块和&6机器&r组合成一个移动系统的艺术。\\n\\n你需要&6机器&r来实际移动&a动态结构&r，比如&a线性底盘&r，你需要你想要工作的&6机器&r，比如&6钻头&r，而且你需要&a胶水&r把它们全部粘在一起！\\n\\n一旦全部&a粘合&r，当&d旋转动力&r提供给&a动态结构&r的移动&6机器&r时，它就应该移动了。"]
 	quest.69EE22CB4FF1E591.title: "&a&l动态结构"
-	quest.69F11A94D44AB5CF.quest_subtitle: "光太强了！"
-	quest.69F11A94D44AB5CF.title: "&f亮色Xy晶宝石"
 	quest.69F63F3B48E4344E.quest_subtitle: "等级：&63"
 	quest.6A07D09831428CB9.quest_desc: [
 		"&4&l下界&r可能很可怕，如果你更喜欢航行&b海洋&r，使用&b海洋书架&r！\\n\\n&b海洋书架&r是您接触&5阿卡那&r的入门，它们提供&53% 阿卡那&r和&a3 位阶&r。\\n\\n比普通的&7书架&r更好，对吧？\\n\\n你需要16个用于&d&l灌注&r...嗯，15个用于&d&l灌注&r，1个用于&d&l灌注&r！\\n\\n像&4下界书架&r一样，我会给你额外的，现在只需收集11个！"
@@ -8034,8 +7986,6 @@
 	quest.6CD7D99AA102A5C3.title: "&l物流"
 	quest.6CE7115DA2B23776.quest_desc: ["比初学者日志好不了多少……\\n\\n这本可以比初学者日志多容纳一个&3法术&r！这意味着可以多准备一个非常强大的&3法术&r！"]
 	quest.6CE7115DA2B23776.title: "铁箍书卷"
-	quest.6D0876A402C22067.quest_desc: ["XyCraft有一些物品存储和操作功能，但不如流体存储和操作功能多！"]
-	quest.6D0876A402C22067.title: "&6物品存储与操作"
 	quest.6D09511D64DDC282.quest_desc: ["&d监守者&r可以通过触发靠近&3幽匿尖啸体&r的&5幽匿传感器&r至少3次来召唤。\\n\\n有趣的事实：监守者是盲的！它只能通过声音找到你，所以要么飞行，要么潜行！\\n\\n提示：使用远程还是近战攻击并不重要，因为它会找到你。而且它会打到你。如果你离得太远，它会潜入地下并在你旁边出现！祝你好运 :D"]
 	quest.6D09511D64DDC282.title: "&5击杀监守者"
 	quest.6D0A876D4E4D35AB.quest_desc: ["合成&6ATM之星&r需要创造精华。"]
@@ -8422,8 +8372,6 @@
 	quest.71C58666D4BC2508.quest_desc: ["功能类似于打火石！"]
 	quest.71CF9E59F8F0B4A6.quest_desc: ["这些&5机器&r比&c&l高级&r更好！\\n\\n使用&b&l精英等级&r的&e物品&r来制造这些&5机器&r！"]
 	quest.71CF9E59F8F0B4A6.title: "更好的&5机器&r！"
-	quest.71D133BA3EC6F4FD.quest_desc: ["提取器会“生长”下方的方块或物品，并将其移动到上方的库存中。\\n\\n这可以用于制作多种类型的圆石生成器、紫水晶生成器，甚至龙蛋生成器，以及其他用途！"]
-	quest.71D133BA3EC6F4FD.quest_subtitle: "岩石（及其他）的种植！"
 	quest.71E4FD61787DE299.quest_desc: [
 		"在古代城市中可以找到的另一个物品是&6Allthemodium锻造模板。\\n\\n要获得它，你需要刷可疑黏土。\\n\\n你可以在古代城市的地板上找到它。\\n"
 		"{image:atm:textures/questpics/allthemodium/all_clay.png width:200 height:100 align:center}"
@@ -8674,8 +8622,6 @@
 	quest.75619C7174C6703C.title: "铀粉离心分离"
 	quest.756628F4B7F79446.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_aramber.png width:100 height:150 align:center}"]
 	quest.756628F4B7F79446.title: "&c绯夜脂&r"
-	quest.7574A782DCFB87CE.quest_desc: ["奇异果可以用于多种用途，主要用于装饰和机器。\\n\\n你需要奇异果来制作机器框架和其他XyCraft机器。它可以在石匠切割台上与Xy晶宝石一起用于制作装饰性方块。"]
-	quest.7574A782DCFB87CE.title: "&l&7奇异果"
 	quest.7580037DB8ADEB3C.quest_desc: ["喵喵，我是牛……"]
 	quest.7580037DB8ADEB3C.quest_subtitle: "等级：&a2"
 	quest.75B14A09FE39EDDA.quest_desc: ["你喜欢你的&a动态结构&r只走直线吗？那么，&a起重机取物器&r非常适合你！\\n\\n在你希望&a动态结构&r移动的线上放下&a起重机杆&r，并给它&d旋转动力&r。\\n\\n然后，在&a起重机&f和&a杆&r顶部放下你的&a起重机取物器&r，它会随之移动。\\n\\n你可以在&a起重机取物器&r顶部&a粘合&r方块和&6机器&r，让它们也一起移动！\\n\\n&a起重机杆&r可以通过给它&4红石信号&r来停止。你有没有注意到它们看起来像理发店的那些柱子？"]
@@ -9350,7 +9296,6 @@
 	quest.7EFBAF3E281D2EBE.quest_subtitle: "备用箱子"
 	quest.7EFBFF5D0DA018E7.quest_desc: ["为背包中想要自动删除的物品添加过滤器。"]
 	quest.7EFBFF5D0DA018E7.quest_subtitle: "为背包中想要自动删除的物品添加过滤器。"
-	quest.7EFEE009212A4FD4.quest_subtitle: "等级：&63"
 	quest.7F076FC4F2187692.quest_subtitle: "&f8 &c攻击伤害"
 	quest.7F09F8F98C13F11B.quest_desc: [
 		"没有&c献祭&r的恶魔仪式算什么！:D\\n\\n大多数时候，恶魔只是喜欢物品，所以还不用太害怕。但是，如果你有一头心爱的牛，你可能需要担心了。抱歉了，贝琪。\\n\\n&a献祭之碗&r用于放置仪式所需的物品。只要不覆盖任何必需的粉笔，这些碗可以放置在仪式范围内的任何位置。"
@@ -9791,7 +9736,6 @@
 	task.4DA6445DB5F3B85E.title: "流明蜜脾"
 	task.4DFDEAD81868CEF4.title: "巧克力穴居蜜蜂"
 	task.4E28970476CABACD.title: "碎裂灯具"
-	task.4EEF358CAC170CC4.title: "Xy晶宝石"
 	task.4EF5B261BAD2AC7D.title: "钻石蜜脾"
 	task.4F13A02FB0055A62.title: "创建团队"
 	task.4F6E8F2EC33DB910.title: "觉醒终极精华工具"
@@ -9817,7 +9761,6 @@
 	task.5455E38685EE7187.title: "行为基因"
 	task.55628B1EECBB5E94.title: "仪式树苗"
 	task.5580FF146C9E7EA0.title: "桶"
-	task.55DD09212E3DB168.title: "流体管道"
 	task.55F718D796CEB1B1.title: "青铜蜜脾"
 	task.564D0E533237E951.title: "净化器"
 	task.56D7513E9D02F900.title: "钻头"
@@ -9923,7 +9866,6 @@
 	task.6F72D8976359CFF9.title: "水车"
 	task.70367F545A9CB4D0.title: "床"
 	task.7058D3373DA87B34.title: "保留所有权利"
-	task.706FA543A6C675D3.title: "保留所有权利"
 	task.70972BAFF5896EA8.title: "神秘农业镐"
 	task.712552C459B5BD54.title: "新生魔艺木材"
 	task.7197FBBA21C0F94A.title: "盔甲"

@@ -58,10 +58,6 @@ RecipeViewerEvents.removeEntriesCompletely('item', allthemods => {
 //     allthemods.remove('mekmm:unstable_dimensional_gas')
 // })
 
-RecipeViewerEvents.removeRecipes(event => {
-    event.remove(["xycraft_machines:extractor/enderio/grains_of_infinity"])
-})
-
 RecipeViewerEvents.removeEntries('item', allthemods => {
     for (let yeet of runicYEET) {
         allthemods.remove(yeet)
@@ -90,8 +86,6 @@ RecipeViewerEvents.removeEntries('item', allthemods => {
         "pneumaticcraft:creative_upgrade",
         "quarryplus:creative_generator",
         "rftoolspower:dimensionalcell_creative",
-        "xycraft_machines:item_selector",
-        "xycraft_machines:fluid_selector",
         "ftbquests:stage_barrier",
         "ftbquests:barrier",
         "forbidden_arcanus:draco_arcanus_boots",

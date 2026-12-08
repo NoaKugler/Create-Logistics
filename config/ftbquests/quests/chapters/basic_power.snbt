@@ -815,11 +815,6 @@
 			shape: "diamond"
 			tasks: [
 				{
-					id: "122A80350E32318A"
-					item: { count: 1, id: "xycraft_machines:extractor" }
-					type: "item"
-				}
-				{
 					id: "0E8994B88ABB9271"
 					item: { count: 1, id: "appflux:charged_redstone_block" }
 					type: "item"

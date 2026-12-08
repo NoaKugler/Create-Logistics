@@ -19,7 +19,6 @@
 	quest.0B37355262121DD5.quest_desc: ["&a注魔祭坛&r是你制作所有种子的方式。首先放置祭坛，它会显示之后放置基座的位置。\\n\\n为了开始灌注，祭坛需要&4红石信号&r。"]
 	quest.0B37355262121DD5.quest_subtitle: "制作种子"
 	quest.0B37355262121DD5.title: "&4注魔祭坛"
-	quest.0BE6CE2C264140AD.quest_subtitle: "等级：&a2"
 	quest.0E1ABCAA87120367.quest_subtitle: "等级：&c5"
 	quest.0EFEDB0DD90DFC81.quest_desc: ["收获机可以自动收获作物并重新种植。收获机收集的物品会放入其内部物品栏。"]
 	quest.10098A4B38BBF0B1.quest_subtitle: "等级：&a2"
@@ -258,7 +257,6 @@
 	quest.7D43016926E77150.title: "&9高级精华盔甲&r"
 	quest.7DFF18CFEB0B8DBE.quest_desc: ["你应该尽快开始种植&a下级精华&r！\\n\\n虽然不是种植这些种子所必需的，但你也可以制作&e精华耕地&r来提高种子的生长速度（尤其是下级精华种子）。然而，某些种子需要特定的耕地才能种植。"]
 	quest.7DFF18CFEB0B8DBE.title: "&a下级耕地"
-	quest.7EFEE009212A4FD4.quest_subtitle: "等级：&63"
 	task.011F410922A4D859.title: "长柄镰刀"
 	task.0C92F7E44100B2BA.title: "中级精华工具"
 	task.2DA0BD7B2834A560.title: "防凋灵方块"

@@ -11,7 +11,6 @@
 	chapter.1BE666F01EFFC00D.title: "팁과 요령"
 	chapter.1DB294A8F8686321.title: "기본 저장소"
 	chapter.1FAAEF0B9FD05CB9.title: "생산적인 나무"
-	chapter.219B7A003658D24F.title: "자이 크래프트"
 	chapter.22C20C1827FE6805.title: "이머시브 엔지니어링"
 	chapter.23983F4DC524B14B.title: "메커니즘"
 	chapter.26E6ED94168A05C4.title: "프로덕티브 비"
@@ -239,8 +238,6 @@
 	quest.02F2DF9D9DA7833A.title: "&5영혼 약탈 마법 부여"
 	quest.02F3133A9006BC1E.quest_subtitle: "철 + 석탄"
 	quest.02F3133A9006BC1E.title: "강철 벌"
-	quest.030AC1AF8F735550.quest_desc: ["탱크에 액체를 넣으려면 파이프가 필요합니다.\\n\\n수력 펌프는 느린 속도지만 무료로 물을 자동으로 넣을 수 있습니다!"]
-	quest.030AC1AF8F735550.title: "파이프"
 	quest.03250A0202C25E80.quest_desc: ["&9귀속되지 않은 마리드&r 악마를 &4아브라스의 강화 소환&r으로 소환하여 성공적으로 처치한 후, 떨굼 설정으로 얻을 수 있는 &9마리드 라텍스&r를 사용하여 \"최고\" 색상의 분필인 파란색 분필을 제작할 수 있습니다."]
 	quest.03250A0202C25E80.title: "&9파란색 분필"
 	quest.032B654201E71618.quest_desc: ["이 &c궤도 키트&r는 당신의 &7수레&r와 함께 엔티티를 사용하기 위한 것입니다 (엔티티는 몹이라고도 함). \\n\\n&c승차 키트&r는 근처의 몹을 집어 &7수레&r에 넣습니다. \\n&c하차 키트&r는 &7수레&r에서 몹을 내립니다. \\n&c투척 키트&r는 &7수레&r 안의 몹을 &6궤도&r 아래로 떨어뜨립니다."]
@@ -434,7 +431,6 @@
 		"{image:atm:textures/questpics/theurgy/theurgy_vessel_1.png width:100 height:125 align:center}"
 	]
 	quest.06AD25DB96F3A1CC.title: "&c수은&r 용기"
-	quest.06B85804163DD18B.quest_desc: ["소아린 상자(소아린은 XyCraft의 제작자입니다)는 XyCraft의 상자입니다.\\n\\n블록을 파괴할 때 아이템을 보관하지 않습니다! 저 사각형들은 무슨 역할을 할까요?"]
 	quest.06EA86F9F6C9DECF.quest_subtitle: "자두 + 복숭아"
 	quest.06EAA74E0A10CBB6.quest_subtitle: "범위: &b36&r 블록"
 	quest.06EAA74E0A10CBB6.title: "&9임퍼륨 성장 가속기"
@@ -526,8 +522,6 @@
 	quest.08DDE018A804BFE7.quest_desc: ["이 기계는 분쇄기 또는 파쇄기처럼 작동하며, 광물을 분해하여 가루로 만듭니다.\\n\\n이것은 3개의 원광을 분해하여 4개의 가루로 만듭니다.\\n\\n이것은 광물 공장의 시작입니다. 또한 공장 기계로 상위 버전으로 변환하여 사용 슬롯을 늘릴 수도 있습니다."]
 	quest.08DDE018A804BFE7.quest_subtitle: "원광을 가루로 분쇄합니다"
 	quest.08E47A27EFFB7C6B.quest_subtitle: "마른 분홍색 블록 5개"
-	quest.08E484DD3E751697.quest_subtitle: "Roy G. Biv의 B"
-	quest.08E484DD3E751697.title: "&b파란색 자이코륨 젬"
 	quest.09223F02621781BF.quest_subtitle: "철 + 석공"
 	quest.09223F02621781BF.title: "은 꿀벌"
 	quest.0923C941A9696122.quest_desc: ["모험에 2억 5천 6백만 개의 아이템을 가져가야 할 경우를 대비하세요!"]
@@ -689,7 +683,6 @@
 	quest.0BD6365534BF04D5.quest_subtitle: "누구를 소집하시겠습니까?"
 	quest.0BD6365534BF04D5.title: "&a이하간의 매혹"
 	quest.0BD908937BC6E97B.quest_subtitle: "카폭 + 로즈우드"
-	quest.0BE6CE2C264140AD.quest_subtitle: "티어: &a2"
 	quest.0BFAF1499415DD68.quest_subtitle: "은 연두색 + 체리"
 	quest.0C096EE635645E43.quest_desc: ["수정 쇠뇌는 막대기 대신 수정을 사용하여 기계식 쇠뇌처럼 제작됩니다.\\n\\n화살을 쏘며 일반 쇠뇌와 같은 피해를 주지만, 수정 감염을 일으킵니다. 수정 감염은 매 초마다 1의 피해를 주며, 감염된 대상에게 수정이 생성됩니다! 그리고 네, 수정 감염은 대상을 죽일 것입니다."]
 	quest.0C1D55AA9CC902BD.quest_desc: [
@@ -746,8 +739,6 @@
 		""
 		"이것을 사용하여 건물을 복사하거나 다른 사람들과 공유할 수 있습니다!"
 	]
-	quest.0D01524F249E25D7.quest_subtitle: "누가 불을 껐지?"
-	quest.0D01524F249E25D7.title: "&8어두운 자이코륨 젬"
 	quest.0D18BBB04693885A.quest_desc: ["스트리지오르의 상위 결속은 &6주입 의식&r의 두 번째 티어입니다. 이것은 여러 가지 다른 것들에 사용되지만, 우리가 필요로 하는 주요한 것들은 주입된 곡괭이와 회색 반죽입니다."]
 	quest.0D18BBB04693885A.quest_subtitle: "\"모든 것\" 의식"
 	quest.0D18BBB04693885A.title: "&a스트리지오르의 상위 결속"
@@ -1158,8 +1149,6 @@
 	quest.151D836C7B0E6FAF.title: "&3바이브라늄 방패"
 	quest.15279CAC2FFE6B35.quest_subtitle: "티어: &c5"
 	quest.1533D98B3B2A758E.quest_desc: ["부서진 검은 외로운 별 스켈레톤에게서 떨어뜨린 횟수로 얻거나, 떨어진 칼날을 사용하여 제작할 수 있습니다.\\n\\n부서진 검은 검보다는 삼지창처럼 사용됩니다. 때리는 대신 던질 수 있습니다. 그런 다음, 오른손 클릭하여 충성 삼지창처럼 칼날을 다시 가져올 수 있으며, 필요한 경우 다시 오른손 클릭하여 재장전할 수 있습니다."]
-	quest.15540271BF17C2E4.quest_desc: ["&lXyCraft에 오신 것을 환영합니다!&r\\n\\n이 모드 시리즈는 주로 XyCraft: 세계와 기계에 전념합니다!\\n세계는 채굴하는 동안 발견할 수 있는 젬을 제공합니다."]
-	quest.15540271BF17C2E4.title: "&lXyCraft"
 	quest.15564C11744D6AA0.quest_desc: ["필요한 &e회로 인쇄기 프레스&r를 모두 얻었다면, &e프로세서&f를 제작할 차례입니다. 이것들은 ME에 연결된 대부분의 장치를 만드는 데 사용되는 중요한 제작 재료입니다."]
 	quest.15564C11744D6AA0.title: "프로세서"
 	quest.1556777B07BD7C2B.quest_subtitle: "유럽 낙엽송 + 설탕 단풍나무"
@@ -1235,7 +1224,6 @@
 	]
 	quest.1698565EBB68DC85.title: "&6Y자 선로"
 	quest.16AAC61729C44881.quest_desc: ["이 퀘스트는 &6AllTheMods Staff&r 또는 AllTheMods 모드팩에서 사용하기 위해 &2커뮤니티 기여자&r가 제작했습니다.\\n\\n모든 &6AllTheMods&r 팩은 &eAll Rights Reserved&r에 따라 라이선스가 부여되므로, 이 퀘스트는 명시적인 허가 없이 &6AllTheMods Team&r에서 출시하지 않은 공개 팩에서 사용할 수 없습니다.\\n\\n이 퀘스트는 의도적으로 숨겨져 있습니다. 이 메시지가 보인다면 편집 모드에 있는 것입니다."]
-	quest.16B4A00948D1F60D.quest_desc: ["이 퀘스트는 &6AllTheMods Staff&r 또는 AllTheMods 모드팩에서 사용하기 위해 &2커뮤니티 기여자&r가 제작했습니다.\\n\\n모든 &6AllTheMods&r 팩은 &eAll Rights Reserved&r에 따라 라이선스가 부여되므로, 이 퀘스트는 명시적인 허가 없이 &6AllTheMods Team&r에서 출시하지 않은 공개 팩에서 사용할 수 없습니다.\\n\\n이 퀘스트는 의도적으로 숨겨져 있습니다. 이 메시지가 보인다면 편집 모드에 있는 것입니다."]
 	quest.16B88F46021E956D.quest_desc: ["&l&6신성 마법&r에는 기계가 있으므로 당연히 물류가 필요합니다! &c수은&r을 사용하여 &c수은 전선&r 및 기타 아이템을 사용하여 아이템과 액체를 장소에서 장소로 이동할 수 있습니다! 전선은 실제로 아이템을 이동시키는 것입니다."]
 	quest.16B88F46021E956D.title: "&c수은&r을 이용한 물류"
 	quest.16D0F1E3CEB60ABF.title: "철 낚싯대"
@@ -1508,8 +1496,6 @@
 		"{image:atm:textures/questpics/cataclysm/cataclysm_prison.png width:200 height:100 align:center}"
 	]
 	quest.1A8F438DB8508276.title: "&3서리 감옥&r: &3&l말레딕투스의 집"
-	quest.1A96C595CBA42840.quest_desc: ["키위 시드는 키위 라텍스를 재배하는 데 사용할 수 있으며, 키위에서 제작할 수 있습니다!"]
-	quest.1A96C595CBA42840.title: "키위 자동화"
 	quest.1AA81C41431FD145.quest_desc: ["Pull..! Pull..! Pull..!\\n\\n풀러는 센더의 반대이며, 인벤토리에서 아이템을 라우터의 버퍼로 끌어당깁니다.\\n\\n인벤토리는 라우터에 인접해야 합니다."]
 	quest.1AAF0B31B47AF23D.quest_desc: ["개별 ME 장치는 레드스톤 신호에 반응하도록 설정할 수도 있습니다. &b레드스톤 카드&f로 상위 버전으로 변환하면 장치가 레드스톤으로 동력을 공급받을 때 또는 필요에 따라 작동하도록 설정할 수 있습니다.\\n\\n이러한 작동 방식은 &bME 토글 버스&f를 사용하여 ME 네트워크의 &o섹션&r 전체에 적용할 수도 있습니다. 이렇게 하면 버스의 다른 쪽에 있는 네트워크 섹션이 버스가 레드스톤에 의해 동력을 공급받을 때만 온라인 상태가 되거나, &e반전된&f 토글 버스를 사용하는 경우 오프라인 상태가 될 수 있습니다."]
 	quest.1AAF0B31B47AF23D.title: "레드스톤 제어 ME"
@@ -1673,7 +1659,6 @@
 	quest.1DE0F289821F55D1.title: "&a분필로 기록하기"
 	quest.1DF026030780AE96.quest_subtitle: "벌집에 있는 꿀벌로부터 유전자를 추출합니다"
 	quest.1DFC9F33D9FD6357.quest_subtitle: "카카오 + 캔들넛"
-	quest.1E00DBAACDF4404F.quest_desc: ["수집기는 매우 저렴한 흡수 호퍼처럼 작동합니다.\\n\\n수집기는 반경 3 블록 내의 모든 아이템을 수집하여 아래쪽 인벤토리 또는 자체 인벤토리에 넣습니다. 레드스톤으로 끌 수 있습니다!"]
 	quest.1E0C6409B2573CCA.quest_desc: [
 		"&l능력 유형:&r 활성"
 		""
@@ -1921,8 +1906,6 @@
 		"{image:atm:textures/questpics/allthemodium/all_soul.png width:200 height:100 align:center}"
 	]
 	quest.226B8B60AF864FEF.title: "&3바이브라늄 대장장이 형판&r"
-	quest.2278A98DCDF713D7.quest_desc: ["이제 탱크를 만들 시간입니다! 먼저 건축 블록과 밸브가 최소 1개 필요합니다. 유리와 아이템 IO는 선택 사항입니다.\\n\\n탱크는 건축 블록 틀로 만들어야 합니다. 건축 블록은 투명하거나, 중력의 영향을 받거나, 자연적인 흙 또는 잔디가 아닌 모든 것입니다.\\n\\n돌, 나무 또는 금속과 같은 아이템으로 틀과 모서리를 만들어야 합니다. 유리, 밸브, 아이템 IO는 벽에 배치해야 하며 내부는 비어 있어야 합니다.\\n\\n크기는 13x13x13까지만 가능합니다. 모두 완료되면 밸브를 우클릭하면 'Formed(형성됨)'라고 표시되거나 문제점을 알려줍니다."]
-	quest.2278A98DCDF713D7.title: "&l탱크"
 	quest.227BEFEF59977CC4.quest_subtitle: "장미목 + 티크"
 	quest.227DBA8836021B0B.quest_desc: ["Ars Nouveau에서 기계의 동력 시스템은 &9Source&r(이)라고 불립니다. \\n\\nSource를 모으려면 Source Jar가 필요합니다.\\n\\nSource는 양동이로 옮기거나 Source Jar를 파괴하고 획득하여 옮길 수도 있습니다."]
 	quest.227DBA8836021B0B.quest_subtitle: "근원 저장 중"
@@ -2331,7 +2314,6 @@
 	quest.2AA407EB0BF2922E.quest_subtitle: "스위트검 + 로블롤리"
 	quest.2AB0FA084739827A.quest_desc: ["&9터널 보어&r를 실제로 사용하려면 &9터널 보어 헤드&r가 필요합니다.\\n\\n4가지 스타일이 있으며 &9보어 헤드&r에 따라 채굴합니다.\\n\\n마법 부여가 가능하고 내구도가 있으므로 마법 부여를 하는 것이 좋습니다!"]
 	quest.2AB0FA084739827A.title: "&9터널 보어, 보어 헤드"
-	quest.2AC7BC448C007BDB.quest_desc: ["키위를 알루미늄으로 강화하면 기계를 제작하는 데 필요한 기계 틀을 얻을 수 있습니다."]
 	quest.2ACFD25B43F0499C.quest_subtitle: "이페 + 행운"
 	quest.2AD68066C1948C90.quest_desc: [
 		"첫 번째 &e폴리오트 분쇄기&r도 멋있었지만, 생 광석을 분쇄할 때마다 가루 6개를 주는 악마를 소환할 수 있다고 말하면 어떨까요?"
@@ -2388,8 +2370,6 @@
 	quest.2B4D4E741D855B5A.title: "&d심해의 주괴"
 	quest.2B57C8D2F98A9279.quest_desc: ["&l&7포켓 보관함&r은 간단한 휴대용 보관함을 추가하는 모드입니다.\\n\\n우클릭하여 열고 아이템을 넣을 수 있습니다. 아이템은 보관할 수 있는 최대 개수가 있으며, 그 이상 넣으면 소멸됩니다. 또한 바닥에 있는 아이템 중 보관함에 있는 아이템과 동일한 아이템을 진공 청소기처럼 빨아들입니다.\\n\\n상자에 덤프하거나 상자에서 빠르게 꺼내는 방법도 있습니다.\\n\\n티어가 높을수록 슬롯과 최대 아이템 수가 많아집니다."]
 	quest.2B57C8D2F98A9279.title: "&l&7포켓 보관함"
-	quest.2B5E14A47062F83C.quest_subtitle: "Roy G. Biv의 R"
-	quest.2B5E14A47062F83C.title: "&c붉은 자이코륨 젬"
 	quest.2B60D123123A5E8E.quest_desc: ["왜 에너지가 갈 위치를 설정해야 할까요? 그냥 자유롭게 놔두는 건 어때요!\\n\\n벌 떼를 풀어주는 것처럼, 에너지는 거의 즉시 모든 곳으로 퍼져나갈 것입니다 (윙윙거리는 소리는 덜 나겠지만요). 주변에 에너지가 필요한 모든 블록은 무선으로 충전될 것입니다."]
 	quest.2B864D741F7C7549.quest_desc: ["&lProductive Trees&r는 더 많은 [trees]를 만들기 위해 [trees]와 [breeding] [trees]에 관한 모든 것입니다.\\n\\n따라서 &2&lMinecraft&r에 더 많은 [wood] 유형을 제공한다고 추측해도 안전합니다!\\n\\n심지어 일부 특수 [wood]도 있습니다!"]
 	quest.2B864D741F7C7549.title: "&l프로덕티브 트리"
@@ -2417,14 +2397,10 @@
 	quest.2C2EF4EBB3C9EAE3.quest_subtitle: "티어: &a2"
 	quest.2C4299D33D419AA0.quest_desc: ["&2 &l오버월드&r에 텔레포트 패드를 설치하여 &7 &l채굴 차원&r으로 이동하세요."]
 	quest.2C4299D33D419AA0.title: "&2&l오버월드"
-	quest.2C4ECA4F5B1639F4.quest_desc: ["빛의 밭은 많은 빛을 보여주지는 않지만, 메가 횃불처럼 작동합니다.\\n\\n몹은 주변 설정된 영역에서 생성되지 않습니다. 해당 영역은 약 32 블록 반경입니다."]
-	quest.2C4ECA4F5B1639F4.title: "&f빛의 밭"
 	quest.2C5D78630C7AD57F.quest_desc: ["범위를 증가시키고, 다른 것에 사용했을 때 다른 동작을 수행합니다."]
 	quest.2C5D78630C7AD57F.quest_subtitle: "더 가까이 오세요!"
 	quest.2C73E3C5113BF2AC.quest_desc: ["삐 삐, 나는 양이야"]
 	quest.2C73E3C5113BF2AC.quest_subtitle: "티어: &a2"
-	quest.2C7D62231AD6406A.quest_desc: ["XyCraft에는 멋진 유체 탱크 멀티블록이 있습니다!"]
-	quest.2C7D62231AD6406A.title: "&b액체 저장 및 조작"
 	quest.2C8152581F9FBCB7.quest_desc: [
 		"마지막으로 망간 용액을 전기 분해하면 작은 망간 가루를 얻을 수 있습니다."
 		""
@@ -2859,8 +2835,6 @@
 	quest.3525D5DCC3A534D9.title: "&9두더쥐 발톱&r"
 	quest.3543563DF036D461.quest_desc: ["드래고니스트 가루를 만들려면 &9Uphyxes의 반전된 탑&r을 수행해야 합니다. 하지만 자홍색 분필을 만들려면 &9Marid 분쇄기&r를 통해서만 얻을 수 있는 재료도 필요합니다."]
 	quest.3543563DF036D461.title: "자홍색 분필"
-	quest.355244420EA47546.quest_desc: ["제작기는 자동 제작기입니다. 아래의 인벤토리에서 아이템을 가져와 설정된 제작법대로 제작합니다.\\n\\nCtrl 키를 누른 채 클릭하면 제작법을 잠글 수 있습니다. 하지만 제작된 아이템을 파이프로 내보내야 합니다."]
-	quest.355244420EA47546.quest_subtitle: "자동 제작기"
 	quest.356102D5B5F3CA1E.quest_desc: ["&6&lForbidden \\\\\\& Arcanus&r 에서 추가된 합금은 &5흑요석 강철&r 입니다.\\n\\n이 합금은 &l&b클리바노&r 에서 철 원석과 &5흑요석&r 을 결합하여 생성됩니다.\\n\\n실제로 합금을 만들려면 장인의 유물이 필요합니다!\\n\\n또한 &6구리&r 가 잔여물로 생성되는데, 아마도 의도된 것은 아닐 겁니다 happen..."]
 	quest.356102D5B5F3CA1E.title: "&5흑요석 강철&r"
 	quest.35ABB0DEE70DF7FD.quest_desc: ["믿기 어렵겠지만, &a파와&r 모드에는 getting...파와getting...를 위한 훌륭한 설정들이 있습니다. \\n\\n자세한 내용은 &c파와&r 퀘스트 챕터를 확인하세요!"]
@@ -3124,8 +3098,6 @@
 	quest.39B6D9FD21419776.title: "&3비브라늄 마법사 갑옷"
 	quest.39DAC0592300992A.quest_desc: ["&9금속 압축기 몰드 설계도&r를 제작할 수 있습니다.\\n\\n&7&l금속 압축기 멀티블록&r은 &7금속 판&r과 &e아이템&r 제작을 자동화합니다.\\n\\n&7금속&r을 압축하려면 몰드가 필요합니다.\\n\\n몰드를 만들려면 이러한 &9설계도&r가 필요합니다!"]
 	quest.39DAC0592300992A.title: "&9금속 압축기 몰드 설계도"
-	quest.39E4FC9BA89E44BC.quest_desc: ["막대기가 달린 풍선은 초반에 제한적인 크리에이티브 비행의 근원입니다.\\n\\n막대기를 내려놓으면 풍선에 부착됩니다! 너무 멀리 가지 말고 스페이스를 두 번 닿아 비행을 시작하세요. 너무 멀리 가면 분리되어 떨어집니다."]
-	quest.39E4FC9BA89E44BC.quest_subtitle: "위로!"
 	quest.39F142224D5210A9.quest_desc: ["&3바이오디젤&r은 &3윤활유&r와 &3용융 플라스틱&r을 만드는 데 사용할 수 있습니다."]
 	quest.39F142224D5210A9.quest_subtitle: "바이오/디젤"
 	quest.39F142224D5210A9.title: "바이오디젤"
@@ -3386,8 +3358,6 @@
 	quest.3E8C2E7769DFBF35.title: "&e전기 기관차"
 	quest.3E8C7D92F99496BE.quest_desc: ["&5심연의 눈&r은 &5&l레비아탄&r과 싸우기 위해 당신을 &5가라앉은 도시&r로 데려갈 것입니다."]
 	quest.3E8C7D92F99496BE.title: "&5심연의 눈&r"
-	quest.3E970E76372AB094.quest_desc: ["&2가속화된 큰 화분&r은 몇 가지 변경 사항이 있지만 일반 농지와 유사하게 작동합니다.\\n\\n자동으로 물이 공급되며 일반 농지보다 더 빠릅니다."]
-	quest.3E970E76372AB094.title: "&2가속화된 큰 화분"
 	quest.3E99F4CD379DE9D7.quest_desc: ["이 퀘스트는 &6AllTheMods Staff&r 또는 AllTheMods 모드팩에서 사용하기 위해 &2커뮤니티 기여자&r에 의해 제작되었습니다.\\n\\n모든 &6AllTheMods&r 팩은 &eAll Rights Reserved&r에 따라 라이선스가 부여되므로, 이 퀘스트는 &6AllTheMods Team&r에서 명시적인 허가 없이 공개된 팩에서 사용할 수 없습니다.\\n\\n이 퀘스트는 의도적으로 숨겨져 있습니다. 이 메시지가 보인다면 편집 모드에 있는 것입니다."]
 	quest.3EA2578C3A56FAE8.quest_desc: ["영혼 추출기를 사용하면 항아리를 넣고 몹 아이템을 사용하여 영혼 항아리를 채울 수 있습니다. 예를 들어 썩은 살점을 추가하면 좀비 영혼의 일부를 얻을 수 있습니다."]
 	quest.3EA3A6414AB8A39C.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_flow.png width:100 height:150 align:center}"]
@@ -3444,8 +3414,6 @@
 	quest.3F5B5D6B788E0A73.quest_desc: ["피, 살점, 의식, 사악하다면 &4&l이블 크래프트&r에서 온 것이라고 장담할 수 있습니다!"]
 	quest.3F5B5D6B788E0A73.title: "&4&l이블크래프트"
 	quest.3F663416E824720C.quest_desc: ["&n&5케이스&r는 대부분의 블록의 제작 재료로 사용됩니다."]
-	quest.3F68BA498E877C8C.quest_subtitle: "Roy Biv의 가운데 이름"
-	quest.3F68BA498E877C8C.title: "&a초록색 자이코륨 젬"
 	quest.3F8A5CBEAE024748.quest_desc: ["약탈자의 눈, 블레이즈의 눈, 셜커의 눈은 각각 특정 구조물을 찾는 데 사용됩니다."]
 	quest.3F8A5CBEAE024748.quest_subtitle: "나는 네게서 눈을 뗄 수 없어."
 	quest.3F8A5CBEAE024748.title: "구조물 탐지기"
@@ -3675,9 +3643,6 @@
 	quest.43EF5513A1C52A37.quest_desc: ["&3열공압 처리 공장&r은 용융 플라스틱을 만드는 데 사용되며, LPG, 석탄 및 약간의 열을 펌프로 주입하기만 하면 됩니다."]
 	quest.43EF5513A1C52A37.quest_subtitle: "이름이 길수록 좋습니다."
 	quest.43EF5513A1C52A37.title: "열공압 처리"
-	quest.43F08B510FC1C06F.quest_desc: ["아이템 IO는 탱크 안팎으로 아이템을 전송하는 능력을 제공합니다. 출력 및 입력을 위해 토글할 수 있습니다."]
-	quest.43F08B510FC1C06F.quest_subtitle: "아이템이 오고 가는 곳"
-	quest.43F08B510FC1C06F.title: "아이템 IO"
 	quest.4407BD7B5F033765.quest_desc: ["또 다른 제작 가능한 &e주문서&r이며, 패턴에 따라 이것은 훨씬 더 비쌉니다. 신비한 천, 금, 그리고 마법이 부여된 책이 필요합니다. 어떤 책인지는 까다롭지 않으며, 단지 마법이 부여되기만 하면 됩니다! \\n\\n10개의 &3주문&r 슬롯이 있으며 엄청난 마나 촉진을 부여합니다!"]
 	quest.4407BD7B5F033765.title: "마법이 부여된 주문서"
 	quest.440B1E1D4951F808.quest_desc: [
@@ -3987,7 +3952,6 @@
 	quest.4A854CD5EC70733E.quest_desc: ["배낭에 제작대 GUI를 추가합니다."]
 	quest.4A88472F1581EE7E.quest_desc: ["&4&l마호 츠카이&r에 오신 것을 환영합니다. \\n\\n아니요, &4&l모르간 검&r을 즉시 얻을 수는 없습니다. 실제로 모드를 조금 플레이해야 합니다. \\n\\n시작하려면 약간의 피해를 입으세요. 출혈 효과가 나타날 것입니다. 사라지기 전에 shift 키를 누른 상태로 단단한 블록에서 M 키를 눌러 첫 번째 &c마법진&r을 배치하세요. \\n\\n일명 &c마호진&r!"]
 	quest.4A88472F1581EE7E.title: "&4&l마호 츠카이"
-	quest.4A92237E17ED5F1C.quest_desc: ["The Void 컨테이너는 모든 인벤토리를 쓰레기통으로 만듭니다. 인벤토리 위에 올려놓으면 더 이상 아이템이 남지 않습니다!"]
 	quest.4A9CB8778D37049F.quest_desc: ["&4슈프리뮴 갑옷&r에 또 다른 각성 의식을 수행하는 데 필요한 아이템을 얻으려면 각성 의식을 사용해야 합니다. \\n\\n그럴 가치가 있다고 생각합니다. &2&l미스티컬&r에서 얻을 수 있는 최고의 갑옷입니다!"]
 	quest.4A9CB8778D37049F.quest_subtitle: "36"
 	quest.4A9CB8778D37049F.title: "&6각성된 슈프리뮴 갑옷"
@@ -5076,8 +5040,6 @@
 	quest.5E090C9BB4DAA5D4.title: "티어: &a활성화됨"
 	quest.5E116409DC7D30BB.quest_desc: ["이 아이템은 파이프 변경부터 \"끌어당기기 또는 밀어내기\" 또는 기계 회전에 이르기까지, mekanism의 많은 아이템을 설정하는 데 사용됩니다."]
 	quest.5E116409DC7D30BB.quest_subtitle: "Mekanism의 렌치"
-	quest.5E1D4169C083ACEF.quest_desc: ["&c점화판&r은 레드스톤 신호를 받으면 전방에 불을 스폰합니다.\\n\\n신호가 멈추면 불을 끕니다."]
-	quest.5E1D4169C083ACEF.title: "&c점화판"
 	quest.5E228ACA1B13AD04.quest_desc: ["이제 발사하고 때립니다!"]
 	quest.5E24012A3D9B72A1.quest_desc: [
 		"아이템만이 ME 셀에 저장할 수 있는 유일한 것은 아닙니다. &bME 액체 저장 셀&f은 물, 용암, 그리고 몇 가지 예를 들자면 다양한 모드가 적용된 오일과 연료와 같은 액체를 저장할 수 있습니다."
@@ -5313,9 +5275,6 @@
 	quest.623796B1D7981E59.quest_desc: ["'테라리아도 한번 해보세요!'\\n\\n장착 시 하트 5개를 추가로 얻습니다! 또는 10의 온전한 체력 포인트를 얻습니다! 기본적으로 총 30의 체력을 갖게 됩니다."]
 	quest.623796B1D7981E59.quest_subtitle: "벨트"
 	quest.623796B1D7981E59.title: "&4크리스탈 하트&r"
-	quest.623E6A855B363C8D.quest_desc: ["&9물 블록&r은 움직이는 부분 없이 물처럼 작동합니다.\\n\\n이것으로 조약돌 생성기를 만들 수 있고, 농지에 물을 줄 수도 있지만, 이걸로 MLG 클러치는 할 수 없습니다. (물고기도 들어가려고 하겠지만 결국 죽을 것입니다)."]
-	quest.623E6A855B363C8D.quest_subtitle: "물, 하지만 단단한 얼음?"
-	quest.623E6A855B363C8D.title: "&9물 블록"
 	quest.6255E2FE6DD4084A.quest_subtitle: "호랑가시나무 + 오리나무"
 	quest.6258F26293B9C1C1.quest_desc: ["&9&lCrystalix&r가 우리에게 무엇을 주냐고요?\\n유리를 줍니다! 모든 종류의 유리를요! 보통, 투명, 그리고 테두리 있는 유리가 있습니다.\\n\\n테두리 있는 유리는 일반적인 &2&lMinecraft&r 유리 패턴입니다. 테두리와 모서리 근처에 픽셀이 있어 유리라는 것을 알 수 있습니다. 투명 유리는 테두리는 있지만 모서리 근처에 픽셀이 없어 내부가 모두 투명합니다. 보통 유리는 테두리나 픽셀이 없고, 완전히 100% 투명하며 한 가지 색상입니다.\\n\\n각 &9&lCrystalix&r 유리에는 고유한 속성도 있습니다. 쉐이더 없음, 강화, 빛, 그리고 유령입니다.\\n\\n쉐이더 없음은 쉐이더와 심지어 &2&lMinecraft&r 조명에 반응하는 방식에 영향을 줍니다. 강화는 폭발 저항에 영향을 줍니다. 빛은 빛을 내는지, 빛을 무시하는지, 아니면 빛을 통과시키는 일반 유리처럼 작동하는지에 영향을 줍니다. 유령은 누가 유리를 통과할 수 있는지 변경할 수 있으며, 이 속성이 가장 많은 설정을 가지고 있습니다."]
 	quest.6258F26293B9C1C1.title: "&9&l크리스탈릭스"
@@ -5409,9 +5368,6 @@
 		"추가 &e보너스&f로, 업그레이드 가능한 장치의 화면을 볼 때 쉽게 교체할 수 있도록 자체 &e업그레이드 카드&f를 보관하는 데 사용되는 작은 [inventory]인벤토리를 제공합니다. 그러나 일반 [Wrench]렌치처럼 [me network]ME 네트워크에 연결된 [Blocks]블록을 [rotate]회전시킬 수는 없으며, [Sneak]웅크리기 할 때만 분해할 수 있습니다."
 	]
 	quest.6431A384DDFBF439.title: "네트워크 도구"
-	quest.643FB1A3ED0EA9EC.quest_desc: ["밸브는 탱크의 심장입니다. 이곳에서 액체를 펌핑하거나 파이프로 연결할 수 있습니다."]
-	quest.643FB1A3ED0EA9EC.quest_subtitle: "액체가 들어오고 나가는 곳"
-	quest.643FB1A3ED0EA9EC.title: "밸브"
 	quest.6451D5022BCB5E7E.quest_desc: ["영원한 스테이크, 아, 잠깐, 모드가 잘못됐네. &c무한한 햄&r은 무한한 식량 근원 역할을 합니다. 뼈에서 모든 고기를 먹으면 잠시 후 재생성됩니다. 배를 더 채우도록 상위 버전으로 변환할 수 있습니다.\\n\\n&c무한한 햄&r의 두 번째 능력은 물약에 재워두는 것입니다. 그렇게 하면 &c햄&r을 먹을 때마다 해당 물약 효과를 얻게 됩니다. 고기를 전부 먹으면 효과는 사라집니다."]
 	quest.6451D5022BCB5E7E.quest_subtitle: "광산 수갱 또는 스트롱홀드에서 발견됨"
 	quest.6451D5022BCB5E7E.title: "&c무한한 햄"
@@ -5423,8 +5379,6 @@
 	quest.64B04D1CBC923789.quest_subtitle: "티어: &b4"
 	quest.64C105E1E2F97900.quest_desc: ["스파이크 망치는 일반 &6선로&r에서 모드를 전환하는 데 사용됩니다. 교차로를 만드는 데 매우 유용합니다!"]
 	quest.64C105E1E2F97900.title: "바꿔 봐"
-	quest.64D0D69ADB8820DA.quest_desc: ["&8액체 무효화기&r는 연결된 모든 물을 멈추는 블록입니다.\\n\\n근원 블록 또는 흐르는 물, 반경 1 블록 내의 모든 것이 사라집니다."]
-	quest.64D0D69ADB8820DA.title: "&8액체 무효화기"
 	quest.64D0E66CB4FBEC82.quest_desc: ["시작하려면 &6초심자 마법책&r을 직접 제작해야 합니다! \\n\\n이곳에서 마법을 생성하고 저장할 수 있습니다. \\n\\n&9C&r 키를 누르면 '마법 생성' 페이지가 열립니다. 왼쪽에는 여러 탭이 있지만, 주요 탭 3개는 마법 생성, 색상 선택기, 사역마입니다.\\n\\n이 마법책으로는 티어 1 문양만 생성하고 사용할 수 있습니다. 더 나은 마법을 만들려면 마법책을 상위 버전으로 변환해야 합니다!"]
 	quest.64D0E66CB4FBEC82.quest_subtitle: "우리의 첫 번째 주문서"
 	quest.64D0E66CB4FBEC82.title: "주문서"
@@ -5661,8 +5615,6 @@
 	quest.69A517AB8A801939.title: "&6위더 처치&5"
 	quest.69B7DE2283B4EE6C.quest_desc: ["&b조합 보조처리 유닛&f은 패턴 공급자가 연결된 장치로 아이템을 더 빠르게 보내거나 동시에 작동하여 여러 필요한 재료를 만들 수 있도록 하여 제작 작업을 가속화하는 데 도움이 됩니다.\\n\\n기본 AE2 보조 프로세서는 이를 지원하기 위해 하나의 보조 프로세서 '스레드'를 제공하는 반면, &dMEGA Cells&f의 보조 처리 유닛은 단일 블록에서 4개의 스레드를 제공합니다."]
 	quest.69B7DE2283B4EE6C.quest_subtitle: "CPU 코어 더 다운로드"
-	quest.69F11A94D44AB5CF.quest_subtitle: "빛이 너무 많아!"
-	quest.69F11A94D44AB5CF.title: "&f밝은 자이코륨 젬"
 	quest.69F63F3B48E4344E.quest_subtitle: "티어: &63"
 	quest.6A07D09831428CB9.quest_desc: ["&b바다 선반&r은 &5아르카나&r에 대한 당신의 소개이며, &53% 아르카나&r와 &a3 에테르나&r를 제공합니다. 일반 선반보다 낫죠? 다음 단계를 위해 최소 4개는 필요할 겁니다."]
 	quest.6A07D09831428CB9.title: "&b바다 선반"
@@ -5813,8 +5765,6 @@
 	quest.6CD7D99AA102A5C3.title: "&l물류"
 	quest.6CE7115DA2B23776.quest_desc: ["약한 one...일기보다 별로 나을 건 없지만\\n\\n이것은 약한 일기보다 &3주문&r 하나를 더 담을 수 있습니다! 강력한 &3주문&r 하나를 더 준비할 수 있다는 뜻이죠!"]
 	quest.6CE7115DA2B23776.title: "철제 일지"
-	quest.6D0876A402C22067.quest_desc: ["XyCraft는 약간의 아이템 저장 및 조작 기능을 가지고 있습니다. 하지만 액체 저장 및 조작만큼 많지는 않습니다!"]
-	quest.6D0876A402C22067.title: "&6아이템 저장 및 조작"
 	quest.6D09511D64DDC282.quest_desc: ["&d워든&r은 최소 3번 이상 &3스컬크 비명체&r 근처에 있는 &5스컬크 센서&r를 작동시켜 소환할 수 있습니다.\\n\\n재미있는 사실: 워든은 장님입니다! 소리를 들어야만 당신을 찾을 수 있으니, 날아다니거나 웅크리세요!\\n\\n팁: 원거리 공격이나 근접 공격을 사용하든 상관없습니다. 워든은 당신을 찾아낼 것이고, 당신을 때릴 것입니다. 너무 멀리 가면 땅속으로 파고들어 당신 옆으로 나타날 것입니다! 행운을 빌어요 :D"]
 	quest.6D09511D64DDC282.title: "&5워든 처치"
 	quest.6D0A876D4E4D35AB.quest_desc: ["크리에이티브 &6라텍스&r는 &6ATM의 별&r을 제작하는 데 필요합니다."]
@@ -6117,8 +6067,6 @@
 	quest.71B72958B9F80355.quest_desc: ["걱정 마세요. 이 단계에서는 더 이상 드롭되지 않습니다! \\n\\이제 제작만 하면 됩니다! &3확정적인 죽음&r의 렌즈를 &b다이아몬드 검&r과 &5날카로움 V 마법이 부여된 책&r으로 제작하세요. \\n\\n&5마법이 부여된 책&r은 &5&l룬 마법부여자&r에게서 얻을 수 있습니다! 다른 퀘스트에서 더 자세히 알아볼 수 있습니다!"]
 	quest.71B72958B9F80355.title: "&4살인자의 렌즈"
 	quest.71C58666D4BC2508.quest_desc: ["부싯돌과 부시처럼 작동합니다!"]
-	quest.71D133BA3EC6F4FD.quest_desc: ["추출기는 바로 아래에 있는 블록 또는 아이템을 \"그로우\"시키고 바로 위에 있는 인벤토리로 이동시킵니다.\\n\\n이것은 여러 유형의 돌과 함께 작동하는 조약돌 발전기, 자수정 발전기, 심지어 다른 것들과 함께 드래곤 알 발전기에도 사용될 수 있습니다!"]
-	quest.71D133BA3EC6F4FD.quest_subtitle: "돌 농사! (기타)"
 	quest.71E4FD61787DE299.quest_desc: [
 		"고대 도시에서만 찾을 수 있는 또 다른 아이템은 &6올더모듐 대장장이 형판&r입니다.\\n\\n얻으려면 수상한 점토를 솔질해야 합니다.\\n\\n고대 도시의 바닥에서 찾을 수 있습니다."
 		"{image:atm:textures/questpics/allthemodium/all_clay.png width:200 height:100 align:center}"
@@ -6300,8 +6248,6 @@
 	quest.75560045ED084900.title: "몹 시드 생성 중"
 	quest.756628F4B7F79446.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_aramber.png width:100 height:150 align:center}"]
 	quest.756628F4B7F79446.title: "&c아마르앰버&r"
-	quest.7574A782DCFB87CE.quest_desc: ["키위는 주로 장식과 기계를 만드는 데 한 쌍으로 사용할 수 있습니다.\\n\\n키위는 XyCraft의 기계 틀 및 기타 기계에 필요합니다. 장식용 블록을 만들기 위해 석재 절단기에서 자이코륨 젬과 함께 사용할 수 있습니다."]
-	quest.7574A782DCFB87CE.title: "&l&7키위"
 	quest.7578ED590C84EA3A.quest_desc: ["이제 뜨거운 주괴를 사용하여 프리저로 냉각시켜 사용할 수 있는 주괴로 만들어야 합니다."]
 	quest.7580037DB8ADEB3C.quest_desc: ["야옹 야옹, 나는 Cow...이야"]
 	quest.7580037DB8ADEB3C.quest_subtitle: "티어: &a2"
@@ -6738,7 +6684,6 @@
 	quest.7EFBAF3E281D2EBE.quest_subtitle: "여분의 상자"
 	quest.7EFBFF5D0DA018E7.quest_desc: ["배낭에서 자동으로 삭제할 아이템에 대한 필터를 추가합니다."]
 	quest.7EFBFF5D0DA018E7.quest_subtitle: "배낭에서 자동으로 삭제할 아이템에 대한 필터를 추가합니다."
-	quest.7EFEE009212A4FD4.quest_subtitle: "티어: &63"
 	quest.7F076FC4F2187692.quest_subtitle: "&f8 &c공격 피해"
 	quest.7F09F8F98C13F11B.quest_desc: [
 		"&c희생&r 없는 악마 의식이 무슨 소용이겠어요! :D\\n\\n대부분 악마는 아이템을 좋아하니 너무 두려워하지 마세요. 하지만 아끼는 소가 있다면 걱정해야 할 수도 있습니다. 미안해, 베시.\\n\\n&a희생 그릇&r은 의식에 필요한 아이템을 놓는 데 사용됩니다. 필요한 분필을 덮지만 않는다면 의식 내 어디든 설치할 수 있습니다."
@@ -7101,7 +7046,6 @@
 	task.4DA6445DB5F3B85E.title: "루미움 벌집"
 	task.4DFDEAD81868CEF4.title: "초콜릿 채굴 벌"
 	task.4E28970476CABACD.title: "금이 간 조명"
-	task.4EEF358CAC170CC4.title: "자이코륨 젬"
 	task.4EF5B261BAD2AC7D.title: "다이아몬드 벌집"
 	task.4F13A02FB0055A62.title: "팀 생성하기"
 	task.4F6E8F2EC33DB910.title: "각성된 슈프리뮴 도구"
@@ -7124,7 +7068,6 @@
 	task.53DE943DF951696B.title: "악마 광부"
 	task.55628B1EECBB5E94.title: "의식 묘목"
 	task.5580FF146C9E7EA0.title: "통"
-	task.55DD09212E3DB168.title: "유체 파이프"
 	task.55F718D796CEB1B1.title: "청동 벌집"
 	task.56D7513E9D02F900.title: "드릴 헤드"
 	task.57108C994437F25B.title: "어떤 #ae2:all_nether_quartz"
@@ -7216,7 +7159,6 @@
 	task.6F475689ED4EDF59.title: "마카우 모드 아이템"
 	task.70367F545A9CB4D0.title: "침대"
 	task.7058D3373DA87B34.title: "AllRightsReserved"
-	task.706FA543A6C675D3.title: "AllRightsReserved"
 	task.70972BAFF5896EA8.title: "신비농업 곡괭이"
 	task.712552C459B5BD54.title: "Ars Nouveau 나무"
 	task.7197FBBA21C0F94A.title: "갑옷"
