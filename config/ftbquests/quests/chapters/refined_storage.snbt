@@ -1606,37 +1606,6 @@
 			y: -9.0d
 		}
 		{
-			dependencies: ["6B04FC81351CD1AB"]
-			hide_until_deps_complete: true
-			id: "5CAC395680027354"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "246B9E8CB1749821"
-					table_id: 6564847871907610613L
-					type: "random"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "74715DAB6CDBF4E0"
-					table_id: 8687331957824657773L
-					type: "random"
-				}
-				{
-					id: "46679E9F420A40E3"
-					type: "xp"
-					xp: 500
-				}
-			]
-			tasks: [{
-				id: "7E6B1E4FE67A4C44"
-				item: { count: 1, id: "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter" }
-				type: "item"
-			}]
-			x: 7.0d
-			y: -2.5d
-		}
-		{
 			dependencies: ["7604D8B3C9FCCFD9"]
 			id: "0945EC53626F58E6"
 			rewards: [
