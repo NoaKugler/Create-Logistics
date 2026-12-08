@@ -783,19 +783,6 @@
 					type: "xp"
 					xp: 250
 				}
-				{
-					id: "64B7287BFF555B4E"
-					item: {
-						components: {
-							"minecraft:potion_contents": {
-								potion: "potionsmaster:allthemodium"
-							}
-						}
-						count: 1
-						id: "minecraft:potion"
-					}
-					type: "item"
-				}
 			]
 			shape: "gear"
 			size: 2.0d

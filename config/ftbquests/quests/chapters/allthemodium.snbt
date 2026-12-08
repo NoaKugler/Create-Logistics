@@ -1490,19 +1490,6 @@
 				id: "allthemodium:allthemodium_slate_ore"
 			}
 			id: "18FAD56CDE05646A"
-			rewards: [{
-				id: "0D1A710E9B16FB72"
-				item: {
-					components: {
-						"minecraft:potion_contents": {
-							potion: "potionsmaster:allthemodium"
-						}
-					}
-					count: 1
-					id: "minecraft:potion"
-				}
-				type: "item"
-			}]
 			shape: "circle"
 			tasks: [{
 				id: "6AE0DA6AB109A840"
