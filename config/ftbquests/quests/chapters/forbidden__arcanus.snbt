@@ -532,14 +532,6 @@
 		{
 			dependencies: ["31AD9826FB036C98"]
 			id: "40B757772D0FBAC9"
-			rewards: [{
-				id: "6D21710E315BC55A"
-				item: {
-					count: 1
-					id: "mob_grinding_utils:spikes"
-				}
-				type: "item"
-			}]
 			size: 1.2d
 			tasks: [{
 				id: "5A42F3E1E83F263C"
