@@ -68,11 +68,7 @@ RecipeViewerEvents.removeEntries('item', allthemods => {
     }
 
     // From JEI blacklist.json
-    allthemods.remove(["immersiveengineering:pickaxe_steel",
-        "immersiveengineering:shovel_steel",
-        "immersiveengineering:axe_steel",
-        "immersiveengineering:hoe_steel",
-        "immersiveengineering:sword_steel",
+    allthemods.remove(["immersiveengineering:shovel_steel",
         "railcraft:steel_sword",
         "railcraft:steel_hoe",
         "railcraft:steel_axe",
@@ -82,10 +78,6 @@ RecipeViewerEvents.removeEntries('item', allthemods => {
         "railcraft:steel_chestplate",
         "railcraft:steel_helmet",
         "railcraft:steel_leggings",
-        "immersiveengineering:armor_steel_boots",
-        "immersiveengineering:armor_steel_leggings",
-        "immersiveengineering:armor_steel_chestplate",
-        "immersiveengineering:armor_steel_helmet",
         "mekanism:creative_chemical_tank",
         "mekanism:creative_fluid_tank",
         "mekanism:creative_bin",
