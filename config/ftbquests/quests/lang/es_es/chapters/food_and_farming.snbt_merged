@@ -1,7 +1,4 @@
 {
-	quest.04D0543FE2820F64.quest_desc: ["El Hilo de Lino puede usarse en lugar de Hilo normal."]
-	quest.04D0543FE2820F64.quest_subtitle: "¿Quién necesita Arañas de todos modos?"
-	quest.04D0543FE2820F64.title: "Hilo de Lino"
 	quest.0893EFCAC7031FEA.quest_desc: ["Hora de hornear un pastel, si tienes algo de leche y huevos listos."]
 	quest.0893EFCAC7031FEA.quest_subtitle: "Ten tu Pastel y Cómetelo También"
 	quest.0A1C2A7A8617D3E4.quest_subtitle: "A los Speedrunners Les Encanta Esto"
@@ -63,8 +60,6 @@
 	quest.47764EFC822E462A.title: "Una Vaca en un Frasco"
 	quest.511562EA5811306B.title: "Caña de Pescar de Diamante"
 	quest.55C4824DAD905512.quest_desc: ["Esta Misión ha sido creada por el &6Personal de AllTheMods&r, o un &2contribuidor de la Comunidad&r para su uso en los Modpacks de AllTheMods.\\n\\nComo todos los packs de &6AllTheMods&r están licenciados bajo &eTodos los Derechos Reservados&r, esta Misión no puede ser utilizada en ningún pack público no lanzado por el &6Equipo de AllTheMods&r sin permiso explícito.\\n\\nEsta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición."]
-	quest.56550CD12C681B0F.quest_desc: ["Las &2Semillas de Lino&r se pueden encontrar creciendo en campos de hierba. El Lino es genial si necesitas mucha Cuerda al principio del juego."]
-	quest.56550CD12C681B0F.quest_subtitle: "Lino encerado, Lino pulido"
 	quest.58495CFBF4F20CE9.quest_desc: ["Esto funciona igual que la encimera de la cocina, excepto en el aire.\\n\\nY no puedes poner cosas encima."]
 	quest.58495CFBF4F20CE9.quest_subtitle: "¡Tanto espacio para actividades!"
 	quest.58495CFBF4F20CE9.title: "Aún Más Almacenamiento"

@@ -47,12 +47,6 @@ StartupEvents.registry('item', allthemods => {
         .sourceName("Mithril")
         .derivativeTier("precious")
         .sulfurType("metals")
-    //Silent
-    allthemods.create('bort_sulfur', 'theurgy:alchemical_sulfur')
-        .sourceItem('silentgear:bort')
-        .sourceName("Bort")
-        .derivativeTier("rare")
-        .sulfurType("earthen_matters")
         
 })
 

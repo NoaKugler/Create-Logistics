@@ -140,7 +140,6 @@
 	quest.408D8B1CFBA22BAF.title: "&0防凋灵方块"
 	quest.409A92D40F539485.quest_subtitle: "等级：&e1"
 	quest.40B13424FA523E11.quest_subtitle: "等级：&a2"
-	quest.41D246E896BD791F.quest_subtitle: "等级：&63"
 	quest.41DBE44D7AA0B623.quest_desc: ["工匠台是你为精华装备添加这些升级的地方！"]
 	quest.4221D6CDDF90DACB.quest_subtitle: "等级：&b4"
 	quest.44B22160850ACAB2.quest_desc: ["下界之星种子需要在其下方放置一个下界之星核心才能生长。"]
@@ -206,7 +205,6 @@
 	quest.6501A410F1543C70.quest_desc: ["魔法肥料的作用类似于骨粉，但效果更好。它可以瞬间使任何使用它的作物生长到完全成熟。"]
 	quest.6501A410F1543C70.title: "&d魔法肥料"
 	quest.66AADD32A528A56D.quest_subtitle: "等级：&63"
-	quest.66B503EB65475B98.quest_subtitle: "等级：&63"
 	quest.66C52B137A4FF869.quest_desc: ["这是4级精华，通过将4个中级精华与一个注魔水晶结合制成。"]
 	quest.66C52B137A4FF869.quest_subtitle: "等级：&b4"
 	quest.66C52B137A4FF869.title: "&9高级精华"

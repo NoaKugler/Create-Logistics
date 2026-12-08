@@ -1,7 +1,4 @@
 {
-	quest.04D0543FE2820F64.quest_desc: ["亜麻糸は通常の糸の代わりに使用できます"]
-	quest.04D0543FE2820F64.quest_subtitle: "クモなんて必要ない"
-	quest.04D0543FE2820F64.title: "亜麻糸"
 	quest.0893EFCAC7031FEA.quest_desc: ["ミルクと卵が準備できたら、ケーキを焼く時間です"]
 	quest.0893EFCAC7031FEA.quest_subtitle: "ケーキを持って食べよう"
 	quest.0A1C2A7A8617D3E4.quest_subtitle: "スピードランナーが大好きなもの"
@@ -99,8 +96,6 @@
 	quest.47764EFC822E462A.title: "瓶の中の牛"
 	quest.511562EA5811306B.title: "ダイヤモンドの釣り竿"
 	quest.55C4824DAD905512.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
-	quest.56550CD12C681B0F.quest_desc: ["&2Flax Seeds&r は草原で育っているのを見つけることができます。Flax は序盤に大量の糸が必要な場合に最適です"]
-	quest.56550CD12C681B0F.quest_subtitle: "Flax on, Flax off"
 	quest.58495CFBF4F20CE9.quest_desc: [
 		"これはキッチンカウンターと同じように機能しますが、空中にあります。 "
 		""

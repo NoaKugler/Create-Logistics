@@ -125,12 +125,6 @@ ServerEvents.recipes(allthemods => {
     cloche(crop, mod)
   })
 
-  //Silentgear seeds (needs flax too, 3 outputs)
-  const silentPlants = [{seed: 'fluffy_seeds', render: 'fluffy_plant', result: 'fluffy_puff'}]
-  silentPlants.forEach(crop => {
-    let mod = 'silentgear:'
-    cloche(crop, mod)
-  })
 
   //Occultism seeds
   const occultSeeds = [{seed: 'datura_seeds', render: 'datura', result: 'datura'}]

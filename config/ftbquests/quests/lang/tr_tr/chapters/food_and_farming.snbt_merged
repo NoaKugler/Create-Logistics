@@ -1,6 +1,4 @@
 {
-	quest.04D0543FE2820F64.quest_desc: ["Flax String normal İp yerine kullanılabilir."]
-	quest.04D0543FE2820F64.quest_subtitle: "Örümceklere kimin ihtiyacı var ki?"
 	quest.0893EFCAC7031FEA.quest_desc: ["Süt ve yumurtaların hazırsa, pasta yapma zamanı."]
 	quest.0893EFCAC7031FEA.quest_subtitle: "Pastanı Al ve Ye"
 	quest.0A1C2A7A8617D3E4.quest_subtitle: "Speedrunner'lar Bunu Seviyor"
@@ -60,8 +58,6 @@
 	quest.47764EFC822E462A.quest_subtitle: "Olağanüstü Süt Sağma Makinesi.. Ufacık tefecik yaşam alanı"
 	quest.47764EFC822E462A.title: "İnekli Kavanoz"
 	quest.511562EA5811306B.title: "Elmas Olta"
-	quest.56550CD12C681B0F.quest_desc: ["&2Flax Seeds&r çimen alanlarında yetişirken bulunabilir. Flax, oyunun başlarında çok fazla İp'e ihtiyacın varsa harikadır."]
-	quest.56550CD12C681B0F.quest_subtitle: "Flax açık, Flax kapalı"
 	quest.58495CFBF4F20CE9.quest_desc: ["Bu tıpkı mutfak tezgahı gibi çalışıyor, tek farkı havada olması.\\n\\nVe üzerine bir şey koyamazsın."]
 	quest.58495CFBF4F20CE9.quest_subtitle: "Aktiviteler için çok fazla alan!"
 	quest.58495CFBF4F20CE9.title: "Daha Fazla Depolama Alanı"

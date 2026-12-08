@@ -60,12 +60,6 @@ ServerEvents.recipes(allthemods => {
     addAACrusher('ae2:fluix_crystal', 'ae2:fluix_dust', 1, 0.5)
     addAACrusher('ae2:sky_stone_block', 'ae2:sky_dust', 1, 0.5)
     addAACrusher('#c:ender_pearls', 'ae2:ender_dust', 1, 0.5)
-
-    //Silent Gear
-    addAACrusher('silentgear:raw_crimson_iron', 'silentgear:crimson_iron_dust', 1, 0.5)
-    addAACrusher('silentgear:raw_azure_silver', 'silentgear:azure_silver_dust', 1, 0.5)
-    addAACrusher('#c:ores/bort', 'silentgear:bort', 3, 0.5)
-
     //Occultism
     addAACrusher('occultism:raw_iesnium', 'occultism:iesnium_dust', 1, 0.5)
 

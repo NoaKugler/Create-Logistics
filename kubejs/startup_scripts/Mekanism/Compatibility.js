@@ -8,10 +8,7 @@
   material at a minimum should have an ore associated with it at #c:ores/material
 */
 
-global.mekStackAdditions = [
-  {material:'crimson_iron', color:'#fc9aad', makeDust: false},
-  {material:'azure_silver', color:'#e89ffc', makeDust: false}
-]
+global.mekStackAdditions = []
 
 // DO NOT EDIT BELOW THIS LINE
 

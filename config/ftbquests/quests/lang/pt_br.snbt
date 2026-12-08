@@ -13,8 +13,6 @@
 	chapter.18A429E7F56AF5A9.title: "Quadro de Recompensas"
 	chapter.193F91842D2ED7D9.title: "Industrial Foregoing"
 	chapter.1BE666F01EFFC00D.title: "Dicas e Truques"
-	chapter.1D42B373285DEF81.chapter_subtitle: ["e Productive Metalworks"]
-	chapter.1D42B373285DEF81.title: "Silent Gear"
 	chapter.1DB294A8F8686321.title: "Armazenamento Básico"
 	chapter.1FAAEF0B9FD05CB9.title: "Productive Trees"
 	chapter.219B7A003658D24F.title: "XyCraft"
@@ -92,7 +90,6 @@
 	quest.002163B909070CF8.quest_subtitle: "Máx: 1"
 	quest.002B8F2DE2CB4D2C.quest_desc: ["Segure um Escudo na sua mão secundária e o &7Pergaminho de Fortalecimento&r na sua mão principal e segure o Botão Direito."]
 	quest.002B8F2DE2CB4D2C.title: "Escudo Forte"
-	quest.002D65E4D7E8F62B.title: "Catalisador Nivelador Nível 2"
 	quest.00307A898A639191.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods.\\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita.\\n\\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição."]
 	quest.003AA945CACCD641.quest_subtitle: "Feito com uma Mesa de Oferendas"
 	quest.003AA945CACCD641.title: "&fAbelha das Profundezas"
@@ -378,8 +375,6 @@
 	quest.03564837ECB5CC79.title: "&2Familiar Dragão&r em um Capturador de Criaturas"
 	quest.035C52EF63AD23A7.quest_desc: ["Daí o nome do mod, &lRailCraft&r, e em torno do que ele gira, &5Trens&r, os &6Trilhos&r são muito importantes.\\n\\nOs &2Vanilla&r funcionam para muitas dessas coisas, mas vamos lá, todos nós sabemos que eles são ruins. Os aprimorados precisarão de alguns itens mais especiais para suas receitas! Crie-os! (Eles podem exigir o uso de máquinas para fazer os itens, então confira essa parte da missão!)"]
 	quest.035C52EF63AD23A7.title: "&6&lTrilhos&r!"
-	quest.036D5767E07005BC.quest_desc: ["Os &bDrenos&r são o que usaremos para extrair os &7Metais Líquidos&r. Sim, infelizmente está muito quente para nossas Mãos ou Baldes.\\n\\nConecte a &7Torneira&r da &c&lFundição&r ao &bDreno&r, para drenar os &7Metais Líquidos&r ao Clicar com o Botão Direito na Torneira.\\n\\nVocê também pode ver as quantidades de Líquidos na &c&lFundição&r ao visualizar o &bDreno&r!"]
-	quest.036D5767E07005BC.title: "&bDrenos&r da &c&lFundição"
 	quest.037415D5B965E214.quest_desc: ["Esta melhoria faz com que a Mochila não possa morrer."]
 	quest.037488EF1F3581CE.quest_desc: ["Por padrão, uma &bRede ME&r por si só tem apenas um buffer interno de &a800AE&r sem um &bControlador ME&r, com o controlador adicionando &a8kAE&r extras por bloco. Para redes suficientemente grandes, isso pode ser insuficiente e pode fazer com que uma rede desligue intermitentemente ao tentar recuperar energia para quaisquer dispositivos conectados.\\n\\nA &bCélula de Energia&f permite que uma &bRede ME&r armazene significativamente mais energia, adicionando outros &a200kAE&r por &bCélula de Energia&r regular e &a1.6MAE&r por &bCélula de Energia Densa&r. Elas também podem ser colocadas em qualquer lugar da rede para fornecer o buffer de energia aumentado."]
 	quest.037488EF1F3581CE.quest_subtitle: "Sem energia? Pluga mais uma dessas e fé!"
@@ -436,7 +431,6 @@
 	quest.04695DA1BD3BF1B2.title: "Módulo de Dano Caótico"
 	quest.0474C15D3AE3C2C9.quest_desc: ["&cCeifador Decrépito&r é o que o &c&lEco de Tyros&r usa para te Matar. Só que a nossa versão é muito menor. \\n\\nEle tem estatísticas muito semelhantes ao &5Flamberge Decrépito&r, apenas com uma Velocidade de Ataque ligeiramente mais rápida. \\n\\nEle também pode ser melhorado com &6Pyrium&r, o que dará mais Dano além de um &3Feitiço&r! \\n\\nO &3Feitiço &cHellrazer&r que ele recebe é &cLevante o Inferno&r. Isso enviará uma Onda de &cFogo&r em todas as direções ao seu redor. Isso não espalhará &cFogo&r, mas causará muito Dano a todos os Mobs próximos!"]
 	quest.0474C15D3AE3C2C9.title: "&cCeifador Decrépito"
-	quest.047F3F99035CE623.quest_subtitle: "Eu anseio pelas Minas"
 	quest.0480DF316ACF12DA.quest_subtitle: "Tsuga do Oeste + Selva"
 	quest.0481E975F317F64D.quest_desc: ["&bDragões de Gelo&f precisam de &bGelo&r, &cDragões de Fogo&f precisam de &cFogo&r, o que o &5Ovo de Dragão do Trovão&r precisa é ser deixado na Chuva!\\n\\nAh, espera — é isso mesmo?\\n\\nBasta deixar o &5Ovo de Dragão do Trovão&r no chão exposto ao &bCéu&r, e quando chover ele começará a chocar.\\n\\nApós 6 minutos de chuva constante, um &5Raio&r atingirá o &5Ovo&f e o &5&lDragão do Trovão&r vai chocar.\\n\\nO &5Raio&r pode iniciar um &cFogo&r, que pode machucar o &5&lFilhote&r, então tome cuidado com isso!"]
 	quest.0481E975F317F64D.title: "Deixe seu &5Ovo&r na Chuva"
@@ -468,9 +462,6 @@
 	]
 	quest.04BF68E4554D69AA.quest_subtitle: "Armazena: Quase Infinito"
 	quest.04BF68E4554D69AA.title: "Nível 8"
-	quest.04D0543FE2820F64.quest_desc: ["A Linha de Linho pode ser usada no lugar da Linha normal."]
-	quest.04D0543FE2820F64.quest_subtitle: "Quem precisa de Aranhas, afinal?"
-	quest.04D0543FE2820F64.title: "Linha de Linho"
 	quest.04D9F6587EF8D9B7.quest_desc: ["O &9Pote de Poções&r armazena até 100 poções. Você pode removê-las usando uma garrafa vazia ou um frasco de poção no pote.\\n\\nWixies usarão esses potes durante a Autocriação de Poções."]
 	quest.04D9F6587EF8D9B7.quest_subtitle: "Armazenando Poções"
 	quest.04DD3F761C210822.quest_desc: [
@@ -529,8 +520,6 @@
 	quest.052E261F934AB439.title: "Pá Caótica"
 	quest.0539AF15A10B2859.quest_desc: ["As &lMáquinas Compactas&r permitem que você entre em uma dimensão compactada. Depois de colocar uma &lMáquina Compacta&r, você pode entrar nela usando o Dispositivo de Encolhimento Pessoal.\\n\\nO tamanho da &lMáquina Compacta&r depende da receita, variando de 5x5x5 a 45x45x45!\\n\\nVocê não pode quebrar as paredes da &lMáquina Compacta&r, e pode sair clicando com o botão direito no Dispositivo de Encolhimento Pessoal."]
 	quest.0539AF15A10B2859.title: "&lMáquinas Compactas"
-	quest.05422E444126FDA6.quest_subtitle: "Ferro + Blaze"
-	quest.05422E444126FDA6.title: "&fAbelha de Ferro Carmesim"
 	quest.05428EA120583BD0.quest_subtitle: "Feito com energizador"
 	quest.05428EA120583BD0.title: "&fAbelha de Cristal Nitro"
 	quest.0542FE108089A0A2.quest_desc: ["&l&6Theurgy&r é a arte de usar Magia para Alquimia! Ou, em nosso sentido, usar Máquinas e Itens para fazer mais ou diferentes Itens!\\n\\nMuitas das Máquinas que precisamos para &l&6Theurgy&r precisam de Cobre, então comece por aí!"]
@@ -584,8 +573,6 @@
 	quest.06044B4452A6B720.quest_subtitle: "Atrai abelhas em Biomas do Deserto"
 	quest.06044B4452A6B720.title: "&fNinho de &eAreia"
 	quest.06094615950AC062.title: "Outras Melhorias de Esteira"
-	quest.061A51A0EC13CA0F.quest_desc: ["Agora que temos um &aControlador&r, &bDrenos&r e &4Tanques&r, precisaremos de mais alguns Blocos.\\n\\nPrimeiro, são as &6Bobinas de Aquecimento de Líquido&r. Elas formarão o chão da &c&lFundição&r e são necessárias para aquecer a &c&lFundição&r.\\n\\nPor último, são as Janelas da &c&lFundição&r ou &cTijolos Refratários&r. São eles que usaremos para o resto da estrutura! Os blocos de construção, literalmente.\\n\\nA &c&lFundição&r não precisará da estrutura construída, então cada canto pode permanecer vazio; mas deve ter 4 Paredes e um Chão para ser concluída. O &aControlador&r lhe dirá onde falta um Bloco, se houver um.\\n\\nA &c&lFundição&r pode ser tão pequena quanto 1x1 por dentro, desde que tenha um &aControlador&r, &6Bobinas de Aquecimento de Líquido&r e as outras Paredes preenchidas!\\n\\nNão recomendo fazer uma tão pequena, no entanto, pois quanto maior a &c&lFundição&r, mais espaço ela tem!\\n\\nVocê saberá que a &c&lFundição&r está construída quando o &aControlador&r acender como uma Fornalha e as &6Bobinas de Aquecimento de Líquido&r ficarem &6Laranja&r."]
-	quest.061A51A0EC13CA0F.title: "Construindo a &c&lFundição&r"
 	quest.06210B6FD0F9989B.quest_desc: ["O &d&lTier Supremo&r é o melhor que podemos obter do &5&lMekanism&r! Bem, pelo menos no Sobrevivência.\\n\\nEstes darão o maior número de Slots, conterão o maior número de &eItens&r e moverão o maior número de &eItens&r!\\n\\nCada &d&lNível Supremo&r precisará de &dLigas Atômicas&f, &dCircuitos de Controle Supremos&f e &bDiamantes&r.\\n\\nAs &dLigas Atômicas&r precisarão de &5Obsidiana Refinada&r para serem criadas, siga a &7Missão do Compressor de Ósmio&r para obtê-las. Mas basicamente, precisaremos Infundir uma &bLiga Reforçada&r com 20mb de &5Obsidiana Refinada&r.\\n\\nEntão, combine 2 &dLigas Atômicas&r com 1 &bCircuito de Controle de Elite&r para fazer o &dCircuito de Controle Supremo&r!"]
 	quest.06210B6FD0F9989B.title: "&d&lTier Supremo"
 	quest.063241B72BB3403E.quest_desc: ["O &0&lEscudo de Chapas Pesadas&r é usado como um Escudo normal, segure-o em sua Mão Secundária e use-o para se defender.\\nO &0&lEscudo de Chapas Pesadas&r tem muito mais Durabilidade e protege de mais Dano.\\n\\nAh, sim, ele também tem Melhorias! Essas melhorias podem ser adicionadas com a &6Bancada do Engenheiro&r.\\n\\nO Escudo pode conter 2 Melhorias."]
@@ -714,7 +701,6 @@
 	quest.08245411AFDB63DB.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods.\\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita.\\n\\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição."]
 	quest.0830195863384CF0.quest_desc: ["&bStrata&r é o primeiro e mais básico, criado a partir de blocos regulares como Pedra ou Areia ou Obsidiana.\\n\\nVocê pode usar 5 &bStrata Salt&r para criar &bSal Mineral&r."]
 	quest.0830195863384CF0.title: "&bStrata Salt"
-	quest.083ABBA1C45FF960.quest_subtitle: "Apenas um Cortador de Grama"
 	quest.083D458032F0325C.quest_desc: ["O &bPonto de Exportação ME&f periodicamente ejeta itens de seu filtro de lista branca para qualquer armazenamento externo que o Ponto esteja voltado. Ao contrário do Ponto de Importação, o Ponto de Exportação não pode funcionar sem ser filtrado."]
 	quest.083D458032F0325C.quest_subtitle: "O entregador mais eficiente do mundo ME!"
 	quest.083D458032F0325C.title: "&bPonto de Exportação"
@@ -790,8 +776,6 @@
 	quest.092BB595F75D5536.title: "&6&lForbidden \\& Arcanus"
 	quest.0945EC53626F58E6.quest_desc: ["Além de itens e fluidos, o &3Refined Storage&r também pode ser usado para armazenar &aQuímicos&r, graças ao mod Refined Storage - Mekanism Integration.\\n\\nVocê também pode armazenar &4Energia&r, &5Fonte&r e &9Almas&r, graças ao mod Refined Types."]
 	quest.0945EC53626F58E6.title: "&5Outras Peças de Armazenamento"
-	quest.0947B4ED95B0267E.quest_desc: ["Reveste um item e ferramentas.\\n\\nA netherita é um ótimo material de revestimento."]
-	quest.0947B4ED95B0267E.quest_subtitle: "Totalmente não apenas para Netherita"
 	quest.09485B63483B7A15.quest_desc: [
 		"&lTipo de Habilidade:&r Ativa"
 		""
@@ -1088,8 +1072,6 @@
 	quest.0D19FB62C2C1D9F7.title: "Fronteira de Drenagem de Vida"
 	quest.0D212038C0A45E0B.quest_desc: ["Cartuchos Casull são as Balas padrão. Eles causam 5 Corações de Dano, e é só!\\n\\nCartuchos Perfurantes de Armadura terão uma chance maior de ignorar Pontos de Armadura. Isso é perfeito contra Mobs como o Bulwark.\\n\\nCartuchos de Chumbo Grosso, em vez de atirar 1 Projétil, atirarão múltiplos Projéteis. Use a curta distância para melhores efeitos!\\n\\nCartuchos de Prata agirão como Cartuchos Casull, mas com maior Dano aos Mobs Mortos-Vivos: Zumbis e Esqueletos!"]
 	quest.0D212038C0A45E0B.title: "Projéteis Comuns"
-	quest.0D26E5EF6CFCFDBF.quest_desc: ["Durabilidade maior que uma Adaga, mas dano e velocidade menores."]
-	quest.0D26E5EF6CFCFDBF.quest_subtitle: "Perfurante"
 	quest.0D2D1F99945BA209.quest_desc: ["Supostamente, deve Equipar seu &8&lEscudo Pesadamente Banhado&r quando você Toca Duas Vezes em S... ênfase no supostamente.\\n\\nLembre-se que o &8&lIE&r ainda está em Beta! O desenvolvimento de Mods leva muito tempo e esforço, seja respeitoso com isso!"]
 	quest.0D2DD9AA960843A3.quest_desc: ["O Detector de Mobs detectará entidades em sua área de trabalho e emitirá um sinal de redstone atrás dele com força igual à quantidade de entidades na área de trabalho.\\n\\nEsta máquina suporta Adicionais de Alcance."]
 	quest.0D2F5CC96269F9E3.quest_desc: ["O próximo passo na fabricação de PCBs envolve o uso do &3Tanque de Corrosão&r com Ácido de Corrosão. Requer calor para funcionar."]
@@ -1159,8 +1141,6 @@
 	quest.0DC0E236C8213050.quest_desc: ["Combinando 500mB de Almas Líquidas Não Refinadas com uma única Alma, podemos criar 500mB de Almas Líquidas!\\n\\nIsso precisará do dobro da quantidade de &dFonte Liquefeita&r que o &bLíquido Aureal&r precisa, com 2000 de &dFonte Liquefeita&r."]
 	quest.0DC0E236C8213050.title: "Almas Líquidas"
 	quest.0DC8B68CDF945348.quest_desc: ["O Roteador dá e o Roteador tira.\\n\\nEste Módulo é útil para Construtores ou até mesmo Mineradores! Ele pode ser configurado para enviar itens de seu Buffer para seu Inventário ou pegar itens do seu Inventário para seu Buffer.\\n\\nPerfeito para Mineração em Faixa, faça com que ele pegue todo o Pedregulho e Ardósia Profunda do seu Inventário e coloque em uma Lixeira."]
-	quest.0DF4B01CC5B49E4E.quest_desc: ["Com este Molde, você pode fazer a espada básica! Dano confiável e velocidade confiável."]
-	quest.0DF4B01CC5B49E4E.quest_subtitle: "O bom e velho confiável"
 	quest.0E02CE4469FCA4C9.quest_desc: [
 		"A &cAtivação por Redstone&r dá ao seu spawner um interruptor de ligar/desligar.\\n"
 		"&2Sem Energia&r de Redstone, ele não gerará mobs."
@@ -1249,8 +1229,6 @@
 	quest.0EED5D755D2C866A.title: "&d&lEnder"
 	quest.0EF9C391EE42824A.quest_desc: ["Este é um pouco mais caro, mas também um pouco mais divertido!\\n\\n&bDiamantes&r podem ser obtidos através de praticamente qualquer Mod.\\n\\n&7Sílex&r pode ser obtido de várias maneiras de processar Cascalho: Espremendo, Triturando, Enriquecendo...?\\n\\nDripstone e Blocos de Dripstone (que são apenas 4 Dripstones) podem ser criados a partir de Extratores ou Misturadores, ambos precisam de Dripstones originais para fazer mais."]
 	quest.0EF9C391EE42824A.title: "&7Prisma Terrastomp"
-	quest.0EF9F10A2178451F.quest_desc: ["Todas as partes da &c&lFoundry&r (exceto Torneiras, Bancada de Fundição e Bacias) podem ser tingidas com qualquer &zCor&r, seja do Minecraft Vanilla ou do Dyenamics. &zCores&r são intercambiáveis em uma &c&lFundição&r, também, então você pode ter Fundições multicoloridas, se desejar."]
-	quest.0EF9F10A2178451F.title: "&zPartes de &c&lFundição&r &zTingíveis"
 	quest.0EFD0A4AE82153E8.quest_desc: ["Você precisará criar esses Tokens também para outros itens."]
 	quest.0EFD0A4AE82153E8.title: "Outros Tokens"
 	quest.0EFEDB0DD90DFC81.quest_desc: ["O Colhedor pode colher plantações automaticamente e replantá-las. Os itens coletados pelo Colhedor são colocados em seu inventário interno."]
@@ -1344,7 +1322,6 @@
 		"{image:atm:textures/questpics/iceandfire/iaf_struct_hydra.png width:200 height:100 align:center}"
 	]
 	quest.0FE94BE5ADB6E595.title: "&aCaverna da Hidra"
-	quest.0FEAD3CA2CC4A8B1.title: "Catalisador de Carregador de Luz Estelar Nível 3"
 	quest.0FF050EC1EA6EAED.quest_desc: ["O &3Funil de Líquido&r é um Funil, mas para líquidos. Não é um substituto para canos."]
 	quest.0FF050EC1EA6EAED.quest_subtitle: "Quem precisa de canos?"
 	quest.0FFF2BEE5D8EBE12.title: "Reator (Niótico)"
@@ -1446,8 +1423,6 @@
 	quest.11A0593C0E2E6A35.quest_desc: ["Usando a &eCompulsão Espectral de Eziveus&r, podemos imbuir uma miríade de diferentes blocos da natureza para formar uma &2Pasta da Natureza&r. Combine esta Pasta com um pouco de Giz Branco Impuro para criar Giz Verde."]
 	quest.11A0593C0E2E6A35.title: "&2Giz Verde"
 	quest.11A4C57600E692EC.quest_subtitle: "Aumenta a capacidade de energia da máquina"
-	quest.11B0B93D725ABE43.quest_desc: ["O equipamento do Silent Gear pode ser reparado usando um &9Kit de Reparo&r.\\n\\nPara reparar um item, coloque o Kit de Reparo em uma grade de criação e, em seguida, coloque os materiais necessários para reparar a ferramenta junto com ele. Isso irá \"encher\" o Kit de Reparo.\\n\\nPara reparar a ferramenta, combine o Kit de Reparo cheio com a ferramenta que você gostaria de reparar em uma grade de criação."]
-	quest.11B0B93D725ABE43.quest_subtitle: "Não são necessárias Bigornas"
 	quest.11B1FB0AB2677902.quest_subtitle: "Balsa + Silver Lime"
 	quest.11C43962B06D5092.quest_desc: ["Isso é necessário?"]
 	quest.11C43962B06D5092.title: "&fAgora você está só se exibindo"
@@ -1782,8 +1757,6 @@
 		"{image:atm:textures/questpics/forbidden/forbidden_tier5.png width:100 height:100 align:center}"
 	]
 	quest.15849165CA8C00F9.title: "&6Forja &l&9Nível 5"
-	quest.158B24939A269D83.quest_desc: ["A Melhoria de Ponta é usada para aumentar o nível de mineração de uma ferramenta.\\n\\nPor exemplo: Se você tem uma Picareta de Ferro, com 1 Diamante, você pode fazer uma Melhoria de Ponta de Diamante e colocá-la na sua picareta. Isso permitirá que ela mine Obsidiana, além de dar um aumento de status."]
-	quest.158B24939A269D83.quest_subtitle: "Para quando você não encontra 3 Diamantes"
 	quest.158F872A3A2C3650.quest_desc: ["Agora que temos nosso máximo de &aEterna&r de &a80&r, podemos começar a &d&lInfundir&r &dBafo de Dragão&r! \\n\\nO &dBafo de Dragão&r pode ser obtido ao lutar contra o &d&lDragão do End&r. Quando ela está pousada sobre seu ninho, ela pode atirar uma névoa &dRosa&r em você. Quando estiver nela, você pode Clicar com o Botão Direito com uma Garrafa Vazia para obter &dBafo de Dragão&r! \\n\\nA melhor maneira de obter nossos Níveis é com 4 &9Echoing Sculkshelves&r, 4 &9Soul-Touched Sculkshelves&r e 6 &6Estantes de Livros de Estabilidade Encapsuladas em Geodo&r. \\n\\nIsso nos dará &a80 Eterna&r, &c25% Quanta&r e &5100% Arcana&r. Perfeito para &d&lInfusão&r!"]
 	quest.158F872A3A2C3650.title: "&dBafo de Dragão Infundido"
 	quest.1591013DDD4766E1.quest_desc: ["&l&cCooking for Blockheads&r é sobre fazer da Cozinha o seu lar. \\n\\nRecomendo usar tudo o que ele oferece, pois cada Item tem um uso e parece incrível!"]
@@ -2726,8 +2699,6 @@
 	quest.212EF8601746C500.title: "&9Maçã de Imperium"
 	quest.21398F45428CD1D1.quest_desc: ["As &6Bagas Floridas&r crescem em &bCipós Brilhantes&r no teto das &bCavernas Floridas&r. \\n\\nDentro dos &bCipós Brilhantes&r, &6Bagas Floridas&r podem aparecer e esperarão que você as colha do &bCipó&r com o Botão Direito! \\n\\nEsta é a única Fonte de Comida no &3&lOutro Lado&r."]
 	quest.21398F45428CD1D1.title: "&6Bagas Floridas"
-	quest.2156C00E30424844.quest_desc: ["Os &4Tanques&r são feitos para adicionar líquidos à nossa &c&lFundição&r. \\n\\nPrincipalmente combustível. \\n\\nPrincipalmente &cLava&r! \\n\\nEssa parece ser uma das únicas maneiras de realmente abastecer a &c&lFundição&r."]
-	quest.2156C00E30424844.title: "&l&cTanques da &4Fundição"
 	quest.2158A566C2F54AA9.title: "Módulo de Controle de Escudo Dracônico"
 	quest.215AD616E6847E9A.quest_desc: ["Cada &5Pedra Preciosa de Insanium&r equivale a 2 &5Essências de Insanium&r. Portanto, cada &5Bloco de Pedra Preciosa&r equivale a 18 &5Essências de Insanium&r. \\n\\nIsso significa que podemos pegar nossas 9.216 &aEssências de Inferium&r para os &5Blocos de Insanium&r e dobrar para obter 18.432 &aEssências de Inferium&r apenas para os 4 &5Blocos de Pedra Preciosa de Insanium&r."]
 	quest.215AD616E6847E9A.title: "4 &5Blocos de Pedra Preciosa de Insanium"
@@ -2824,7 +2795,6 @@
 	quest.2226555D9552236E.quest_subtitle: "Aparece na maioria dos Ninhos de Madeira"
 	quest.2226555D9552236E.title: "&fAbelha Carpinteira Amarela"
 	quest.222739E77C745519.quest_subtitle: "Tier: &b4"
-	quest.222D08F43B995FED.quest_subtitle: "Tente amassar isso"
 	quest.223A5BDB5056B781.quest_desc: ["Captura é um Encantamento para Espadas para fazer com que Mobs raramente deixem cair seus Ovos. É raro, então continue procurando e confira o &5&lEncantamento Apótico&r para ajudar. Cada nível oferece uma chance de 0,5% de obter um Ovo a cada abate e o nível mais alto que você pode obter normalmente é VII (7)."]
 	quest.224716A537F2FFA0.quest_desc: ["Os &8Tomos de Armadura&r são usados para obter &5Encantamentos&r que são usados apenas em Armaduras. Todos os &8Tomos&r podem obter &5Proteção&f, &5Proteção contra Explosões&f e &5Proteção contra Fogo&r. \\n\\nCada um também dá um reservado para uma certa parte da Armadura. Botas darão &5Passos Profundos&r e Elmos darão &5Afinidade Aquática&r. \\n\\nSe você quer a melhor chance de obter apenas &5Proteção&r, tente o &8Tomo de Peitoral&r!"]
 	quest.224716A537F2FFA0.title: "&8Tomos de Armadura"
@@ -2855,7 +2825,6 @@
 	quest.2296CE4418AE62D4.quest_desc: ["&6Armadura de Allthemodium&r mas com bônus para os feitiços do &d&lArs Nouveau&r!"]
 	quest.2296CE4418AE62D4.quest_subtitle: "24"
 	quest.2296CE4418AE62D4.title: "&6Equipamento Arcanista de Allthemodium"
-	quest.22A0A9C81A5C85A1.quest_subtitle: "Segurando tudo junto"
 	quest.22AD9DF2BCC04575.quest_subtitle: "Gerando a energia"
 	quest.22AD9DF2BCC04575.title: "&fGeração de Eletricidade"
 	quest.22ADCF96AE3E609B.quest_desc: ["&dMudas Ancestrais&r são criadas usando o &aRitual da Floresta&r. Quando crescem, as árvores tentam manter níveis normais de aura (nem muito altos, nem muito baixos).\\n\\nSe a aura cair, as folhas começarão a decair e a reverter o processo."]
@@ -3099,7 +3068,6 @@
 	quest.260C7F3C1F51221D.quest_subtitle: "20"
 	quest.260C7F3C1F51221D.title: "&aTraje de Archevoker"
 	quest.260F9C98DC2E485B.quest_subtitle: "Tier: &b4"
-	quest.262036FE8E87F50A.quest_subtitle: "Mineração 3x3"
 	quest.263860CADB3D76C6.quest_desc: ["Powered Spawner é o Gerador de Cristuras feito usando o EnderIO. Primeiro, você precisará de um Frasco de Alma cheio e um Gerador de Criaturas Quebrado. (Tecnicamente você só precisa do Frasco de Alma para mudar o Gerador, mas tanto faz). Assim que tiver um Gerador de Criaturas Quebrado que goste, fabrique o Powered Spawner com ele! Então, coloque-o no chão, dê a ele um Capacitor e forneça energia. Boom! agora você está gerando criaturas com o EnderIO.\\n\\nVocê também pode fazer este Gerador encher Frasco de Almas diretamente, sem a necessidade de um Clicador."]
 	quest.263860CADB3D76C6.quest_subtitle: "Gerador do EnderIO"
 	quest.263C9A0FC04472AB.quest_desc: ["Este pode tanto consumir &cLava&r como nenhum outro, ou ser usado para a &6&lEstrela (Star)&r. \\n\\nEste é difícil, eu gosto de ver a &cLava&r desaparecer em vez das minhas coisas desaparecerem na &cLava&r."]
@@ -3131,8 +3099,6 @@
 	quest.26BEA64C80ECE1A6.quest_desc: ["Cada &3Estrutura Logística (Logistic Frame)&r pode ser usada para diferentes tipos de automação."]
 	quest.26DF1427AC3966DE.quest_desc: ["Bem-vindo ao Draconic Evolution, um mod muito divertido e OP! Para começar, você precisará minerar Minério Dracônico para obter Pó Dracônico. Ele aparece em todas as Dimensões (Vanilla), mas a maior quantidade está no End!"]
 	quest.26DF1427AC3966DE.title: "Draconic Evolution"
-	quest.26F9DB31A835B69C.quest_desc: ["&nFundição&r: &aOk&r \\n&nMetal Líquido na Fundição&r: &aOk&r \\n\\nAgora, como tiramos isso de lá? \\n\\nLembra do nosso amigo de antes? O &cDreno&r da &b&lFundição&r? Precisaremos apresentá-lo ao nosso novo amigo, a &7Torneira&r da &c&lFundição&r. \\n\\nColoque a &7Torneira&r da &c&lFundição&r no &bDreno&r, agora podemos colocar Blocos abaixo dela para drenar o &7Metal Líquido&r para... \\n\\nBlocos como o &8Recipiente de Fundição (Casting Bin)&r, que transformará cerca de 900mB de &7Metal Líquido&r no &7Bloco de Metal&r completo. \\n\\nOu a &8Mesa de Fundição (Casting Table)&r, que é o que precisaremos para fazer..."]
-	quest.26F9DB31A835B69C.title: "Fundindo Itens"
 	quest.26FADB78B04F592B.quest_desc: ["&l&aBuilding Gadgets 2&r é um Mod que adiciona alguns Itens muito úteis. \\n\\nTodos, claro, para construir! \\n\\nCada um requer &aEnergia&r para funcionar e tem um Menu que é aberto por padrão com &lG&r.\\n\\nVocê pode até mesmo conectar isso a uma rede AE2 colocando-o em um Ponto de Acesso Sem Fio!"]
 	quest.26FADB78B04F592B.title: "&l&aBuilding Gadgets&r"
 	quest.27195E9A3482C158.quest_desc: ["A &bUnidade de Purificação por Inalação&r na verdade faz algumas coisas. \\n\\n1. Ela usará &aEnergia&r para bloquear Dano Mágico. Como Poções de Dano Instantâneo! \\n\\n2. Ela pode ser Configurada para bloquear Efeitos de Poção com base em seu nível de ajuda ou dano: Benéficos, Neutros e Prejudiciais. \\n\\nBenéficos ajudarão o Jogador de alguma forma. Como Regeneração, Cura, Velocidade e Força. \\n\\nNeutros não fazem muita coisa, como Brilho. \\n\\nPrejudiciais tornarão o Jogo mais difícil para o Jogador. Como Wither, Fraqueza ou Cegueira."]
@@ -3268,8 +3234,6 @@
 	quest.28FEB4C11AD1AE7C.title: "&bDiamond Generator"
 	quest.290C1416EA2B5DF2.quest_subtitle: "Parecem um pouco secos"
 	quest.290FAB3DE8FD04E7.quest_desc: ["Segurar o botão direito do mouse carregará a Maça para fazer um ataque em área de efeito usando &cSangue&r. Agachar e clicar com o botão direito mudará o nível de poder.\\n\\nQuanto maior o nível de poder, mais dano causará com um custo maior de Sangue.\\n\\nVocê precisará de uma totalmente carregada para criar a &6Estrela ATM&r."]
-	quest.29131C3532610ADF.quest_desc: ["Esta é uma Tampa de Pilar de Nível 2 para o Carregador de Luz Estelar."]
-	quest.29131C3532610ADF.title: "Tampa de Pilar de Nível 2 do Carregador de Luz Estelar"
 	quest.291C76140DE97E3C.quest_desc: ["O &bIgnitium&r é como a Netherita, mas requer habilidade real para obtê-lo. \\n\\nO &b&lIgnis&r só dropará 1, então faça bom uso dele! \\n\\nVocê pode usá-lo para aprimorar sua Armadura de Netherita ou para fazer as Armas."]
 	quest.291C76140DE97E3C.quest_subtitle: "Melhor que Netherita?"
 	quest.291C76140DE97E3C.title: "&bIgnitium"
@@ -3515,7 +3479,6 @@
 	quest.2BE538246C672689.quest_desc: ["Usando uma fundição, despeje &#9332D9Unobtainium Derretido&r sobre um &#F2EB2EOvo de Geração de Abelha de Vibranium&r."]
 	quest.2BE538246C672689.quest_subtitle: "Fundindo ovos de montão!"
 	quest.2BE538246C672689.title: "&fAbelha de &dUnobtainium"
-	quest.2BF119DD5D977409.title: "Catalisador de Nível 2 do Carregador de Luz Estelar"
 	quest.2C04B3BA507D5673.quest_desc: ["&bPadrões&f são o que contém uma receita codificada para ser realizada por um Provedor de Padrões. Para codificar uma receita em um Padrão, o &bTerminal de Codificação de Padrões ME&f deve ser usado.\\n\\nPadrões podem ser configurados para conter uma receita de &efabricação&f regular, que exigirá o uso de um &eMontador Molecular&f na face de seu Fornecedor, ou uma receita de '&eprocessamento&f' mais geral, onde quaisquer itens de entrada podem ser enviados pelo fornecedor para algum outro bloco de máquina ou planta de processamento especializada."]
 	quest.2C04B3BA507D5673.title: "&ePadrões"
 	quest.2C0984E03F308959.quest_subtitle: "Ipê Rosa + Sorte"
@@ -3708,9 +3671,6 @@
 		"Clicar com o botão direito em um bloco funcional da Flux Network lhe dará esta interface.\\n\\nCada Plug ou Point pode ser nomeado, ter um nível de prioridade personalizado e um limite de transferência de energia personalizado. Isso permite controle total sobre todas as partes do seu sistema.\\n\\n&aIgnorar Limite&r ignora o limite definido.\\n\\nHá várias outras abas para conferir, principalmente para estatísticas da sua rede!\\n"
 		"{image:atm:textures/questpics/basic_power/flux_ui.png width:125 height:150 align:center}"
 	]
-	quest.2EB96FF06627FD9A.quest_desc: ["O Recuperador permite que você desmonte equipamentos nos itens que os compõem.\\n\\nPor exemplo: Se você colocar umas Botas de Diamante, receberá 4 Diamantes de volta."]
-	quest.2EB96FF06627FD9A.quest_subtitle: "Desmontando (alguns) itens!"
-	quest.2EB96FF06627FD9A.title: "Recuperador"
 	quest.2EC2FA680076C07D.quest_desc: ["Para aprimorar as &9Estantes Profundas&r ainda mais, surpreendentemente não precisamos de &d&lInfusão&r! Em vez disso, precisamos de mais Fabricação! \\n\\nPrimeiro, são 5 &3Blocos de Sculk&r e um &3Catalisador de Sculk&r. Ambos podem ser encontrados nas &9Profundezas Escuras&r e precisarão de &5Toque Suave&r para coletar. \\n\\nPor último, há o &9Tentáculo do Warden&r... este é um Drop do &9&lWarden&r... Sim, você precisará matar o &9&lWarden&r. \\n\\nQuando tiver tudo isso, poderá fabricar uma das melhores &7Estantes de Livros&r! Uma que dá &a10 Eterna&r, &c10% Quanta&r e &515% Arcana&r. \\n\\nE o mais importante, nos dá um máximo de &aEterna&r de &a80&r! Quase em 100!"]
 	quest.2EC2FA680076C07D.title: "&9Estante de Sculk Ecoante"
 	quest.2EC9668ED4EA47CB.quest_desc: ["Esta missão exige que você faça apenas uma ferramenta ou peça de armadura de Diamante, mas provavelmente é bom obter um conjunto completo!\\n\\nAs ferramentas de Diamante possuem alta durabilidade, e a armadura oferece ótima proteção geral.\\n\\nPara fazer as melhores ferramentas e armaduras do jogo, você precisará de itens de Diamante como base!"]
@@ -4350,8 +4310,6 @@
 	quest.371E09ED2A3F6BDC.quest_desc: ["À noite!"]
 	quest.371E09ED2A3F6BDC.quest_subtitle: "Aparece em Colmeias Avançadas vazias em Lugares Escuros"
 	quest.371E09ED2A3F6BDC.title: "&fAbelha Zumbi"
-	quest.3722B43822F80470.quest_desc: ["Mais dano que uma Espada, mas mais lenta."]
-	quest.3722B43822F80470.quest_subtitle: "Liberte Seu Samurai Interior"
 	quest.372B5BF416CA83A4.quest_desc: ["&5&lMekanism&r é um dos Mods de Máquinas e Tecnologia mais populares. Francamente, tenho dificuldade em resumi-lo, pois tem tanta coisa! \\n\\nTem tanto que até tivemos que fazer 2 Páginas de Missões para ele! \\n\\nAs coisas que precisamos para a &6&lEstrela ATM&r estão na página de Reatores, mas você precisará passar pela página do Mekanism para chegar lá."]
 	quest.372B5BF416CA83A4.title: "&5&lMekanism"
 	quest.37355F60E45777FE.quest_desc: ["O Orbe da Profecia pode ser criado ou obtido ao vencer o Gatekeeper! \\n\\nSeu uso principal é ativar o Portal, mas haverá mais usos para ele!"]
@@ -4497,8 +4455,6 @@
 	quest.392EAE8BE71510C1.title: "&5End&r: Terra de 1 chefe solitário"
 	quest.392F34FD4FCC794A.quest_desc: ["Embora possam ser caros, eles também são muito estilosos!"]
 	quest.392F34FD4FCC794A.title: "Blocos de &2&lMystical Agriculture&r"
-	quest.3930404D5C8B44EB.quest_desc: ["Isso é usado para criar ligas personalizadas.\\n\\nÉ também a única maneira de obter Aço Tírio!"]
-	quest.3930404D5C8B44EB.quest_subtitle: "Combina Materiais"
 	quest.393DA9C9D808A851.quest_desc: ["A Chave Inglesa da &l&6Teurgia&r é a Varinha &cMercurial&r. Você pode usar Shift e Scroll para mudar seus Modos. \\n\\nVocê pode Habilitar/Desabilitar para basicamente impedir a transferência por Fios. \\n\\nVocê pode mudar o lado de onde os Itens serão Extraídos ou Inseridos. \\n\\nE você pode mudar o Canal de Frequência!"]
 	quest.393DA9C9D808A851.quest_subtitle: "Pensei que este era um mod de magia..."
 	quest.393DA9C9D808A851.title: "Claro que tem uma Chave Inglesa"
@@ -4561,8 +4517,6 @@
 	quest.39B4F361EF611927.title: "&l&8Bússola do Wither"
 	quest.39B6D9FD21419776.quest_desc: ["{image:atm:textures/questpics/allthemodium/all_armor_vibmage.png width:100 height:175 align:center}"]
 	quest.39B6D9FD21419776.title: "&3Armadura de Mago de Vibranium"
-	quest.39B85DB54B1037FE.quest_desc: ["Um pouco mais rápida que uma Espada, mas com dano menor."]
-	quest.39B85DB54B1037FE.quest_subtitle: "Espada Grossa"
 	quest.39BED5DD9D24F98E.quest_desc: ["A &3Bola de Lama de Sculk&r é a versão de Argila do &3&lDeeper and Darker&r! \\n\\nVocê pode encontrá-la em alguns Biomas e, ao minerá-la, obterá &3Bola de Lama de Sculk&r. \\n\\nEstas podem ser transformadas de volta em &3Bola de Lama de Sculk&r ou em &3Tijolos de Fuligem&r."]
 	quest.39BED5DD9D24F98E.title: "&3Bola de Lama de Sculk"
 	quest.39C8E1705EF1CD31.title: "&eParte de Armazenamento de Fluido de 256B"
@@ -4614,7 +4568,6 @@
 	quest.3AAB71E9BDFD4C1E.quest_desc: ["Sem pressão! Bem, na verdade, você precisará de muita Pressão ao usar o &4&lPneumaticCraft&r. \\n\\nÉ meio que sobre isso que ele se trata..."]
 	quest.3AAB71E9BDFD4C1E.title: "&4&lPneumaticCraft"
 	quest.3AB0822F02350DA3.quest_subtitle: "Dano Infinito"
-	quest.3AC03D1FA5C341A7.quest_desc: ["O Recristalizador permite que você combine diferentes cristais para criar novos cristais a serem usados na fabricação de armas, ferramentas e armaduras."]
 	quest.3ACC27B786CDCF22.quest_desc: ["Um &#3ABEC7Compressor Elétrico&r permite transformar &#CE5ADBPó Pequeno de Tungstênio&r em &#AF22BFPepitas de Tungstênio&r."]
 	quest.3AD4367855B3E595.quest_subtitle: "Tier: &b4"
 	quest.3ADCAD65EA6900BA.quest_desc: ["A &2Arqueologia&r permite que os jogadores encontrem itens dentro de blocos &aSuspeitos&r como Areia e Cascalho.\\n\\nEsses blocos podem ser encontrados em várias estruturas como Ocean Ruins Quentes, Pirâmides do Deserto, Poços do Deserto e &eRuínas de Trilhas&r.\\n\\nPara descobrir um item de um bloco Suspeito, você precisa criar um &aPincel&r para limpar o bloco e revelar um item."]
@@ -4670,8 +4623,6 @@
 	quest.3B5095CEDD9FB323.quest_subtitle: "Feito com Energizador"
 	quest.3B5095CEDD9FB323.title: "&fAbelha de Aço Energizado"
 	quest.3B542DC05240242C.quest_subtitle: "&f6 &cde Dano de Ataque"
-	quest.3B560B2ECE331CAF.quest_desc: ["Esta é uma Tampa de Pilar de Tier 3 para o Starlight Charger."]
-	quest.3B560B2ECE331CAF.title: "Tampa de Pilar do Starlight Charger Tier 3"
 	quest.3B570B3DB5F6D2CB.quest_subtitle: "Aprimoramento de Armazenamento x16"
 	quest.3B570B3DB5F6D2CB.title: "&eAprimoramento de Ouro&r"
 	quest.3B577572FA7A413E.quest_desc: ["A &3Ira do &eDeserto&r é uma combinação do &3Arco Amaldiçoado&r e da &eTempestade de Areia na Garrafa&r. \\n\\nEste Arco não dispara Flechas como o normal, em vez disso, ele dispara &3Tempestades de Areia &eAmaldiçoadas&r! \\n\\nTrês delas, para ser exato! \\n\\nEle também não precisa de Flechas para atirar, o que também é bom."]
@@ -4836,8 +4787,6 @@
 	quest.3D2A03EB2B91E9C1.title: "&eCalha"
 	quest.3D2B4D9FD2086B9B.quest_desc: ["O &2Adaptador Lógico do Reator de Fissão&r, que chamarei de &2FRLA&r, é usado para monitorar e configurar o &2&lReator de Fissão&r com &4Redstone&r. \\n\\nPrimeiro, coloque o &2FRLA&r em uma das paredes do &2&lReator de Fissão&r, como você faria com as &2Portas&r. \\n\\nEntão, podemos Clicar com o Botão Direito no &2FRLA&r para configurá-lo. \\n\\nDesativado: não interagirá com &4Redstone&r. \\n\\nAtivação: ligará o &2&lReator&r ao receber um &4Sinal de Redstone&r, e quando não houver mais um &4Sinal&r, ele desligará. \\n\\nTemperatura Alta: enviará um &4Sinal de Redstone&r quando as &6Temperaturas&r atingirem um Nível perigoso. \\n\\nNível Crítico de Rejeito: emitirá um &4Sinal&r quando houver muito &8Rejeito Nuclear&r. \\n\\nDano Crítico: assim como os outros, emitirá um &4Sinal&r quando o &2&lReator&r estiver prestes a explodir! \\n\\nCombustível Insuficiente: emitirá um &4Sinal&r quando estiver ficando sem &2Combustível Fóssil&r."]
 	quest.3D2B4D9FD2086B9B.title: "&2Adaptador Lógico do Reator de Fissão"
-	quest.3D2C6FF462B17205.quest_desc: ["Dano baixo, velocidade de ataque muito alta. Reduz o tempo de invencibilidade do alvo."]
-	quest.3D2C6FF462B17205.quest_subtitle: "Esfaqueia Esfaqueia"
 	quest.3D31B94CC42BCE43.quest_desc: ["O &8Tomo de Extração&r é o &8Tomo&r que estamos procurando! Ele removerá todos os &5Encantamentos&r e deixará o Item intacto! \\n\\nPara criá-lo, precisaremos &d&lInfundir&r nosso &8Tomo de Desmontagem Superior&r. \\n\\nPodemos usar a configuração anterior para isso."]
 	quest.3D31B94CC42BCE43.quest_subtitle: "Todos os Encantamentos, não quebra"
 	quest.3D4032E7119AF8B7.quest_desc: ["Bombas Sonares são feitas com Gel Trêmulo, que é dropado de Mariposas Cristalizadas. \\n\\nElas podem ser arremessadas para danificar qualquer Mob (e Jogador) em uma área enorme! Também irá sacudir a tela dos jogadores e tocar um efeito sonoro alto. \\n\\nÉ desorientador, então use apenas em seus amigos!"]
@@ -5046,7 +4995,6 @@
 		""
 		"Faz com que as Flechas busquem ativamente seus alvos."
 	]
-	quest.3F39BEB788175CEF.quest_subtitle: "Escavação 3x3!"
 	quest.3F55F3CC8519D783.quest_desc: ["O Gerador de Soulium é o Gerador que nos foi dado pelo Mystical Agriculture. Ele usa Essência de Criaturas e Energia para gerar as criaturas. Essência de Criaturas é obtida colhendo Plantas de Criatura, feitas por Frascos de Alma. Então você terá que matar as criaturas primeiro, ou usar o Extrator de Alma."]
 	quest.3F55F3CC8519D783.quest_subtitle: "Gerador do Mystical Agriculture"
 	quest.3F5B5D6B788E0A73.quest_desc: ["Sangue, carne, rituais, se é do mal, pode apostar que é do &4&lEvilCraft&r! "]
@@ -5114,8 +5062,6 @@
 	quest.404AA0F5557D7E35.quest_subtitle: "Tier: &bMágico"
 	quest.405D2571E61694FD.quest_desc: ["Clicando com o botão direito em uma &dAbelha &aPatrick&r com um &6&lBloco da Estrela ATM&r, você obterá uma &6Abelha Estrelada&r! \\n\\nVocê precisará de outro &6&lBloco da Estrela ATM&r para elas polinizarem... Eu provavelmente deveria ter te dito isso antes... \\n\\nA &6Abelha Estrelada&r fará &6Favos Estrelados&r que podem ser usados em uma Centrífuga para raramente obter &6Fragmentos de Estrela&r!"]
 	quest.405D2571E61694FD.title: "&6Abelha Estrelada&r!"
-	quest.405DCD3E36232EEA.quest_desc: ["Menos dano que uma Espada, mas alcance maior."]
-	quest.405DCD3E36232EEA.quest_subtitle: "Liberte seu Espartano Interior"
 	quest.406433F7FF3B0E7B.quest_desc: ["&bAço Dracônico de Gelo&r é feito combinando &bSangue de Dragão de Gelo&r e &7Ferro&r em uma &b&lForja do Dragão de Gelo&r. \\n\\nPodemos fabricar Armas com ele! Elas causam muito Dano, além de &bCongelar&r os Mobs que atingirem. \\n\\nJunto com as Armas vem também a Armadura. Esta Armadura oferece muitos Atributos, e tem uma ótima aparência! Além disso, ela nos protege extra dos &bAtaques Elementais dos Dragões&r! \\n\\nMas por que fazer Armadura só para nós? E os nossos &b&lDragões&r também! Isso custa bem mais, mas dará muita Proteção para seus &b&lDragões&r, especialmente contra outros &b&lDragões&r."]
 	quest.406433F7FF3B0E7B.title: "&bAço Dracônico de Gelo"
 	quest.4071BBBE12CACD2D.quest_desc: ["O Dispensador de &5Trem&r é uma versão melhor do Dispensador de &7Carrinho&r. Ele pode dispensar a &5Locomotiva&r inteira e mais! Defina um padrão para o que você quer que seja implantado e então dê um sinal de redstone."]
@@ -5258,7 +5204,6 @@
 	quest.41CF7CAEE4F60CCD.title: "&fNinho de &ePedra Luminosa"
 	quest.41D0CC616B762F4C.quest_desc: ["Você pode jogar um &9Ovo de Geração de Abelha Fluix&r e &8Pó de Entro&r na água para criar um Ovo de Geração de Abelha Entro."]
 	quest.41D0CC616B762F4C.title: "&fAbelha de Entro"
-	quest.41D246E896BD791F.quest_subtitle: "Tier: &63"
 	quest.41DBE44D7AA0B623.quest_desc: ["A Mesa de Ajustes é como você adiciona esses aumentos ao seu equipamento de essência!"]
 	quest.41E8550FC36ABCA5.quest_desc: ["Ferramentas do Infinito, chamadas assim por causa de sua capacidade de serem carregadas quase infinitamente. Aumentar o nível da ferramenta pode dar a tal ferramenta vantagens especiais. Ter &5Biocombustível&r nelas as tornará mais eficientes, consumindo o combustível em vez de energia quando usadas.\\n\\nExistem 7 níveis:\\nPobre\\nComum\\nIncomum\\nRaro\\nÉpico\\nLendário\\nArtefato\\n\\nPara saber mais sobre cada Ferramenta do Infinito, confira o Manual do Industrial Foregoing (para que eu não tenha que cobrir tantas ferramentas do infinito em uma missão)!"]
 	quest.41E8550FC36ABCA5.title: "Ferramentas do Infinito"
@@ -5311,7 +5256,6 @@
 	quest.42746659C66CF17F.title: "&6&oBiblioteca de Alexandria"
 	quest.4274E777FB60BA28.quest_desc: ["Os &a&lCarregadores&r carregarão quaisquer &eItens&r no Jogador quando o Jogador pisar na &a&lAlmofada&r! \\n\\nObviamente, ele precisará de &aEnergia&r para funcionar. Podemos adicioná-la na parte de Trás ou de Baixo do &a&lCarregador&r. \\n\\nAssim que tiver &aEnergia&r, ele carregará cada &eItem&r em seu Inventário que pode conter uma Carga! \\n\\nNão importa de qual Mod seja! \\nEle priorizará os primeiros &eItens&r em seu Inventário e, uma vez que esteja cheio, carregará o próximo. \\n\\nA rapidez com que preenche os &eItens&r parece ser a mesma para cada &eItem&r."]
 	quest.4274E777FB60BA28.title: "&a&lCarregador"
-	quest.427516AA3E8C9442.quest_subtitle: "Enxada Versátil"
 	quest.427B9C6D95885DE2.quest_subtitle: "Maçã Red Delicious + Azaleia Florida"
 	quest.427BBEB1F24E9DEE.quest_desc: ["A maior parte do &5Pó Corrupto&r é facilmente automatizada. \\n\\n&4Fungo do Nether&r pode ser feito com qualquer fazenda automática. &cBlaze Powder&r e &3Fragmentos de Enderpearl&r podem ser feitos com o &b&lHNN&r. E os &bCristais Arcanos&r são mostrados em outra Missão. \\n\\nApenas o &5Aço Obsidiano&r precisará ser automatizado a partir do &b&lCrucible Rúnico&r."]
 	quest.427BBEB1F24E9DEE.title: "&5Pó Corrupto"
@@ -5526,8 +5470,6 @@
 	quest.457DE8C154641437.quest_desc: ["O &9Ritual Brazier&r é usado para lançar rituais. Também pode ser usado para decoração. Se você quiser acender o Braseiro, use um feitiço de Luz nele. \\n\\nPara realizar rituais, você também precisará de Pedestais Arcanos. Como há tantos rituais para lançar, certifique-se de verificar cada um deles usando o &6Caderno Gasto&r! \\n\\nIsso pode ser feito segurando Ctrl na Mesa Ritual com o livro em seu inventário."]
 	quest.458265FCD6B3068E.quest_desc: ["Todo mundo amava as Estações de Criação do &lTinker's Construct&r e, aparentemente, os desenvolvedores do &8&lIE&r também! \\n\\nA &6Engineer's Crafting Table&r agirá como uma Bancada de Trabalho normal, com 18 Slots de Armazenamento adicionais, e ainda mantém seus &eItens&r na Grade quando você para de visualizá-la! \\n\\nO que mais você poderia querer!"]
 	quest.458265FCD6B3068E.title: "&6Engineer's Crafting Table"
-	quest.45899579D9B92D91.quest_desc: ["O &aControlador&r é o coração da &c&lFundição&r. \\n\\nCada &c&lFundição&r precisará de pelo menos 1 para ser feita. \\n\\nPodemos usar a &c&lFundição&r para visualizar a INTERFACE da &c&lFundição&r. Aqui podemos ver as quantidades de Líquidos dentro da &c&lFundição&r. \\n\\nTambém podemos usá-la para colocar e tirar Itens da &c&lFundição&r."]
-	quest.45899579D9B92D91.title: "&aControlador&r da &c&lFundição"
 	quest.458BFDB636F8B495.quest_desc: [
 		"Combinar o &6Pó de Coque&r com &8Ferro&r resultará em &8Pó de Aço Cru&r. "
 		""
@@ -5582,7 +5524,6 @@
 		"{image:pneumaticcraft:textures/patchouli/small_tanks.png width:250 height:250 align:center fit:true}"
 	]
 	quest.461C8F1E88AA58D9.quest_subtitle: "32.000mb"
-	quest.462C1F75A2FB9F02.quest_subtitle: "Cadê o Willy?"
 	quest.462D173D576A8D91.quest_desc: ["&eMetal Ancestral&r é um Drop de praticamente tudo dentro da &ePirâmide Amaldiçoada&r! \\n\\nComo outras Barras, pode ser Criado a partir de Pepitas ou Blocos e vice-versa. \\n\\nVocê pode usá-lo para fazer &eArmadura de Réptil de Osso&r ou a &eLança Ancestral&r."]
 	quest.462D173D576A8D91.title: "&eMetal Ancestral"
 	quest.4638F21544D6D337.title: "Túnel de Energia Quântica Entrelaçada ao Caos"
@@ -5779,7 +5720,6 @@
 	quest.48BF71269DEA1AB1.title: "&4Farmland de Supremium"
 	quest.48C68664319B0294.quest_desc: ["Para obter este Livro de Feitiços especial, você precisará matar o &4&lRei Morto&r! \\n\\nEle tem 10 espaços para &3Feitiços&r, mas 4 já estão ocupados. &4Corte de Sangue&r, &4Passo de Sangue&r, &4Raio de Sifonagem&r e &4Tempestade de Chamas&r já vêm nele e não podem ser removidos."]
 	quest.48C68664319B0294.title: "Necronomicon"
-	quest.48D358470A019E7A.title: "Catalisador de Carregador de Luz Estelar Tier 1"
 	quest.48DC9E8E9D21A2FA.quest_desc: ["Mekanism oferece várias maneiras de gerar energia usando recursos renováveis.\\n\\nOs &9Geradores Solares&r aproveitam a energia do Sol para suprir necessidades básicas de energia. Não funciona durante a noite e deve ter acesso ao céu. Vidro é permitido.\\n\\nO &9Gerador Eólico&r fornece energia através do vento. A menos que você tenha descoberto uma maneira de seu personagem girá-lo manualmente, a velocidade com que ele gira é baseada no nível Y em que está colocado. Ele também precisa de acesso direto ao céu, sem nenhum bloco acima dele."]
 	quest.48DC9E8E9D21A2FA.quest_subtitle: "O Poder do Sol..."
 	quest.48DC9E8E9D21A2FA.title: "&9Mekanism: &aEnergia Renovável"
@@ -6564,7 +6504,6 @@
 		"Você também pode mudar a cor de um Conector Sem Fio com o Aplicador de Cor. Isso fará com que ele não se conecte a cabos ou Conectores Sem Fio de uma cor diferente."
 	]
 	quest.52CD31F48715B17C.title: "Conexões a longas distâncias: O Conector Sem Fio"
-	quest.52CDB46F6CBF007B.quest_subtitle: "Você está cavando isso?"
 	quest.52D3697F1F5625C7.quest_desc: ["O &3Ácido de Corrosão&r é feito na Pressure Chamber com Plástico Derretido... e algumas outras coisas. Usado no Tanque de Corrosão."]
 	quest.52D3697F1F5625C7.quest_subtitle: "Não Pergunte..."
 	quest.52D4FCE72B15BC46.quest_desc: ["Sempre quis um \"Balde melhor\"? Bem, você pode com o Balde de Edelwood! \\n\\nPor apenas algumas Tábuas de Edelwood, você pode obter um Balde melhor, que pode conter 4 Baldes de Água ou Leite. \\n\\nVocê também pode segurar 3 Baldes de Lava! Pesa mais, então você só pode segurar 3 em vez de 4."]
@@ -6850,8 +6789,6 @@
 	quest.562BD37539EE318E.title: "Nível: &cFlamejante"
 	quest.565376084F05ED6E.quest_desc: ["A Dimensão conhecida por abrigar os piglins, blazes e esqueletos wither, agora abriga mais 2 chefes para lutar!"]
 	quest.565376084F05ED6E.title: "&4Nether&r: Terra de 2 chefes"
-	quest.56550CD12C681B0F.quest_desc: ["&2Sementes de Linho&r podem ser encontradas crescendo em campos de grama. Linho é ótimo se você precisar de muita Linha no início do jogo."]
-	quest.56550CD12C681B0F.quest_subtitle: "Põe Linho, tira Linho"
 	quest.565703CBB06CEABF.quest_desc: ["Eu sei por que todos vocês estão aqui, vocês estão aqui pela &4&lEspada Morgan&r. \\n\\nUma das Espadas mais poderosas de todos os &6&lModpacks ATM&r. \\n\\nSiga estas Missões e você se tornará uma força imparável!"]
 	quest.565703CBB06CEABF.title: "Obtendo &4&lMorgan"
 	quest.5660E81BBEED6DC3.quest_desc: ["O &dCristal de Vínculo de Alma&r é o mais difícil de criar. \\n&3Fragmentos de Pérola do End&r podem ser criados a partir de &3Pérolas do End&r, que podem ser farmadas de &5Endermen&r. Você pode usar um Extrator para obter &5Ametista&r infinita. Quartzo pode ser farmado com &2&lMA&r. \\n\\nAgora precisamos focar nas Almas. Para começar, precisamos de Almas normais! Que geralmente usamos um Extrator de Almas na Areia das Almas para tirar a Alma dela. \\n\\nMas isso é usando um Item, e muda a Areia das Almas... Primeiro, podemos nos substituir usando um Clicker do &3&lJust Dire Things&r! \\n\\nAgora só precisamos substituir a Areia sem Alma por Areia das Almas, o que pode ser feito com Quebradores e Colocadores de Blocos, também do &3&lJust Dire Things&r. \\n\\nAgora podemos combinar Almas com &5Pó Corrupto&r e Almas Aprisionadas (itens farmados do &5Guardião Lunar&r) para obter Almas Corrompidas. \\n\\nFinalmente, combine Almas com Liquid Aureal e a Granada de Mão Sagrada para fazer Almas Encantadas. A Granada de Mão Sagrada vem de uma linha de receitas do &c&lReliquary&r."]
@@ -7835,7 +7772,6 @@
 	quest.63B0E39CA4B25A7E.title: "&dUnidade de Injeção Nutricional"
 	quest.63C95FDAA447CA47.quest_desc: ["A única receita que precisa do &3&lNível 2&r, o &7Prisma do Pisoteio Terrestre&r! \\n\\nVocê precisará de &7Dripstone&r, &7Dripstone&r e &8Sílex&r, juntamente com um &bBloco de Diamante&r! \\n\\nComo os outros Prismas, este precisará da Relíquia de &3Elementarium&r para ser feito. \\nComo o &cPrisma Ígneo&r, o &7Prisma do Pisoteio Terrestre&r pode ser usado com Ferramentas. Essas Ferramentas poderão minerar em uma Área de 3x3, em vez de apenas 1 Bloco minerado, elas minerarão 9!"]
 	quest.63C95FDAA447CA47.title: "&7Prisma do Pisoteio Terrestre"
-	quest.63CAD77A4488F2CE.quest_subtitle: "Picareta + Machado + Pá"
 	quest.63DD7F5A4441ACE7.quest_desc: ["Glifos de Nível 2 exigem 5 níveis de experiência para serem feitos. \\n\\nEles também exigem um &9Livro de Feitiços de Mago&r para serem criados."]
 	quest.63E4529AF8894018.quest_desc: ["&lModular Routers&r é um mod de logística. \\n\\nTudo começa com o Roteador! Então faça um! \\n\\nAlém disso, o Buffer é o único slot de item no Roteador por onde os itens entrarão e sairão. E ele precisará de um sinal de Redstone para a maioria dos módulos funcionar."]
 	quest.63E4529AF8894018.title: "&lModular Routers"
@@ -7922,7 +7858,6 @@
 	quest.655FB110E5F66DF0.title: "&fAbelha de Liga Eclipse"
 	quest.655FF7295B688354.quest_desc: ["O &9Clawdian&r é o miniboss de &9Acropolis&r. \\n\\nEles são lagostas gigantes que seguram um Machado ainda maior! \\n\\nEles têm 225 &4Corações&r e 12 Pontos de Armadura. \\n\\nEles gostam de usar seu Machado e seus Pés para te atacar. Desde balançar o Machado em sua direção para causar dano moderado, até esmagar o chão com o Machado para liberar uma Onda de Choque. Até pisar no chão para liberar uma Onda de Choque ainda maior e &9Ondas&r em sua direção! \\n\\nSe você se afastar demais, eles vão te perseguir, quebrando os Blocos no caminho! \\n\\nSe você conseguir matar um, ele vai soltar sua &9Garra&r! Meio gráfico, mas felizmente é apenas violência de fantasia!"]
 	quest.655FF7295B688354.title: "&9Clawdian"
-	quest.657B3116A6419420.quest_subtitle: "Sua Própria Alça!"
 	quest.657DB994B029F61C.quest_desc: [
 		"Quando a &3Estrutura de Calor&r é colocada em um recipiente contendo certos fluidos e resfriada o suficiente, ela transformará os referidos fluidos em itens."
 		""
@@ -8004,7 +7939,6 @@
 	quest.66A450CAC07232E1.quest_subtitle: "Calor"
 	quest.66A450CAC07232E1.title: "&6Condutores Termodinâmicos"
 	quest.66AADD32A528A56D.quest_subtitle: "Tier: &63"
-	quest.66B503EB65475B98.quest_subtitle: "Tier: &63"
 	quest.66B5A8D259E12BF5.quest_desc: ["Espera, você está me dizendo que ele tem as mesmas estatísticas que o &cNetherita&r? E ainda bônus de Feitiço? \\n\\nPor que alguém iria querer o &cNetherita&r normal!"]
 	quest.66B5A8D259E12BF5.quest_subtitle: "20"
 	quest.66B5A8D259E12BF5.title: "&4Traje de Mago de Batalha de Netherita"
@@ -8053,7 +7987,6 @@
 		""
 		"Nota: Você só precisa fazer um dos itens para completar a missão."
 	]
-	quest.67216EC5274F08B9.quest_subtitle: "Usado por Tosquiadores-pastores"
 	quest.67258590FA14BE44.quest_desc: ["Para 250mB de &9Água&r e 2 &bPó de Cristal Arcano&r, no &b&lCrisol Rúnico&r, podemos obter 250mB de &bLíquido Aureal&r! \\n\\nVocê precisará de 1000 de &dFonte Liquefeita&r para começar, no entanto..."]
 	quest.67258590FA14BE44.title: "&bLíquido Aureal"
 	quest.672AC964851832EB.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_swamp.png width:100 height:150 align:center}"]
@@ -8245,7 +8178,6 @@
 	quest.692183ACBB2AABF7.title: "&lRelíquias"
 	quest.692BC8AADCBF76C3.quest_subtitle: "Feito na Fundição de Ligas"
 	quest.692BC8AADCBF76C3.title: "&fAbelha de Liga Energética"
-	quest.69383DA579901E7E.quest_subtitle: "Deixe-me te fazer uma pergunta"
 	quest.69396F87A09FBD85.quest_desc: ["Todas as Picaretas mineram no mesmo Nível de Mineração, então a única necessidade de aprimorar é para ser mais rápido e obter os Cajados."]
 	quest.69396F87A09FBD85.title: "Picareta Caótica"
 	quest.69439426534EBDC4.quest_desc: ["&bPunhos Flamejantes&r são outro Item que podemos fazer com &bIgnitium&r! \\n\\nÉ um Item de Curio que vai em suas Mãos. \\n\\nQuando usado, todos os ataques têm uma chance de dar ao alvo a &bMarca Flamejante&r. \\n\\nIsto diminui a Armadura e a Resistência da Armadura, e é ruim de conseguir do &b&lIgnis&r."]
@@ -8319,8 +8251,6 @@
 	quest.6A2B2C5E2ADCE366.quest_desc: ["Sophisticated Backpacks oferece Mochilas aprimoráveis que podem usar filtros para adicionar recursos interessantes!\\n\\nAs Mochilas podem ser colocadas no seu slot de Curios das costas e podem ser tingidas."]
 	quest.6A2B2C5E2ADCE366.quest_subtitle: "Inventários são muito pequenos"
 	quest.6A2B2C5E2ADCE366.title: "Sophisticated Backpacks"
-	quest.6A393C7A24899E3E.quest_desc: ["Colocar um Barra no Grader com um Catalisador de Grader dará ao material uma nota.\\n\\nQuanto melhor a nota, melhores são os atributos do material.\\n\\nA melhor nota é \"MAX\"."]
-	quest.6A393C7A24899E3E.quest_subtitle: "O Testador de Materiais"
 	quest.6A452BFC8A967C39.quest_desc: ["Usar estas &aGarras&r simplesmente faz você se sentir de uma certa maneira. Adrenalina bombeando, pensamentos cessando, força aumentando como nenhuma outra! \\n\\nCom &aGarras Ferais&r você atacará muito mais rápido com suas Armas ou Punhos."]
 	quest.6A452BFC8A967C39.quest_subtitle: "Mãos"
 	quest.6A452BFC8A967C39.title: "&aGarras Ferais&r"
@@ -8400,7 +8330,6 @@
 	quest.6B671CB07D046BEC.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_diamond.png width:100 height:150 align:center}"]
 	quest.6B671CB07D046BEC.title: "&bDiamante&r"
 	quest.6B747129A85AA768.quest_desc: ["Agora ainda mais como o Funil de Absorção! \\n\\nO Módulo de Vácuo agora coletará Orbes de XP, bem como Itens. O que você faz com o XP é com você!"]
-	quest.6B78378BC8036227.title: "Catalisador de Grader Tier 1"
 	quest.6B7C016407F7AE3C.quest_desc: ["Armas normais não podem atingir &dEspíritos da Vingança&r. Então o que podemos fazer para matá-los?\\n\\nNós disparamos um Feixe de Vingança Perfurante contra eles. Mantenha o botão direito do mouse pressionado enquanto segura o Foco de Vingança Perfurante em qualquer uma das mãos para disparar o feixe."]
 	quest.6B7C016407F7AE3C.quest_subtitle: "Matando Espíritos da Vingança"
 	quest.6B7E13AB3BF2C5C8.quest_desc: [
@@ -8429,8 +8358,6 @@
 	quest.6BA2BC09E23B34A9.title: "&6Forja &l&dNível 4"
 	quest.6BB948F44B0950E8.quest_desc: ["A &3Pedra de Sculk&r aparece em quase todos os lugares, exceto nas &cColunas Nubladas&r. \\n\\nEla funciona como &7Pedra&r normal, em todos os sentidos. Você pode fundir as versões de Pedregulho para obter a &3Pedra de Sculk&r, que pode ser transformada em muitos outros Blocos de Construção. \\n\\nInfelizmente, não pode ser usada para fazer Ferramentas de Pedra... espere, o que você se importa, você matou o &9&lWarden&r! Por que você precisa de Ferramentas de Pedra?!?!?!"]
 	quest.6BB948F44B0950E8.title: "&3Pedra de Sculk"
-	quest.6BBC440BD0AD0E93.quest_desc: ["Algumas pessoas gostam de &9&lSilent Gear&r, enquanto outras gostam de &7&lTinker's Construct&r. \\n\\nEm vez de escolher entre eles, decidimos pegar o melhor de ambos os mundos usando &9&lSilent Gear&r e &c&lProductive Metalworks&r! \\n\\n&c&lProductive Metalworks&r mudará como obtemos nossos Itens &9&lSilent&r. Em vez de usar &9Plantas&r, agora precisaremos de &8Moldes&r e uma &c&lFundição&r. \\n\\nPara começar a fazer a &c&lFundição&r, comece com &cArgila Refratária&r."]
-	quest.6BBC440BD0AD0E93.title: "&9&lSilent Gear&r e &c&lProductive Metalworks"
 	quest.6BC3CF8937DEDE89.quest_desc: ["Combine uma &cForja Infernal&r com um &dNúcleo do Vazio&r para fazer a &dForja &cdo Vazio&r! \\n\\nEla ainda é uma Picareta, com o mesmo Nível de Mineração e Velocidade. \\n\\nSó que agora podemos Clicar com o Botão Direito com ela, no chão para invocar &dRunas do Vazio&r em forma de leque, para ferir todos os Mobs com ela. \\n\\nEles realmente não se concentram muito na parte da Picareta, não é?"]
 	quest.6BC3CF8937DEDE89.title: "&dForja &cdo Vazio"
 	quest.6BC78AF7C9D93F11.quest_desc: ["Até mesmo versões Esmaltadas!"]
@@ -8449,7 +8376,6 @@
 	quest.6BEE3578BD2C713C.quest_subtitle: "Surge de um Ninho de Terra"
 	quest.6BEE3578BD2C713C.title: "&fAbelha Cortadeira"
 	quest.6BF6C7C04F26D8BA.quest_subtitle: "Black Ember + Árvore da Alma"
-	quest.6BFD7854F078BF16.quest_subtitle: "Agarre isso"
 	quest.6BFF78D4218DF1F2.quest_subtitle: "Fabricado na Forja de Hefesto"
 	quest.6BFF78D4218DF1F2.title: "&fAbelha de Stellarite"
 	quest.6C001E18093FC037.quest_desc: ["O Coletor de Plantas colhe plantas em sua área de trabalho. Plantas colhidas podem dar &#5919B6Lodo&r, que pode ser usado em um Refinador de Lodo. Quando fornecido com &bGás de Éter&r, o Coletor de Plantas replantará automaticamente as plantações.\\n\\nO Semeador de Plantas planta automaticamente plantações e mudas. Ele tem 9 slots de inventário codificados por cores, que correspondem às marcações coloridas no topo do Semeador de Plantas. A área de trabalho da máquina é dividida em 9 segmentos, que correspondem aos vários slots de inventário.\\n\\nAmbas as máquinas suportam Adicionais de Alcance."]
@@ -8874,8 +8800,6 @@
 		"- Fase"
 		"- Flecha Yondu"
 	]
-	quest.711826BBCA832EE2.quest_desc: ["Todos os &8Moldes (Casts)&r são feitos da mesma forma. Em outro sentido, quero dizer que são feitos do mesmo jeito. \\n\\nDerramando &8Aço&r sobre um Item em uma &8Mesa de Fundição (Casting Table)&r! \\n\\nComo fazemos &8Aço&r, você pergunta? Simplesmente derreta quaisquer Itens ou Barras de &8Aço&r. Ou você pode ligar 9 de &7Ferro&r com 10 de &0Carvão&r. \\n\\nA ligação ocorrerá quando a &c&lFundição (Foundry)&r estiver &6Aquecida&r e as quantidades corretas de diferentes &7Metais Líquidos&r estiverem nela. Esses dois &7Metais Líquidos&r se combinarão em um &7Metal Líquido&r!"]
-	quest.711826BBCA832EE2.title: "&8Moldes (Casts)"
 	quest.7119F8C352D057BC.quest_desc: ["Agora estamos chegando na parte divertida! Os itens Raros chegam até a Élitros! Sim, eu pensaria que é melhor que Raro, mas não fui eu que fiz essa classificação."]
 	quest.712EB19B26D405DD.quest_subtitle: "Tier: &e1"
 	quest.713006AB89E43C6D.quest_desc: [
@@ -9289,7 +9213,6 @@
 	quest.765CD913CC3896B2.quest_desc: ["&lDragões de Fogo&r dos Estágios &l4&r e &l5&r são encontrados selados profundamente abaixo da superfície, protegidos dentro de suas &cCavernas&r. Só os mais tolos se atreveriam a descer até lá e enfrentá-los! \\n\\nAs &cCavernas de Dragão de Fogo&r são estruturas enormes, mas ainda assim fechadas. Isso significa que o &c&lDragão&r não pode simplesmente voar e fugir... mas você também não pode. \\nSe quiser enfrentar esses enormes &c&lDragões&r, vai precisar do melhor Equipamento, Encantamentos e Poções — especialmente aquelas que impedem que o &cFogo&r te mate! \\nSeus ataques causam ainda mais Dano, e seus &cAtaques Elementais&r se espalham e queimam mais do que nunca! Sem contar que eles têm a mesma &4Vida&r de um &3&lWarden&r e &7Pontos de Armadura&r equivalentes a uma armadura completa de &cNetherita&r! \\n\\nSe você matar uma &lDragão de Fogo Fêmea&r dos Estágios 4 ou 5 (e não usar Frascos nela), ela pode deixar cair um &cOvo&r. Esses &cOvos de Dragão&r são muito melhores que o &2&lOvo de Dragão&r &ddo Vanilla&r porque..."]
 	quest.765CD913CC3896B2.title: "&lEstágio 4-5 &cDragão de Fogo"
 	quest.76660075F254597E.quest_desc: ["O &#F5B758Melhoria Avançada&r adiciona &#EDE02F16 EU/t&r de uso máximo por melhoria."]
-	quest.766C80E5D7B7A916.quest_subtitle: "Escolha um!"
 	quest.766EEB89C6DF3575.quest_desc: ["A Stella Eterna pode ser usada para tornar um Item Inquebrável, combinando-o com o Item em uma Mesa de Ferraria. Ou você pode usá-la para criar Ferramentas de Liga! \\n\\nPrimeiro, você precisará de uma Forja de Nível 3 com muitos Materiais nela. \\n\\nDepois, você precisará de 3 Orbes Xpetrificados. Para obtê-los, você precisa alimentar um Buraco Negro com Itens. \\n\\nAlém disso, uma Peça de Stellarite que você precisa minerar! E um &6Lingote de Allthemodium&r que é o mesmo."]
 	quest.7671AFAA1EFD287F.quest_desc: ["Você quer automatizar lentamente &bAureal&r para sua &6&lForja&r? Então, você precisará de 2 &bBlocos de Cristal Arcano&r, &6Pedra Polida Arcana&r e &cPó de Mundabitur&r! \\n\\nColoque a &6Pedra Polida Arcana&r, depois em cima coloque ambos os &bBlocos de Cristal Arcano&r. \\n\\nQuando você tiver esta Estrutura de 1x3x1, clique com o botão direito nela com &cPó de Mundabitur&r para fazer o &bObelisco&r! \\n\\nVocê pode colocá-los, onde os Pedestais geralmente vão, no &6&lMultibloco da Forja&r para automatizar &bAureal&r!"]
 	quest.7671AFAA1EFD287F.title: "&bObelisco de Cristal Arcano"
@@ -9298,7 +9221,6 @@
 	quest.767E4FC03B6F6534.title: "&7Lingote de Invar"
 	quest.768C07D1B5EB1FEB.quest_desc: ["Estes podem ser encontrados em Areia e Cascalho Suspeitos dentro de Ruínas de Oceano Frio."]
 	quest.768C07D1B5EB1FEB.quest_subtitle: "Blocos Suspeitos de Ruínas de Oceano Frio"
-	quest.769D5DE66D13B256.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods.\\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita.\\n\\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição."]
 	quest.76A0592F4C294545.quest_desc: ["A Sawmill corta Troncos em Serragem e mais Tábuas do que você obteria na criação. A Serragem pode ser usada para fazer Papel.\\n\\n - Troncos de Fustic também lhe darão Fustic.\\n - Troncos de Pau-Brasil e Troncos de Logwood também lhe darão Hematoxilina."]
 	quest.76A0592F4C294545.quest_subtitle: "Eu também faria"
 	quest.76A0592F4C294545.title: "Serrando"
@@ -9744,9 +9666,6 @@
 	quest.7C1D407CF67786F6.title: "&fTraje de Aethermante"
 	quest.7C2ED69E07988DF4.quest_desc: ["A Cadeira original do &2&lMinecraft&r, as escadas. \\n\\nBem-vindo ao &2&lMinecraft&r Modificado, temos muito mais do que apenas escadas para decoração. \\n\\nExistem dezenas de mods que adicionam decoração e ainda mais que adicionam itens que podem ser usados para decoração!"]
 	quest.7C2ED69E07988DF4.title: "Decoração!"
-	quest.7C3D763CF22D167A.quest_desc: ["O Carregador da Luz Estrelar pode \"encantar\" materiais com o encantamento \"Carregado de Estrelas\".\\n\\nUma estrutura deve ser construída com o Carregador da Luz Estrelar no meio, à vista do céu noturno. Ele só ganha Poder da Luz Estrelar durante a noite.\\n\\nA estrutura do Carregador deve ser colocada no meio de uma estrutura 7x7, com um Pilar em cada canto. Cada pilar deve ter uma \"Tampa do Carregador da Luz Estrelar\".\\n\\nEle também requer um catalisador de carregador por material."]
-	quest.7C3D763CF22D167A.quest_subtitle: "\"Encantando\" Materiais"
-	quest.7C3D763CF22D167A.title: "&dCarregador da Luz Estrelar"
 	quest.7C3F65B5DAC7E57B.quest_desc: ["&dGlaives Sombrias&r são mais Armas do que &6Relíquias&r. A primeira Habilidade é apenas lançar 1 &dGlaive&r. Depois de atingir um mob, ela ricocheteará para outros mobs e talvez retorne para você. Você pode atualizá-la para mais dano, ricochetes e recarga mais rápida. \\n \\nA Segunda Habilidade usa todas as suas cargas para liberar uma &dserra&r gigante! É muito legal, recomendo experimentar!"]
 	quest.7C3F65B5DAC7E57B.quest_subtitle: "Encontrado em Cidades do End e Navios do End"
 	quest.7C3F65B5DAC7E57B.title: "&dGlaive Sombria"
@@ -9848,7 +9767,6 @@
 	]
 	quest.7D57A14810BC0CBE.title: "&b&lIgnis&r"
 	quest.7D67058592EE5958.quest_desc: ["O Canhão construirá as estruturas a partir de Esquemáticos, pegando materiais de baús próximos e usando pólvora como combustível."]
-	quest.7D690A7D0FF6E328.title: "Catalisador de Niveladora Nível 3"
 	quest.7D6B4AEF806AF62E.quest_desc: ["100% rápido demais! Tente não morrer!"]
 	quest.7D6B4AEF806AF62E.quest_subtitle: "Máx: 1"
 	quest.7D7983F39E6E818D.title: "Nível: &9Niotic"
@@ -9874,8 +9792,6 @@
 	quest.7DE2154159D273C3.title: "&3Armadura de Vibranium"
 	quest.7DFF18CFEB0B8DBE.quest_desc: ["Você vai querer começar a cultivar &aInferium&r assim que puder!\\n\\nEmbora não seja necessário para o cultivo dessas sementes, você também pode criar &eTerra de Cultivo de Essência&r que aumentará a velocidade de crescimento das sementes (especialmente Sementes de Inferium). No entanto, certas sementes exigirão que certas terras de cultivo sejam plantadas."]
 	quest.7DFF18CFEB0B8DBE.title: "&aTerra de Cultivo de Inferium"
-	quest.7E13007340A818C5.quest_desc: ["Esta é uma Tampa de Pilar Nível 1 para o Carregador da Luz Estelar."]
-	quest.7E13007340A818C5.title: "Tampa de Pilar do Carregador da Luz Estelar Nível 1"
 	quest.7E373212AE6B27D0.quest_subtitle: "Fabricação por Infusão"
 	quest.7E373212AE6B27D0.title: "&fAbelha de Insanium"
 	quest.7E39FB9F3E973009.quest_subtitle: "Não, não é um Químico do Mekanism, é Leite de Wither"
@@ -10269,7 +10185,6 @@
 	task.299DE26FF7293F34.title: "Favo de Eletro"
 	task.2A2D77813F3127A6.title: "Trilhos"
 	task.2A7CD3F14D3DC7C5.title: "Armadura de Unobtainium"
-	task.2AE89914A34BF3AD.title: "Tijolos de Fogo ou Janelas de Fundição"
 	task.2AE8A0F6A6C2D453.title: "Missões por AllTheMods"
 	task.2AEFA81B8D7EB62B.title: "TodososDireitosReservados"
 	task.2B86DC6F7E579E0B.title: "&fGaiola de Abelha"
@@ -10350,7 +10265,6 @@
 	task.3AC95E8DC4229D17.title: "Just Dire Things"
 	task.3B1F1A7CAC8B7BC7.title: "Gavetas"
 	task.3B219688DA1CF9C8.title: "TodosOsDireitosReservados"
-	task.3B23E744D3B72AE8.title: "Tijolos de Fogo ou Janelas de Fundição"
 	task.3B35F86B42989063.title: "Favo de Cogumelo Carmesim"
 	task.3BE7523330044E2F.title: "&fNinho de &aCana"
 	task.3BEA6C6A41D5ABEA.title: "Melhorias de Fornalha"
@@ -10455,8 +10369,6 @@
 	task.508BC2CB4F4BC7EF.title: "TodosOsDireitosReservados"
 	task.50BED71A6677392E.title: "Pedras do Railcraft"
 	task.5117B9DD87AEC38C.title: "&6Favo de &eAllthemodium"
-	task.511ECEA2E9BD1F71.title: "Qualquer #productivemetalworks:foundry_drains"
-	task.51297F6E0D9BB58C.title: "Qualquer #productivemetalworks:foundry_tanks"
 	task.518B9569DCE0A771.title: "TodosOsDireitosReservados"
 	task.51A3E013D2B3D744.title: "Melhorias de Máquina"
 	task.51CC9A8E36385400.title: "Baús"
@@ -10477,7 +10389,6 @@
 	task.55628B1EECBB5E94.title: "Mudas Rituais"
 	task.5580FF146C9E7EA0.title: "Barris"
 	task.55DD09212E3DB168.title: "Canos de Fluido"
-	task.55E0635973A828B0.title: "TodosOsDireitosReservados"
 	task.55F718D796CEB1B1.title: "Favo de Bronze"
 	task.564D0E533237E951.title: "Purificação"
 	task.56D7513E9D02F900.title: "Cabeças de Broca"
@@ -10582,7 +10493,6 @@
 	task.6D4F62833424ADC0.title: "Favo de Ferro"
 	task.6D7DD99A02A8F451.title: "Visite o Deep Dark"
 	task.6D9221A533926A7B.title: "TodosOsDireitosReservados"
-	task.6D9DBD885FE4C94C.title: "TodosOsDireitosReservados"
 	task.6DCF32EB40B8E9C6.title: "Pós de Minério"
 	task.6E0961A56194F0A8.title: "Abelha Escavadora"
 	task.6E44925E265DC7E2.title: "Locais de Trabalho"
@@ -10614,7 +10524,6 @@
 	task.76B722B1AE7B6CF2.title: "TodosOsDireitosReservados"
 	task.76C41881A02F2098.title: "Mate 1 Wither"
 	task.76C92D826994D92B.title: "Vidro do Chipped"
-	task.76E296A2AD3EFE92.title: "Qualquer #productivemetalworks:foundry_controllers"
 	task.76EEAE9313F68334.title: "TodosOsDireitosReservados"
 	task.76F6BC2EC054BD3C.title: "Enxofres Alquímicos"
 	task.770B8B984F85AB73.title: "TodosOsDireitosReservados"

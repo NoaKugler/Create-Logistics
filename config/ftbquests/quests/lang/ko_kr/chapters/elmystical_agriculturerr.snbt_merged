@@ -140,7 +140,6 @@
 	quest.408D8B1CFBA22BAF.title: "&0위더프루프 블록"
 	quest.409A92D40F539485.quest_subtitle: "티어: &e1"
 	quest.40B13424FA523E11.quest_subtitle: "티어: &a2"
-	quest.41D246E896BD791F.quest_subtitle: "티어: &63"
 	quest.41DBE44D7AA0B623.quest_desc: ["땜장이 작업대는 정수 장비에 이러한 증강을 추가하는 데 사용됩니다!"]
 	quest.4221D6CDDF90DACB.quest_subtitle: "티어: &b4"
 	quest.44B22160850ACAB2.quest_desc: ["네더의 별 시드는 자라기 위해 아래에 놓인 네더의 별 크룩스가 필요합니다."]
@@ -206,7 +205,6 @@
 	quest.6501A410F1543C70.quest_desc: ["신비로운 비료는 뼈 가루처럼 작동하지만, 더 좋습니다. 사용하는 즉시 무엇이든 완전히 자라게 합니다."]
 	quest.6501A410F1543C70.title: "&d신비로운 비료"
 	quest.66AADD32A528A56D.quest_subtitle: "티어: &63"
-	quest.66B503EB65475B98.quest_subtitle: "티어: &63"
 	quest.66C52B137A4FF869.quest_desc: ["이것은 4개의 tertium을 주입 수정과 함께 결합하여 만든 티어 4 라텍스입니다."]
 	quest.66C52B137A4FF869.quest_subtitle: "티어: &b4"
 	quest.66C52B137A4FF869.title: "&9임페리움"

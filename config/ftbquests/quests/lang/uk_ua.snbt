@@ -9,7 +9,6 @@
 	chapter.18A429E7F56AF5A9.title: "Дошка Винагород"
 	chapter.193F91842D2ED7D9.title: "Industrial Foregoing"
 	chapter.1BE666F01EFFC00D.title: "Поради та хитрощі"
-	chapter.1D42B373285DEF81.title: "Silent Gear"
 	chapter.1DB294A8F8686321.title: "Базове зберігання"
 	chapter.1FAAEF0B9FD05CB9.title: "Productive Trees"
 	chapter.219B7A003658D24F.title: "XyCraft"
@@ -79,7 +78,6 @@
 	quest.002163B909070CF8.quest_subtitle: "Max: 1"
 	quest.002B8F2DE2CB4D2C.quest_desc: ["Hold a Shield in your off hand and the &7Scroll of Strengthening&r in your main and hold Right Click."]
 	quest.002B8F2DE2CB4D2C.title: "Strong Shield"
-	quest.002D65E4D7E8F62B.title: "Tier 2 Grader Catalyst"
 	quest.00307A898A639191.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
 	quest.00453FF528AA0B1C.quest_desc: ["Lonestar Skeletons are hostile Mobs that can spawn anywhere. \\n\\nThey have 10 Hearts and will throw their Sword at you to attack you. \\n\\nOn death they can drop Bones, Swamp Silver Nuggets, Shattered Swords, and the drops added by Corail for Undead Mobs."]
 	quest.00453FF528AA0B1C.title: "Lonestar Skeletons"
@@ -272,8 +270,6 @@
 	quest.03564837ECB5CC79.title: "&2Dragon Familiar&r Spawn Egg"
 	quest.035C52EF63AD23A7.quest_desc: ["Hence the name of the mod, &lRailCraft&r, and what it revolves around, &5Trains&r, &6Rails&r are pretty important. \\n\\nThe &2Vanilla&r ones work for lots of these but come on we all know they suck. Upgraded ones will need some more special items for their recipes! Craft them! (They might require using machines to make the items so check out that part of the quest!)"]
 	quest.035C52EF63AD23A7.title: "&6&lRails&r!"
-	quest.036D5767E07005BC.quest_desc: ["&bDrains&r are what we'll use to extract our the &7Liquid Metals&r. Yes, it is unfortunately too hot for our Hands or Buckets. \\n\\nConnect the &c&lFoundry&r &7Tap&r to the &bDrain&r, to drain out the &7Liquid Metals&r when Right Clicking the Tap. \\n\\nYou can also view the amounts of Liquids in the &c&lFoundry&r when viewing the &bDrain&r!"]
-	quest.036D5767E07005BC.title: "&c&lFoundry&r &bDrains"
 	quest.037415D5B965E214.quest_desc: ["Це покращення робить так, що ранець не може бути знищений."]
 	quest.037488EF1F3581CE.quest_desc: ["By default, an ME network on its own only has an internal buffer of 800AE without an ME Controller, with the controller adding an extra 8kAE per block. For large enough networks, this can be insufficient and may cause a network to power off intermittently when trying to recoup power for any connected devices.\\n\\nThe &bEnergy Cell&f allows for an ME network to hold significantly more energy, adding another 200kAE per regular Energy Cell and 1.6MAE per &bDense&f Energy Cell. These can also be placed anywhere in the network to provide the increased energy buffer."]
 	quest.038812A14456236C.quest_desc: ["By combining some Processors, an Energy Cell, and any Dense Cable we get the ME Quantum Ring. \\n\\nUsually we'd use it to connect our ME system across Dimensions but we only care about the &6&lATM Star&r!"]
@@ -309,7 +305,6 @@
 	quest.0447551EF7FB171B.title: "&4Кров"
 	quest.0460DDEEFDEB0AAF.quest_desc: ["Divination Rods are our Tools we use to contact the spirits to find certain Items. \\n\\nFirst, you'll need to select the Block or Item by either Shift Right Clicking it with the Rod, or crafting the Rod with its &eAlchemical Sulfur&r!\\n\\nBy holding them and holding Right Click the Rod will look for a selected Item. It will make a noise and the Rod will light up for how close the Block or Item is. \\n\\nIf close enough an orb might appear showing you the way to the Item."]
 	quest.0460DDEEFDEB0AAF.title: "Divination Rods"
-	quest.047F3F99035CE623.quest_subtitle: "I yearn for the Mines"
 	quest.0480DF316ACF12DA.quest_subtitle: "Western Hemlock + Jungle"
 	quest.0484051446480B54.quest_desc: ["Завдає купу шкоди та рубає дерева! Що ще потрібно?"]
 	quest.0484051446480B54.title: "&3Сокира&r з &6Усемодієвого &5Сплаву"
@@ -332,9 +327,6 @@
 	quest.04BE9F63E6003475.quest_desc: ["&3LPG&r can be used to make Molten Plastic."]
 	quest.04BE9F63E6003475.quest_subtitle: "The one we need"
 	quest.04BE9F63E6003475.title: "LPG"
-	quest.04D0543FE2820F64.quest_desc: ["Flax String can be used in replace of normal String."]
-	quest.04D0543FE2820F64.quest_subtitle: "Who needs Spiders anyway?"
-	quest.04D0543FE2820F64.title: "Flax String"
 	quest.04D9F6587EF8D9B7.quest_desc: ["The &9Potion Jar&r stores up to 100 potions. You can remove them by using an empty bottle or a potion flask on the jar. \\n\\nWixies will use these jars during Potion Autocrafting."]
 	quest.04D9F6587EF8D9B7.quest_subtitle: "Storing Potions"
 	quest.04DD3F761C210822.quest_desc: [
@@ -423,8 +415,6 @@
 	quest.06044B4452A6B720.quest_desc: ["When placed in a Desert biome, the Sand Nest will attract either the Chocolate or Ashy Mining Bee."]
 	quest.06044B4452A6B720.quest_subtitle: "Lures bees in Desert Biomes"
 	quest.06094615950AC062.title: "Other Conveyor Upgrades"
-	quest.061A51A0EC13CA0F.quest_desc: ["Now that we have a &aController&r, &bDrains&r, and &4Tanks&r, we'll need a few more Blocks. \\n\\nFirst, is &6Liquid Heating Coils&r. These will make up the floor of the &c&lFoundry&r, and are needed to Heat up the &c&lFoundry&r. \\n\\nLast is either &c&lFoundry&r Windows or &cFire Bricks&r. These are what we'll use for the rest of the structure! The building blocks, quite literally. \\n\\nThe &c&lFoundry&r will not need the frame built out, so every corner can remain empty; but it must have 4 Walls and a Floor to be completed. The &aController&r will tell you where a Block is missing, if there is one. \\n\\nThe &c&lFoundry&r can be as small as 1x1 on the inside, as long as it has a &aController&r, &6Liquid Heating Coils&r, and the other Walls filled! \\n\\nI don't recommend making one so small though, as the bigger the &c&lFoundry&r, the more space it has in it! \\n\\nYou'll know the &c&lFoundry&r is built, when the &aController&r lights up like a Furnace, and the &6Liquid Heating Coils&r turn &6Orange&r."]
-	quest.061A51A0EC13CA0F.title: "Building the &c&lFoundry&r"
 	quest.06210B6FD0F9989B.quest_desc: ["&d&lОстаточний рівень&r — найкраще, що можна отримати з &5&lMekanism&r! Принаймні у виживанні. \\n\\nВін дає найбільше слотів, зберігає і переміщує найбільше &eПредметів&r! \\n\\nКожен &d&lОстаточний рівень&r потребує &dАтомних сплавів&f, &dОстаточних схем управління&f і &bДіамантів&r. \\n\\n&dАтомні сплави&r створюються з &5Очищеного обсидіану&r — дивіться квест &7Осмієвий компресор&r. Коротко: потрібно наповнити &bПосилений сплав&r 20 мБ &5Очищеного обсидіану&r. \\n\\nДалі 2 &dАтомних сплави&r + 1 &bЕлітна схема управління&r = &dОстаточна схема управління&r!"]
 	quest.06210B6FD0F9989B.title: "&d&lОстаточний рівень"
 	quest.063241B72BB3403E.quest_desc: ["The &0&lHeavy Plated Shield&r is used just like a normal Shield, hold it in your Offhand and use it to defend yourself. \\nThe &0&lHeavy Plated Shield&r does have much more Durability and protects from more Damage. \\n\\nOh yeah it also has Upgrades! These upgrades can be added on with the &6Engineer's Workbench&r. \\n\\nThe Shield can hold 2 Upgrades."]
@@ -532,7 +522,6 @@
 	quest.08245411AFDB63DB.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
 	quest.0830195863384CF0.quest_desc: ["&bStrata&r is the first and most basic crafted from regular blocks like Stone or Sand or Obsidian. \\n\\nYou can use 5 &bStrata Salt&r to craft &bMineral Salt&r."]
 	quest.0830195863384CF0.title: "&bStrata Salt"
-	quest.083ABBA1C45FF960.quest_subtitle: "Just a Lawn Mower"
 	quest.083D458032F0325C.quest_desc: ["The &bME Export Bus&f periodically spits items in its whitelist filter out to whatever external storage the bus is facing. Unlike the Import Bus, the Export Bus cannot work without being filtered."]
 	quest.083D458032F0325C.quest_subtitle: "The O"
 	quest.08457BEED799E600.quest_desc: ["These new &7Carts&r are mostly for laying down &6Tracks&r.\\n\\nThe &7Track Layer&r places down &6Tracks&r while the &7Track Remover&r removes &6Tracks&r.\\n\\nThe &7Track Relayer&r replaces the &6Tracks&r with different ones and the &7Track UnderCutter&r replaces the blocks beneath the &6Tracks&r."]
@@ -583,8 +572,6 @@
 	quest.092A23FDA5D50812.quest_subtitle: "Рівень: &a2"
 	quest.092BB595F75D5536.quest_desc: ["Ласкаво просимо до &6&lForbidden \\& Arcanus&r! \\n\\nЩоб почати з цим модом, нам потрібно копати під землею... дуже глибоко під землею. \\n\\nДесь на рівні Y 1 і нижче. "]
 	quest.092BB595F75D5536.title: "&6&lForbidden  Arcanus"
-	quest.0947B4ED95B0267E.quest_desc: ["Coats an items and tools.\\n\\nNetherite makes a great coating material."]
-	quest.0947B4ED95B0267E.quest_subtitle: "Totally not just for Netherite"
 	quest.09485B63483B7A15.quest_desc: [
 		"&lAbility Type:&r Active"
 		""
@@ -821,8 +808,6 @@
 	quest.0D19FB62C2C1D9F7.title: "Boundary of Life Drain"
 	quest.0D212038C0A45E0B.quest_desc: ["Casull Cartridges are the default Bullets. They deal 5 Hearts of Damage, and that's it! \\n\\nArmor Piercing Cartridges will have a higher chance of ignoring Armor Points. This is perfect against Mobs like the Bulwark. \\n\\nBuckshot Shells will instead of shooting 1 Projectile, it will shoot multiple Projectiles. Use in close range for best effects! \\n\\nSilver Cartridges will act like Casull Cartridges but with higher Damage to the Undead Mobs: Zombies and Skeletons!"]
 	quest.0D212038C0A45E0B.title: "Common Projectiles"
-	quest.0D26E5EF6CFCFDBF.quest_desc: ["Higher Durability than a Dagger, but lower damage and speed."]
-	quest.0D26E5EF6CFCFDBF.quest_subtitle: "Stabby"
 	quest.0D2D1F99945BA209.quest_desc: ["It is supposed to Equip your &8&lHeavy Plated Shield&r when you Double Tap S... emphasis on supposed to. \\n\\nReminder that &8&lIE&r is in Beta still! Mod Development takes a lot of time and effort, be respectful of such!"]
 	quest.0D2F5CC96269F9E3.quest_desc: ["The next step of making PCBs involves using the &3Etching Tank&r with Etching Acid. Requires heat to run."]
 	quest.0D2F5CC96269F9E3.quest_subtitle: "It's Etching Time!"
@@ -858,8 +843,6 @@
 	quest.0DC0E236C8213050.quest_desc: ["Об'єднавши 500 мБ неочищених рідких душ з однією душею, можна отримати 500 мБ рідких душ! \\n\\nДля цього потрібно вдвічі більше &dДжерела&r, ніж для &bРідкого Ауреалу&r — 2000 &dДжерела&r."]
 	quest.0DC0E236C8213050.title: "Рідкі душі"
 	quest.0DC8B68CDF945348.quest_desc: ["Роутер дає і забирає. \\n\\nЦей модуль корисний для будівельників або шахтарів! Може надсилати предмети з буфера у ваш інвентар або забирати з вашого інвентаря у буфер. \\n\\nІдеально для стрип-майнінгу: нехай забирає весь камінь і глибосланець з вашого інвентаря та кладе у смітник."]
-	quest.0DF4B01CC5B49E4E.quest_desc: ["With this Cast, you can make the basic sword! Reliable damage and reliable speed."]
-	quest.0DF4B01CC5B49E4E.quest_subtitle: "Good ol' Reliable"
 	quest.0E02CE4469FCA4C9.quest_desc: ["Активація редстоуном дає вашому спавнеру перемикач увімкнення/вимкнення. Без сигналу редстоуну він не працюватиме."]
 	quest.0E02CE4469FCA4C9.title: "Активація редстоуном"
 	quest.0E03F5EAE4963ECB.quest_subtitle: "8 Dry Green Blocks"
@@ -1003,7 +986,6 @@
 	]
 	quest.0FD638380EECFFBD.title: "Будівництво &6&lКузні"
 	quest.0FE30548F25FEDB1.quest_desc: ["If you're like me and don't like living in a Box (it reminds me too much of School), then you'll like to have Glass in your Builds to see outside. \\n\\nWhile the normal Vanilla ones are nice of course we can do much better! \\n\\nWe can even get some use out of it!"]
-	quest.0FEAD3CA2CC4A8B1.title: "Tier 3 Starlight Charger Catalyst"
 	quest.0FF050EC1EA6EAED.quest_desc: ["The &3Liquid Hopper&r is a Hopper, but for liquids. Not a replacement for pipes."]
 	quest.0FF050EC1EA6EAED.quest_subtitle: "Who needs pipes?"
 	quest.0FFF2BEE5D8EBE12.title: "Реактор (Ніотичний)"
@@ -1068,8 +1050,6 @@
 	quest.11A0593C0E2E6A35.quest_desc: ["Using &eEziveus' Spectral Compulsion&r, we can imbue a myriad of different nature blocks to form some &2Nature Paste&r. Combine this Paste with some Impure White Chalk to create Green Chalk."]
 	quest.11A0593C0E2E6A35.title: "&2Green Chalk"
 	quest.11A4C57600E692EC.quest_subtitle: "Збільшіть ємність енергії машини"
-	quest.11B0B93D725ABE43.quest_desc: ["Silent Gear gear can be repaired using a &9Repair Kit&r.\\n\\nTo repair an item, place the Repair Kit into a crafting grid, then place the materials needed to repair the tool in with it. This will \"fill\" the Repair Kit.\\n\\nTo repair the tool, combine the filled Repair Kit with the tool you'd like to repair in a crafting grid."]
-	quest.11B0B93D725ABE43.quest_subtitle: "No Anvils required"
 	quest.11B1FB0AB2677902.quest_subtitle: "Balsa + Silver Lime"
 	quest.11C43962B06D5092.quest_desc: ["Is this necessary?"]
 	quest.11C43962B06D5092.title: "Now you're just showing off"
@@ -1294,8 +1274,6 @@
 		"{image:atm:textures/questpics/forbidden/forbidden_tier5.png width:100 height:100 align:center}"
 	]
 	quest.15849165CA8C00F9.title: "&6Кузня &l&95 рівня"
-	quest.158B24939A269D83.quest_desc: ["The Tip Upgrade is used to increase the mining level of a tool.\\n\\nFor example: If you have an Iron Pickaxe, with 1 Diamond, you can make a Diamond Tip Upgrade, and place it on your pickaxe. This will allow it to mine Obsidian, as well as give it a stat boost."]
-	quest.158B24939A269D83.quest_subtitle: "For when you don't find 3 Diamonds"
 	quest.158F872A3A2C3650.quest_desc: ["Now that we have our max &aEterna&r of &a80&r, we can start &d&lInfusing&r &dDragon's Breath&r! \\n\\n&dDragon's Breath&r can be obtained when fighting the &d&lEnder Dragon&r. When she is perched above her nest she might shoot a &dPink&r mist at you. When in it, you can Right Click with an Empty Bottle, to obtain &dDragon's Breath&r! \\n\\nThe best way to get our Levels is with 4 &9Echoing Sculkshelves&r, 4 &9Soul-Touched Sculkshelves&r, and 6 &6Geode-Encased Bookshelves of Stability&r. \\n\\nThese will give us &a80 Eterna&r, &c25% Quanta&r and &5100% Arcana&r. Perfect for &d&lInfusion&r!"]
 	quest.158F872A3A2C3650.title: "&dInfused Dragon's Breath"
 	quest.1591013DDD4766E1.quest_desc: ["&l&cCooking for Blockheads&r is all about making the Kitchen your home. \\n\\nI recommend using everything it gives as every Item has a use and looks amazing!"]
@@ -2011,8 +1989,6 @@
 	quest.211FD55DEB635A98.title: "&6Copper&r"
 	quest.212EF8601746C500.quest_desc: ["Ефекти:\\n\\n - Поглинання II (3:00)\\n - Швидкість II (3:00)\\n - Стійкість II (3:00)\\n - Регенерація II (3:00)"]
 	quest.212EF8601746C500.title: "&9Імперієве яблуко"
-	quest.2156C00E30424844.quest_desc: ["&4Tanks&r are made for adding Liquids into our &c&lFoundry&r. \\n\\nMostly Fuel. \\n\\nMostly &cLava&r! \\n\\nThat appears to be one of the only ways to actually Fuel the &c&lFoundry&r."]
-	quest.2156C00E30424844.title: "&l&cFoundry&r &4Tanks"
 	quest.215AD616E6847E9A.quest_desc: ["Each &5Insanium Gemstone&r is 2 &5Insanium Essence&r. So each &5Gemstone Block&r is 18 &5Insanium Essence&r. \\n\\nThat means we can take our 9,216 &aInferium Essence&r for the &5Insanium Blocks&r and double it to get 18,432 &aInferium Essence&r for just the 4 &5Insanium Gemstone Blocks&r."]
 	quest.215AD616E6847E9A.title: "4 &5Insanium Gemstone Blocks"
 	quest.215C9C2B2240FAA1.quest_desc: ["&e&lIron's Spells&r &5Electric Armor&r!"]
@@ -2091,7 +2067,6 @@
 	quest.2224AA108FC006F3.quest_subtitle: "Did I shoot 6 times? Or only 5?"
 	quest.2226555D9552236E.quest_subtitle: "Spawns from most Wood Nests"
 	quest.222739E77C745519.quest_subtitle: "Рівень: &b4"
-	quest.222D08F43B995FED.quest_subtitle: "Try and dent this"
 	quest.224716A537F2FFA0.quest_desc: ["&8Armor Tomes&r are used to get &5Enchantments&r which are only used on Armor. All of the &8Tomes&r can get &5Protection&f, &5Blast Protection&f, and &5Fire Protection&r. \\n\\nEach also gives ones reserved for a certain part of the Armor. Boots will give &5Depth Strider&r and Helmets will give &5Aqua Affinity&r. \\n\\nIf you want the best chance for just &5Protection&r try the &8Chestplate Tome&r!"]
 	quest.224716A537F2FFA0.title: "&8Armor Tomes"
 	quest.224CE21E56703F6E.quest_desc: ["Паличку можна використовувати для активації Вівтаря наповнення — просто клацніть ПКМ по вівтарю, щоб розпочати процес наповнення."]
@@ -2118,7 +2093,6 @@
 	quest.2296CE4418AE62D4.quest_desc: ["&6Усемодієві обладунки&r but with buffs to &d&lArs Nouveau&r Spells!"]
 	quest.2296CE4418AE62D4.quest_subtitle: "24"
 	quest.2296CE4418AE62D4.title: "&6Allthemodium Arcanist Gear"
-	quest.22A0A9C81A5C85A1.quest_subtitle: "Holding everything together"
 	quest.22ADCF96AE3E609B.quest_desc: ["&dСаджанці стародавнього дерева&r створюються за допомогою &aРитуалу Лісу&r. Коли вони виростають, дерева намагаються підтримувати нормальний рівень аури (не надто високий і не надто низький).\\n\\nЯкщо аура падає, листя починає гнити й процес повертається назад."]
 	quest.22ADCF96AE3E609B.quest_subtitle: "Не ті стародавні саджанці"
 	quest.22ADCF96AE3E609B.title: "Стародавні дерева"
@@ -2294,7 +2268,6 @@
 	quest.260C7F3C1F51221D.quest_subtitle: "20"
 	quest.260C7F3C1F51221D.title: "&aArchevoker Outfit"
 	quest.260F9C98DC2E485B.quest_subtitle: "Рівень: &b4"
-	quest.262036FE8E87F50A.quest_subtitle: "3x3 Mining"
 	quest.263C9A0FC04472AB.quest_desc: ["This one can either eat &cLava&r like no other, or be used for the &6&lStar&r. \\n\\nThis one's a hard one, I like seeing &cLava&r disappear instead of my stuff disappearing into &cLava&r."]
 	quest.263C9A0FC04472AB.title: "&464x Magmatic Generator"
 	quest.263FBD9ED2756190.quest_subtitle: "Walnut + Coconut"
@@ -2328,8 +2301,6 @@
 	quest.26B462F2F41A77C7.quest_desc: ["All gifts from Mother Nature... can be mercilessly burned down in an Oven to nothing but &bSalt&r! \\n\\nLogs, Leaves, and Crops can get Toasted into &bPlant Salts&r."]
 	quest.26B462F2F41A77C7.title: "&bPlant Salt"
 	quest.26BEA64C80ECE1A6.quest_desc: ["Each &3Logistic Frame&r can be used for different types of automation."]
-	quest.26F9DB31A835B69C.quest_desc: ["&nFoundry&r: &aCheck&r \\n&nLiquid Metal in Foundry&r: &aCheck&r \\n\\nNow how do we get it out? \\n\\nRemember our friend from earlier? The &c&lFoundry&r &bDrain&r? We'll need to acquaint him with our new friend, the &c&lFoundry&r &7Tap&r. \\n\\nPlace the &c&lFoundry&r &7Tap&r on the &bDrain&r, now we can place Blocks beneath it to drain the &7Liquid Metal&r into... \\n\\nBlocks like the &8Casting Bin&r, which will turn about 900mB of &7Liquid Metal&r, into the full &7Metal Block&r. \\n\\nOr the &8Casting Table&r which is what we'll need in order to make..."]
-	quest.26F9DB31A835B69C.title: "Casting Items"
 	quest.26FADB78B04F592B.quest_desc: ["&l&aBuilding Gadgets 2&r is a Mod that adds a few very helpful Items. \\n\\nAll for of course, building! \\n\\nEach requires &cEnergy&r to work and has a Menu which is pulled up by default &lG&r."]
 	quest.26FADB78B04F592B.title: "&l&aBuilding Gadgets&r"
 	quest.271A112ABDD923A6.quest_desc: ["Like normal Mangrove but these aren't ugly."]
@@ -2429,8 +2400,6 @@
 	quest.28FEB4C11AD1AE7C.title: "&bDiamond Generator"
 	quest.290C1416EA2B5DF2.quest_subtitle: "Виглядають трохи сухими"
 	quest.290FAB3DE8FD04E7.quest_desc: ["Holding right click will charge up the Mace to do an AoE attack using &cBlood&r. Sneak-right clicking will change the power level.\\n\\nThe higher the power level, the more damage it will do at a higher cost of Blood.\\n\\nYou will need a fully charged one to craft the &6ATM Star&r."]
-	quest.29131C3532610ADF.quest_desc: ["This is a Tier 2 Pillar Cap for the Starlight Charger."]
-	quest.29131C3532610ADF.title: "Tier 2 Starlight Charger Pillar Cap"
 	quest.291C76140DE97E3C.quest_desc: ["&bIgnitium&r is like Netherite but it takes actual skill to get. \\n\\nThe &b&lIgnis&r will only drop 1 so get good use of it! \\n\\nYou can use it to upgrade your Netherite Armor or use it to make the Weapons."]
 	quest.291C76140DE97E3C.quest_subtitle: "Better than Netherite?"
 	quest.291C76140DE97E3C.title: "&bIgnitium"
@@ -2634,7 +2603,6 @@
 	quest.2BE538246C672689.quest_desc: ["Once you have the Allthemodium and Vibranium Bees, breed them together to get an Unobtainium Bee.\\n\\nTo breed: Feed the Allthemodium Bee 4 &3Vibranium Ingots&r, then feed the Vibranium Bee 4 &5Unobtainium Ingots&r."]
 	quest.2BE538246C672689.quest_subtitle: "Allthemodium + Vibranium"
 	quest.2BE538246C672689.title: "Unobtainium Bee"
-	quest.2BF119DD5D977409.title: "Tier 2 Starlight Charger Catalyst"
 	quest.2C04B3BA507D5673.quest_desc: ["&bPatterns&f are what hold an encoded recipe to be fulfilled by a Pattern Provider. To encode a recipe onto a Pattern, the &bME Pattern Encoding Terminal&f must be used.\\n\\nPatterns can be set to hold either a regular &ecrafting&f recipe, which will require the use of a &eMolecular Assembler&f on the face of its Provider, or a more general '&eprocessing&f' recipe, wherein any input items can be sent out by the provider into some other machine block or specialised processing plant."]
 	quest.2C04B3BA507D5673.title: "Patterns"
 	quest.2C0984E03F308959.quest_subtitle: "Pink Ipe + Luck"
@@ -2780,9 +2748,6 @@
 		"Коли ви натиснете ПКМ на робочий блок Flux Network, відкриється цей інтерфейс.\\n\\nКожен Plug або Point можна перейменувати, задати власний пріоритет і обмеження на передачу енергії. Це дає повний контроль над усіма частинами вашої системи.\\n\\n&aBypass Limit&r ігнорує встановлене обмеження.\\n\\nЄ ще кілька вкладок, переважно для перегляду статистики вашої мережі!\\n"
 		"{image:atm:textures/questpics/basic_power/flux_ui.png width:125 height:150 align:center}"
 	]
-	quest.2EB96FF06627FD9A.quest_desc: ["The Salvager allows you to break down gear into the items they from.\\n\\nFor example: If you put in some Diamond Boots you will get 4 Diamonds back."]
-	quest.2EB96FF06627FD9A.quest_subtitle: "Breaking down (some) items!"
-	quest.2EB96FF06627FD9A.title: "Salvager"
 	quest.2EC2FA680076C07D.quest_desc: ["To upgrade &9Deepshelves&r even farther, surprisingly we don't need &d&lInfusion&r! Instead we need more Crafting! \\n\\nFirst, is 5 &3Sculk Blocks&r and a &3Sculk Catalyst&r. Both can be found within the &9Deep Dark&r and will need &5Silk Touch&r to collect. \\n\\nLast is the &9Warden Tendril&r... this is a Drop from the &9&lWarden&r... Yes, you'll need to kill the &9&lWarden&r. \\n\\nOnce you have all that you can Craft one of the best &7Bookshelves&r! One that gives &a10 Eterna&r, &c10% Quanta&r, and &515% Arcana&r. \\n\\nAnd most importantly, gives us a max &aEterna&r of &a80&r! Almost to 100!"]
 	quest.2EC2FA680076C07D.title: "&9Echoing Sculkshelf"
 	quest.2EC9668ED4EA47CB.quest_desc: ["Для цього квесту достатньо зробити один діамантовий інструмент або частину обладунків, але краще зібрати повний комплект!\\n\\nДіамантові інструменти мають високу міцність, а обладунки — чудовий захист.\\n\\nЩоб створити краще спорядження, вам знадобиться діамантова основа!"]
@@ -3248,8 +3213,6 @@
 	quest.371A382CF1DDF2B2.quest_desc: ["The &bCapacity Card&f allows a bus upgraded with it to carry a larger filter. Import and Export buses upgraded with capacity cards can go from supporting only one filtered item each to their maximum nine-slot filter, while Storage buses will go from 18 slots to a maximum of 63."]
 	quest.371E09ED2A3F6BDC.quest_subtitle: "Spawns in empty Advanced Beehives in Dark Places"
 	quest.371E09ED2A3F6BDC.title: "ZomBee"
-	quest.3722B43822F80470.quest_desc: ["More damage than a Sword, but slower."]
-	quest.3722B43822F80470.quest_subtitle: "Release Your Inner Samurai"
 	quest.372B5BF416CA83A4.quest_desc: ["&5&lMekanism&r is one of the most popular Machine and Technology Mods. Quite frankly I have a hard time summarizing it as it has so much in it! \\n\\nIt has so much we even had to make 2 Quest Pages for it! \\n\\nThe stuff we need for the &6&lATM Star&r is in the Reactors page but you'll need to get through the Mekanism page to get there."]
 	quest.372B5BF416CA83A4.title: "&5&lMekanism"
 	quest.37355F60E45777FE.quest_desc: ["The Orb of Prophecy can be crafted or obtained through beating the Gatekeeper! \\n\\nIt's main use is activating the Portal, but there will be more uses for it!"]
@@ -3344,8 +3307,6 @@
 	quest.392EAE8BE71510C1.title: "&5End&r: Land of 1 lonely boss"
 	quest.392F34FD4FCC794A.quest_desc: ["While they can be expensive they're also plenty stylish!"]
 	quest.392F34FD4FCC794A.title: "&2&lMystical Agriculture&r Blocks"
-	quest.3930404D5C8B44EB.quest_desc: ["This is used to create custom alloys.\\n\\nIt is also the only way to get Tyrian Steel!"]
-	quest.3930404D5C8B44EB.quest_subtitle: "Combines Materials"
 	quest.393DA9C9D808A851.quest_desc: ["&l&6Theurgy's&r Wrench is the &cMercurial&r Wand. You can Shift and Scroll to change its Modes. \\n\\nYou can Enable/Disable to basically stop Wires from transferring. \\n\\nYou can change the side of where Items will Extract or Insert to. \\n\\nAnd you can change the Frequency Channel!"]
 	quest.393DA9C9D808A851.quest_subtitle: "I thought this was a magic mod..."
 	quest.393DA9C9D808A851.title: "Of course there's a Wrench"
@@ -3399,8 +3360,6 @@
 	quest.39B4F361EF611927.title: "&l&8Wither's Compass"
 	quest.39B6D9FD21419776.quest_desc: ["{image:atm:textures/questpics/allthemodium/all_armor_vibmage.png width:100 height:175 align:center}"]
 	quest.39B6D9FD21419776.title: "&3Вібранієві магічні обладунки"
-	quest.39B85DB54B1037FE.quest_desc: ["Slightly faster than a Sword, but lower damage."]
-	quest.39B85DB54B1037FE.quest_subtitle: "Thicc Sword"
 	quest.39DAC0592300992A.quest_desc: ["&9Metal Press Mold Blueprints&r can be Crafted. \\n\\n&7&lMetal Press Multiblock&r will automate the creation of &7Metal Plates&r and &eItems&r. \\n\\nTo press the &7Metals&r we'll need Molds. \\n\\nIn order to make the Molds will need these &9Blueprints&r!"]
 	quest.39DAC0592300992A.title: "&9Metal Press Molds Blueprints "
 	quest.39E4FC9BA89E44BC.quest_desc: ["Куля на палиці — це раннє, але обмежене джерело творчого польоту.\\n\\nПостав палицю — і ти прив'яжешся до кулі! Двічі натисни пробіл, щоб злетіти, але не відлітай далеко. Якщо відірвешся — впадеш."]
@@ -3435,7 +3394,6 @@
 	quest.3AA836E8EDB52097.title: "&9Lapis Lazuli&r"
 	quest.3AAB71E9BDFD4C1E.quest_desc: ["No pressure! Well actually you'll need a lot of Pressure with using &4&lPneumaticCraft&r. \\n\\nThat's kinda what it's all about..."]
 	quest.3AAB71E9BDFD4C1E.title: "&4&lPneumaticCraft"
-	quest.3AC03D1FA5C341A7.quest_desc: ["The Recrystallizer allows you to combine together different crystals to make new crystals to use to make weapons, tools and armor."]
 	quest.3AD4367855B3E595.quest_subtitle: "Рівень: &b4"
 	quest.3ADCAD65EA6900BA.quest_desc: ["&2Археологія&r дозволяє знаходити предмети всередині &aПідозрілих&r блоків, таких як пісок і гравій.\\n\\nЦі блоки можна знайти у різних структурах: Теплі підводні руїни, Храми, Пустельні колодязі та &eРуїни стежки&r.\\n\\nЩоб дістати предмет із підозрілого блоку, створіть &aЩітку&r і обережно розчистіть блок."]
 	quest.3ADCAD65EA6900BA.title: "&2Археологія&r!"
@@ -3476,8 +3434,6 @@
 	quest.3B4BF42C55C8BBBF.quest_desc: ["Набридло, коли ламаєш блоки, а вони падають поза досяжністю? \\n\\nТепер це не проблема, адже у нас є &4Магніти&r! Просто клацніть ПКМ, тримаючи &4Магніт&r, щоб увімкнути його. Тепер усі предмети та блоки в радіусі 5 блоків притягнуться до вас. \\n\\nМожна також одягнути &4Магніт&r у Curios, щоб користуватися ним постійно! \\n\\nЯкщо не хочете більше користуватися &4Магнітом&r (особливо біля ферми мобів), просто клацніть ПКМ ще раз, щоб вимкнути. \\n\\nЙого можна покращити для збільшення радіусу дії!"]
 	quest.3B4BF42C55C8BBBF.title: "&l&9Прості &4Магніти"
 	quest.3B542DC05240242C.quest_subtitle: "&f6 &cшкоди"
-	quest.3B560B2ECE331CAF.quest_desc: ["This is a Tier 3 Pillar Cap for the Starlight Charger."]
-	quest.3B560B2ECE331CAF.title: "Tier 3 Starlight Charger Pillar Cap"
 	quest.3B570B3DB5F6D2CB.quest_subtitle: "x16 Покращення сховища"
 	quest.3B570B3DB5F6D2CB.title: "&eЗолоте покращення&r"
 	quest.3B577572FA7A413E.quest_desc: ["The &3Wrath of the &eDesert&r is a combination of the &3Cursed Bow&r and &eSandstorm in a Bottle&r. \\n\\nThis Bow doesn't shoot Arrows like normal, instead it will shoot &3Cursed &eSandstorms&r! \\n\\nThree of them to be exact! \\n\\nIt also doesn't need Arrows to shoot, which is also nice."]
@@ -3572,8 +3528,6 @@
 	quest.3D26E7BFE0AA964A.title: "Luminofish"
 	quest.3D2A03EB2B91E9C1.quest_desc: ["Це буквально просто круті воронки. \\n\\nЗ'єднують два інвентарі, передаючи &eпредмети&r зверху вниз. \\n\\n&eЖолоби&r можна з'єднувати між собою, навіть по діагоналі. \\n\\nМожна також використовувати з &6вітрогонами&r, щоб підкидати &eпредмети&r вгору по &eжолобах&r!"]
 	quest.3D2A03EB2B91E9C1.title: "&eЖолоб"
-	quest.3D2C6FF462B17205.quest_desc: ["Low damage, very high attack speed. Reduces the invincibility time of the target."]
-	quest.3D2C6FF462B17205.quest_subtitle: "Stabby Stab"
 	quest.3D31B94CC42BCE43.quest_desc: ["The &8Tome of Extraction&r is the &8Tome&r we are looking for! It will take off all &5Enchantments&r and leave the Item alone! \\n\\nTo make it we'll need to &d&lInfuse&r our &8Tome of Superior Scrapping&r. \\n\\nWe can just add another &9Soul-Touched Sculkshelf&r to our previous Table to get enough!"]
 	quest.3D31B94CC42BCE43.quest_subtitle: "All Enchantments, doesn't break"
 	quest.3D4032E7119AF8B7.quest_desc: ["Sonar Bombs are made with Shivering Gel which is dropped from Crystallized Moths. \\n\\nThey can be thrown to damage any Mob (and Player) in a huge area! It will also shake the players screen and play a loud sound effect. \\n\\nIt is disorienting so only use it on your friends!"]
@@ -3746,7 +3700,6 @@
 	quest.3F2C1A81C17D2D67.quest_desc: ["&6Механічні руки&r потрібно налаштувати перед встановленням, як і &eзважений підкидач&r. \\n\\nВони мають радіус 4 блоки і можуть підбирати з &eстрічок &fта &eдепо&r. Також можуть класти у &eстрічки&f, &eдепо&f та &eпередавачі&r. \\nТримаючи &6механічну руку&r, клацай правою кнопкою по блоках, щоб позначити їх як вхід, ще раз — як вихід. Лівою кнопкою можна скинути вибір. Можна вибрати стільки, скільки в радіусі! \\n\\nКоли є &dсила обертання&r, предмет у будь-якому вхідному блоці та місце у вихідному — рука почне переміщати &eпредмети&r. Чим більше швидкості — тим швидше працює. \\n\\nЯк і &eлатунний тунель&r, &6механічна рука&r має режими розподілу. Їх менше! Round Robin: по черзі між входами і виходами. Forced Round Robin: чекає, поки у всіх виходах буде місце або у всіх входах — предмети. Prefer First Target: вибирає найближчий блок."]
 	quest.3F2C1A81C17D2D67.quest_subtitle: "Навіщо самому, якщо робот зробить краще?"
 	quest.3F2C1A81C17D2D67.title: "&6Механічна рука"
-	quest.3F39BEB788175CEF.quest_subtitle: "3x3 Digging!"
 	quest.3F5B5D6B788E0A73.quest_desc: ["Blood, flesh, rituals, if it's evil you can bet it's from &4&lEvilCraft&r! "]
 	quest.3F5B5D6B788E0A73.title: "&4&lEvilCraft"
 	quest.3F663416E824720C.quest_desc: ["&cМідні корпуси&r потрібні для більшості механізмів, пов'язаних із &bлогістикою рідин&r. \\n\\nХочеш розміщувати &9воду&r? Потрібен &cмідний корпус&r. Хочеш забирати &9воду&r? Знову потрібен &cмідний корпус&r. \\n\\nВиготовляються так само, як &8андезитові корпуси&r: приклади &cмідний злиток&r до очищеного колоди."]
@@ -3788,8 +3741,6 @@
 	quest.404AA0F5557D7E35.quest_subtitle: "Рівень: &bМагічний"
 	quest.405D2571E61694FD.quest_desc: ["By Right Clicking a &dPatrick &aBee&r with an &6&lATM Star Block&r, you'll get a &6Starry Bee&r! \\n\\nYou'll need another &6&lATM Star Block&r for them to pollinate... I probably should have told you that before... \\n\\nThe &6Starry Bees&r will make &6Starry Combs&r which can then be used in a Centrifuge to rarely get &6Star Shards&r!"]
 	quest.405D2571E61694FD.title: "&6Starry Bee&r!"
-	quest.405DCD3E36232EEA.quest_desc: ["Less damage than a Sword, but longer reach."]
-	quest.405DCD3E36232EEA.quest_subtitle: "Release Your Inner Spartan"
 	quest.4071BBBE12CACD2D.quest_desc: ["The &5Train&r Dispenser is a better version of the &7Cart&r Dispenser. It can Dispense the whole &5Locomotive&r and more! Set a pattern for what you want to be deployed then give it a redstone signal."]
 	quest.4071BBBE12CACD2D.title: "Train Dispenser"
 	quest.40786B63E2901D11.quest_desc: [
@@ -3891,7 +3842,6 @@
 	quest.41C70F0873E14307.quest_desc: ["There is Trees in the Desert! \\n\\nNo, wait, there was Trees..."]
 	quest.41CF7CAEE4F60CCD.quest_desc: ["When placed in the Nether and given Glowstone, the Glowstone Nest will lure in a Glowing Bee."]
 	quest.41CF7CAEE4F60CCD.quest_subtitle: "Lures a Glowing Bee in the Nether"
-	quest.41D246E896BD791F.quest_subtitle: "Рівень: &63"
 	quest.41DBE44D7AA0B623.quest_desc: ["Саме на Складальному столі ви додаєте ці покращення до своїх есенцієвих обладунків!"]
 	quest.41E8550FC36ABCA5.title: "Infinity Tools"
 	quest.4221D6CDDF90DACB.quest_subtitle: "Рівень: &b4"
@@ -3924,7 +3874,6 @@
 	quest.42746659C66CF17F.title: "&6&oLibrary of Alexandria"
 	quest.4274E777FB60BA28.quest_desc: ["&a&lЗарядні панелі&r заряджають усі &eПредмети&r у гравця, коли він стає на &a&lПанель&r! \\n\\nЗвісно, їй потрібна &aЕнергія&r. Її можна подати ззаду або знизу &a&lЗарядної панелі&r. \\n\\nКоли є &aЕнергія&r, вона заряджає кожен &eПредмет&r в інвентарі, який може заряджатися! \\n\\nНеважливо, з якого мода предмет! \\nПанель заряджає спочатку перші &eПредмети&r, потім наступні. \\n\\nШвидкість зарядки однакова для всіх &eПредметів&r."]
 	quest.4274E777FB60BA28.title: "&a&lЗарядна панель"
-	quest.427516AA3E8C9442.quest_subtitle: "Versatile Hoe"
 	quest.427B9C6D95885DE2.quest_subtitle: "Red Delicious Apple + Flowering Azalea"
 	quest.427BBEB1F24E9DEE.quest_desc: ["Більшість компонентів для &5Пилу спотворення&r легко автоматизуються. \\n\\n&4Незерський наріст&r можна вирощувати на будь-якій автофермі. &cПорох пломеня&r та &3Фрагменти перлини Енду&r можна отримати через &b&lHNN&r. А &bМістичні кристали&r описані в іншому квесті. \\n\\nЛише &5Обсидіанова сталь&r потребує автоматизації через &b&lRunic Crucible&r."]
 	quest.427BBEB1F24E9DEE.title: "&5Пил спотворення"
@@ -4067,8 +4016,6 @@
 	quest.458265FCD6B3068E.quest_desc: ["Everybody loved the Crafting Stations from &lTinker's Construct&r and apparently so did the &8&lIE&r Devs! \\n\\nThe &6Engineer's Crafting Table&r will act like a normal Crafting Table, with an added 18 Slots of Storage in it, plus it keeps your &eItems&r in the Grid when you stop viewing it! \\n\\nWhat more could you want!"]
 	quest.458265FCD6B3068E.title: "&6Engineer's Crafting Table"
 	quest.4586338386F85112.quest_desc: ["You've learned how to make machines do your bidding with steam and you're finally ready to begin adventuring into the world of electronics. Build the Wiremill and brace yourself."]
-	quest.45899579D9B92D91.quest_desc: ["The &aController&r is the heart of the &c&lFoundry&r. \\n\\nEach &c&lFoundry&r will need atleast 1, to be made. \\n\\nWe can use the &c&lFoundry&r to view the GUI of the &c&lFoundry&r. Here we can see the amounts of Liquids within the &c&lFoundry&r. \\n\\nWe can also use it to put and take Items in and out of the &c&lFoundry&r."]
-	quest.45899579D9B92D91.title: "&c&lFoundry&r &aController"
 	quest.4597D3B3BDC2BED5.quest_desc: ["The &bMolecular Assembler&f is AE2's equivalent of an automatic crafting table, required to fulfil any and all &ecrafting&f pattern jobs.\\n\\nMolecular Assemblers are capable of transferring power and channels to other ME devices connected to it, but will not themselves take up a channel. Up to 6 MAs can be connected to a single Pattern Provider (if employed) to allow for more crafts to be done in parallel.\\n\\nMAs also each have their own dedicated slot for a single crafting pattern, allowing them to function standalone when powered. When operated in this way, any matching items inserted into the MA will be automatically crafted into the result of the pattern."]
 	quest.45996B848792379E.quest_desc: ["You can Mine &dSal Ammoniac Crystals&r in the &2Overworld&r but it isn't that easy. We'll still need &9Water&r and the Machines to make &dSal Ammoniac&r to make &eAlchemical Sulfur&r. \\n\\nThe &dCrystals&r are optional but help a ton; with just Water 1000mb will be turned into 100mb of &dSal Ammoniac&r. With 1000mb of &9Water&r and a &dSal Ammoniac Crystal&r we'll instead get 1000mb of &dSal Ammoniac&r. \\n\\n10 times the production with only a single Item more!"]
 	quest.45996B848792379E.quest_subtitle: "Why do we need Machines if we can just Mine it?"
@@ -4104,7 +4051,6 @@
 		"{image:pneumaticcraft:textures/patchouli/small_tanks.png width:250 height:250 align:center fit:true}"
 	]
 	quest.461C8F1E88AA58D9.quest_subtitle: "32,000mb"
-	quest.462C1F75A2FB9F02.quest_subtitle: "Where's Willy?"
 	quest.462D173D576A8D91.quest_desc: ["&eAncient Metal&r is a Drop from pretty much everything within the &eCursed Pyramid&r! \\n\\nLike other Ingots it can be Crafted from Nuggets or Blocks and vice versa. \\n\\nYou can use it to make &eBone Reptile Armor&r or the &eAncient Spear&r."]
 	quest.462D173D576A8D91.title: "&eAncient Metal"
 	quest.464DDEAF167BD0D5.quest_subtitle: "&f9 &cшкоди"
@@ -4264,7 +4210,6 @@
 	quest.48BF71269DEA1AB1.title: "&4Супремієва рілля"
 	quest.48C68664319B0294.quest_desc: ["To obtain this special Spell Book you'll need to slay the &4&lDead King&r! \\n\\nIt has 10 &3Spell&r Slots but 4 are taken up already. &4Blood Slash&r, &4Blood Step&r, &4Ray of Siphoning&r, and &4Blaze Storm&r come on it already and can't be taken off."]
 	quest.48C68664319B0294.title: "Necronomicom"
-	quest.48D358470A019E7A.title: "Tier 1 Starlight Charger Catalyst"
 	quest.48DC9E8E9D21A2FA.quest_desc: ["Mekanism пропонує кілька способів отримання енергії з відновлюваних джерел.\\n\\n&9Сонячні генератори&r використовують силу Сонця для забезпечення базових потреб в енергії. Вночі не працюють і мають мати доступ до неба. Скло не заважає.\\n\\n&9Вітряк&r виробляє енергію від вітру. Якщо ви не навчилися крутити його вручну, швидкість обертання залежить від висоти (Y-рівня), на якій він встановлений. Також потрібен прямий доступ до неба без блоків зверху."]
 	quest.48DC9E8E9D21A2FA.quest_subtitle: "Сила Сонця..."
 	quest.48DC9E8E9D21A2FA.title: "&9Mekanism: &aВідновлювана енергія"
@@ -4905,7 +4850,6 @@
 	quest.52B61FB01D7C12A4.title: "&2Prudentium Armor"
 	quest.52BB58D470560219.quest_subtitle: "Радіус: &c54&r блоків"
 	quest.52BB58D470560219.title: "&6Пробуджений супремієвий прискорювач зростання"
-	quest.52CDB46F6CBF007B.quest_subtitle: "Are you digging this?"
 	quest.52D3697F1F5625C7.quest_desc: ["&3Etching Acid&r is made in the Pressure Chamber with Molten Plastic...and some other stuff. Used in the Etching Tank."]
 	quest.52D3697F1F5625C7.quest_subtitle: "Don't Ask..."
 	quest.52D4FCE72B15BC46.quest_desc: ["Ever want a \"better Bucket\"? Well you can with the Edelwood Bucket! \\n\\nFor just a few Edelwood Planks you can get a better Bucket, which can hold 4 Buckets of Water or Milk. \\n\\nYou can also hold 3 Buckets of Lava! It weighs more so you can only hold 3 instead of 4."]
@@ -5087,8 +5031,6 @@
 	quest.562BD37539EE318E.title: "Рівень: &cПломеніючий"
 	quest.565376084F05ED6E.quest_desc: ["The Dimension known for housing the piglins and blazes and wither skeletons, now houses 2 more bosses to fight!"]
 	quest.565376084F05ED6E.title: "&4Nether&r: Land of 2 bosses"
-	quest.56550CD12C681B0F.quest_desc: ["&2Flax Seeds&r can be found growing in fields of grass. Flax is great if you need a lot of String in the early game."]
-	quest.56550CD12C681B0F.quest_subtitle: "Flax on, Flax off"
 	quest.565703CBB06CEABF.quest_desc: ["I know why you all are here for, you're here for the &4&lMorgan Sword&r. \\n\\nOne of the powerful Swords of all the &6&lATM Modpacks&r. \\n\\nFollow these Quests and you'll become an unstoppable force!"]
 	quest.565703CBB06CEABF.title: "Getting &4&lMorgan"
 	quest.5660E81BBEED6DC3.quest_desc: ["&dКристал Зв'язування Душі&r — найскладніший для крафту. \\n&3Фрагменти Перлини Енду&r можна зробити з &3Перлин Енду&r, які фармляться з &5Ендерменів&r. За допомогою екстрактора можна отримати нескінченну кількість &5Аметисту&r. Кварц можна фармити через &2&lMA&r. \\n\\nТепер зосередимось на душах. Спочатку потрібні звичайні душі! Зазвичай для цього використовують витягувач душ на піску душ, щоб витягти душу. \\n\\nАле це змінює сам пісок душ... Щоб автоматизувати, можна використати клікер з &3&lJust Dire Things&r! \\n\\nДалі потрібно замінювати бездушний пісок на пісок душ, використовуючи руйнівники та розміщувачі блоків, також з &3&lJust Dire Things&r. \\n\\nПотім можна поєднати душі з &5Пилом спотворення&r і спійманими душами (які добуваються з &5Лунної Потвори&r), щоб отримати зіпсовані душі. \\n\\nНарешті, об'єднай душі з рідким ауреалом і Святою Гранатою, щоб створити зачаровані душі. Свята Ручна Граната — це окрема лінія рецептів з &c&lReliquary&r."]
@@ -5842,7 +5784,6 @@
 	quest.63AE4568375DD1BF.title: "Sanguinary Environmental Accumulator"
 	quest.63C95FDAA447CA47.quest_desc: ["Єдиний рецепт, що потребує &6Кузні &l&92 рівня — &7Призма Землетрусу&r! \\n\\nПотрібно &7Крапельник&r, &7Крапельник&r та &8Кремінь&r разом із &bДіамантовим блоком&r! \\n\\nЯк і для інших призм, потрібна реліквія &3Елементаріуму&r. \\nЯк і &cВогняна призма&r, &7Призма Землетрусу&r може використовуватись з інструментами. Вони дозволяють копати область 3x3, тобто одразу 9 блоків!"]
 	quest.63C95FDAA447CA47.title: "&7Призма Землетрусу"
-	quest.63CAD77A4488F2CE.quest_subtitle: "Pickaxe + Axe + Shovel"
 	quest.63DD7F5A4441ACE7.quest_desc: ["Tier 2 Glyphs require 5 levels of experience to be made. \\n\\nThey also require a &9Mage's Spell Book&r to create."]
 	quest.63E4529AF8894018.quest_desc: ["&lModular Routers&r — це мод на логістику. \\n\\nВсе починається з роутера! Тож створіть його! \\n\\nБуфер — це єдиний слот для предметів у роутері, через який предмети входять і виходять. Для більшості модулів потрібен сигнал редстоуну."]
 	quest.63E4529AF8894018.title: "&lМодульні Роутери"
@@ -5918,7 +5859,6 @@
 	quest.6552E301C370D203.quest_subtitle: "&f7 &cшкоди"
 	quest.655BD0A54AF1E1CA.quest_desc: ["We've seen enough Furniture for the inside, but what about the outside? Can't have a 4th of July BBQ inside! \\n\\nThe outdoor set gives us Grills, Coolers, and Doorbells for Guests to ring to let us know they have arrived with patriotic hearts!"]
 	quest.655BD0A54AF1E1CA.title: "Outdoor Set"
-	quest.657B3116A6419420.quest_subtitle: "Your own Handle!"
 	quest.657DB994B029F61C.quest_desc: [
 		"When the &3Heat Frame&r is placed on a container containing certain fluids and made cold enough, it will turn said fluids into items."
 		""
@@ -5969,7 +5909,6 @@
 	quest.66A450CAC07232E1.quest_subtitle: "Тепло"
 	quest.66A450CAC07232E1.title: "&6Термодинамічні Провідники"
 	quest.66AADD32A528A56D.quest_subtitle: "Рівень: &63"
-	quest.66B503EB65475B98.quest_subtitle: "Рівень: &63"
 	quest.66B5A8D259E12BF5.quest_desc: ["Wait so you're telling me it has the same stats as &cNetherite&r? Plus Spell Boosts? And doesn't need Smithing Templates to craft? \\n\\nWhy would anyone want regular &cNetherite&r!"]
 	quest.66B5A8D259E12BF5.quest_subtitle: "20"
 	quest.66B5A8D259E12BF5.title: "&4Netherite Battlemage Outfit"
@@ -5993,7 +5932,6 @@
 		""
 		"Примітка: для виконання квесту достатньо створити лише один із цих предметів."
 	]
-	quest.67216EC5274F08B9.quest_subtitle: "Used by Shear-perds"
 	quest.67258590FA14BE44.quest_desc: ["За 250 мБ &9Води&r та 2 &bПилу містичного кристалу&r у &b&lРунічному тиглі&r можна отримати 250 мБ &bРідкого ауреалу&r! \\n\\nДля запуску потрібно 1000 &dДжерела&r..."]
 	quest.67258590FA14BE44.title: "&bРідкий ауреал"
 	quest.672AC964851832EB.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_swamp.png width:100 height:150 align:center}"]
@@ -6132,7 +6070,6 @@
 	quest.69201157ECFBB426.title: "&3Ender Generator"
 	quest.692183ACBB2AABF7.quest_desc: ["Реліквії — це рідкісні знахідки у вашому світі &2&lMinecraft&r! \\n\\nЇх можна використовувати у &6&lКузні&r, у квадратах навколо центрального слоту — чим вищий рівень, тим більше відкривається! \\n\\nАбо використовуйте їх у &l&bКлібано&r. \\n\\nДеякі доступні лише у творчому режимі, але не хвилюйтесь — ми знаємо, як ви любите свої ОП-предмети, і шукаємо способи їх додати!"]
 	quest.692183ACBB2AABF7.title: "&lРеліквії"
-	quest.69383DA579901E7E.quest_subtitle: "Let me Axe you this"
 	quest.69439426534EBDC4.quest_desc: ["&bBlazing Grips&r are another Item we can make with &bIgnitium&r! \\n\\nIt is a Curios Item that goes on your Hands. \\n\\nWhen worn, all attacks have a chance of giving the recipient &bBlazing Brand&r. \\n\\nI don't really know what it does, but it sucks to get from the &b&lIgnis&r."]
 	quest.69439426534EBDC4.title: "&bBlazing Grips"
 	quest.6950FC974624C6AA.quest_subtitle: "Рівень: &63"
@@ -6177,8 +6114,6 @@
 	quest.6A2B2C5E2ADCE366.quest_desc: ["Sophisticated Backpacks пропонує ранці, які можна покращувати та додавати фільтри для нових можливостей!\\n\\nРанці можна носити у слоті спини Curios і фарбувати."]
 	quest.6A2B2C5E2ADCE366.quest_subtitle: "Інвентарі замалі"
 	quest.6A2B2C5E2ADCE366.title: "Sophisticated Backpacks"
-	quest.6A393C7A24899E3E.quest_desc: ["Placing an ingot in the Grader with a Grader Catalyst will give the material a grade.\\n\\nThe better the grade, the better the stats are on the material.\\n\\nThe best grade is \"MAX\"."]
-	quest.6A393C7A24899E3E.quest_subtitle: "The Material Tester"
 	quest.6A452BFC8A967C39.quest_desc: ["Коли одягаєш ці &aКігті&r, відчуваєш себе інакше. Адреналін вирує, думки зникають, сила зростає як ніколи! \\n\\nЗ &aЗвірими кігтями&r ти будеш атакувати зброєю чи кулаками значно швидше."]
 	quest.6A452BFC8A967C39.quest_subtitle: "Руки"
 	quest.6A452BFC8A967C39.title: "&aЗвірині кігті&r"
@@ -6242,7 +6177,6 @@
 	quest.6B671CB07D046BEC.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_diamond.png width:100 height:150 align:center}"]
 	quest.6B671CB07D046BEC.title: "&bDiamond&r"
 	quest.6B747129A85AA768.quest_desc: ["Тепер ще більше схоже на Absorption Hopper! \\n\\nVacuum Module тепер підбирає не лише предмети, а й сфери досвіду. Що робити з досвідом — вирішувати вам!"]
-	quest.6B78378BC8036227.title: "Tier 1 Grader Catalyst"
 	quest.6B8040401B512E50.quest_desc: ["&3&lC.D.C.&r (&3&lКамера хімічного розчинення&r, а не Центр контролю захворювань) — ще одна &5Машина&r лише для &lОбробки руди&r. \\n\\nПотрібна &aСірчана кислота&r і &7Руда&r. \\n\\n&7Руда&r йде у &4Червоний слот&r, &aСірчана кислота&r — у &4Червону шкалу&r. \\n\\nГотова &7Брудна суспензія&r з'явиться у &9Синій шкалі&r!"]
 	quest.6B8040401B512E50.title: "&3&lКамера хімічного розчинення"
 	quest.6BA2BC09E23B34A9.quest_desc: [
@@ -6250,8 +6184,6 @@
 		"{image:atm:textures/questpics/forbidden/forbidden_tier4.png width:100 height:100 align:center}"
 	]
 	quest.6BA2BC09E23B34A9.title: "&6Кузня &l&94 рівня"
-	quest.6BBC440BD0AD0E93.quest_desc: ["Some people like &9&lSilent Gear&r, while some like &7&lTinker's Construct&r. \\n\\nInstead of choosing between them, we've decided to take the best of both worlds by using &9&lSilent Gear&r and &c&lProductive Metalworks&r! \\n\\n&c&lProductive Metalworks&r will change how we obtain our &9&lSilent&r Items. Instead of using &9Blueprints&r, we'll now need &8Casts&r and a &c&lFoundry&r. \\n\\nTo start making the &c&lFoundry&r, start with &cFire Clay&r."]
-	quest.6BBC440BD0AD0E93.title: "&9&lSilent Gear&r and &c&lProductive Metalworks"
 	quest.6BC3CF8937DEDE89.quest_desc: ["Combine an &cInfernal Forge&r with a &dVoid Core&r to make the &dVoid &cForge&r! \\n\\nIt is still a Pickaxe, with same Mining Tier and Speed. \\n\\nJust now we can Right Click with it, on the ground to summon &dVoid Runes&r in a fan shape, to hurt all Mobs with it. \\n\\nThey really don't focus much on the Pickaxe part do they?"]
 	quest.6BC3CF8937DEDE89.title: "&dVoid &cForge"
 	quest.6BC78AF7C9D93F11.quest_desc: ["Even Glazed versions!"]
@@ -6269,7 +6201,6 @@
 	quest.6BD348735C27BB44.title: "&b&lBottling Machine"
 	quest.6BEE3578BD2C713C.quest_subtitle: "Spawns from a Dirt Nest"
 	quest.6BF6C7C04F26D8BA.quest_subtitle: "Black Ember + Soul Tree"
-	quest.6BFD7854F078BF16.quest_subtitle: "Get a Grip on this"
 	quest.6C001E18093FC037.title: "Plants"
 	quest.6C14D1B60124C2B2.quest_desc: [
 		"The &9Tunnel Bore&r is perfect for automatically placing &6Rails&r especially under mountains or hills. \\n\\nIt'll need 3 things to start working: &9Bore Head&r, fuel like Coal, and &6Rails&r. Once it has all 3 just let it go! \\n\\nRemember to keep track of the items going in it!"
@@ -6596,8 +6527,6 @@
 		"{image:atm:textures/questpics/cataclysm/cataclysm_maledictus.png width:125 height:100 align:center}"
 	]
 	quest.71055E7BBB337C4D.title: "&3&lMaledictus"
-	quest.711826BBCA832EE2.quest_desc: ["All &8Casts&r are made equal. In another sense I mean they are made the same way. \\n\\nBy Pouring &8Steel&r onto an Item in a &8Casting Table&r! \\n\\nHow do we make &8Steel&r you ask? Simply Melt down any &8Steel&r Items or Ingots. Or you can Alloy 9 &7Iron&r to 10 &0Coal&r. \\n\\nAlloying will happen when the &c&lFoundry&r is &6Heated&r and the right amounts of different &7Liquid Metals&r are in it. These two &7Liquid Metals&r will combine into one &7Liquid Metal&r!"]
-	quest.711826BBCA832EE2.title: "&8Casts"
 	quest.7119F8C352D057BC.quest_desc: ["Now we're getting to the fun stuff! The Rare items even go up the Elytra! Yeah I would think it's better than Rare but I didn't make this sorting."]
 	quest.712EB19B26D405DD.quest_subtitle: "Рівень: &e1"
 	quest.713548E540B18E07.quest_desc: ["The Moonring Bow can only drop from the Lunar Monstrosity. \\n\\nIt shoots Arrows like a normal Bow but Ground Spikes will come the same direction the Arrow went!"]
@@ -6924,7 +6853,6 @@
 	quest.7655E1C6C5E5469F.quest_subtitle: "Радіус: &a18&r блоків"
 	quest.7655E1C6C5E5469F.title: "&2Прудентієвий прискорювач зростання"
 	quest.7658C1C663394E85.quest_desc: ["У ATM є багато корисних команд. Ось декілька з них:\\n\\n&e/sethome&r (назва дому) | Дозволяє встановити дім, до якого можна телепортуватися командою /home (назва). Наприклад: /sethome farm — потім телепортуйтеся командою /home farm.\\n\\n&e/spawn&r | Телепортує вас на спавн вашого світу.\\n\\n&e/rtp&r | 'Випадкова телепортація' перемістить вас у випадкове місце світу.\\n\\nПримітка: ці команди мають затримки та обмеження. Якщо хочете їх змінити, відредагуйте файл конфігурації, який знаходиться тут:\\n\\n - Для одиночної гри | &osaves/(назва світу)/serverconfig/ftbessentials.snbt&r\\n\\n - Для серверів | &oworld/serverconfig/ftbessentials.snbt&r"]
-	quest.766C80E5D7B7A916.quest_subtitle: "Pick one!"
 	quest.766EEB89C6DF3575.quest_desc: ["Вічну Стеллу можна використати, щоб зробити предмет незламним, поєднавши її з предметом у ковальському столі. Або ж використати для створення інструментів зі сплаву! \\n\\nСпершу вам знадобиться Кузня 3 рівня з достатньою кількістю матеріалів. \\n\\nДалі — 3 Скам'янілої сфери, які отримуєте, якщо нагодуєте Чорну Діру предметами. \\n\\nЩе потрібен Стелларитовий кусок, який треба видобути! І &6Злиток Усемодію&r — так само."]
 	quest.7671AFAA1EFD287F.quest_desc: ["Хочете поступово автоматизувати &bАуреал&r для своєї &6&lКузні&r? Тоді вам знадобиться 2 &bМістичних кристалічних блоки&r, &6Полірований темнокамінь&r та &cЧистий пил&r! \\n\\nПоставте &6Полірований темнокамінь&r, а зверху — обидва &bМістичних кристалічних блоки&r. \\n\\nКоли отримаєте цю структуру 1x3x1, клацніть по ній &cЧистим пилом&r, щоб створити &bОбеліск&r! \\n\\nЇх можна ставити там, де зазвичай стоять П'єдестали, у &6&lМультиблоці Кузні&r для автоматизації &bАуреалу&r!"]
 	quest.7671AFAA1EFD287F.title: "&bОбеліск містичного кристалу"
@@ -6933,7 +6861,6 @@
 	quest.767E4FC03B6F6534.title: "&7Invar Ingot"
 	quest.768C07D1B5EB1FEB.quest_desc: ["These can be found in Suspicious Sand and Gravel inside Cold Ocean Ruins."]
 	quest.768C07D1B5EB1FEB.quest_subtitle: "Cold Ocean Ruin Sus Blocks"
-	quest.769D5DE66D13B256.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
 	quest.76A0592F4C294545.quest_desc: ["The Sawmill cuts Logs into Sawdust and more Planks than you would get from crafting. Sawdust can be used to make Paper.\\n\\n - Fustic Logs will also give you Fustic.\\n - Brazilwood Logs and Logwood Logs will also give you Haematoxylin."]
 	quest.76A0592F4C294545.quest_subtitle: "I Wood too"
 	quest.76A0592F4C294545.title: "Sawing"
@@ -7272,9 +7199,6 @@
 	quest.7C1D407CF67786F6.title: "&fAethermancer Outfit"
 	quest.7C2ED69E07988DF4.quest_desc: ["The original &2&lMinecraft&r Chair, the stairs. \\n\\nWelcome to Modded &2&lMinecraft&r, we have much more than just stairs for decoration. \\n\\nThere are dozens of mods that add decoration and even more that add items that can be used for decoration!"]
 	quest.7C2ED69E07988DF4.title: "Decoration!"
-	quest.7C3D763CF22D167A.quest_desc: ["The Starlight Charger can \"enchant\" materials with the \"Star Charged\" enchantment.\\n\\nA structure must be built with the Starlight Charger in the middle in view of the night sky. It only gains Starlight Power during the night.\\n\\nThe Charger must be placed in the middle of a 7x7 structure, with a Pillar in each corner. Each pillar must have a \"Starlight Charger Cap\".\\n\\nIt also requires a charger catalyst per material."]
-	quest.7C3D763CF22D167A.quest_subtitle: "\"Enchanting\" Materials"
-	quest.7C3D763CF22D167A.title: "&dStarlight Charger"
 	quest.7C3F65B5DAC7E57B.quest_desc: ["&dТіньова Глефа&r — це радше зброя, ніж &6реліквія&r. Перша здібність — кидати одну &dглефу&r. Після удару по мобу вона відскакує до інших, а іноді повертається до вас. Її можна покращити для більшої шкоди, кількості відскоків і швидшої перезарядки. \\n \\nДруга здібність використовує всі заряди, щоб випустити величезну &dпилу&r! Дуже круто, раджу спробувати!"]
 	quest.7C3F65B5DAC7E57B.quest_subtitle: "Знаходиться у Містах Енду та Кораблях Енду"
 	quest.7C3F65B5DAC7E57B.title: "&dТіньова глефа"
@@ -7331,7 +7255,6 @@
 	]
 	quest.7D57A14810BC0CBE.title: "&b&lIgnis&r"
 	quest.7D67058592EE5958.quest_desc: ["Гармата будує структури за схемами, використовуючи матеріали з найближчих скринь і порох як паливо."]
-	quest.7D690A7D0FF6E328.title: "Tier 3 Grader Catalyst"
 	quest.7D6B4AEF806AF62E.quest_desc: ["100% way too fast! Try not to die!"]
 	quest.7D6B4AEF806AF62E.quest_subtitle: "Max: 1"
 	quest.7D7983F39E6E818D.title: "Рівень: &9Ніотичний"
@@ -7353,8 +7276,6 @@
 	quest.7DE2154159D273C3.title: "&3Вібранієві обладунки"
 	quest.7DFF18CFEB0B8DBE.quest_desc: ["Варто почати вирощувати &aІнферій&r якомога раніше!\\n\\nХоча це не обов'язково для вирощування цього насіння, ви також можете створити &eЕсенцієву ріллю&r, яка пришвидшить ріст насіння (особливо Інферію). Однак певне насіння вимагатиме певної ріллі."]
 	quest.7DFF18CFEB0B8DBE.title: "&aІнферієва рілля"
-	quest.7E13007340A818C5.quest_desc: ["This is a Tier 1 Pillar Cap for the Starlight Charger."]
-	quest.7E13007340A818C5.title: "Tier 1 Starlight Charger Pillar Cap"
 	quest.7E39FB9F3E973009.title: "Ether Gas"
 	quest.7E4367252A39BE6C.quest_desc: ["&c&lPowah&r is about power! Generating Power like FE to use Machines from other Mods like &5&lMekanism&r or &lIndustrial Foregoing&r! \\n\\nThere's different Tiers you'll have to craft up to and of course we'll need the last one for the &6&lStar&r!"]
 	quest.7E4367252A39BE6C.title: "&c&lPowah"
@@ -7792,7 +7713,6 @@
 	task.55628B1EECBB5E94.title: "Ритуальні саджанці"
 	task.5580FF146C9E7EA0.title: "Barrels"
 	task.55DD09212E3DB168.title: "Труби для рідин"
-	task.55E0635973A828B0.title: "AllRightsReserved"
 	task.55F718D796CEB1B1.title: "Bronze Comb"
 	task.564D0E533237E951.title: "Очищувачі"
 	task.56D7513E9D02F900.title: "Drill Heads"
@@ -7883,7 +7803,6 @@
 	task.6D4F62833424ADC0.title: "Iron Comb"
 	task.6D7DD99A02A8F451.title: "Visit The Deep Dark"
 	task.6D9221A533926A7B.title: "AllRightsReserved"
-	task.6D9DBD885FE4C94C.title: "AllRightsReserved"
 	task.6DCF32EB40B8E9C6.title: "Рудний пил"
 	task.6E0961A56194F0A8.title: "Digger Bee"
 	task.6E44925E265DC7E2.title: "Робочі місця"

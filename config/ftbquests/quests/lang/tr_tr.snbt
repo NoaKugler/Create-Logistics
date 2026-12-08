@@ -90,8 +90,6 @@
 	quest.03E6FA4DCB71162E.title: "Renk Uygulayıcı"
 	quest.0484051446480B54.quest_desc: ["Tonlarca hasar verir ve ağaçları keser! Daha ne istiyorsun?"]
 	quest.0484051446480B54.title: "&6Allthemodium &5Alaşımı &3Balta"
-	quest.04D0543FE2820F64.quest_desc: ["Flax String normal İp yerine kullanılabilir."]
-	quest.04D0543FE2820F64.quest_subtitle: "Örümceklere kimin ihtiyacı var ki?"
 	quest.04F5846E2468E807.quest_desc: ["&b&lMacaw's Doors&r her türlü farklı Kapı ve Kapı çeşidini ekler. \\nHuş ağacı tasarımını Ladin ağacıyla mı istiyorsun? Buna sahip olabilirsin! \\n\\nHatta Hastane Kapıları bile var!"]
 	quest.050CCE5D1DD6B21E.quest_desc: [
 		"En önemli Çoklu Bloklardan biri. Çünkü çoğunlukla Modularium için ona ihtiyacımız var. \\n\\nBurada Sıvı Girişine (her Giriş sadece 1 tür Sıvı tutabilir. Bu nedenle birden fazla girişe ihtiyacın olacak), Enerji Girişine ve Eşya Giriş ve Çıkış Hatch'lerine ihtiyacın olacak. \\n\\nBu Hatch'leri kullanarak tüm Eşyaları, Sıvıları ve Enerjiyi içine aktarabiliriz ve diğer Çoklu Blok Kontrolcüleri gibi Eşyalarımızı üretecektir! \\n\\nYa da &6Yıldız Parça&r'ları için gereken Eşyalarımızı üretir! Bunlar için çok fazla Blood, Aureal, Soul'lar ve Enerjiye ihtiyacın olacak!"
@@ -137,7 +135,6 @@
 	quest.0790D3BB481162A6.title: "Üretim... Çubuk üzerinde!"
 	quest.07FDA46D83F8360D.quest_desc: ["4 &6Allthemodium Parçası&r ve bir Ender İncisi karşılığında Işınlanma Pedi elde edersin. \\n\\nFarklı bir boyuta ışınlanmak için Minecraft boyutlarından birine yerleştir. \\n\\nIşınlanmak için ana ve diğer elin boşken Shift+Sağ tıklaman gerekir! Bu önemli, lütfen oku! \\n\\nHER İKİ ELİN DE BOŞ OLMASI GEREKİYOR!"]
 	quest.07FDA46D83F8360D.title: "Işınlanma Pedi"
-	quest.083ABBA1C45FF960.quest_subtitle: "Sadece bir Çim Biçme Makinesi"
 	quest.083D458032F0325C.quest_desc: ["&bME Dışa Aktarma Veriyolu&f, beyaz liste filtresindeki eşyaları periyodik olarak veriyolunun baktığı harici depolama alanına gönderir. İçe Aktarma Veriyolu aksine, Dışa Aktarma Veriyolu filtrelenmeden çalışamaz."]
 	quest.083D458032F0325C.quest_subtitle: "Ç (Çıkış)"
 	quest.0848056FDD3F9BDA.quest_desc: ["&9Tekillik&r, teorize edilmiş bir nihai yoğunluk noktasıdır. Bilim insanları, içinde yaşadığımız Evren'in bir zamanlar bir &9Tekillik&r olduğuna inanıyor. Evrenimizdeki her molekül, bir kum tanesinden daha küçük tek bir noktadaydı. \\n\\nTabii ki &l&bAE2&r, teorik bilimler çizgisinde sürüklenirken kendi &9Tekillik&r'lerine sahipler. \\n\\nBunu üretmenin 2 yolu var ancak her biri çok sayıda Eşyayı tek bir noktaya yoğunlaştırmayı gerektirir!"]
@@ -153,8 +150,6 @@
 	quest.08D1CC753F6B4283.title: "Bir Yaşlı Gardiyan Öldür"
 	quest.08E47A27EFFB7C6B.quest_subtitle: "5 Kuru Pembe Blok"
 	quest.0923C941A9696122.quest_desc: ["Maceraya çıkarken 256 Milyon Eşyayı yanında götürmek zorunda kalırsan diye!"]
-	quest.0947B4ED95B0267E.quest_desc: ["Eşyaları ve aletleri kaplar.\\n\\nNetherit, harika bir kaplama malzemesidir."]
-	quest.0947B4ED95B0267E.quest_subtitle: "Kesinlikle sadece Netherit için değil"
 	quest.09733948CBCB3FB9.quest_desc: ["&dKademe 6&r, en yüksek kademedir. Vibranium ve Unobtainium da dahil olmak üzere kırılabilen her şey onunla çıkarılabilir."]
 	quest.09733948CBCB3FB9.title: "&dKırma Kademesi 6"
 	quest.09955CF85F579E0F.quest_desc: ["Bunu eninde sonunda elde edeceksin, kelimenin tam anlamıyla &2&lMinecraft&r'daki en bol Blok."]
@@ -193,13 +188,9 @@
 	quest.0CD04A00529FE1C9.title: "&6Bakır Sandık"
 	quest.0D19FB62C2C1D9F7.quest_desc: ["En az 200 &4Mahou&r elde ettiğinde bir Yaşam Emen Alanı yapmak isteyebilirsin. \\n\\nBu alanda ölen her Yaratık için 10 &4Mahou&r geri alırsın. Ancak bu YAVAŞ bir süreçtir."]
 	quest.0D19FB62C2C1D9F7.title: "Yaşam Emen Alan Parşomeni"
-	quest.0D26E5EF6CFCFDBF.quest_desc: ["Hançerden daha yüksek Dayanıklılık, ancak daha düşük hasar ve hız."]
-	quest.0D26E5EF6CFCFDBF.quest_subtitle: "Sivri Uçlu"
 	quest.0D4C64DD58567758.quest_desc: ["Sırt Çantasına tank ekler."]
 	quest.0D6D45DBA64E612D.quest_desc: ["En Yüksek Doğma Gecikmesi, yaratıkların doğmasının ne kadar sürebileceğidir. Tıpkı En Düşük gibi 20 gibi düşük bir değerden 32,767 gibi yüksek bir değere kadar çıkabilir. Her Saat, canavar çağırıcının hızını 10 değerinde değiştirir. Hız, 20 tikin 1 saniyeye eşit olacağı şekilde tik olarak ifade edilir. Yani en hızlı doğma gecikmesi, her bir ortaya çıkarma arasında 1 saniye olacaktır."]
 	quest.0D6D45DBA64E612D.title: "En Yüksek Doğma Gecikmesi"
-	quest.0DF4B01CC5B49E4E.quest_desc: ["Bu Taslak ile klasik kılıcı yapabilirsin! Güvenilir hasar ve güvenilir hız."]
-	quest.0DF4B01CC5B49E4E.quest_subtitle: "Eski Güvenilir Dost"
 	quest.0E02CE4469FCA4C9.quest_desc: ["Redstone Kontrolü canavar çağırıcınıza açma/kapama anahtarı ekler. Redstone Gücü olmadan ortaya çıkarmaz."]
 	quest.0E02CE4469FCA4C9.title: "Redstone Kontrolü"
 	quest.0E03F5EAE4963ECB.quest_subtitle: "8 Kuru Yeşil Blok"
@@ -263,8 +254,6 @@
 	]
 	quest.111E4ACF7D570EE8.title: "Antik Şehir"
 	quest.11374A3B5BD644F5.quest_desc: ["&lIndustrial Foregoing&r tonlarca Makine ve Alet içeren bir Teknoloji Modudur. Hepsi aynı Renk Kodunu takip ediyor! \\n\\nRubber ile başlaman gerekecek ve evet bunun için Görev sayfası var!"]
-	quest.11B0B93D725ABE43.quest_desc: ["Silent Gear ekipmanları, &9Tamir Çantası (Repair Kit)&r kullanılarak onarılabilir.\\n\\nBir eşyayı onarmak için, Tamir Çantasını bir üretim ızgarasına yerleştir, ardından aleti onarmak için gereken malzemeleri yerleştir. Bu, Tamir Çantasını \"dolduracaktır\".\\n\\nAleti onarmak için, dolu Tamir Çantasını onarmak istediğin aletle bir üretim ızgarasında birleştir."]
-	quest.11B0B93D725ABE43.quest_subtitle: "Örs gerekmez"
 	quest.11C43962B06D5092.quest_desc: ["Bu gerekli miydi?"]
 	quest.11C43962B06D5092.title: "İşte şimdi gösteriş yapıyorsun"
 	quest.11C5F17C6BB1237B.quest_desc: ["&5Withered Bracelet&r takılıyken Yakın Dövüş Saldırılarına Solma Etkisi verme ihtimali vardır.\\n\\nÜzgünüm Yay kullanıcıları!"]
@@ -324,8 +313,6 @@
 	quest.156605859D553276.quest_desc: ["Pencereler, Pencere Camları, Panjurlar, Perdeler, Storlar, hatta Denizlikler! \\n\\nBunun ne olduğunu bile bilmiyorum!"]
 	quest.156605859D553276.title: "&l&bMacaw's Pencereleri&r"
 	quest.156FF8B7B724DC38.quest_desc: ["Sırt Çantası içine veya dışına pompalanan eşyalar için filtre ekler."]
-	quest.158B24939A269D83.quest_desc: ["Yükseltme Eşyası, bir aletin madencilik seviyesini artırmak için kullanılır.\\n\\nÖrneğin: Eğer 1 Elmas ve Demir Kazman varsa, Elmas Yükseltme Eşyası yapabilir ve bunu kazmana yerleştirebilirsin. Bu, Obsidiyen madenciliği yapmasını sağlayacak ve aynı zamanda ona bir istatistik artışı verecektir."]
-	quest.158B24939A269D83.quest_subtitle: "3 Elmas bulamadığın zamanlar için"
 	quest.1591013DDD4766E1.quest_desc: ["&l&cCooking for Blockheads&r tamamen Mutfağı evin haline getirmekle ilgilidir. \\n\\nVerdiği her şeyi kullanmanı tavsiye ederim çünkü her Eşyanın bir kullanımı var ve harika görünüyor!"]
 	quest.15978093237448FE.quest_desc: ["&cNetherit&r'i, &6AllTheModium&r ya da &3Muhafız Zırhına&r yükseltmek varken neden başka bir şeye yükseltelim ki! \\n\\nYine de bunu yapmak için Muhafız'dan Düşen birkaç eşyaya ihtiyacın olacak!"]
 	quest.15978093237448FE.title: "&3Muhafız Zırhı"
@@ -528,7 +515,6 @@
 	quest.2215FB0777D7029D.quest_desc: ["Çiviler, Kramponlar, Kramponlar her neyse! \\n\\n&7Steadfast Boots&r, seni ayaklarının üzerinde sabit tutar. Saldırılardan etkilenmezsin ve artık buzda kaymazsın."]
 	quest.221C9EDA651144BA.quest_desc: ["Ne &9Suyu&r? \\n\\n&3Charm of Sinking&r ile &9Su&r içinde, sanki Havaymış gibi hareket edersin! Yine de suyun altında nefes alamazsın..."]
 	quest.221C9EDA651144BA.quest_subtitle: "Kolye"
-	quest.222D08F43B995FED.quest_subtitle: "Dene ve bunu bükmeye çalış"
 	quest.226B8B60AF864FEF.quest_desc: [
 		"&6Allthemodium&r'u &3Vibranium&r'a yükseltmek için başka bir Demirci Şablonuna ihtiyacın olacak. \\nBunu Şüpheli Ruh Kumunu Fırçalayarak bulabilirsin. \\n\\nBu da &l&cNether&r'daki Bastion'larda bulunur.\\n"
 		"{image:atm:textures/questpics/allthemodium/all_bastion.png width:200 height:100 align:center}"
@@ -538,7 +524,6 @@
 	quest.228CB313BAB6406E.quest_desc: ["Görünüşe göre bunun varsayılan olarak bir tarifi yokmuş! Sanki Mod Geliştiricisi, &5Creative&r Locomotive'leri Hayatta Kalma'da kullanmanı istememiş gibi. \\n\\nÇok OP olduklarını düşünmedim. Bu yüzden &5Train&r'lerinin tadını çıkar! \\n\\nNormal &3Locomotive&r'ler gibi çalışır, sadece Yakıt ve Enerji'ye ihtiyaç duymadan. Sadece &6Ray&r'lara ihtiyaç duyar."]
 	quest.2296CE4418AE62D4.quest_desc: ["&6AllTheModium Zırhı&r ama ayrıyeten &d&lArs Nouveau&r Büyülerine güçlendirmeler ekliyor!"]
 	quest.2296CE4418AE62D4.title: "&6AllTheModium Arcanist Ekipmanları"
-	quest.22A0A9C81A5C85A1.quest_subtitle: "Her şeyi bir arada tutmak"
 	quest.22C4318523A43B49.quest_desc: ["&eTerminaller&f bir ME ağının herhangi bir içeriğine erişim sağlar. Standart &eME Terminali&f ağdaki her şeyi, tek bir envantere benzer şekilde, içinden çekilebilecek ve içine eklenebilecek büyük bir ızgara olarak listeler.\\n\\n&eME Üretim Terminali&f, ME Terminalinin bir uzantısıdır ve ağda bulunan ve terminal ekranından görülebilen herhangi bir eşyayı kullanarak kolay üretime olanak tanıyan yerleşik bir üretim ızgarası da sağlar."]
 	quest.22C4318523A43B49.quest_subtitle: "[Linux kullanıcı şakası buraya uyar]"
 	quest.22C4318523A43B49.title: "Terminaller"
@@ -579,7 +564,6 @@
 	quest.2607F3DC07049785.quest_subtitle: "Kafa"
 	quest.260C7F3C1F51221D.quest_desc: ["&e&lIron's Spells&r &aÇağırma Zırhı&r!"]
 	quest.260C7F3C1F51221D.title: "&aArchevoker Kıyafetleri"
-	quest.262036FE8E87F50A.quest_subtitle: "3x3 Madencilik"
 	quest.263C9A0FC04472AB.quest_desc: ["Bu, ya &cLav&r'ı eşi benzeri olmayan bir şekilde tüketebilir ya da &6&lYıldız&r için kullanılabilir. \\n\\nBu zor bir seçim. Eşyalarımın &cLav&r'ın içinde kaybolması yerine &cLav&r'ın kaybolduğunu görmek hoşuma gidiyor."]
 	quest.266127E7947CB3D4.quest_desc: ["Bu Görev Sayfasında gördüğün tüm güzel Yapılar ATM Discord'daki insanlardan geliyor! \\n\\nMerak etme, hepsi Yapılarının paylaşılmasına izin verdi ve hepsine atıfta bulunuldu! \\n\\nYapılarını paylaşmak istersen, Discord'daki artwork-builds-showoff Kanalına göz at! \\n\\n(Tüm Yapıların ATM10'da yapıldığını garanti edemem, sadece diğer Minecraft Oyuncuları tarafından yapıldığını garanti edebilirim. Aynı şekilde bazıları Gölgelendiriciler kullanabilir, bu nedenle Yapılarınız tam olarak aynı değilse nedeni bu olabilir!)"]
 	quest.268EA2DEC8840D13.quest_desc: ["&4Bilgisayarlarda&r çalışırken, özellikle de Kuantum olanlar üzerinde çalışırken, Çalışma Masasındaki Çekiç ve Penseler bize ihtiyacımız olanı üretemeyecek. Bundan dolayı &bCrystal Assembler&r'a ihtiyacımız olacak. \\n\\nBunun için bir sürü &9Tekillik&r'lere ihtiyacımız olacak!"]
@@ -619,7 +603,6 @@
 	quest.28E60192912BEBAD.quest_desc: ["&l&2Vanilla&r'da Köylülerle uğraşmak gerçekten sinir bozucu olabiliyor. Ticaret yapmak hiç de kolay değil ve mesleklerle uğraşmak bazen zor olabilir.\\n\\n&l&2Easy Villagers&r tüm bunlarla başa çıkmayı çok daha kolay hale getirecek bir mod! Yeni başlayanlar için, bir köylüye eğilip sağ tıklayarak onu alabilirsin. Daha sonra kolayca dünyaya veya &l&2Easy Villager&r modundaki belirli bloklara yerleştirebilirsin!\\n\\nModun sunduğu blokları görmek için JEI'de &d@EasyVillagers&r yazarak arama yapabilirsin!"]
 	quest.28E60192912BEBAD.quest_subtitle: "Köylüler, artık daha da kolaylaştırıldı"
 	quest.28FDB2D13D0DDE8E.quest_desc: ["&b&lChipped&r Blokların tasarımlarını değiştirdiği için Chisel Modlarına benzer, ancak &b&lChipped&r'ın bunu yapmak için kendi yolu vardır! \\n\\n&b&lChipped&r bunun yerine Blokları değiştirmek için gitmen gereken İstasyonları kullanır. \\n\\nHer biri farklı Blokları değiştiren 7 farklı İstasyon vardır: Carpenters Table Ahşap'ları değiştirir, Glassblower Cam'ları değiştirir.  \\n\\nVe bu İstasyonlardan 6 tanesi daha kolay erişim için elde taşınabilen bir Eşyaya dönüştürülebilir. \\n\\nHatta onlar için Sırt Çantası Yükseltmeleri bile var!"]
-	quest.29131C3532610ADF.quest_desc: ["Bu, Starlight Charger için Tier 2 Sütun Başlığıdır."]
 	quest.29448D08C8777425.quest_desc: ["Bu gece Balıklara birlikte uyuyor olacak. \\n\\n&cAngler Hat&r, Balıkları Yemlemene yardımcı olur ve Nadir Eşya elde etme şansını artırır!"]
 	quest.29448D08C8777425.quest_subtitle: "Kafa"
 	quest.299F56B753286D0C.quest_subtitle: "Kademe: &e5"
@@ -674,8 +657,6 @@
 	quest.2E9C035EEE7E5C34.title: "Bunu Eski Usul yapıyoruz"
 	quest.2EAA6BE598C83F24.quest_desc: ["&d&lArs Elemental&r &3Su Zırhı&r!"]
 	quest.2EAA6BE598C83F24.title: "&3Aquamancer Kıyafetleri"
-	quest.2EB96FF06627FD9A.quest_desc: ["Salvager, ekipmanları ait oldukları eşyalara dönüştürmene olanak tanır.\\n\\nÖrneğin: Eğer birkaç Elmas Çizme koyarsan 4 Elmas geri alırsın."]
-	quest.2EB96FF06627FD9A.quest_subtitle: "(Bazı) Eşyaları parçalara ayırmak!"
 	quest.2EC9668ED4EA47CB.quest_desc: ["Bu görev sadece bir Elmas alet veya zırh parçası yapmanı gerektiriyor, ancak tam bir takım almak muhtemelen iyi olacaktır!\\n\\nElmas aletler yüksek dayanıklılığa sahiptir ve zırhlar genel olarak mükemmel koruma sağlar.\\n\\nOyunda daha iyi aletler ve zırhlar yapmak için temel olarak Elmas malzemeye ihtiyacın olacak!"]
 	quest.2EC9668ED4EA47CB.title: "&9Ekipmanları Kuşan"
 	quest.2EDE91023F7924FB.quest_desc: ["Işınlanma Pedi'ni &d&lEnd&r'e yerleştirerek &5&lÖtesi&r'ne git."]
@@ -819,8 +800,6 @@
 	quest.3705D303CF423804.quest_subtitle: "Eller"
 	quest.3708A4780ACEB34E.quest_desc: ["Bu mod paketinde görevler isteğe bağlıdır. Modlar herhangi bir görevi tamamlamanın ardında değildir!\\n\\nAna görev serisinin dışındaki birçok bireysel görev serisinin mod rehberleri olarak hizmet etmesi amaçlanmıştır. İlerlemeyi takip etmek istiyorsan, Ana Görev Serisine göz attığından emin ol!"]
 	quest.371A382CF1DDF2B2.quest_desc: ["&bKapasite Kartı&f, onunla yükseltilen bir veriyolunun daha büyük filtre taşımasını sağlar. Kapasite kartlarıyla yükseltilen İçe Aktarma ve Dışa Aktarma veriyolları, her biri yalnızca bir filtrelenmiş eşyayı desteklemekten, maksimum dokuz-yuvalı filtreye geçebilirken, Depolama veriyolları 18 yuvadan maksimum 63 yuvaya çıkacaktır."]
-	quest.3722B43822F80470.quest_desc: ["Kılıçtan daha fazla hasar verir ama daha yavaş."]
-	quest.3722B43822F80470.quest_subtitle: "İçindeki Samurayı Serbest Bırak"
 	quest.372B5BF416CA83A4.quest_desc: ["&5&lMekanism&r en popüler Makine ve Teknoloji Modlarından biri. Açıkçası, içinde çok fazla şey olduğu için özetlemekte zorlanıyorum! \\n\\nO kadar çok şey var ki, bunun için 2 Görev Sayfası bile yapmak zorunda kaldık! \\n\\n&6&lATM Yıldızı&r için ihtiyacımız olan şeyler Reaktörler sayfasında ama oraya ulaşmak için Mekanism sayfasına girmen gerekecek."]
 	quest.378105383747DD48.quest_desc: ["Şimdi, bu biraz karışık. \\n\\n&8&lReplika&r elde etmek için önce 100 Ruh, Hasar Takası ve Bağışıklık Değişimi hazır olsun. \\n\\nArdından, bir saldırıyı engellemek için Güçlendirilmiş Kalkanını tut, ardından &8&lReplika&r'yı elde edeceksin!"]
 	quest.378105383747DD48.title: "&8&lReplika"
@@ -848,8 +827,6 @@
 	quest.3917DECAEF56A06A.title: "&fKırma Kademesi 2"
 	quest.392F34FD4FCC794A.quest_desc: ["Pahalı olsalar da oldukça şıktırlar!"]
 	quest.392F34FD4FCC794A.title: "&2&lMystical Agriculture&r Blokları"
-	quest.3930404D5C8B44EB.quest_desc: ["Bu, özel alaşımlar oluşturmak için kullanılır.\\n\\nAyrıca Tyrian Steel'i elde etmenin tek yolu da bu!"]
-	quest.3930404D5C8B44EB.quest_subtitle: "Malzemeleri Birleştirir"
 	quest.395668FBCB6537AF.quest_desc: ["Takas yapanlar için &eBastion Ring&r mükemmeldir. Bunu taktığında Piglinler tıpkı &eAltın&r taktığında olduğu gibi, sana karşı tarafsız olacaklardır. Ancak bu onların sandıklarını özgürce yağmalayabileceğin anlamına gelmez. Ayrıca &eRing&r sana Takastan daha fazla Ganimet elde etme şansı verecektir. \\n \\n(&eRing&r takarken Piglin'ler seni en yakın Bastion'a yönlendirebilir)."]
 	quest.395668FBCB6537AF.quest_subtitle: "Yıkık Geçitler, Nether Kaleleri ve Bastion'larda Bulunur"
 	quest.39796D8EE440F318.quest_subtitle: "Çöl Piramitleri"
@@ -857,8 +834,6 @@
 	quest.39B4F361EF611927.quest_subtitle: "&oÖlümün kendisi üzerindeki Güç."
 	quest.39B4F361EF611927.title: "&l&8Wither'ın Pusulası"
 	quest.39B6D9FD21419776.title: "&3Vibranium Büyücü Zırhı"
-	quest.39B85DB54B1037FE.quest_desc: ["Kılıçtan biraz daha hızlı, ama daha düşük hasar."]
-	quest.39B85DB54B1037FE.quest_subtitle: "Kalın Kılıç"
 	quest.39F9C825B03DA317.quest_desc: ["&8Aerial Interface&r kendi dahili depolama alanı ile Envanterin arasında bir bağlantı görevi görür. Temel olarak içine ne girerse, sana gider. \\n\\nBunu yapmak için kocaman montaj hattına ihtiyacın olacak, Görevler sana yardımcı olacaktır!"]
 	quest.3A1D07AED2A841E4.quest_desc: ["Sırt Çantasındaki eşyaları oto-erit."]
 	quest.3A1D07AED2A841E4.quest_subtitle: "Otomatik"
@@ -866,7 +841,6 @@
 	quest.3A2047CC0F59C6CC.quest_desc: ["&a&lRoots Classic&r için oyun sonu Zırh'tır."]
 	quest.3A2047CC0F59C6CC.title: "&aWildwood Ekipmanları"
 	quest.3AAB71E9BDFD4C1E.quest_desc: ["Basınç yok! Aslında &4&lPneumaticCraft&r kullanırken çok fazla Basınca ihtiyacın olacak. \\n\\nZaten bütün amaç da bu..."]
-	quest.3AC03D1FA5C341A7.quest_desc: ["Recrystallizer; silah, alet ve zırh yapımında kullanmak üzere yeni kristaller yapmak için farklı kristalleri bir araya getirmeni sağlar."]
 	quest.3ADCAD65EA6900BA.quest_desc: ["&2Arkeoloji&r oyuncuların Kum ve Çakıl gibi &aŞüpheli&r blokların içindeki eşyaları bulmalarını sağlar.\\n\\nBu bloklar Sıcak Okyanus Harabeleri, Çöl Piramitleri, Çöl Kuyuları ve &eSınama Harabeleri&r gibi çeşitli yapılarda bulunabilir.\\n\\nŞüpheli bir bloktan bir eşyayı ortaya çıkarmak için bir &aFırça&r oluşturman ve eşyayı ortaya çıkarmak için bloğu fırçalaman gerekir."]
 	quest.3ADCAD65EA6900BA.title: "&2Arkeoloji&r!"
 	quest.3AE0198177A8E91B.quest_subtitle: "Gemi Enkazları ve Gömülü Hazineler"
@@ -877,7 +851,6 @@
 	quest.3B42CCC19D23EC6D.title: "4k Depolama Bileşeni"
 	quest.3B4BF42C55C8BBBF.quest_desc: ["Bir şey kırarken blokların uzanamayacağın bir yere düşmesinden hoşlanmıyor musun? \\n\\nArtık endişelenmene gerek yok çünkü &4Magnet&r'ler var! Etkinleştirmek için &4Magnet&r'i tutarken Sağ Tıklaman yeterli. Ardından, 5 Blok Yarıçapındaki tüm düşen Eşyalar ve Bloklar sana gelecektir. \\n\\nAyrıca &4Magnet&r'i kullanmaya devam etmek için Curios'a da takabilirsin! \\n\\nEğer &4Magnet&r'i kullanmaya devam etmek istemiyorsan (bunun Yaratık Çiftliği yakınlarında olduğunu düşünüyorum), devre dışı bırakmak için tekrar Sağ Tıklaman yeterli olacaktır. \\n\\nAyrıca menzilini artırmak için yükseltilebilir!"]
 	quest.3B542DC05240242C.quest_subtitle: "&f6 &cSaldırı Hasarı"
-	quest.3B560B2ECE331CAF.quest_desc: ["Bu, Starlight Charger için Tier 3 Sütun Başlığıdır."]
 	quest.3B570B3DB5F6D2CB.quest_subtitle: "x16 Depolama Yükseltmesi"
 	quest.3B570B3DB5F6D2CB.title: "&eAltın Yükseltmesi&r"
 	quest.3B6F1BD64C0C570F.quest_desc: ["Tıpkı rüzgar üretimi gibi, bu da sana herhangi bir kaynak vermeden çok fazla güç sağlayacaktır. Buradaki tek dezavantaj gündüz olması gerekliliğidir. "]
@@ -898,8 +871,6 @@
 	quest.3CE3D9245F8EC005.quest_desc: ["Dördüncü MEGA storage component kademesi, &e67108864&f (65536k) bayt depolama alanı sağlar."]
 	quest.3CE3D9245F8EC005.title: "64M Depolama Bileşeni"
 	quest.3D1D5CB45D81A6E4.quest_desc: ["&b&lMacaw's Doors&r 'a benzer şekilde bu da farklı tip ve versiyonlarda Tuzak Kapıları ekliyor. \\n\\nLadin Desenli Orman Ağacı Tuzak Kapısı mı istiyorsun? Artık yapabilirsin! "]
-	quest.3D2C6FF462B17205.quest_desc: ["Düşük hasar, çok yüksek saldırı hızı. Hedefin yenilmezlik süresini azaltır."]
-	quest.3D2C6FF462B17205.quest_subtitle: "Dahada Sivri Uçlu Bıçak"
 	quest.3D5F87F8E6B89C1B.quest_desc: ["&7Furnator&r, FE üretmek için kömür ve odun gibi eşyaları yakacaktır."]
 	quest.3D72E3E53E7306FA.quest_desc: ["&e&lIron's Spells&r &cAteş Zırhı&r!"]
 	quest.3D72E3E53E7306FA.title: "&cPyromancer Kıyafetleri"
@@ -948,7 +919,6 @@
 	quest.3F0CD2C03CD7D730.title: "Demirhane Zırh Süslemesi"
 	quest.3F185554793CCE54.quest_desc: ["Yapı için aletlere ihtiyacın olacak. Ve sen de Alet isteyeceksin. \\n\\nBlokları elde etmene yardımcı olacak Aletler, bu Blokların farklı versiyonlarını elde etmene yardımcı olacak Aletler ve Blokları yerleştirmene yardımcı olacak Aletler! \\n\\nBir çubukla başlaman gerekecek!"]
 	quest.3F185554793CCE54.title: "Aletler!"
-	quest.3F39BEB788175CEF.quest_subtitle: "3x3 Kazma!"
 	quest.3F5B5D6B788E0A73.quest_desc: ["Kan, et, ritüeller, eğer şeytani ise &4&lEvilCraft&r'dan olduğuna bahse girebilirsin!"]
 	quest.3F8AEBB994716318.quest_desc: ["&8Solma&r, &l&2Vanilla&r'da bir Etki'dir. Bu yüzden onu kullanmak için kendi yolumuza ihtiyacımız var! \\n\\nOluşturmak için &8Wither İskeleti Kafatası&r ile Garip İksir hazırlayabilirsin. Sonra onunla Ok yapabilirsin!"]
 	quest.3F8D515D7B81B0E3.quest_desc: [
@@ -972,8 +942,6 @@
 	quest.403F76908A8A5661.quest_desc: ["Explusion Pylon oyuncuları alanın dışına iter, ama ya bazı oyuncuların yakınlarda olmasını istiyorsan! O zaman bir Player Filter'a ihtiyacın olacak. \\n\\nOyuncuya Sağ Tıklayarak onu içine yerleştir ve ardından Beyaz Listeye almak için Pylon'a yerleştir! \\n\\nBöylece herkes dışarı itildiğinde, arkadaşın dışarı itilmeyecek! \\n\\nAyrıca varsayılan olarak Pylon'un Sahibi sınır dışı edilmeyecektir."]
 	quest.405D2571E61694FD.quest_desc: ["&6&lATM Yıldızı Bloğu&r ile &dPatrick &aArı&r'ya Sağ Tıkladığında, bir &6Yıldızlı Arı&r elde edeceksin! \\n\\nTozlaşmaları için bir &6&lATM Yıldız Bloğuna&r daha ihtiyacın olacak... Muhtemelen bunu sana daha önce söylemeliydim... \\n\\n&6Yıldızlı Arı&r'lar &6Yıldızlı Arı Petek&r'leri yapacak ve bunları daha sonra Santrifüjde kullanarak nadiren &6Yıldız Parça&r'ları elde edeceksin!"]
 	quest.405D2571E61694FD.title: "&6Yıldızlı Arı&r!"
-	quest.405DCD3E36232EEA.quest_desc: ["Kılıçtan daha az hasar verir ama daha uzun menzile sahip."]
-	quest.405DCD3E36232EEA.quest_subtitle: "İçindeki Spartalıyı Serbest Bırak"
 	quest.408F48C4442CE180.quest_desc: ["Dinlenme yeriniz için bol miktarda Işık ve Depolama."]
 	quest.408F48C4442CE180.title: "Yatak Odası Takımı"
 	quest.40AB457E37919ABE.quest_desc: ["Uçmayı sever misin? Peki ya Yangın çıkarmayı? İkisini de mi seviyorsun? O zaman Blazing Flask tam sana göre! Ateş kaynaklarının yakınında Blazing Flask'e sağ tıkladığında etrafında bir daire oluşacaktır. Dairenin içinde sana Yaratıcı Mod Uçuş verilecektir. Daire, &6Research Window&r'da yükseltilerek ve daha fazla Ateş eklenerek büyütülebilir!"]
@@ -987,7 +955,6 @@
 	quest.41C661E8630D0146.quest_subtitle: "&f5 &cSaldırı Hasarı"
 	quest.427014BDE06DE631.quest_desc: ["Vurduğum her şey, alev alev yanıyor!!!!!"]
 	quest.427014BDE06DE631.quest_subtitle: "Eller"
-	quest.427516AA3E8C9442.quest_subtitle: "Çok Amaçlı Çapa"
 	quest.427BBEB1F24E9DEE.quest_desc: ["&5Corrupti Dust&r'ın çoğu kolayca otomatikleştirilebilir. \\n\\n&4Nether Yumrusu&r herhangi bir otomatik toplama yeriyle elde edilebilir. &cBlaze Tozu&r ve &3Enderpearl Fragment&r'lar &b&lHNN&r'den elde edilebilir. Ve &bArcane Crystal&r'leri nasıl elde edeceğin başka bir Görevde gösterilmiştir. \\n\\nSadece &5Obsidiansteel&r'in &b&lRunic Crucible&r ile otomatikleştirilmesi gerekecek."]
 	quest.42822B1E8A53D051.title: "&l&9Ana Dünya Ödülü:&r&e İskeletler"
 	quest.42AF4EBDA5D6CC36.quest_desc: ["Mevcut en güçlü üç Metali birleştirerek &2Patlamaya Dayanıklı Alaşım&r yapabilirsin. &5Tungsten&r, &dTitanyum&r ve &7Paslanmaz Çelik&r. Evet, görünüşe göre paslar önemli. \\n\\nBunlarla &2Muhafaza&r yapmak için, bunları birleştirebilirsin."]
@@ -1022,7 +989,6 @@
 	quest.460A8F17F3ED6CAF.quest_desc: ["Büyük bir mod paketinin herhangi bir sürecinde, en yüksek standart depolama hücresi kademesinin bile biriktirdiğin eşya ve kaynak miktarı için yeterli olmadığı bir nokta olur.\\n\\nİşte bu noktada &dMEGA Cells&f eklentisi devreye giriyor ve mevcut depolama kademelerini megabayt düzeyine çıkarıyor. Bu yeni kademelerden ilki &b1M MEGA Storage Component&f tarafından sağlanıyor ve 1024 &okilo&rbayt ya da &e1048576&f bayt depolama alanı sunuyor."]
 	quest.460A8F17F3ED6CAF.quest_subtitle: "İlk MEGAbayt."
 	quest.460A8F17F3ED6CAF.title: "1M Depolama Bileşeni"
-	quest.462C1F75A2FB9F02.quest_subtitle: "Willy nerede?"
 	quest.464DDEAF167BD0D5.quest_subtitle: "&f9 &cSaldırı Hasarı"
 	quest.4664AFCFB5618CEB.quest_desc: ["&bGlacite&r, &5&lEternal Starlight&r'ın soğuk biyomlarında bulunur!"]
 	quest.4664AFCFB5618CEB.title: "&bGlacite Zırhı"
@@ -1184,7 +1150,6 @@
 	quest.52AFABA08674B6A8.title: "&3Vibranium Arcanist Ekipmanları"
 	quest.52B61FB01D7C12A4.quest_desc: ["&aInferium&r'un yükseltilmiş versiyonu."]
 	quest.52B61FB01D7C12A4.title: "&2Prudentium Zırh"
-	quest.52CDB46F6CBF007B.quest_subtitle: "Bunu kazıyor musun?"
 	quest.52E59FCB39D66BCF.quest_desc: ["\"Pasif Güç\" için en iyi seçeneklerden biri olan &9Termo Jeneratör&r, bir &cIsı Kaynağı&r üzerine yerleştirildiğinde ve sürekli su verildiğinde FE üretecektir.\\n\\nŞu anda bunu üzerine yerleştirebileceğin 3 blok var: en az üreten Magma bloğu, biraz daha iyi olan lav kaynağı bloğu veya en fazla ısıyı sağlayan &cAlevli Kristal Bloğu&r. "]
 	quest.535525EA4DF4AB59.quest_desc: ["&cOyuncu Vericisi&r, Bağlanmış Karta sahip herkese enerji aktaracaktır. Buna envanterlerdeki tüm zırh, alet ve eşyalara enerji aktarmak da dahildir. \\n\\n&cNitro Kademe&r, &6&lYıldız&r için gereklidir. Bu da elbette en son ve elde edilmesi en zor olandır."]
 	quest.535525EA4DF4AB59.title: "&cNitro Oyuncu Vericisi"
@@ -1222,8 +1187,6 @@
 	quest.55BF254B1831359B.quest_desc: ["&5Galadorian Drill&r'ler Vagonlarımıza takabileceğimiz en büyük Matkaplardır. \\n\\nBüyüklüğü nedeniyle, bu aynı zamanda onu üretmenin daha zor olacağı anlamına da geliyor... \\nDiyelim ki çok fazla &3Stabilized Metal&r'e ihtiyacın olacak! O zaman tarifleri takip et!"]
 	quest.55BF254B1831359B.title: "&5Galadorian Drill'ler"
 	quest.562BD37539EE318E.title: "Kademe: &cAlevli"
-	quest.56550CD12C681B0F.quest_desc: ["&2Flax Seeds&r çimen alanlarında yetişirken bulunabilir. Flax, oyunun başlarında çok fazla İp'e ihtiyacın varsa harikadır."]
-	quest.56550CD12C681B0F.quest_subtitle: "Flax açık, Flax kapalı"
 	quest.565703CBB06CEABF.quest_desc: ["Hepinizin neden burada olduğunu biliyorum, &4&lMorgan Kılıcı&r için buradasınız. \\n\\nTüm &6&lATM Mod Paketlerinin&r güçlü Kılıçlarından biri. \\n\\nBu Görevleri takip et ve durdurulamaz bir güç haline gel!"]
 	quest.565703CBB06CEABF.title: "&4&lMorgan&r'ı Elde Etmek"
 	quest.5660E81BBEED6DC3.quest_desc: ["&dSoul Binding Crystal&r üretilmesi en zor olandır. \\n&3Ender Pearl Fragment&r'lar, &5Enderman&r'lerden toplanabilen &3Ender İnci&r'lerinden üretilebilir. Sonsuz &5Ametist&r elde etmek için Extractor kullanabilirsin. Kuvars, &2&lMA&r'dan elde edilebilir. \\n\\nŞimdi Soul'lara odaklanmamız gerekiyor. Başlamak için normal Soul'lara ihtiyacımız var! Ruhu çıkarmak için genellikle Ruh Kumu üzerinde bir Soul Extractor kullanırız. \\n\\nAma bu bir Eşya kullanmaktan geçiyor ve Ruh Kumunu değiştiriyor... İlk olarak, &3&lJust Dire Things&r'den bir Clicker kullanarak, onu kendi yerimize koyabiliriz! \\n\\nŞimdi Souless Sand'i, yine &3&lJust Dire Things&r'den Block Breaker'lar ve Placer'lar kullanarak Ruh Kumu ile değiştirmemiz gerekiyor. \\n\\nArtık Soul'ları &5Corrupti Dust&r ve Trapped Soul'lar (&5Lunar Guardian&r'dan toplanan Eşyalar) ile birleştirerek Corrupt Soul'lar elde edebiliriz. \\n\\nSon olarak, Enchanted Soul'lar yapmak için Soul'ları, Liquid Aureal ve Holy Hand Grenade ile birleştir. Holy Hand Grenade, &c&lReliquary&r'deki bir dizi tariften geliyor."]
@@ -1396,7 +1359,6 @@
 	quest.63768C7B988ED22B.quest_desc: ["Güçlendirilmiş Elmas Kılıcını &dEjderha Nefesi&r havuzuna at ve &d&lKlarent&r elde et! \\n\\n&d&lKlarent&r, Kalkan ve Kılıç gibi işlev görür. \\n\\nSağ Tık'a basılı tutarak &d&lKlarent&r ile saldırıları engelle ve engellediği tüm saldırılar, engellediği kadar hasar versin."]
 	quest.63768C7B988ED22B.title: "&d&lKlarent"
 	quest.637981B64BBE0D92.quest_desc: ["&aCharging Station&r, Oyun Başlangıcında çok faydalı Bloktur. \\n\\nAçıkça Eşyaları şarj etmek için kullanılır. FE şeklinde Enerji üretmek için ya Enerjiyi Boruyla aktar ya da Ocak Yakıtı kullan. \\n\\nArdından, şarj edilmesi gereken herhangi bir Eşyayı en Sağ Yuvaya koyabilirsin."]
-	quest.63CAD77A4488F2CE.quest_subtitle: "Kazma + Balta + Kürek"
 	quest.64141B720662B652.quest_desc: ["&6&lRelics&r'e hoş geldin! \\n \\n&6Relics&r modu Artifacts'e benzer. Tüm Dünyalarda birçok benzersiz ve güçlü eşya elde edersin. \\n \\nBirçok farklı yeteneğe sahiptirler ve bu yetenekler &6Research Window&r aracılığıyla elde edilir ve geliştirilir (Relic üzerinde shift tuşunu basılı tut). Orada &aVanilla TP&r'sini kullanarak yeteneklerini değiştirerek istatistiklerini yeniden hesaplayabilir, &6Relic&r'leri kullanarak kazandığın mevcut &eRelic TP&r'sini görebilir ve yeteneklerinin seviyesini yükseltebilirsin! \\n \\n&6Relic&r Yeteneklerini kullanmak için varsayılan tuş Sol Alt'tır."]
 	quest.6431A384DDFBF439.quest_desc: [
 		"&bAğ Aracı&f, AE2 boyunca bir ağın genel güç tüketimi ve depolama alanı gibi çeşitli ayrıntılarını ekranda görüntülemek için kullanılan önemli bir araçtır. "
@@ -1412,7 +1374,6 @@
 	quest.6552E301C370D203.quest_subtitle: "&f7 &cSaldırı Hasarı"
 	quest.655BD0A54AF1E1CA.quest_desc: ["İçerisi için yeterince mobilya gördük, peki ya dışarısı? İçeride 4 Temmuz Barbeküsü yapamazsın! \\n\\nDış mekan takımı bize Grill'ler, Cooler'lar ve Misafirlerin vatansever kalplerle geldiklerini bildirmek için çalacakları Doorbell'ler sunuyor!"]
 	quest.655BD0A54AF1E1CA.title: "Dış Mekan Takımı"
-	quest.657B3116A6419420.quest_subtitle: "Kendi Sapın!"
 	quest.659A903F97F93BE2.quest_subtitle: "Hızlı ve Basit"
 	quest.659A903F97F93BE2.title: "Yaşam Ekmeği"
 	quest.65E733AACBE62EDB.quest_subtitle: "Antik Şehirler"
@@ -1442,7 +1403,6 @@
 		""
 		"Not: Görevi tamamlamak için eşyalardan yalnızca birini yapman gerekir."
 	]
-	quest.67216EC5274F08B9.quest_subtitle: "Çobanlar tarafından kullanılır"
 	quest.67704F7341EDCC49.title: "&bElmas Sırt Çantası"
 	quest.677365A816994C8B.quest_desc: [
 		"&9Oyuncu Vericisi&r, bir oyuncunun eşyalarını kablosuz olarak şarj eder. Önce bunu &9Bağlantı Kartı&r kullanarak bir oyuncuya bağlamalısın. Bu, vericinin yalnızca aynı boyutta çalışmasını sağlayan temel karttır. Bunun yerine bir &dBağlantı Kartı (Boyutsal)&r kullanarak bunu yükseltebilirsin. "
@@ -1463,7 +1423,6 @@
 	quest.68B0B3DAF1145191.title: "İlk Başta"
 	quest.68DABFFB6B3E1A57.title: "Göz Zırh Süslemesi"
 	quest.68E6AE1B9EBCEFFF.title: "&3Vibranium Topuz"
-	quest.69383DA579901E7E.quest_subtitle: "Sana şunu sormama izin ver (Let me Axe you this)"
 	quest.696E063016CAD1B9.quest_desc: ["Sırt Çantana, Chipped Çalışma Tezgahları için üretim GUI'leri ekler."]
 	quest.698A959C9E449592.quest_desc: ["İlerlemenin bir sonraki adımı Demir Kazma yapmaktır.\\n\\nBu kazma, Elmas da dahil olmak üzere oyundaki bazı nadir cevherleri kazabilir!"]
 	quest.698A959C9E449592.title: "&aDemir&r Kazma"
@@ -1473,8 +1432,6 @@
 	quest.69B7DE2283B4EE6C.quest_subtitle: "Daha fazla CPU çekirdeği indir"
 	quest.6A2B2C5E2ADCE366.quest_desc: ["Sophisticated Backpacks, şık özellikler eklemek için filtreler kullanabilen, yükseltilebilir Sırt Çantaları sunuyor!\\n\\nSırt çantaları Curios Sırt yuvana yerleştirilebilir ve boyanabilir."]
 	quest.6A2B2C5E2ADCE366.quest_subtitle: "Envanterler çok Küçük"
-	quest.6A393C7A24899E3E.quest_desc: ["Bir külçeyi Grader Catalyst ile Grader'a yerleştirmek, malzemeye derece verecektir.\\n\\nDerece ne kadar iyi olursa, malzemeyle ilgili istatistikler de o kadar iyi olur.\\n\\nEn iyi derece \"MAX\"tır."]
-	quest.6A393C7A24899E3E.quest_subtitle: "Malzeme Test Cihazı"
 	quest.6A452BFC8A967C39.quest_desc: ["Bu &aClaws&r'ı takınca kendini farklı hissediyorsun. Adrenalin pompalanıyor, düşünceler azalıyor, gücün başka hiçbir şeye benzemeyecek şekilde artıyor! \\n\\n&aFeral Claws&r ile Silahların ya da Yumruklarınla çok daha hızlı Saldıracaksın."]
 	quest.6A452BFC8A967C39.quest_subtitle: "Eller"
 	quest.6A46A9F04D2A0748.quest_desc: ["Direwolf, Modlu Minecraft ile özdeşleşen bir ad ve &3&lJust Dire Things&r onun çocuklarından biri. \\n\\nMod, Goo'nun etrafında dönüyor. Evet biliyorum, kulağa cazip geliyor!"]
@@ -1492,7 +1449,6 @@
 	quest.6B671CB07D046BEC.title: "&bElmas&r"
 	quest.6BC78AF7C9D93F11.quest_desc: ["Sırlanmış çeşitleri bile var!"]
 	quest.6BC78AF7C9D93F11.title: "&l&bChipped&r Terakota"
-	quest.6BFD7854F078BF16.quest_subtitle: "Şunu Kavra"
 	quest.6C16670D16113DE9.quest_desc: ["&6&lATM Yıldızı&r üretimini otomatikleştirmek için &6Yıldız Parça&r'larına ihtiyacımız olacak. &6Yıldız Parça&r'ları elde etmek için &6Yıldızlı Arı&r'lara ihtiyacımız olacak. \\n\\nVe tabii ki &6Yıldızlı Arı&r'ları elde etmek için &dPatrick &aArı&r'larına ihtiyacımız olacak! Sıcak Okyanuslarda balık tutarak nadiren &dPatrick &aArı&r'ları elde edebilirsin! \\nEğer onları dönüştürmek istemiyorsan, onlarla &dPatrick &aYıldız&r'ı çiftliği kurabilirsin."]
 	quest.6C16670D16113DE9.title: "&dPatrick &aYıldızı&r... Arı?"
 	quest.6C5F9D0D447EFB9C.quest_desc: ["Elimizdeki tek şeyin &l&2Vanilla&r olduğunu mu düşünüyorsun? \\n\\n&6AllTheModium Zırhı&r, daha fazla Zırh Puanı ve Zırh Sertliğine sahiptir. Ayrıca Büyüye karşı daha fazla Koruma sağlar ve &6&lAllTheModium&r Görev Sayfasında okuyabileceğin diğer güçlendirmelere sahiptir! \\n\\nBu arada onu üretmek için &cNetherit&r'e ihtiyacın olacak."]
@@ -1673,7 +1629,6 @@
 	quest.764609E41957DA69.quest_subtitle: "6,561 Zümrüt Bloğu"
 	quest.7649D648A3688D4A.quest_desc: ["Çekici Yükseltmesi, Çekmecelerin eşyaları herhangi bir taraftan çekmesini sağlar."]
 	quest.7658C1C663394E85.quest_desc: ["ATM içinde pek çok yardımcı komut vardır. İşte birkaç tanesi:\\n\\n&e/sethome&r (evin adı) | /home (ad) kullanarak geri ışınlanabileceğin bir ev ayarlamana izin verir. Örnek: /sethome farm - sonra /home farm ile ışınlan.\\n\\n&e/spawn&r | Bu seni ana dünyanın başlangıç noktasına ışınlayacaktır.\\n\\n&e/rtp&r | Rastgele Işınlanma' sizi dünyada rastgele bir yere ışınlar.\\n\\nNot: Bu komutların bekleme süreleri ve sınırları vardır. Bunları değiştirmek istersen, burada bulabileceğin config dosyasını düzenleyebilirsin:\\n\\n - Tek Oyuncu için | &osaves/(kaydın adı)/serverconfig/ftbessentials.snbt&r\\n\\n - Sunucular için | &oworld/serverconfig/ftbessentials.snbt&r"]
-	quest.766C80E5D7B7A916.quest_subtitle: "Birini seç! (Pick one!)"
 	quest.766EEB89C6DF3575.quest_desc: ["Eternal Stella, Demircilik Masasında bir Eşya ile birleştirilerek o Eşyayı Kırılmaz yapmak için kullanılabilir. Ya da Alaşım Aletler yapmak için kullanabilirsin! \\n\\nİlk olarak, içinde bol miktarda Malzeme bulunan bir Tier 3 Forge'a ihtiyacın olacak. \\n\\nSonra, 3 Xpetrified Orb'a ihtiyacın olacak. Bunları elde etmek için bir Black Hole Eşyasıyla beslemen gerekir. \\n\\nAyrıca, Kazman gereken bir Stellarite Piece var! Ve &6AllTheModium Külçesi&r."]
 	quest.7678B5DD1339833E.quest_desc: ["Güneş Paneli, güneşe doğrudan erişim sağlandığında FE üretir. Ancak, önündeki engelleri görmezden gelmek için &7Ender'in Lensi&r kullanabilirsin."]
 	quest.76C63670624C3C56.quest_desc: ["&c&lGenerator Galore&r bize tonlarca yararlı ve basit Güç Jeneratörleri sunuyor!  \\n\\nHatta bazıları daha güçlü olmak için birbirleriyle birleştirilebilir. \\n\\nOnlar için bir Görev sayfası var. Sadece &7&lIron Furnaces&r ile oda arkadaşları."]
@@ -1766,8 +1721,6 @@
 	quest.7C1D407CF67786F6.title: "&fAethermancer Kıyafetleri"
 	quest.7C2ED69E07988DF4.quest_desc: ["Orijinal &2&lMinecraft&r Sandalyesi, merdivenler. \\n\\nModlu &2&lMinecraft&r'a hoş geldin, dekorasyon için merdivenlerden çok daha fazlasına sahibiz. \\n\\nDekorasyon ekleyen onlarca mod var ve dekorasyon için kullanılabilecek eşyalar ekleyen daha da fazlası var!"]
 	quest.7C2ED69E07988DF4.title: "Dekorasyon!"
-	quest.7C3D763CF22D167A.quest_desc: ["Starlight Charger, \"Star Charged\" büyüsü ile malzemeleri \"büyüleyebilir\".\\n\\nOrtasında Starlight Charger bulunan bir yapı gece gökyüzüne bakacak şekilde inşa edilmelidir. Sadece gece boyunca Starlight Gücü kazanır.\\n\\nCharger, her köşesinde bir Sütun olacak şekilde 7x7'lik bir yapının ortasına yerleştirilmelidir. Her sütunda \"Starlight Charger Başlığı\" bulunmalıdır.\\n\\nAyrıca malzeme başına bir charger catalyst gerektirir."]
-	quest.7C3D763CF22D167A.quest_subtitle: "Malzemelerin \"Büyülenmesi\""
 	quest.7C3F65B5DAC7E57B.quest_desc: ["&dShadow Glaive&r'ler, &6Relic&r'den daha fazla Silahtır. İlk Yetenek sadece 1 &dGlaive&r fırlatmaktır. Bir yaratığa çarptıktan sonra, diğer yaratıklara geri sıçrar ve belki de sana geri döner. Daha fazla hasar, sıçrama ve daha hızlı şarj için yükseltebilirsin. \\n \\nİkinci Yetenek, tüm şarjlarını dev bir &dtestere&r salmak için kullanır! Çok havalı, denemeni tavsiye ederim!"]
 	quest.7C3F65B5DAC7E57B.quest_subtitle: "End Şehirleri ve End Gemilerinde Bulunur"
 	quest.7C9154EF6068BE27.quest_desc: ["Teknik olarak Ezici'yi &6&lATM Yıldızı&r'nı 5 &6Yıldız Parçası&r'na dönüştürmek içinde kullanabilirsin... \\n\\nAma yeni &6&lYıldız&r yapmak için 262 tanesine ihtiyacın olacak... \\n\\nÖyleyse neden yapasın ki?"]
@@ -1788,7 +1741,6 @@
 		"{image:atm:textures/questpics/allthemodium/all_armor_vib.png width:100 height:175 align:center}"
 	]
 	quest.7DE2154159D273C3.title: "&3Vibranium Zırhı"
-	quest.7E13007340A818C5.quest_desc: ["Bu, Starlight Charger için Tier 1 Sütun Başlığıdır."]
 	quest.7E4367252A39BE6C.quest_desc: ["&c&lPowah&r güçle ilgili bir moddur! FE gibi Güç üreterek &5&lMekanism&r ya da &lIndustrial Foregoing&r gibi diğer Modlardaki Makineleri kullanmak için onları enerjilendirir! \\n\\nYapman gereken farklı Kademeler var ve tabii ki &6&lYıldız&r için sonuncu kademesine ihtiyacımız olacak!"]
 	quest.7E49C985A0433B20.quest_desc: ["&d&lArs Nouveau&r çok eğlenceli bir büyü Modu ve beraberinde kendi Ahşap grubunu getiriyor! \\n\\nArchwood, çoğu Biyomda var ama çoğunlukla Archwood Biyomunda ortaya çıkan 5 farklı renkte ağaçla gelir!"]
 	quest.7E49C985A0433B20.title: "&d&lArs Nouveau&r Kütükleri"

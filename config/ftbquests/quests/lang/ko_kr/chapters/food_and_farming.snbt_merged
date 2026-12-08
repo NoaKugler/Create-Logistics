@@ -1,7 +1,4 @@
 {
-	quest.04D0543FE2820F64.quest_desc: ["아마 실은 일반 실을 대체하여 사용할 수 있습니다."]
-	quest.04D0543FE2820F64.quest_subtitle: "어쨌든 누가 거미가 필요하대?"
-	quest.04D0543FE2820F64.title: "아마 실"
 	quest.0893EFCAC7031FEA.quest_desc: ["우유와 계란이 준비되었다면 케이크를 구울 시간입니다."]
 	quest.0893EFCAC7031FEA.quest_subtitle: "케이크를 갖고, 먹어 보세요"
 	quest.0A1C2A7A8617D3E4.quest_subtitle: "스피드러너들이 이 물건을 좋아합니다"
@@ -63,8 +60,6 @@
 	quest.47764EFC822E462A.title: "병 속의 소"
 	quest.511562EA5811306B.title: "다이아몬드 낚싯대"
 	quest.55C4824DAD905512.quest_desc: ["이 퀘스트는 &6AllTheMods Staff&r 또는 AllTheMods 모드팩에서 사용하기 위해 &2커뮤니티 기여자&r가 작성했습니다.\\n\\n모든 &6AllTheMods&r 팩은 &eAll Rights Reserved&r에 따라 라이선스가 부여되므로, 이 퀘스트는 &6AllTheMods Team&r에서 명시적인 허가 없이 출시되지 않은 공개 팩에서 사용할 수 없습니다.\\n\\n이 퀘스트는 의도적으로 숨겨져 있습니다. 이 메시지가 보인다면 편집 모드에 있는 것입니다."]
-	quest.56550CD12C681B0F.quest_desc: ["&2아마 씨앗&r은 잔디 밭에서 자라는 것을 찾을 수 있습니다. 아마는 초반 게임에서 많은 실이 필요할 때 유용합니다."]
-	quest.56550CD12C681B0F.quest_subtitle: "아마 켜짐, 아마 꺼짐"
 	quest.58495CFBF4F20CE9.quest_desc: ["이것은 주방 카운터와 똑같이 작동하지만, 공중에 있습니다.\\n\\n그리고 그 위에 물건을 올려놓을 수 없습니다."]
 	quest.58495CFBF4F20CE9.quest_subtitle: "활동할 공간이 정말 많네!"
 	quest.58495CFBF4F20CE9.title: "훨씬 더 많은 저장 공간"

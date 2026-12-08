@@ -152,21 +152,6 @@ ServerEvents.recipes(allthemods => {
 
   //mekCrushing({item: 'mod:item', count: 0}, {item/tag: 'mod:item/tag', count: 0}, 'id');
   mekCrushing(
-    {item: 'silentgear:blaze_gold_dust'},
-    {item: 'silentgear:blaze_gold_ingot'},
-    'blaze_gold_ingot_to_dust'
-  )
-  mekCrushing(
-    {item: 'silentgear:azure_electrum_dust'},
-    {item: 'silentgear:azure_electrum_ingot'},
-    'azure_electrum_ingot_to_dust'
-  )
-  mekCrushing(
-    {item: 'silentgear:crimson_steel_dust'},
-    {item: 'silentgear:crimson_steel_ingot'},
-    'crimson_steel_ingot_to_dust'
-  )
-  mekCrushing(
     {item:'extendedae:entro_dust'},
     {item:'extendedae:entro_crystal'},
     'entro_crystal_to_dust'
@@ -180,7 +165,6 @@ ServerEvents.recipes(allthemods => {
   mekEnriching({item: 'powah:uraninite_raw', count: 2}, {tag: 'c:ores/uraninite_poor'}, 'uraninite_poor_to_raw')
   mekEnriching({item: 'powah:uraninite_raw', count: 4}, {tag: 'c:ores/uraninite_regular'}, 'uraninite_regular_to_raw')
   mekEnriching({item: 'powah:uraninite_raw', count: 6}, {tag: 'c:ores/uraninite_dense'}, 'uraninite_dense_to_raw')
-  mekEnriching({item: 'silentgear:bort', count: 3}, {tag: 'c:ores/bort'}, 'bort_ore_to_bort')
   mekEnriching({item: 'actuallyadditions:black_quartz', count: 2}, {tag: 'c:ores/black_quartz'}, 'black_quartz_ore_to_black_quartz')
 
   global.xycraftColours.forEach(colour => {

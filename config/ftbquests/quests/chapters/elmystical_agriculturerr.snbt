@@ -553,22 +553,6 @@
 		}
 		{
 			height: 1.0d
-			image: "silentgear:item/crimson_iron_ingot"
-			rotation: 0.0d
-			width: 1.0d
-			x: 18.5d
-			y: -9.375d
-		}
-		{
-			height: 1.0d
-			image: "silentgear:item/azure_silver_ingot"
-			rotation: 0.0d
-			width: 1.0d
-			x: 21.5d
-			y: -9.375d
-		}
-		{
-			height: 1.0d
 			image: "alltheores:item/constantan_ingot"
 			rotation: 0.0d
 			width: 1.0d
@@ -5239,62 +5223,6 @@
 			}]
 			x: 19.5d
 			y: -10.375d
-		}
-		{
-			dependencies: [
-				"76071C22A73A2026"
-				"0B37355262121DD5"
-			]
-			id: "41D246E896BD791F"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "619E7C2DD32C5039"
-					table_id: 7270734658375550536L
-					type: "random"
-				}
-				{
-					id: "33BF6FCD37154ADD"
-					type: "xp"
-					xp: 100
-				}
-			]
-			shape: "diamond"
-			tasks: [{
-				id: "0DF2711915D23139"
-				item: { count: 1, id: "mysticalagriculture:azure_silver_seeds" }
-				type: "item"
-			}]
-			x: 20.5d
-			y: -9.375d
-		}
-		{
-			dependencies: [
-				"76071C22A73A2026"
-				"0B37355262121DD5"
-			]
-			id: "66B503EB65475B98"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "7F128B172666D558"
-					table_id: 7270734658375550536L
-					type: "random"
-				}
-				{
-					id: "71BA3480B0300B9D"
-					type: "xp"
-					xp: 100
-				}
-			]
-			shape: "diamond"
-			tasks: [{
-				id: "54C528490FDCAEF4"
-				item: { count: 1, id: "mysticalagriculture:crimson_iron_seeds" }
-				type: "item"
-			}]
-			x: 19.5d
-			y: -9.375d
 		}
 		{
 			dependencies: [

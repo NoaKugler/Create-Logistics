@@ -13,7 +13,6 @@
 	chapter.1B175B2C955D8395.title: "Allthemodium"
 	chapter.1B8E80D09BFBD0C0.title: "Eidolon: Repraised"
 	chapter.1BE666F01EFFC00D.title: "Tips og triks"
-	chapter.1D42B373285DEF81.title: "Silent Gear"
 	chapter.1DB294A8F8686321.title: "Grunnleggende lagring"
 	chapter.220BE62A7F8EA359.title: "Nullpunktsmodul"
 	chapter.23983F4DC524B14B.title: "Mekanism"
@@ -55,7 +54,6 @@
 	chapter_group.6614EE2378B8AFB9.title: "Ressurser"
 	chapter_group.752CDE464613A1ED.title: "Utforskning"
 	quest.001DE8028CAF0A08.quest_subtitle: "shhhhh... too loud...."
-	quest.002D65E4D7E8F62B.title: "Tier 2 Grader Catalyst"
 	quest.00611844AFD5C31E.quest_desc: [
 		"While the Inscriber and Charger will natively accept RF/FE, the vast majority of an ME network uses its own dedicated power system called AE. "
 		""
@@ -208,8 +206,6 @@
 		"&9Crafting On A Stick&r adds portable versions of some of your favorite crafting tables! This is a must have in the early game."
 	]
 	quest.0790D3BB481162A6.title: "Crafting..... på en pinne"
-	quest.083ABBA1C45FF960.quest_subtitle: "It's a Lawn Mower."
-	quest.083ABBA1C45FF960.title: "Sickle Blueprint"
 	quest.083D458032F0325C.quest_desc: ["The &bME Export Bus&f periodically spits items in its whitelist filter out to whatever external storage the bus is facing. Unlike the Import Bus, the Export Bus cannot work without being filtered."]
 	quest.083D458032F0325C.quest_subtitle: "The O"
 	quest.083D458032F0325C.title: "ME Export Bus"
@@ -228,13 +224,6 @@
 	quest.09223F02621781BF.quest_subtitle: "Iron + Mason"
 	quest.09223F02621781BF.title: "Silver Bee"
 	quest.092A23FDA5D50812.title: "Turtle Seeds"
-	quest.0947B4ED95B0267E.quest_desc: [
-		"Coats an item or tool. "
-		""
-		"Netherite makes a great coating material."
-	]
-	quest.0947B4ED95B0267E.quest_subtitle: "Totally not just for Netherite."
-	quest.0947B4ED95B0267E.title: "Coating Blueprint"
 	quest.094D28B7A0170039.quest_desc: [
 		"Will pick up items and bring them back to its hive."
 		""
@@ -326,9 +315,6 @@
 		""
 		"You can use it to copy buildings or to share them with others!"
 	]
-	quest.0D26E5EF6CFCFDBF.quest_desc: ["Higher Durability than a dagger, but lower damage and speed."]
-	quest.0D26E5EF6CFCFDBF.quest_subtitle: "Stabby."
-	quest.0D26E5EF6CFCFDBF.title: "Knife Blueprint"
 	quest.0D330FAD6C993DBC.quest_desc: [
 		"This is the next upgrade to your Spellbook!"
 		""
@@ -342,13 +328,6 @@
 	quest.0D6D45DBA64E612D.title: "Maximum Spawn Delay"
 	quest.0D97CDE92F3B1A83.quest_subtitle: "Lead + Diamond/Platinum"
 	quest.0D97CDE92F3B1A83.title: "Enderium Bee"
-	quest.0DF4B01CC5B49E4E.quest_desc: [
-		"Everyone loves the sword. "
-		""
-		"With this blueprint, you can make the basic sword! Reliable damage, reliable speed."
-	]
-	quest.0DF4B01CC5B49E4E.quest_subtitle: "Ol' Reliable"
-	quest.0DF4B01CC5B49E4E.title: "Sword Blueprint"
 	quest.0E02CE4469FCA4C9.quest_desc: ["Redstone Activation gives your spawner an on/off switch. Without Redstone Power it will not spawn."]
 	quest.0E02CE4469FCA4C9.title: "Redstone Active"
 	quest.0E057B7F76401421.quest_subtitle: "The First Upgrade"
@@ -433,7 +412,6 @@
 	quest.0FB1FC640471363A.quest_subtitle: "Lapis + Emerald"
 	quest.0FB1FC640471363A.title: "Experience Bee"
 	quest.0FD62827710F0AC6.quest_desc: ["The &cMagmator&r will generate FE when supplied with Lava."]
-	quest.0FEAD3CA2CC4A8B1.title: "Tier 3 Starlight Charger Catalyst"
 	quest.0FFF2BEE5D8EBE12.title: "Reactor (Niotic)"
 	quest.100ACB5C8A359BF0.quest_desc: ["Breed a Redstone Bee with a Blue Banded Bee to get a Lapis Bee!"]
 	quest.100ACB5C8A359BF0.quest_subtitle: "Redstone + Blue Banded"
@@ -481,15 +459,6 @@
 	quest.117241986C99E475.title: "Redstone Bees"
 	quest.1178E4123E8818E2.quest_desc: ["Sandstorm in a bottle is an item you wear for a special effect. It goes in the Belt slot and when you press default X you will turn into a sandstorm. It is solely for movement, as you can fly for a little bit, it doesn't deal damage or reflect it, just movement. It doesn't negate fall damage though so careful when you get out of it."]
 	quest.1178E4123E8818E2.title: "Bottle O' Sandstorm"
-	quest.11B0B93D725ABE43.quest_desc: [
-		"Silent Gear items can be repaired using a &9Repair Kit&r. "
-		""
-		"To repair an item, place the Repair Kit into a crafting table, then place the materials needed to repair the tool inside the table with it. This will 'fill' the Repair Kit. "
-		""
-		"To repair the tool, combine the filled Repair Kit with the tool you'd like to repair in a crafting grid."
-	]
-	quest.11B0B93D725ABE43.quest_subtitle: "Your First Repair Kit"
-	quest.11B0B93D725ABE43.title: "Repairing Items"
 	quest.11D09E918015355C.quest_desc: [
 		"&aMekanism's&r Heat Generator is a different take on basic power production. It has two modes of creating power: "
 		""
@@ -607,13 +576,6 @@
 	quest.155A843A562DB7C4.title: "Zombie Seeds"
 	quest.156FF8B7B724DC38.quest_subtitle: "Adds a filter for items being pumped in or out of the backpack."
 	quest.156FF8B7B724DC38.title: "Filter Upgrade"
-	quest.158B24939A269D83.quest_desc: [
-		"The tip upgrade is used to increase the mining level of the tool. "
-		""
-		"For example: If you have an iron pickaxe with 1 diamond, you can make a Diamond Tip Upgrade, and place it on your pickaxe. This will allow it to mine obsidian, as well as give it a stat boost."
-	]
-	quest.158B24939A269D83.quest_subtitle: "For when you didn't find 3 diamonds."
-	quest.158B24939A269D83.title: "Tip Upgrade Blueprint"
 	quest.15CD4BFDC56E9510.title: "&eAdvanced Tool Swapper Upgrade&r"
 	quest.15D764CAF047EA7A.title: "&cTertium Armor&r"
 	quest.1609BF52108238B0.title: "Stone Seeds"
@@ -870,7 +832,6 @@
 		"Tip: Don't use all of your templates in one go! You can create duplicates by using the recipe to create another."
 	]
 	quest.1E1EB7DC19DDCFB7.title: "&6Netherite Template&r"
-	quest.1E2F1E036716C031.title: "Slingshot Blueprint"
 	quest.1E3471513C75CC54.quest_desc: [
 		"If you leave a bucket of blood on the ground long enough, it will dry into &cHardened Blood&r."
 		""
@@ -883,7 +844,6 @@
 	quest.1E499F94A2A193E1.quest_subtitle: "Adds a blasting GUI to the backpack."
 	quest.1E499F94A2A193E1.title: "Blasting Upgrade"
 	quest.1E7DC8E0493BE99E.title: "Water Seeds"
-	quest.1E8357755479E259.title: "Crossbow Blueprint"
 	quest.1E9B2D814F50A265.quest_desc: ["The &n&5Encased Fan&r is used to pull/push items and entities if you spin it. The arrow will show you the direction it's facing and the rotation direction will determine if it pushes or pulls."]
 	quest.1E9BD4B74DAEA9FC.quest_desc: ["To attract Bees to this nest, you'll need Popped Chorus Fruit instead of Honey Treats."]
 	quest.1E9BD4B74DAEA9FC.quest_subtitle: "Lures in Ender Bees when placed in the End"
@@ -932,8 +892,6 @@
 	]
 	quest.2077D64428E9C067.quest_subtitle: "This has a use outside of crafting cables."
 	quest.2077D64428E9C067.title: "Forgot to Mention"
-	quest.2098D8BFADB55D2A.title: "Lining Blueprint"
-	quest.21234BB40DB05C78.title: "Bracelet Blueprint"
 	quest.212EF8601746C500.title: "&9Imperium Apple&r"
 	quest.2182492BCC1B33D8.quest_desc: [
 		"When installed in a hive, it gives a 5% chance for a new baby bee to be spawned every time honey is delivered."
@@ -960,8 +918,6 @@
 		"Source can also be moved with buckets, or by breaking and picking up Source Jars."
 	]
 	quest.227DBA8836021B0B.quest_subtitle: "Storing Source"
-	quest.22A0A9C81A5C85A1.quest_subtitle: "It holds everything together."
-	quest.22A0A9C81A5C85A1.title: "Binding Blueprint"
 	quest.22C4318523A43B49.quest_desc: [
 		"&eTerminals&f provide access to any of the contents of an ME network. The standard &eME Terminal&f simply lists everything in the network as one large grid to pull from and insert into, akin to a single inventory. "
 		""
@@ -969,7 +925,6 @@
 	]
 	quest.22C4318523A43B49.quest_subtitle: "[Linux user joke goes here]"
 	quest.22C4318523A43B49.title: "Terminals"
-	quest.22C51025DC42CDE2.title: "Leggings Blueprint"
 	quest.234DC1702333EB18.quest_desc: ["The &dAEInfinityBooster&f add-on provides two bespoke wireless boosters allowing for infinite connectivity range, with optional cross-dimensional support."]
 	quest.234DC1702333EB18.quest_subtitle: "I'm not writing the Toy Story line"
 	quest.234DC1702333EB18.title: "AEInfinityBooster"
@@ -989,8 +944,6 @@
 	quest.25DBA00422301EDC.title: "4M Storage Component"
 	quest.25EFC21A3C48E0B6.title: "Tier: &2Spirited&r"
 	quest.260F9C98DC2E485B.title: "Blaze Seeds"
-	quest.262036FE8E87F50A.quest_subtitle: "3x3 Mining"
-	quest.262036FE8E87F50A.title: "Hammer Blueprint"
 	quest.264BFB8C5F79616F.quest_desc: ["Placing a Snow Nest in a snowy biome will lure in a Sweat Bee."]
 	quest.264BFB8C5F79616F.quest_subtitle: "Lures the Sweat Bee in Cold Biomes"
 	quest.26988E22BD019628.title: "&eAuto-Blasting Upgrade&r"
@@ -1055,8 +1008,6 @@
 	]
 	quest.28E60192912BEBAD.title: "&aEasy Villagers&r"
 	quest.290FAB3DE8FD04E7.quest_desc: ["Works like the &aMace of Distortion&r, except it causes an AoE explosion instead."]
-	quest.29131C3532610ADF.quest_desc: ["This is a Tier 2 Pillar Cap for the Starlight Charger structure."]
-	quest.29131C3532610ADF.title: "Tier 2 Starlight Charger Pillar Cap"
 	quest.291C76140DE97E3C.quest_desc: ["Ignitium is like Netherite but takes actual skill to get it. The &bIgnis&r will only drop 1 so get good use of it. You can use it to upgrade your netherite armor or use it to make 2 weapons."]
 	quest.291C76140DE97E3C.quest_subtitle: "Better than Netherite?!?!?!"
 	quest.291C76140DE97E3C.title: "Ignitium"
@@ -1116,7 +1067,6 @@
 	]
 	quest.2BE538246C672689.quest_subtitle: "Allthemodium + Vibranium"
 	quest.2BE538246C672689.title: "Unobtainium Bee"
-	quest.2BF119DD5D977409.title: "Tier 2 Starlight Charger Catalyst"
 	quest.2C04B3BA507D5673.quest_desc: [
 		"&bPatterns&f are what hold an encoded recipe to be fulfilled by a Pattern Provider. To encode a recipe onto a Pattern, the &bME Pattern Encoding Terminal&f must be used. "
 		""
@@ -1172,8 +1122,6 @@
 		"{image:atm:textures/questpics/flux/flux_ui.png width:125 height:150 align:1}"
 	]
 	quest.2EB7784D5296F410.title: "The Flux Networks UI"
-	quest.2EB96FF06627FD9A.quest_subtitle: "Breaks down items into their components."
-	quest.2EB96FF06627FD9A.title: "Salvager"
 	quest.2EC9668ED4EA47CB.quest_desc: [
 		"This quest only requires you to make one Diamond tool or armor piece, but it's probably good to get a full set! "
 		""
@@ -1349,7 +1297,6 @@
 	]
 	quest.35CC898E0E49FE58.quest_subtitle: "The Ultimate Wireless Power Solution"
 	quest.35CC898E0E49FE58.title: "Flux Networks"
-	quest.35E8C65CCA676E76.title: "Chestplate Blueprint"
 	quest.35E8F1CC0080E45E.quest_subtitle: "Feed a Diamond Bee a Ruby!"
 	quest.35E8F1CC0080E45E.title: "RuBee"
 	quest.35EAB77C195E594E.quest_subtitle: "Feed a Diamond Bee Amethyst"
@@ -1399,9 +1346,6 @@
 	quest.371A382CF1DDF2B2.title: "Capacity Card"
 	quest.371E09ED2A3F6BDC.quest_subtitle: "Spawns in empty Advanced Beehives in a dark place"
 	quest.371E09ED2A3F6BDC.title: "ZomBee"
-	quest.3722B43822F80470.quest_desc: ["Slightly faster than a sword, but lower damage."]
-	quest.3722B43822F80470.quest_subtitle: "Release Your Inner Samurai"
-	quest.3722B43822F80470.title: "Katana Blueprint"
 	quest.37367101B3DAA70F.quest_desc: ["The Ashy Mining Bee is spawned from a Dirt, Gravel, or Sand Nest."]
 	quest.37367101B3DAA70F.quest_subtitle: "Spawns from a Dirt Nest"
 	quest.378BF828DC931F0C.quest_desc: [
@@ -1435,28 +1379,17 @@
 		"To do this, you will be collecting 'data' on mobs, then running simulations from the data to create their drops!"
 	]
 	quest.37EBB8E0D6E5F821.title: "Welcome to &9Hostile Neural Networks&r!"
-	quest.3844877F6C1AFE77.title: "Arrow Blueprint"
 	quest.38A77DBAD24C4B53.title: "Rabbit Seeds"
 	quest.3917DECAEF56A06A.quest_desc: ["&fTier 2&r is the stone pickaxe level. It's almost only for mining Iron items."]
 	quest.3917DECAEF56A06A.title: "&fHarvest Tier 2&r"
 	quest.392EAE8BE71510C1.quest_desc: ["The Barren Wasteland of the &5End&r now has 1 more resident. Besides the Ender Dragon though."]
 	quest.392EAE8BE71510C1.title: "&5End&r: Land of 1 lonely boss"
-	quest.3930404D5C8B44EB.quest_desc: [
-		"This is used to create custom alloys. "
-		""
-		"It is also the only way to get Tyrian Steel!"
-	]
-	quest.3930404D5C8B44EB.quest_subtitle: "Combines Materials"
-	quest.3930404D5C8B44EB.title: "Metal Alloyer"
 	quest.397E2D14BDE7DED0.quest_subtitle: "Lumber and Quarry Bees will give Blocks instead of Chips"
 	quest.399882F3C51DD282.quest_subtitle: "Feed a Skeletal Bee a Withered Rose"
 	quest.399882F3C51DD282.title: "Withered Bee"
 	quest.39A19138C501B16F.quest_desc: ["You can lure these bees in using a Slimy Nest in a swamp biome."]
 	quest.39A19138C501B16F.quest_subtitle: "&9Requires Slimy Nest"
 	quest.39A19138C501B16F.title: "Slimy Bee"
-	quest.39B85DB54B1037FE.quest_desc: ["More damage than a sword, but slower."]
-	quest.39B85DB54B1037FE.quest_subtitle: "Thicc Sword"
-	quest.39B85DB54B1037FE.title: "Machete Blueprint"
 	quest.3A1D07AED2A841E4.quest_subtitle: "Auto-smelt items in the backpack."
 	quest.3A1D07AED2A841E4.title: "&eAuto-Smelting Upgrade&r"
 	quest.3ADCAD65EA6900BA.quest_desc: [
@@ -1472,8 +1405,6 @@
 	quest.3B42CCC19D23EC6D.quest_desc: ["The second tier of storage component, providing &e4096&f bytes of storage."]
 	quest.3B42CCC19D23EC6D.quest_subtitle: "x4"
 	quest.3B42CCC19D23EC6D.title: "4k Storage Component"
-	quest.3B560B2ECE331CAF.quest_desc: ["This is a Tier 3 Pillar Cap for the Starlight Charger structure."]
-	quest.3B560B2ECE331CAF.title: "Tier 3 Starlight Charger Pillar Cap"
 	quest.3B570B3DB5F6D2CB.quest_subtitle: "x16 Storage Upgrade"
 	quest.3B570B3DB5F6D2CB.title: "&eGold Upgrade&r"
 	quest.3B88D58B11B5DC78.quest_subtitle: "&5Tier 4&r"
@@ -1514,9 +1445,6 @@
 	quest.3CE3D9245F8EC005.quest_desc: ["The fourth MEGA tier of storage component, providing &e67108864&f (65536k) bytes of storage."]
 	quest.3CE3D9245F8EC005.title: "64M Storage Component"
 	quest.3D2A03EB2B91E9C1.quest_desc: ["The &n&5Chute&r is used to insert/extract from inventories, or to place/take items from a belt."]
-	quest.3D2C6FF462B17205.quest_desc: [" Low damage, very high attack speed. Reduces the invincibility time of the target."]
-	quest.3D2C6FF462B17205.quest_subtitle: "Stabby Stabby"
-	quest.3D2C6FF462B17205.title: "Dagger Blueprint"
 	quest.3D41D0092D94636B.quest_desc: [
 		"What if I told you that the Demon's Fruit is flammable?"
 		""
@@ -1619,9 +1547,6 @@
 		""
 		"To deselect a block, L-Click it with the Arm in your hand."
 	]
-	quest.3F39BEB788175CEF.quest_subtitle: "3x3 Digging!"
-	quest.3F39BEB788175CEF.title: "Excavator Blueprint"
-	quest.3F56A5253D477B97.title: "Fletching Blueprint"
 	quest.3F663416E824720C.quest_desc: ["&n&5Casings&r are used as a crafting ingredient for most blocks."]
 	quest.3FD702B5AB006402.quest_desc: [
 		"Have you ever wanted to just hover everywhere you go?"
@@ -1637,9 +1562,6 @@
 	quest.4007DFA7CC3A5FF2.title: "Upgrade Base"
 	quest.40096ED0B04C3EC5.quest_desc: ["The must-need for all Spawners. When it says ignores all conditions, it means most. Ignores light levels, blocks needing for spawning, and biomes. Space conditions are still needed though, like slimes needing 3x3 area to spawn, and same goes with players needing to be nearby."]
 	quest.40096ED0B04C3EC5.title: "Ignore All Conditions"
-	quest.405DCD3E36232EEA.quest_desc: ["Less damage than a sword, but longer reach."]
-	quest.405DCD3E36232EEA.quest_subtitle: "Release Your Inner Spartan"
-	quest.405DCD3E36232EEA.title: "Spear Blueprint"
 	quest.40888A2C17D8FFF6.quest_desc: [
 		"Using the Blood Infuser, you can create &cUndead Saplings&r that grow into &dUndead Trees&r."
 		""
@@ -1675,8 +1597,6 @@
 	quest.41C0948CD9D50322.title: "Bounty-tavlen"
 	quest.41CF7CAEE4F60CCD.quest_desc: ["When placed in the Nether and given Glowstone, the Glowstone Nest will lure in a Glowing Bee."]
 	quest.41CF7CAEE4F60CCD.quest_subtitle: "Lures a Glowing Bee in the Nether"
-	quest.427516AA3E8C9442.quest_subtitle: "Versatile Hoe"
-	quest.427516AA3E8C9442.title: "Mattock Blueprint"
 	quest.427C3AFC0FF131CD.title: "Fluids"
 	quest.42822B1E8A53D051.quest_subtitle: "Drep 5 Skeles"
 	quest.42822B1E8A53D051.title: "&l&9Overworld Bounty:&r&e Skeles"
@@ -1744,7 +1664,6 @@
 	]
 	quest.460A8F17F3ED6CAF.quest_subtitle: "The first MEGAbyte."
 	quest.460A8F17F3ED6CAF.title: "1M Storage Component"
-	quest.462C1F75A2FB9F02.title: "Fishing Rod Blueprint"
 	quest.465B08461B460DAC.quest_desc: ["&dEndermaptera&r are the cockroaches of the End. They live in and around the &dRuined Citadel&r. They have the least health of any Cataclysm mobs at 8 Hearts and only 1 attack. They will drop Void Jaws which can be used to craft Void Scatter Arrows. You can test what they do yourself."]
 	quest.465B08461B460DAC.title: "&dEndermaptera aka End Cockroaches&r"
 	quest.46CC8E7ED59F51D2.quest_desc: ["Tidal Claws are a confirmed drop from &5The Leviathan&r. It has two modes, attack and grapple. Attack is with left click, grapple is with right click. When you use its attack it will launch the claw and go through max of 5 mobs. Dealing damage and giving abyssal curse which will continue to damage them. The grapple does similar but will latch on to whatever is in range and pull you toward it. There's no durability so enjoy it forever!"]
@@ -1809,7 +1728,6 @@
 	quest.4897C7BB3139C6C6.title: "Farmer Bee"
 	quest.48BE7DAC5082044D.quest_desc: ["The Stressometer will show you how stressed the system is when you connect it."]
 	quest.48BF71269DEA1AB1.title: "&4Supremium Farmland&r"
-	quest.48D358470A019E7A.title: "Tier 1 Starlight Charger Catalyst"
 	quest.48DC9E8E9D21A2FA.quest_desc: [
 		"Mekanism provides several ways to make power using renewable resources. "
 		""
@@ -2056,7 +1974,6 @@
 	quest.52672B7FFFD51D16.title: "Stonecutter Upgrade"
 	quest.52B22C07818981D0.quest_subtitle: "Copper + Nickel"
 	quest.52B22C07818981D0.title: "Constantan Bee"
-	quest.52CDB46F6CBF007B.title: "Shovel Blueprint"
 	quest.52E59FCB39D66BCF.quest_desc: [
 		"One of the best options for \\\"Passive Power\\\", the &9Thermal Generator&r will produce FE when placed over a &cHeat Source&r and given a steady supply of water."
 		""
@@ -2239,7 +2156,6 @@
 		"Place these around your Budding Crystals, give them some power, and watch your crystals grow!"
 	]
 	quest.5AA3E5DFECB4AC4D.title: "Growth Accelerator"
-	quest.5AB8651FCB1E2F72.title: "Elytra Blueprint"
 	quest.5AC1BE754210429E.quest_desc: ["Hvis du vil lage et lag for deg og vennene dine, bruk kommandoen &a/ftbteams party create (navn på team)&r for å lage laget!    "]
 	quest.5AC1BE754210429E.title: "Opprette et team"
 	quest.5AC497F76A086A5C.quest_subtitle: "Drep 5 Witches"
@@ -2445,8 +2361,6 @@
 	quest.635620A03E3505BF.title: "But....Cows can't be sheared..."
 	quest.63AE4568375DD1BF.quest_desc: ["With &dGarmonbozia&r, we can now create our own &aEnvironmental Accumulator&r. That's a lot to type out, I'm gonna be honest."]
 	quest.63AE4568375DD1BF.title: "Our Own Weather Accumulator"
-	quest.63CAD77A4488F2CE.quest_subtitle: "The All In One Tool"
-	quest.63CAD77A4488F2CE.title: "Paxel Blueprint"
 	quest.63DD7F5A4441ACE7.quest_desc: [
 		"Tier 2 Glyphs require 5 levels of experience to be made."
 		""
@@ -2478,8 +2392,6 @@
 		"Once you've created your pool of blood, toss in a &9Dark Gem&r to infuse it."
 	]
 	quest.64EC182B81BD8B86.title: "&dInfusing Gems with&r &cBlood&r"
-	quest.657B3116A6419420.quest_subtitle: "Create your own Handle!"
-	quest.657B3116A6419420.title: "Tool Rod Blueprint"
 	quest.6581D4AF1A6DE230.quest_desc: [
 		"Demons like Candles. I think."
 		""
@@ -2509,7 +2421,6 @@
 		"Note: You only have to make one of the items to complete the quest."
 	]
 	quest.672134A1A620EEAB.title: "Power Storage"
-	quest.67216EC5274F08B9.title: "Shears Blueprint"
 	quest.67482ED4B18F828D.quest_subtitle: "Iron + Neon Cuckoo"
 	quest.67482ED4B18F828D.title: "Osmium Bee"
 	quest.674E2690D66ECD6E.quest_desc: [
@@ -2570,8 +2481,6 @@
 	quest.68B0B3DAF1145191.title: "First Things First"
 	quest.68CE30097BADE20E.quest_desc: ["Right-clicking on a Nest of the type you are looking for will point you in the direction of another!"]
 	quest.68CE30097BADE20E.title: "Finding Nests"
-	quest.6912C0E3D092DD27.title: "Boots Blueprint"
-	quest.69383DA579901E7E.title: "Axe Blueprint"
 	quest.6950FC974624C6AA.title: "Silver Seeds"
 	quest.698A959C9E449592.quest_desc: [
 		"The next step of progression is to make an Iron Pickaxe. "
@@ -2605,15 +2514,6 @@
 	quest.6A2B2C5E2ADCE366.quest_desc: ["Sophisticated Backpacks offer upgradable backpacks that can also use filters to add nifty features!"]
 	quest.6A2B2C5E2ADCE366.quest_subtitle: "Sophisticated Backpacks"
 	quest.6A2B2C5E2ADCE366.title: "Backpack"
-	quest.6A393C7A24899E3E.quest_desc: [
-		"Placing an ingot in this with a Grader Catalyst will give the material a grade. "
-		""
-		"The better the grade, the better the stats are on the material. "
-		""
-		"The best grade is MAX. "
-	]
-	quest.6A393C7A24899E3E.quest_subtitle: "The Material Tester"
-	quest.6A393C7A24899E3E.title: "Material Grader"
 	quest.6A497B063CF32A5C.quest_desc: ["The Piglich Heart is dropped by... well the Piglich. It can be used to increase the amount of mobs that CAN spawn from a spawner. The Mobs spawned is random with a Maximum amount determined by the Piglich Hearts. It goes up or down by 1 for each heart to a maximum of 8."]
 	quest.6A497B063CF32A5C.title: "Spawn Count"
 	quest.6B2027DA7AA6FF34.quest_desc: [
@@ -2630,13 +2530,10 @@
 	quest.6B511C8B572E8940.quest_subtitle: "Mage Power"
 	quest.6B5BC33667C782EC.quest_desc: ["The &dEnder Golem&r keeps guard of the &dRuined Citadel&r, well multiple of them do. Technically you don't need to fight them to fight the &dEnder Guardian&r but you definitely should. The &dEnder Golem&r has 3000 Hearts and a few attacks. It attacks like a normal Iron Golem but also has Void Core attacks. The Void Core works like the Evoker jaws with things coming out of the ground to deal damage."]
 	quest.6B5BC33667C782EC.title: "&dEnder Golem&r"
-	quest.6B78378BC8036227.title: "Tier 1 Grader Catalyst"
 	quest.6BC3CF8937DEDE89.quest_desc: ["The Void Forge is not much different from the Infernal Forge. Same attack damage and speed, same pickaxe tier, just summons Void Runes when attacking. Can be crafted by combining an Infernal Forge and a Void Core in a Mechanical Fusion Anvil."]
 	quest.6BC3CF8937DEDE89.title: "Void Forge"
 	quest.6BEE3578BD2C713C.quest_subtitle: "Spawns from a Dirt Nest"
 	quest.6BEE3578BD2C713C.title: "Leafcutter Bee"
-	quest.6BFD7854F078BF16.quest_subtitle: "Get a Grip."
-	quest.6BFD7854F078BF16.title: "Grip Blueprint"
 	quest.6C001E18093FC037.title: "Plants"
 	quest.6C1BBA559963B3DF.quest_desc: [
 		"The &aDictionary Of Spirits&r serves as the Guide Book for &dOccultism&r. You'll absolutely need to make this if you want to continue with the mod!"
@@ -2684,7 +2581,6 @@
 	quest.6D6E07564D8FDD8D.quest_subtitle: "Customizable Reactors!"
 	quest.6D6E07564D8FDD8D.title: "Extreme Reactors"
 	quest.6D88C19F47D0D469.title: "Tier: &7Tiny&r"
-	quest.6D9CDB4D81DC164D.title: "Bow Blueprint"
 	quest.6DAA82B5F94AF9F8.quest_desc: [
 		"The &9Jar of Light&r summons a floating light source that follows you."
 		""
@@ -2707,7 +2603,6 @@
 	quest.6E15447FC3D678E0.quest_desc: ["The &bFuzzy Card&f allows a filtered item to be matched regardless of any (NBT) metadata such as damage or enchantments, while the &bInverter Card&f toggles the filter on such buses from being a whitelist to being a blacklist."]
 	quest.6E15447FC3D678E0.quest_subtitle: "The remaining two IO cards"
 	quest.6E15447FC3D678E0.title: "Loosely Speaking"
-	quest.6E2806D8DC61C46F.title: "Helmet Blueprint"
 	quest.6E3D53D1C4569A89.title: "&aExperience Pump Upgrade&r"
 	quest.6E4C3B87FABE9EFA.quest_subtitle: "Copper + Tin"
 	quest.6E4C3B87FABE9EFA.title: "Bronze Bees"
@@ -2851,7 +2746,6 @@
 		"However, items repaired might become &dCursed&r...."
 	]
 	quest.74B0308336F5E017.title: "Repairing Tools with &cBlood&r"
-	quest.74FA25B2E087BEC4.title: "Ring Blueprint"
 	quest.74FC0DDDB91DB172.quest_desc: [
 		"To make life that much easier, AE2 provides a whole suite of devices for the manipulation of ME data, i.e. moving stored items around the world. "
 		""
@@ -2910,7 +2804,6 @@
 		"- For servere | &oworld/serverconfig/ftbesentials.snbt&r"
 	]
 	quest.7658C1C663394E85.title: "Nyttige kommandoer"
-	quest.766C80E5D7B7A916.title: "Pickaxe Blueprint"
 	quest.7678B5DD1339833E.quest_desc: ["The Solar Panel generates FE when given direct access to the sun. However, you can use a &7Lens of Ender&r to ignore blocks in its way."]
 	quest.76CBFA38D021AC95.quest_desc: ["Combine with &n&5Radial Chassis&r to create a very powerful windmill that has high stress capacity."]
 	quest.76E94639E90FEB4E.quest_desc: ["Place some empty &eAdvanced Beehives&r in an unlit area. The bees will move in over time."]
@@ -2971,7 +2864,6 @@
 	quest.78311531069807DE.title: "Foreword on Channels"
 	quest.785951190FFDAA21.title: "&eStack Upgrade Tier 2&r"
 	quest.78656C89EEE80DB5.quest_desc: ["The &n&5Tunnels&r can be placed on belts and they will filter items that pass through them. You can link multiple tunnels by placing them next to each other."]
-	quest.78C112170E17FBF4.title: "Shield Blueprint"
 	quest.78ECC28DD4BA9696.quest_desc: [
 		"While you can get most of the &dOtherworld&r materials using Spiritfire, you can also use &9Divination Rods&r to locate these materials."
 		""
@@ -3089,17 +2981,6 @@
 	]
 	quest.7C169A4A39F37FAC.quest_subtitle: "No more shearing."
 	quest.7C169A4A39F37FAC.title: "Advanced Beehive"
-	quest.7C3D763CF22D167A.quest_desc: [
-		"The Starlight Charger can 'enchant' materials with the 'Star Charged' enchantment. "
-		""
-		"A structure must be built with the Starlight Charger in the middle in view of the night sky. It only gains Starlight Power during the night. "
-		""
-		"The Charger must be placed in the middle of a 7x7 structure, with a Pillar in each corner. Each pillar must have a 'Starlight Charger Cap'. "
-		""
-		"It also requires a charger catalyst per material."
-	]
-	quest.7C3D763CF22D167A.quest_subtitle: "'Enchanting' Materials"
-	quest.7C3D763CF22D167A.title: "&5Starlight Charger"
 	quest.7C848C7011726470.quest_desc: ["&cThe Eye of Monstrous&r will take you to the &cSoul BlackSmith&r to fight the &cNetherite Monstrousity&r"]
 	quest.7C848C7011726470.title: "&cEye of Monstrous&r"
 	quest.7C8CDD259495A31A.quest_desc: ["The &n&5Tunnels&r can be placed on belts and they will filter items that pass through them. You can link multiple tunnels by placing them next to each other."]
@@ -3127,7 +3008,6 @@
 	quest.7D57A14810BC0CBE.quest_desc: ["Once you use the Burning Ashes on the Alter of Flame you'll get the &bIgnis&r. He has 6750 Hearts and has a massive sword and shield. The shield will block damage you give and the sword can be used to stab you. Once stabbed, you can't move you can only attack. He can also pounce on you and throw fireballs at you. Once you beat his health halfway he will start stage 2. At stage 2 he will change colors to a light blue and will get many more attacks with his sword and shield. Also throughout the fight all damage he gives to you, heals him. Once defeated he'll drop 1 Ignitium which you can use to craft your own versions of his weapons. He also might drop his music disc: God of Blaze."]
 	quest.7D57A14810BC0CBE.title: "&bIgnis&r"
 	quest.7D67058592EE5958.quest_desc: ["The Cannon will build the structures from Schematics, taking materials from nearby chests and using gunpowder as fuel."]
-	quest.7D690A7D0FF6E328.title: "Tier 3 Grader Catalyst"
 	quest.7D7983F39E6E818D.title: "Tier: &9Niotic&r"
 	quest.7DFF18CFEB0B8DBE.quest_desc: [
 		"You'll want to start growing &aInferium&r as soon as you can! "
@@ -3135,8 +3015,6 @@
 		"While not required for growing Inferium seeds, you can also create &eEssence Farmland&r that will increase the growth speed of the seeds. However, certain seeds will require certain farmlands to be planted on."
 	]
 	quest.7DFF18CFEB0B8DBE.title: "Growing &aInferium&r"
-	quest.7E13007340A818C5.quest_desc: ["This is a Tier 1 Pillar Cap for the Starlight Charger structure."]
-	quest.7E13007340A818C5.title: "Tier 1 Starlight Charger Pillar Cap"
 	quest.7E39FB9F3E973009.quest_desc: [
 		"Suggestion:"
 		"Use some sort of wither-proof glass."

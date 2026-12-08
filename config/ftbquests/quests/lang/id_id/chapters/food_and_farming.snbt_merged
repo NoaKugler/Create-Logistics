@@ -1,7 +1,4 @@
 {
-	quest.04D0543FE2820F64.quest_desc: ["Flax String bisa dipakai sebagai pengganti String biasa."]
-	quest.04D0543FE2820F64.quest_subtitle: "Siapa butuh Laba-laba?"
-	quest.04D0543FE2820F64.title: "Flax String"
 	quest.0893EFCAC7031FEA.quest_desc: ["Saatnya bikin kue, kalau kamu sudah siap susu dan telur."]
 	quest.0893EFCAC7031FEA.quest_subtitle: "Punya Kue dan Makan Juga"
 	quest.0A1C2A7A8617D3E4.quest_subtitle: "Speedrunner Suka Banget Ini"
@@ -63,8 +60,6 @@
 	quest.47764EFC822E462A.title: "Sapi di Jar"
 	quest.511562EA5811306B.title: "Pancing Diamond"
 	quest.55C4824DAD905512.quest_desc: ["Quest ini dibuat oleh &6AllTheMods Staff&r, atau &2Kontributor Komunitas&r untuk dipakai di AllTheMods Modpack.\\n\\nKarena semua pack &6AllTheMods&r dilisensikan di bawah &eAll Rights Reserved&r, Quest ini tidak boleh dipakai di pack publik yang tidak dirilis oleh &6AllTheMods Team&r tanpa izin eksplisit.\\n\\nQuest ini sengaja disembunyikan, kalau kamu lihat ini, kamu lagi di mode editing."]
-	quest.56550CD12C681B0F.quest_desc: ["&2Flax Seeds&r bisa ditemukan tumbuh di ladang rumput. Flax bagus kalau butuh banyak String di early game."]
-	quest.56550CD12C681B0F.quest_subtitle: "Flax on, Flax off"
 	quest.58495CFBF4F20CE9.quest_desc: ["Ini kerja sama kayak kitchen counter, tapi di udara.\\n\\nDan kamu gak bisa taruh sesuatu di atasnya."]
 	quest.58495CFBF4F20CE9.quest_subtitle: "Banyak ruang untuk aktivitas!"
 	quest.58495CFBF4F20CE9.title: "Storage Lebih Banyak Lagi"

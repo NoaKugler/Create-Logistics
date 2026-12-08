@@ -25,8 +25,6 @@ ServerEvents.recipes(allthemods => {
         'allthemodium:clean_allthemodium' : [crystalAmount, 'allthemodium:allthemodium_crystal'],
         'allthemodium:clean_vibranium' : [crystalAmount, 'allthemodium:vibranium_crystal'],
         'allthemodium:clean_unobtainium' : [crystalAmount, 'allthemodium:unobtainium_crystal'],
-        'kubejs:clean_crimson_iron' : [crystalAmount, 'kubejs:crimson_iron_crystal'],
-        'kubejs:clean_azure_silver' : [crystalAmount, 'kubejs:azure_silver_crystal'],
         'mekanism:lithium' : [100, 'mekanism:dust_lithium'],
         'mekanism:brine' : [15, 'alltheores:salt'],
         'mekanism:antimatter' : [1000, 'mekanism:pellet_antimatter'],

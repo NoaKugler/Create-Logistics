@@ -8,8 +8,6 @@ const seedID = [
     'mysticalagriculture:unexplored_wood_seeds',
     'mysticalagriculture:unobtainium_seeds',
     'mysticalagriculture:vibranium_seeds',
-    'mysticalagriculture:crimson_iron_seeds',
-    'mysticalagriculture:azure_silver_seeds',
     'mysticalagriculture:entro_seeds',
     'mysticalagriculture:sky_steel_seeds',
     'mysticalagriculture:xychorium_gem_seeds',
@@ -30,8 +28,6 @@ ServerEvents.tags('item', allthemods => {
         'mysticalagriculture:unexplored_wood_essence',
         'mysticalagriculture:unobtainium_essence',
         'mysticalagriculture:vibranium_essence',
-        'mysticalagriculture:crimson_iron_essence',
-        'mysticalagriculture:azure_silver_essence',
         'mysticalagriculture:entro_essence',
         'mysticalagriculture:sky_steel_essence',
         'mysticalagriculture:xychorium_gem_essence'
@@ -41,7 +37,6 @@ ServerEvents.tags('item', allthemods => {
 ServerEvents.tags('block', allthemods => {
     for (let seeds of seedID) {
         allthemods.add('cucumber:mineable/sickle', seeds.replace('seeds', 'crop'))
-        allthemods.add('silentgear:mineable/sickle', seeds.replace('seeds', 'crop'))
         allthemods.add('minecraft:crops', seeds.replace('seeds', 'crop'))
         allthemods.add('computercraft:turtle_hoe_harvestable', seeds.replace('seeds', 'crop'))
         allthemods.add('minecraft:bee_growables', seeds.replace('seeds', 'crop'))

@@ -62,8 +62,6 @@ ServerEvents.tags('item', allthemods => {
     '#c:dusts/vibranium_allthemodium_alloy',
   ])
 
-  allthemods.add('c:storage_blocks', '#c:storage_blocks/raw_crimson_iron')
-  allthemods.add('c:storage_blocks', '#c:storage_blocks/raw_azure_silver')
 
   // Essence Blocks
   allthemods.add('c:storage_blocks/air_essence', 'kubejs:air_essence_block')

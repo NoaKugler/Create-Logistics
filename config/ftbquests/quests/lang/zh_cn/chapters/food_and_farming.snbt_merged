@@ -1,7 +1,4 @@
 {
-	quest.04D0543FE2820F64.quest_desc: ["亚麻绳可以替代普通的绳子使用。"]
-	quest.04D0543FE2820F64.quest_subtitle: "谁还需要蜘蛛呢？"
-	quest.04D0543FE2820F64.title: "亚麻绳"
 	quest.0893EFCAC7031FEA.quest_desc: ["现在可以烤蛋糕了，如果你已经准备好了牛奶和鸡蛋。"]
 	quest.0893EFCAC7031FEA.quest_subtitle: "既可享用又可保留"
 	quest.0A1C2A7A8617D3E4.quest_subtitle: "速通玩家最爱的东西"
@@ -63,8 +60,6 @@
 	quest.47764EFC822E462A.title: "罐中牛"
 	quest.511562EA5811306B.title: "钻石钓鱼竿"
 	quest.55C4824DAD905512.quest_desc: ["这个任务由 &6AllTheMods 团队&r 或 &2社区贡献者&r 为 AllTheMods 模组包编写。\\n\\n由于所有 &6AllTheMods&r 包都采用 &e保留所有权利&r 许可，此任务不得在未经 &6AllTheMods 团队&r 明确许可的情况下用于任何非 AllTheMods 团队发布的公共包。\\n\\n此任务故意隐藏，如果你看到这个，说明你正在编辑模式。"]
-	quest.56550CD12C681B0F.quest_desc: ["&2亚麻种子&r 可以在草地上找到。亚麻在游戏早期需要大量绳子时非常有用。"]
-	quest.56550CD12C681B0F.quest_subtitle: "亚麻开，亚麻关"
 	quest.58495CFBF4F20CE9.quest_desc: ["这个方块就像厨房柜台，只不过在空中。\\n\\n而且你不能在上面放东西。"]
 	quest.58495CFBF4F20CE9.quest_subtitle: "有这么多活动空间！"
 	quest.58495CFBF4F20CE9.title: "更多存储空间"

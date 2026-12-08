@@ -1,7 +1,4 @@
 {
-	quest.04D0543FE2820F64.quest_desc: ["A Linha de Linho pode ser usada no lugar da Linha normal."]
-	quest.04D0543FE2820F64.quest_subtitle: "Quem precisa de Aranhas, afinal?"
-	quest.04D0543FE2820F64.title: "Linha de Linho"
 	quest.0893EFCAC7031FEA.quest_desc: ["Hora de fazer um bolo, se você tiver leite e ovos prontos."]
 	quest.0893EFCAC7031FEA.quest_subtitle: "Tenha seu Bolo e Coma-o Também"
 	quest.0A1C2A7A8617D3E4.quest_subtitle: "Speedrunners Amam Isso"
@@ -63,8 +60,6 @@
 	quest.47764EFC822E462A.title: "Uma Vaca em um Frasco"
 	quest.511562EA5811306B.title: "Vara de Pesca de Diamante"
 	quest.55C4824DAD905512.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods.\\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita.\\n\\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição."]
-	quest.56550CD12C681B0F.quest_desc: ["&2Sementes de Linho&r podem ser encontradas crescendo em campos de grama. Linho é ótimo se você precisar de muita Linha no início do jogo."]
-	quest.56550CD12C681B0F.quest_subtitle: "Põe Linho, tira Linho"
 	quest.58495CFBF4F20CE9.quest_desc: ["Isto funciona como a bancada da cozinha, exceto que no ar.\\n\\nE você não pode colocar coisas em cima."]
 	quest.58495CFBF4F20CE9.quest_subtitle: "Tanto espaço para atividades!"
 	quest.58495CFBF4F20CE9.title: "Ainda Mais Armazenamento"

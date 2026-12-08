@@ -140,7 +140,6 @@
 	quest.408D8B1CFBA22BAF.title: "&0Blok Witherproof"
 	quest.409A92D40F539485.quest_subtitle: "Tingkat: &e1"
 	quest.40B13424FA523E11.quest_subtitle: "Tingkat: &a2"
-	quest.41D246E896BD791F.quest_subtitle: "Tingkat: &63"
 	quest.41DBE44D7AA0B623.quest_desc: ["Meja Tinkering adalah cara kamu nambah augment ke perlengkapan essence kamu!"]
 	quest.4221D6CDDF90DACB.quest_subtitle: "Tingkat: &b4"
 	quest.44B22160850ACAB2.quest_desc: ["Benih Nether Star butuh Nether Star Crux yang ditaro di bawah biar bisa numbuh."]
@@ -206,7 +205,6 @@
 	quest.6501A410F1543C70.quest_desc: ["Mystical Fertilizer kerjanya kayak Bonemeal, tapi lebih bagus. Dia langsung ngegedein apapun yang dipake sampe matang penuh."]
 	quest.6501A410F1543C70.title: "&dMystical Fertilizer"
 	quest.66AADD32A528A56D.quest_subtitle: "Tingkat: &63"
-	quest.66B503EB65475B98.quest_subtitle: "Tingkat: &63"
 	quest.66C52B137A4FF869.quest_desc: ["Ini adalah Essence Tingkat 4, dibuat dengan nggabungin 4 Tertium dengan Kristal Infus."]
 	quest.66C52B137A4FF869.quest_subtitle: "Tingkat: &b4"
 	quest.66C52B137A4FF869.title: "&9Imperium"
