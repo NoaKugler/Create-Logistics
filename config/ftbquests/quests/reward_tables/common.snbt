@@ -50,23 +50,6 @@
 		}
 		{ id: "2B30C1CDC2E318AF", item: { components: { "ftbquests:missing_item": "functionalstorage:storage_controller" }, count: 1, id: "ftbquests:missing_item" } }
 		{
-			id: "75ED90D1C539B2D9"
-			item: {
-				count: 1
-				id: "waystones:waystone"
-			}
-			weight: 3.0f
-		}
-		{
-			count: 2
-			id: "08BFE6BBA3D913A7"
-			item: {
-				count: 1
-				id: "waystones:warp_plate"
-			}
-			weight: 3.0f
-		}
-		{
 			id: "70FD0DBC97773222"
 			item: {
 				components: {
