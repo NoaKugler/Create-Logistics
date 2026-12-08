@@ -5455,9 +5455,6 @@
 			dependencies: ["17419401147B5C02"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
-			icon: {
-				id: "undergarden:utheric_shard"
-			}
 			id: "26B9909717528D5E"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -5478,9 +5475,6 @@
 			dependencies: ["17419401147B5C02"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
-			icon: {
-				id: "undergarden:regalium_crystal"
-			}
 			id: "17A322C3B309A4D4"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -5501,9 +5495,6 @@
 			dependencies: ["17419401147B5C02"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
-			icon: {
-				id: "undergarden:forgotten_ingot"
-			}
 			id: "4F4C1A349F953013"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -5524,9 +5515,6 @@
 			dependencies: ["17419401147B5C02"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
-			icon: {
-				id: "undergarden:cloggrum_ingot"
-			}
 			id: "59135B04FC7C3E61"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -5547,9 +5535,6 @@
 			dependencies: ["17419401147B5C02"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
-			icon: {
-				id: "undergarden:froststeel_ingot"
-			}
 			id: "68DFFEA05553B67E"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -5800,15 +5785,6 @@
 			dependencies: ["17419401147B5C02"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
-			icon: {
-				components: {
-					"undergarden:stored_fluid": {
-						amount: 1000
-						id: "oritech:still_strange_matter"
-					}
-				}
-				id: "undergarden:cloggrum_bucket"
-			}
 			id: "003FF3813A864BA1"
 			rewards: [{
 				exclude_from_claim_all: true

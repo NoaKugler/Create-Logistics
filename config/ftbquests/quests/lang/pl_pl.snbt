@@ -37,7 +37,6 @@
 	chapter.5B00676D79306EA2.title: "Wstęp"
 	chapter.5D045EF1AB73DF70.title: "Podstawowa Energia"
 	chapter.5E31DF282998B992.title: "PneumaticCraft"
-	chapter.65A95C2312976E49.title: "The Undergarden"
 	chapter.69299302373C4CBC.title: "Integrated Dynamics"
 	chapter.6AEC23C6D526F362.title: "Eternal Starlight"
 	chapter.6AEDA2F9BEB57759.title: "Ars Nouveau"
@@ -212,8 +211,6 @@
 	quest.18FAD56CDE05646A.title: "Quarried"
 	quest.1972B36F72808D55.quest_desc: ["Tylko niektóre z nich są uszczerbione."]
 	quest.1972B36F72808D55.title: "Kamienie &l&bChipped&r"
-	quest.199932BF623A6785.quest_desc: ["Forgotten Guardian to boss z modyfikacji &aUndergarden&r. \\n\\nSpoczywa w strukturach Katakumb."]
-	quest.199932BF623A6785.title: "Zabij Forgotten Guardiana"
 	quest.19E356E67EF17E4A.quest_desc: ["Najlepsze narzędzie w historii świata! Taki szwajcarski nożyk wojskowy ale lepszy! \\n\\nNajwyższy poziom kopania, wchodzi w drzewa jak masło, tworzy ścieżki no i zadaje potężne obrażenia!"]
 	quest.19E356E67EF17E4A.title: "&6Allthemodium &5Alloy &3Paxel"
 	quest.1A05C605A52A4218.quest_desc: ["&5Unobtainium&r połączone z &6Allthemodium&r!"]
@@ -294,8 +291,6 @@
 	quest.2BD077EFE77B8EBB.title: "Warianty Zombie"
 	quest.2C4299D33D419AA0.quest_desc: ["Połóż Teleport Pad w &2&lNadziemiu&r (alt. Overworld) by wejść do &7&lMining Dimension&r."]
 	quest.2C4299D33D419AA0.title: "&2&lNadziemie"
-	quest.2CA9394459C24012.quest_desc: ["Rotbeasty to minibossy które pojawiają się po całym &aUndergarden&r."]
-	quest.2CA9394459C24012.title: "Zabij Rotbeasta"
 	quest.2CCAA7C0FEDEB573.quest_desc: ["Jeśli jesteś jak większość, to jest energia której szukasz. Wszystko co musisz zrobić to postawić ten wiatrak gdzieś wysoko i masz darmową energię."]
 	quest.2CCAA7C0FEDEB573.title: "Energia Wiatrowa"
 	quest.2CF6EA138B53CE1B.quest_desc: ["&3Vibranium&r połączone z &5Unobtainium&r!"]

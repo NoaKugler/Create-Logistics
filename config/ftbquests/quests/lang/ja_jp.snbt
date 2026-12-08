@@ -42,7 +42,6 @@
 	chapter.5C764279146E5E66.title: "Mystical Agriculture"
 	chapter.5D045EF1AB73DF70.title: "基本的なパワー"
 	chapter.5E31DF282998B992.title: "PneumaticCraft"
-	chapter.65A95C2312976E49.title: "The Undergarden"
 	chapter.69299302373C4CBC.title: "Integrated Dynamics"
 	chapter.6AEC23C6D526F362.title: "エターナル・スターライト"
 	chapter.6AEDA2F9BEB57759.title: "アルス・ヌーヴォー"
@@ -152,8 +151,6 @@
 	quest.00AC7CC291A3E590.quest_desc: ["おそらく（間違いなく）ビーコンのような光が出ている建造物を世界中で見かけたことがあるでしょう。丸石で作られ、4本の脚で支えられ、空中に浮いています！\n\n&8Dark Temple&r と呼ばれ、必要な &aEnvironmental Accumulator&r があります。\n\nWeather Container を満たすには雷雨を待つ必要があります。その後、&3Lightning Bomb&r を作ることができます！"]
 	quest.00AC7CC291A3E590.title: "&3Lightning Bomb"
 	quest.00B7DD3AFC94B037.quest_subtitle: "Beech + Alder"
-	quest.00CB8D60E7831A57.quest_desc: ["Catacombs は Depthrock Bricks で作られた巨大な地下構造物です。地上に突き出た部分を見つけることができるかもしれません。\n\n巨大な迷路の中には &7Forgotten&r、隠された宝箱、そしてボスの &aForgotten Guardian&r がいます。\n\n準備はできていますか！"]
-	quest.00CB8D60E7831A57.title: "Catacombs"
 	quest.00D7BCC68D971A53.quest_desc: ["近くの生物は、壁を通してでも自動的に追跡されます。敵対的なモブがあなたを標的にした場合、警告が表示されます"]
 	quest.00D7BCC68D971A53.quest_subtitle: "最大: 1"
 	quest.00DB5495C3A44999.quest_desc: ["インベントリを空にするにはシフト右クリックします"]
@@ -269,8 +266,6 @@
 	quest.01A90E2541C91DB2.title: "&8マシンアップグレード"
 	quest.01AFC11EAAB6CB3B.quest_desc: ["&eBone Reptile Armor&r は &eKoboleton Bones&r、&eAncient Metal&r、そしてヘルメットには &eKobolediator Skull&r から作られています。\n\nこれらは特別なことは何もしないようですが、安価な アーマー としてとても良いステータスを提供します！"]
 	quest.01AFC11EAAB6CB3B.title: "&eBone Reptile Armor"
-	quest.01B13BBB41BBB460.quest_desc: ["&cUtherium 防具&r はネザライト防具と同じ性能を持っています！\n\n精錬台のテンプレートも必要ありません！"]
-	quest.01B13BBB41BBB460.title: "&cUtherium&r 防具"
 	quest.01B2DDD81065B4EF.quest_subtitle: "Jungle + Cherry"
 	quest.01C169A7FA424F6E.quest_subtitle: "ティア: &a2"
 	quest.01C5D8357D8B0D62.quest_desc: ["検知レールの仕組みを知っているなら、このモジュールは説明するまでもないでしょう。\n\n基本的に、ルーターに特定のアイテムがある場合、ルーターからレッドストーン信号が出力されます。\n\nモジュールでは、アイテム、信号の出力場所、信号の強さを設定できます"]
@@ -432,9 +427,6 @@
 	quest.041365A540BF5A03.quest_desc: ["&7辞書&rは平均的なプレイヤーには役に立ちません：採掘、ブロック配置、クラフト、製錬、実際に何とも相互作用しません。 \\n\\n代わりにタグを見つけるために使用されます！ \\n\\n手に&7辞書&rを持ってブロックを右クリックすると、ブロックのタグがチャットに表示されます。エンティティでも同じことができます。 \\n\\nそれでは十分ではありませんか？シフト右クリックで&7辞書&rを開くこともできます！ \\n\\nここでインベントリ内のアイテムを見て、それらのすべての異なるタグを確認できます。アイテム、ポーション、エンチャントタグから、&7辞書&rから隠れることはできません！"]
 	quest.041365A540BF5A03.title: "&7辞書"
 	quest.041CDB45450A67E0.quest_subtitle: "プラチナミツバチの卵と古代ミツバチの卵を合金化"
-	quest.041ED280691BB05D.quest_desc: ["&9Froststeel&r は &2&lUndergarden&r の寒冷バイオームでよく見られる鉱石です"]
-	quest.041ED280691BB05D.quest_subtitle: "18"
-	quest.041ED280691BB05D.title: "&9Froststeel 防具"
 	quest.0436DF3308681913.quest_desc: [
 		"玉座に座っているのは過去の &4&l王&r の遺骸です。しかし、近づいて触れると、その遺骸が蘇るのを目にするでしょう。&4&l王&r はもはや死んでいないのです！しかし、殺戮だけが彼を生かし続けます...そしてあなたが最も近くにいる生き物なのです。\n\n&4&l死せる王&r は最も強力なボスで、400 &cハート&r を持ち、実際のボスバー（と音楽）を持つ唯一のボスです。彼はあらゆるクラスの &3魔法&r を使用でき、&2自然&r の &2毒矢&r から &6神聖&r の &6荒廃&r、さらには &a召喚&r の &a牙&r まで！また、テレポートしたり、死者を召喚したり、&4血の杖&r で攻撃したりもできます。\n\n倒すことができれば、様々な &3巻物&r、&7空の印&r、そして場合によっては &4血の杖&r とネクロノミコンをドロップします"
 		"{image:atm:textures/questpics/iron_spells/spells_king.png width:100 height:200 align:center}"
@@ -518,11 +510,6 @@
 		"{image:atm:textures/questpics/forbidden/forbidden_tier1.png width:100 height:100 align:center}"
 	]
 	quest.050CD33E92601651.title: "&l&3Tier 2 &6Forge"
-	quest.050D8480EE9D8E62.quest_desc: [
-		"Wigglewood Forests は他の森と同じような森です。\n\nただし、これらの木々は好きなように成長します"
-		"{image:atm:textures/questpics/undergarden/undergarden_wiggle.png width:200 height:100 align:center}"
-	]
-	quest.050D8480EE9D8E62.title: "Wigglewood Forest"
 	quest.05113AC92BC1B192.quest_desc: [
 		"&a&lヒドラ&rは&b&lアイス&fアンド&cファイア&rが提供する最も手強い敵の一部です。\\n\\n緑、青緑、または赤色があります。すべて腕や脚のない3つ頭のトカゲです。\\n\\n&a&lヒドラ&rは450以上の&4ハート&rを持っていますが、&7防御力&rは2ポイントしかありません。\\n\\nかなり多くの攻撃を持っており、最も単純なのは噛み付きです。また前方に&a毒の息&rを使うことができ、&dドラゴンブレス&rに似ています。最も危険なのは&a毒&rを使う時で、他の攻撃にも&a毒&rを付与するようになります！\\n\\n十分なダメージを与えると、&a&lヒドラ&rは頭を失います。&c火&rで燃えていない限り、頭は2つに分かれて再生します。頭が多いほど、より多くのダメージを与えることができます...それを防ぎましょう！その再生能力により、受けたダメージのほとんどを回復するので、絶対に&c火&rが必要です！\\n\\nちなみに、最大9つの頭を持つことができます。&c火&rを持参するように言いましたか？"
 		"{image:atm:textures/questpics/iceandfire/iaf_hydra.png width:200 height:100 align:center}"
@@ -654,11 +641,6 @@
 	quest.06AD25DB96F3A1CC.title: "&c水銀&r容器"
 	quest.06B352AE90DD0D3E.quest_desc: ["&8ブレイズビー&rが&4黒曜石ミツバチの卵&rを受粉すると、&2無限ミツバチの卵&rに変換されます。"]
 	quest.06B85804163DD18B.quest_desc: ["Soaryn Box（XyCraftの作者であるSoarynにちなんで）は XyCraftのチェストです。\n\nブロックを壊してもアイテムを保持しません！これらの四角は何をするのでしょうか？"]
-	quest.06D13E319C26C949.quest_desc: [
-		"Blood Mushroom Bog は巨大な Blood Mushroom の生息地です。\n\n血は私を不安にさせるので、この説明は短くしておきます"
-		"{image:atm:textures/questpics/undergarden/undergarden_blood.png width:200 height:100 align:center}"
-	]
-	quest.06D13E319C26C949.title: "Blood Mushroom Bog"
 	quest.06EA86F9F6C9DECF.quest_subtitle: "プラム + ピーチ"
 	quest.06EAA74E0A10CBB6.quest_subtitle: "範囲: &b36&r ブロック"
 	quest.06EAA74E0A10CBB6.title: "&9インペリウム 成長アクセラレーター&r"
@@ -683,11 +665,6 @@
 		""
 		"ツールを持っていると、コントローラーに接続されているドロワーが表示されます"
 	]
-	quest.073BA8470EA37A00.quest_desc: [
-		"もう一つの海ですが、こちらはもっと寒いです"
-		"{image:atm:textures/questpics/undergarden/undergarden_icey.png width:200 height:100 align:center}"
-	]
-	quest.073BA8470EA37A00.title: "凍った海"
 	quest.074EC1E636CD6605.quest_desc: ["&cネザライト防具&r は &l&2バニラ&r で最高の防具です。&bダイアモンド&r と同じ防具ポイントですが、防具の強度が高くなっています。\n\n&bダイアモンド&r が必要なのはそのためでしょう！"]
 	quest.074EC1E636CD6605.quest_subtitle: "20"
 	quest.074EC1E636CD6605.title: "&cネザライト防具"
@@ -780,7 +757,6 @@
 	quest.08CE14FFED813992.quest_subtitle: "13個の濡れたダークピンクブロック"
 	quest.08D1CC753F6B4283.quest_desc: ["エルダーガーディアンは、ウォーデンの前にマインクラフトの第3のボスと考えられていましたが、私はミニボスだと考えています。\n\nエルダーガーディアンは海底神殿でスポーンします。3体がそこにスポーンし、近くにいる誰にでも採掘疲労を与えます。\n\n海底神殿の宝物が欲しければ、彼らを見つけて倒す必要があります！（ヒント：私はいつも1体を最上階の部屋に、1体を左端に、1体を右端に見つけています！）\n\n彼らは80のハートを持ち、通常のガーディアンのように攻撃します。レーザーとソーンです！\n\nスポンジ、プリズマリン、そして彼らの昼食を落とします..."]
 	quest.08D1CC753F6B4283.title: "エルダーガーディアンを倒す"
-	quest.08D9C809CF4062E8.quest_desc: ["生のまま食べたり、焼いたり、棒に刺したり。\n\nアンダービーンでできないことはありません！"]
 	quest.08DB91D079C5B715.quest_subtitle: "レッドメイプル + マホガニー"
 	quest.08DDE018A804BFE7.quest_desc: ["&d&l濃縮チャンバー&rは通過する&eアイテム&rを&d濃縮&rします。&eアイテム&rを&4赤いスロット&rに配置するだけで、&d濃縮されたアイテム&rが&9青いスロット&rから出てきます。 \\n\\n&d濃縮されたアイテム&rとは何ですか？または&eアイテム&rが&d濃縮&rされるとどうなりますか？より多くの&eアイテム&rを得るか、作ることができる&eアイテム&rまたは&eアイテム&r自体を変更します！ \\n\\n1つの鉱石から2つの粉を得ることができます。1つの花からより多くの染料を得ることができます。&6銅&rの段階を変更したり、&7丸石&rから&2苔&rを取り除くこともできます！ \\n\\n後のティアの&d&l濃縮チャンバー&rでは、一度により多くの&eアイテム&rを&d濃縮&fするためのより多くのスロットを得ます。 \\n\\nまた、自動ソート機能も得られます。このボタンを押すことで！&eアイテム&rのスタックが各スロットに均等に配布されるように設定して、&d&lマシン&rをより効率的にできます。"]
 	quest.08DDE018A804BFE7.quest_subtitle: "生鉱石をダストに分解します"
@@ -870,11 +846,6 @@
 		"- デバフ除去"
 		"- Mental Obliteration"
 	]
-	quest.0A0A991BAC99092C.quest_desc: [
-		"Indigo Mushroom Bog は Blood Mushroom Bog よりもはるかに充実した沼地です。\n\nもちろん Indigo Mushroom がありますが、Mini Smogstem Trees と Virulent Mix の池もあります。何をするのでしょうか..."
-		"{image:atm:textures/questpics/undergarden/undergarden_indigo.png width:200 height:100 align:center}"
-	]
-	quest.0A0A991BAC99092C.title: "Indigo Mushroom Bog"
 	quest.0A11725B41AB45F6.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
 	quest.0A1ABE9CF7740AAA.quest_desc: ["割引のリングは、最大マナとマナリジェンに小さなボーナスを提供します。また、スペルをキャストするための総コストを削減します"]
 	quest.0A1ABE9CF7740AAA.title: "Rings of Discount"
@@ -883,11 +854,6 @@
 	quest.0A1D4228271DECA3.quest_desc: ["どこに行ったの？\n\nああ、以前の半分のサイズになっただけですね。1ブロックの隙間の下に入れるくらい小さくなりました"]
 	quest.0A1D4228271DECA3.quest_subtitle: "ネックレス"
 	quest.0A1D4228271DECA3.title: "&5縮小のお守り&r"
-	quest.0A1D6E233C0ECC8E.quest_desc: [
-		"&dNargoyle&rは地下に出現する厄介な敵対的モブです。\n\n7.5ハートを持ち、容赦なくあなたを殺そうとします。\n\n何もドロップせず、平和に採掘しようとする人々の障害となるだけです"
-		"{image:atm:textures/questpics/undergarden/undergarden_nargoyle.png width:100 height:100 align:center}"
-	]
-	quest.0A1D6E233C0ECC8E.title: "&dNargoyle&r"
 	quest.0A1FBDA0C1314DE1.quest_desc: ["調律されし&bダイヤモンド&r/&aエメラルド&rは&4Mahou&rの器なり。&4&lMorgan&rを手にせんとするならば、膨大なる&4Mahou&rが必要となろう。\\n\\n調律されし&bダイヤモンド&rには2000の&4Mahou&rが、調律されし&aエメラルド&rには1000の&4Mahou&rが宿る。\\n\\n儀式には5000もの&4Mahou&rを要するゆえ、数多の宝石を用意せねばならぬ！"]
 	quest.0A1FBDA0C1314DE1.title: "十分な &4Mahou&r？ たぶん！"
 	quest.0A207A437AF153AA.quest_desc: ["ファントムナイトのチェストで見つかる可能性があります"]
@@ -1058,11 +1024,6 @@
 	quest.0C856BBB1679A7DD.quest_desc: ["このページでは、あなたの旅の役に立つアイテムや情報を掲示します！"]
 	quest.0C856BBB1679A7DD.quest_subtitle: "そして他の有用なアイテム！"
 	quest.0C93D7A607AB8B83.quest_desc: ["チャンクを確保するには、&6M&rキーを押してマップを開き、左上の&aチャンク確保&rアイコンをクリックします。\\n\\nチャンクを確保するには、左クリックしてドラッグします。\\n\\nチャンクを強制的に読み込むには、Shiftキーを押しながらそのチャンクを左クリックします。正しく行われると、チャンク上に線が表示されます。"]
-	quest.0C98503A2F20484D.quest_desc: [
-		"Frostfields の近くで Frosty Smogstem Forests を見つけることができます。\n\nこれは Smogstem Trees が生える Frostfields のようなバイオームです！"
-		"{image:atm:textures/questpics/undergarden/undergarden_frostytrees.png width:200 height:100 align:center}"
-	]
-	quest.0C98503A2F20484D.title: "Frosty Smogstem Forest"
 	quest.0C9DD8E53A1B92C0.quest_desc: [
 		"有効なアップグレード:"
 		"- Ore Miner"
@@ -1150,8 +1111,6 @@
 	quest.0D6D45DBA64E612D.quest_desc: ["最大スポーン遅延は、モブがスポーンするまでの最長時間です。最小遅延と同じく、100から32,767まで設定できます。インゴットを使うと、10ずつ増加します。これはマインクラフトのティックで、20ティックが1秒に相当します。したがって、最速のスポーン遅延は各5秒です"]
 	quest.0D6D45DBA64E612D.title: "最大スポーン遅延"
 	quest.0D888A4C5EF0073E.quest_subtitle: "マホガニー + カポック"
-	quest.0D91A6B36BD2F526.quest_desc: ["&7Cloggrum バトルアックス&rをアップグレードして、&2&lUndergarden&rが提供できる最高の武器を作りましょう！"]
-	quest.0D91A6B36BD2F526.title: "究極の武器！"
 	quest.0D9560C8E247F9E7.quest_desc: ["どこかを右クリックすると、そこまでの道筋を見つけることができます。十分近くで直接のルートがある場合、パスが表示されます"]
 	quest.0D9560C8E247F9E7.quest_subtitle: "最大: 1"
 	quest.0D97CDE92F3B1A83.quest_subtitle: "鉛/ダイアモンド/プラチナのミツバチの卵に溶融エンデリウムをかける"
@@ -1334,7 +1293,6 @@
 	quest.0F97EFAFD6E68F8D.title: "&e掘削エスカレーション&7ユニット"
 	quest.0F9DCF36112C9922.quest_desc: ["&9タイドガーディアン防具&rは&b光る鱗&rと&9シーサーペントの鱗&rから作られます。\\n\\n&9シーサーペントの鱗&rの色が&9タイドガーディアン防具&rの色を決定します。色の混合はありません！\\n\\n&9タイドガーディアン防具&rの総防具ポイントは23で、&cネザライト&rよりも多いです！\\n\\n各防具ピースは&9水中呼吸&rも与えます。&9ブーツ&rだけを使用しても。また着用する防具ピースごとに&4力&rのレベルを与えます。フルセットで&4力IV&rを与えます！"]
 	quest.0F9DCF36112C9922.title: "&9タイドガーディアン防具"
-	quest.0FA77C28A57E06F1.quest_desc: ["Veiled Mushrooms は Bog でのみ見つけることができます。\n\n茶色の傘を持っており、下に空気がある場合、Mushroom Veils が生成されます。そのため、この名前が付いています！"]
 	quest.0FAAE744E156D8EF.quest_desc: [
 		"&b菌糸ブロックリアクター&rは、リアクターブロックの近くで同時に動作するすべての菌糸ブロックジェネレーターで構成され、合計で&a25MFE/t&rを生成します"
 		""
@@ -1391,11 +1349,6 @@
 		"シミュレーションが成功すると、モデルに基づいたモブ予測を受け取ります。使用されるデータモデルのティアが高いほど、シミュレーションの成功率が高くなります"
 	]
 	quest.104EBBC08B4733F5.title: "死亡のシミュレーション"
-	quest.1054168AFD8520D4.quest_desc: [
-		"&a忘れられし守護者&rは&a忘れられしインゴット&rで作られた巨大なゴーレムです。\n\nプレイヤーを標的にし、倒すために必要なことは何でもします。\n\n体力は80ハートで、倒すことができれば&a忘れられし塊&rをドロップします"
-		"{image:atm:textures/questpics/undergarden/undergarden_guardian.png width:100 height:200 align:center}"
-	]
-	quest.1054168AFD8520D4.title: "&a忘れられし守護者&r"
 	quest.105442DA79829777.quest_desc: ["8冊の&7本&rと金床を使って&8スクラップの書&rを作ることができます。実際には8冊必要ですが、要点はわかりますよね！ \n\nアイテムと &8書&r を金床で組み合わせることで、アイテムから &5エンチャント&r の半分を取り外すことができます。 \n\nこの処理が終わるとアイテムは壊れて消滅します。使用はお勧めしません。むしろアップグレードすべきです！"]
 	quest.105442DA79829777.quest_subtitle: "エンチャントの半分を取り、アイテムを壊す"
 	quest.105442DA79829777.title: "&8スクラップの書&r"
@@ -1467,12 +1420,6 @@
 	quest.117241986C99E475.title: "レッドストーンミツバチ"
 	quest.1178E4123E8818E2.quest_desc: ["ボトル入り砂嵐は特殊な効果を持つ装備アイテムです。ベルトスロットに装備し、デフォルトのXキーを押すと砂嵐に変身します。これは移動専用で、少しの間飛ぶことができますが、ダメージを与えたり反射したりすることはなく、移動のみに使用します。落下ダメージを無効化するわけではないので、砂嵐から出るときは注意してください。"]
 	quest.1178E4123E8818E2.title: "砂嵐のボトル"
-	quest.1190BB433EFA3945.quest_desc: ["Slingshot は Undergarden によって追加された非常に楽しい武器です。発射できる4種類の弾薬があります：\n\nScintling Goo を発射すると、モブに命中した際にGooey効果を与えます。\n\nDepthrocks は通常の発射物です。\n\n腐った Blisterberries は衝撃で爆発します。\n\nそして Gronglets はダメージを与えず、ただ音を立てて発射されるだけです！"]
-	quest.119242549BD21764.quest_desc: [
-		"Brutes はいくつかのバイオームでスポーンし、中立的です。\n\n攻撃すると、エリア内のすべての Brutes があなたを攻撃します。オオカミやゾンビピグリンと同様です。\n\n倒すと牙を落とすことがあり、骨の代わりとして使えます！"
-		"{image:atm:textures/questpics/undergarden/undergarden_brute.png width:100 height:100 align:center}"
-	]
-	quest.119242549BD21764.title: "Brutes"
 	quest.119BED334E331C25.quest_desc: [
 		"最初で最も単純な&l鉱石処理&rは2つの&5マシン&rだけです！&d&l濃縮器&rと&6&l製錬器&r！ \\n\\n&7鉱石ブロック&fを使用して2倍の&7ダスト&fを得るか、&7生鉱石&rを使用して1/3多く得ることができます。つまり3つの&7生鉱石&fから4つの&7ダスト&rを得ます。 \\n\\n&7鉱石&rを&d&l濃縮器&rに投入すると&7ダスト&rが得られます！そして、その&7ダスト&rを&6製錬&fして&7インゴット&rを得ます！ \\n\\nおめでとう、&l鉱石処理&rをしました！"
 		"{image:atm:textures/questpics/mek/mek_tier1_1.png width:150 height:50 align:center}"
@@ -1581,8 +1528,6 @@
 		"植物に使用するためのクワが必要で、収穫物を入れるためにパイロンの上にチェストなどのインベントリが必要です。これらをすべて設定して電源をオンにすると、農作業が始まります！"
 	]
 	quest.12F3A604329EC604.quest_subtitle: "EvilCraftのマシンの効率を上げる"
-	quest.130577AD1A1A8222.quest_desc: ["&7Cloggrum&r は鉄の防具よりも少し性能が劣りますが、木のように生えてくるので妥当だと思います。\n\nまた、ブーツは Scintling Goo を通り抜けるのに役立ちます！"]
-	quest.130577AD1A1A8222.title: "&7Cloggrum&r 防具"
 	quest.1310C1E14C259807.quest_desc: ["カスタム Drawers が欲しいですか？これ以上探す必要はありません。外側にブロックのテクスチャを模倣し、前面に異なるテクスチャを設定できます。\n\n方法についてはツールチップに従ってください"]
 	quest.131164DA08BB87B3.quest_desc: ["ヒッポグリフはテイムできる！ \\n\\nウサギの足で距離を置いてテイムするだけだ。ウサギの足を近くに投げると、それを食べる。 \\n\\n彼らは食べ物でテイムするほとんどのMobと同じで、どれくらい必要かは分からない！1つのウサギの足だけで済むかもしれないし、別の個体はウサギの足のスタック全体が必要かもしれない！ \\n\\n一度横になったら、それがテイムされたというサインだ。その後、Shiftを押しながら右クリックして在庫を開くことができる。今度はサドルを付けて乗ったり、チェストでアイテムを保存したり、さらには防具も装備できる！ \\n\\n飛行中はスペースバーで上昇でき、これには加速時間が必要だ。WASDで前進、後退、左、右に移動できる。そして(X)で下降する。 \\n\\n&eデスワーム&rのように(G)でMobを攻撃することもできる！"]
 	quest.131164DA08BB87B3.title: "ヒッポグリフで&b空&rを支配せよ"
@@ -1688,11 +1633,6 @@
 	quest.140DE53DC0FCD9F4.quest_subtitle: "乗って！"
 	quest.140DF670162C68DA.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_steeleaf.png width:100 height:150 align:center}"]
 	quest.140DF670162C68DA.title: "&a葉鋼"
-	quest.141681FE9E524FB0.quest_desc: [
-		"&7忘れられし者たち&rは地下墓地で出現する戦士です。\n\nエンシェントアーマーを着て、Cloggrum ツールを持っており、倒すとこれらをドロップすることがあります。\n\n彼らは&c腐敗したモブ&rを標的にして倒します"
-		"{image:atm:textures/questpics/undergarden/undergarden_forgotten.png width:100 height:200 align:center}"
-	]
-	quest.141681FE9E524FB0.title: "&7忘れられし者&r"
 	quest.141D68BAD039784B.quest_desc: ["&6&l熱電ボイラー&rは&6過熱ナトリウム&rと&9水&rを取得し、ナトリウムと蒸気にリサイクルするために使用できます！ \\n\\nしかし、&6過熱ナトリウム&rと&9水&rを&6&lボイラー&rにどうやって入れるのでしょうか？ \\n\\n&6ボイラーポート&rで！ただし、&6ポート&rの設定を変更するために&3コンフィギュレーター&rを使用する必要があります。 \\n\\n&6過熱ナトリウム&rと&9水&rは入力&6ポート&r（別々の入力&6ポート&r）を通じて追加されます。 \\n\\n冷却されたナトリウムは出力&6ポート&rを通じて取り出されます。そして蒸気は独自の蒸気出力&6ポート&rを取得します！"]
 	quest.141D68BAD039784B.title: "&6ボイラーポート"
 	quest.1427B3AB09510D20.quest_desc: ["未組立PCBに2つのコンデンサと2つのトランジスタを組み合わせて、&3完成したPCB&rを作りましょう"]
@@ -1820,11 +1760,6 @@
 	quest.15978093237448FE.quest_desc: ["&cネザライト&rを&6オールザモディウム&rやその他にアップグレードする必要はありません。&3ウォーデンアーマー&rにアップグレードしましょう！\\n\\nただし、作るにはいくつかのウォーデンドロップが必要です！"]
 	quest.15978093237448FE.quest_subtitle: "24"
 	quest.15978093237448FE.title: "&3ウォーデン アーマー"
-	quest.15A8F04BC10E619E.quest_desc: [
-		"多くの異なるバイオームを探索して、すべての種類の苗木を集めることを嫌う人もいます。\n\n明らかに &2&lUndergarden&r の開発者もそうで、ほとんどの苗木を Dense Forest に置きました！"
-		"{image:atm:textures/questpics/undergarden/undergarden_dense.png width:200 height:100 align:center}"
-	]
-	quest.15A8F04BC10E619E.title: "Dense Forest"
 	quest.15C9CCCC8E06D430.quest_subtitle: "ブラッククォーツブロックをクリスタリンミツバチに与える"
 	quest.15CD4BFDC56E9510.quest_subtitle: "より多くのフィルタリングオプション"
 	quest.15CD4BFDC56E9510.title: "&eアドバンスドツールスワッパーアップグレード&r"
@@ -1872,8 +1807,6 @@
 		"{image:atm:textures/questpics/allthemodium/all_armor_allarcane.png width:100 height:175 align:center}"
 	]
 	quest.162D2286A69D6E07.title: "&6オールザモディウム アーカニスト 防具"
-	quest.16359196D49A6223.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_froststeel.png width:100 height:150 align:center}"]
-	quest.16359196D49A6223.title: "&bFroststeel&r"
 	quest.1636F3F12E92CAEA.quest_desc: [
 		"じょうろを使用するには、水源ブロックを右クリックして水を満たす必要があります。水が満たされたら、作物を右クリックし続けることで、じょうろの範囲内の作物に水をやることができます"
 		""
@@ -1895,8 +1828,6 @@
 	]
 	quest.1698565EBB68DC85.title: "&6Wye Tracks"
 	quest.16987C41D4F5BA47.quest_subtitle: "合金製錬炉で作成"
-	quest.16A04B2FC3F0D902.quest_desc: ["&7Cloggrum&r 道具は鉄の道具と同じように機能します。見た目が鉄というより泥っぽいだけです！\n\n剣は鉄の剣よりもダメージが高いです"]
-	quest.16A04B2FC3F0D902.title: "&7Cloggrum&r 道具"
 	quest.16AAC61729C44881.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
 	quest.16B0C1F7B951C19D.quest_desc: ["&eパッケージャー&rができたので、&eパッケージ&rを作れるようになりました！\n\n4つのバリエーションがありますが、見た目以外に違いはありません。どれが出るかはランダムです。\n\n&eパッケージ&rは&eアイテム&rであり、地面に置くとエンティティになります。配置後に右クリックすると拾い上げることができ、壊すと中の&eアイテム&rを取り出せます。他のエンティティと同様に移動させることもできます！\n\n&eパッケージ&rは他の&6マシン&rとも相互作用できます。&8チェーンコンベア&fや&eベルト&rの上に置くことができます！"]
 	quest.16B0C1F7B951C19D.title: "&e段ボールパッケージ"
@@ -2016,11 +1947,6 @@
 		"プレイヤーに段差自動昇りを提供します"
 	]
 	quest.17B18040EFA37F86.quest_subtitle: "ポロニウムペレットを放射性ミツバチに与える"
-	quest.17C2C8F64B4AE6EE.quest_desc: [
-		"&2Dweller&r は &2&lUndergarden&r の牛のような存在です。\n彼らは友好的で、倒すと革と Dweller Meat をドロップします。\n\nこの &2Dweller&r から搾乳できないのは幸いです。彼らが作る牛乳なんて飲みたくありません"
-		"{image:atm:textures/questpics/undergarden/undergarden_dweller.png width:100 height:100 align:center}"
-	]
-	quest.17C2C8F64B4AE6EE.title: "&2Dweller&r"
 	quest.17C4F6EC1AFBC3AA.quest_desc: [
 		"&lアビリティタイプ:&r アクティブ"
 		""
@@ -2213,8 +2139,6 @@
 		"固有の能力:"
 		"- 溶岩修復"
 	]
-	quest.199932BF623A6785.quest_desc: ["Forgotten Guardian は Undergarden のボスです。\n\nカタコンブ構造物で休んでいます"]
-	quest.199932BF623A6785.title: "Forgotten Guardian を倒す"
 	quest.199E7C89584C3DB1.quest_subtitle: "悪いポーション効果を除去"
 	quest.19A2016B54C6FA34.quest_desc: ["&l&6Theurgy&r の一部のマシンは、起動するために熱が必要です！ただし、&l&6Theurgy&r はマシンが熱を得る方法について非常に限定的で、これら2つのマシンしか熱源として使用できません。\n\n（熱を使用するマシン：Liquefaction Cauldron、Calcination Oven、&c水銀&r Distiller、Incubator）"]
 	quest.19A2016B54C6FA34.quest_subtitle: "暑いね！"
@@ -2362,11 +2286,6 @@
 	]
 	quest.1BA3D15FFE7DBE59.quest_subtitle: "ラテックスとプラスチック？ね？"
 	quest.1BA3D15FFE7DBE59.title: "ラテックスとプラスチック？ね？"
-	quest.1BAE1519E44E40CE.quest_desc: [
-		"古代の海を想像してください。そこから全ての海藻と&bGwibs&rと&bGwiblings&rを取り除いてください。\n\nそれが Dead Sea です！"
-		"{image:atm:textures/questpics/undergarden/undergarden_dead.png width:200 height:100 align:center}"
-	]
-	quest.1BAE1519E44E40CE.title: "Dead Sea"
 	quest.1BC611E39465B026.quest_subtitle: "Wenge + Silver Lime"
 	quest.1BDB369FD243D4C6.quest_desc: [
 		"Occultismで作成できる最も便利なアイテムと言えるかもしれない&bイエスニウムの金床&rは、バニラの金床の超強力なバージョンです。"
@@ -2390,8 +2309,6 @@
 	quest.1C0F4D1610530FEC.quest_subtitle: "ドラゴンスチール炉で作成"
 	quest.1C2309DB4B890E71.quest_desc: ["&b注ぎ口&rは&eアイテム&rに&b液体&rを充填するシステムで使用されます。\\n\\nまず、&b液体をパイプで送る&rことで&b注ぎ口&rを満たす必要があります！\\n\\n次に、バケツや瓶などの&b液体&rを保持できる&eアイテム&rがあれば、注ぎ口内の&b液体&rで満たされます。\\n\\n自動的に充填され、回転力は必要ありません。重力を利用しています！"]
 	quest.1C2309DB4B890E71.title: "&b注ぎ口"
-	quest.1C232674CD04024D.quest_desc: ["&2&lUndergarden&r ディメンションには、多様で不気味なバイオームが広がっており、たくさんの植生、友好的・非友好的なモブ、そしてもちろん鉱石やアイテムが存在します。\n\n戦いの準備はできていますか！"]
-	quest.1C232674CD04024D.title: "&2&lUndergarden&rへようこそ！"
 	quest.1C273D9E046FD18A.quest_desc: ["エナジャイジングオーブを使用してアイテムをエナジャイズするために使用されます"]
 	quest.1C27C74722A19FC1.quest_desc: ["超高価な&l&5Mekanism&rアイテムを大量に使用することで、&5アンオブタニウム防具&rを&aMekaSuit&rにアップグレードできます！\n\nエネルギーを保持でき、ダメージを受けたときにハートではなくエネルギーを消費します。\n\nアップグレードユニットを使用してさらに性能を向上させることができます！"]
 	quest.1C27C74722A19FC1.quest_subtitle: "供給できる限りのエネルギー"
@@ -2527,11 +2444,6 @@
 	quest.1E0F92F07FDD162E.quest_desc: ["資源作物を作るには &bプロスペリティの基盤種&r が必要です"]
 	quest.1E0F92F07FDD162E.quest_subtitle: "全ては Seed Base から"
 	quest.1E0F92F07FDD162E.title: "&bプロスペリティの基盤種"
-	quest.1E13D7CE5A9EFF74.quest_desc: [
-		"Frostfields は &2&lUndergarden&r の寒冷バイオームの1つです。巨大な氷柱、粉雪、凍った Deepturf から寒冷地だとわかります。\n\nまた、通常の Depthrock の代わりに地下には Shiverstone があります。\n\nShiverstone は石というより氷のような性質を持っています。少なくとも上に立っているときは！"
-		"{image:atm:textures/questpics/undergarden/undergarden_frosty.png width:200 height:100 align:center}"
-	]
-	quest.1E13D7CE5A9EFF74.title: "Frostfields"
 	quest.1E1EB7DC19DDCFB7.quest_desc: [
 		"1.20では、ネザライトのツールや防具の作成方法が変更されました。バスティオン内のチェストで見つかる&6ネザライト鍛冶型&rが必要になります"
 		""
@@ -2562,8 +2474,6 @@
 	quest.1E414D285E7A5FE2.title: "&cテルチウム ツールと武器&r"
 	quest.1E499F94A2A193E1.quest_desc: ["バックパックに溶鉱炉の GUI を追加します"]
 	quest.1E7DC8E0493BE99E.quest_subtitle: "ティア: &e1"
-	quest.1E81B903137BB62A.quest_desc: ["通常のツールでは、特に&2&lUndergarden&rの危険なモブを扱う際には不十分です。\n\n通常の盾のように機能する&7Cloggrum Shield&rを作ることができます。\n\nしかし、&7Battleaxe&rは&7Forgottens&rからのレアドロップとして入手する必要があります"]
-	quest.1E81B903137BB62A.title: "&7Cloggrum&r 武器"
 	quest.1E9B2D814F50A265.quest_desc: ["&6ケース入りファン&rは&6&lCreate&rの中で最も過小評価されているマシンの一つです。\\n\\n設置すると、あなたの方を向きますが、Shiftを押しながら右クリックすると、あなたから離れる方向に設置できます。\\n\\n&dRotational Power&r（回転力）を&e&o時計回り&rに与えると、空気を吹き出します。&dRotational Power&r（回転力）を&9&o反時計回り&rに与えると、空気を吸い込みます。\\n\\nこの吸引と吹き出しは、近くの&eアイテム&rやエンティティにも影響し、回転が速ければ速いほど、吸引力と吹き出し力も強くなります！\\n\\n&6ファン&rの前にブロックを置くことで、追加のレシピも作成できます。これにより&6ファン&rによって風を受ける&eアイテム&rに効果が及びます。\\n\\n&cマグマ&rを使用して、かまどのように&eアイテム&rを&6溶かす&rことができます。鉱石からインゴット、丸石から石、ツールから鉄塊を得ることができます。\\n\\nファンの前に火を置くと、アイテムを燻製にできます。調理するようなものです！\\n\\nマグマの代わりに水を前に置くこともできます。これにより、コンクリートパウダーをコンクリートに変えるなど、前にあるものを洗い流します。\\n\\n最後に、火の代わりにソウルファイアを使用してアイテムを憑依させることができます！これによりアイテムがネザーバリアントや全く別のアイテムに変化します。"]
 	quest.1E9B2D814F50A265.quest_subtitle: "これは吹き飛ばす！"
 	quest.1E9B2D814F50A265.title: "&6ケース入りファン"
@@ -2635,8 +2545,6 @@
 	quest.1FC88A3BFCE6C9D7.title: "&8電動サーボ&7ユニット"
 	quest.1FCC474860587169.quest_desc: ["後のレシピには &6Smelter Prism&r が必要になるでしょう。心配無用です、Tier 1 Forge があれば作れます！\n\nForge で必要な各ステータスの量は JEI で確認できます！また、4つの &6ブレイズパウダー&r、2つの &8石炭&r、そして &bArcane Crystal&r が必要です。\n\n最後に、&9Elementarium&r が必要です。これはジャングルの寺院、砂漠の遺跡、海底遺跡で見つけることができます！"]
 	quest.1FCC474860587169.title: "&6Smelter Prism"
-	quest.1FCF946B7BE3C0BD.quest_desc: ["&cUtherium&r ツールはダイアモンドツールに似ていますが、武器は &cRot Mobs&r に対してより効果的です！\n\n彼らに対してより多くのダメージを与えるために使用します！これに関連して dozen の文化的な参照ができそうですが、今は思いつきません..."]
-	quest.1FCF946B7BE3C0BD.title: "&cUtheric&r ツール"
 	quest.1FD60B7448CED1EB.quest_desc: ["この &b&lMacaw&r Mod は新しいタイプのフェンス、ゲート、壁を追加します。\n\n有刺鉄線は確かにダメージを与えます。\n\n通常の方法ではどれも飛び越えることはできません"]
 	quest.1FD60B7448CED1EB.title: "&b&lMacaw's フェンスと壁"
 	quest.1FDC8725105D822A.quest_desc: ["キッチンには食べ物を保管、保存、調理できる多くのブロックがあります！\n\n食べ物を調理または準備するほとんどのブロックにはエネルギーが必要なので、Electrical Set で詳細を確認してください！"]
@@ -2861,7 +2769,6 @@
 		"{image:atm:textures/questpics/allthemodium/all_soul.png width:200 height:100 align:center}"
 	]
 	quest.226B8B60AF864FEF.title: "&3ヴィブラニウムの鍛冶型&r"
-	quest.22739522F0D33D7B.quest_desc: ["Gloomgourd はカボチャのようにスポーンし、栽培できます。\n\nカボチャと同様にパイや Jack-O-Lantern を作ることができます！\n\nカボチャとは異なり、爆発物を作ることができます..."]
 	quest.2278A98DCDF713D7.quest_desc: ["タンクを作る時が来ました！まず最初に Building Block と少なくとも1つの Valve が必要です。ガラスと Item IO はオプションです。\n\nタンクは Building Block のフレームで作る必要があります。Building Block は透明でなく、重力の影響を受けず、自然な土や草ブロックでないものなら何でも構いません。\n\n石、木材、金属などでフレームとエッジを作る必要があります。ガラス、Valve、Item IO は壁に設置し、内部は空洞にする必要があります。\n\n13x13x13 までの大きさしか作れません。すべての設置が完了したら、Valve を右クリックすると、'Formed' と表示されるか、問題点が表示されます"]
 	quest.2278A98DCDF713D7.title: "&lThe Tank"
 	quest.227BEFEF59977CC4.quest_subtitle: "Rosewood + Teak"
@@ -3035,11 +2942,6 @@
 	quest.24C757B8AA6841F6.title: "本物の&3トライデント&rを作る"
 	quest.24C9BA6DC32CFAD9.quest_desc: ["石炭は最初の本格的な動力源です。石炭が不足していて見つからない場合は、木炭がより良い代替手段となります"]
 	quest.24C9BA6DC32CFAD9.quest_subtitle: "原木を焼く"
-	quest.24D38DA8E86DD897.quest_desc: [
-		"&cRot Mob&r の中で最も小さく弱い存在です。\n\n体力は5です。\n\nすべての &cRot Mob&r と同様に、&2Stoneborn&r と &7Forgotten&r を標的にし、&cUtheric Shard&r をドロップします"
-		"{image:atm:textures/questpics/undergarden/undergarden_rotling.png width:100 height:100 align:center}"
-	]
-	quest.24D38DA8E86DD897.title: "&cRotling&r"
 	quest.24E658BA47367A44.quest_desc: ["&n&5ローププーリー&rは、ブロックを上下に移動させることができます。ブロックは接着されることがあります"]
 	quest.24E658BA47367A44.title: "&aローププーリー"
 	quest.24E800EEC2CAD626.quest_desc: ["&2ガイガー&7ユニット&rは&aドシメーター&7ユニット&rのように機能しますが、あなたの中の&a放射線&rではなく、あなたの周りの&a放射線&rです！ \\n\\nそれがどこに隠れているかを見つけることができます。 \\n\\nまた、有効と無効を切り替えることもできます！"]
@@ -3182,11 +3084,6 @@
 	quest.2786D5AC19163524.quest_desc: ["このブロックはキッチンマルチブロックで精錬レシピを使用可能にします！"]
 	quest.2786D5AC19163524.quest_subtitle: "タイマー不要"
 	quest.2786D5AC19163524.title: "キッチンにかまどがあるよ"
-	quest.278D34BBC13356DF.quest_desc: [
-		"紫色の沼地！\n\nここには Ink Mushroom と Virulent Mix が至る所にあります！"
-		"{image:atm:textures/questpics/undergarden/undergarden_ink.png width:200 height:100 align:center}"
-	]
-	quest.278D34BBC13356DF.title: "Ink Mushroom の沼地"
 	quest.27A0BCE75F198A82.quest_subtitle: "ティア: &e1"
 	quest.27A4FA38992448A0.quest_desc: [
 		"フラックスネットワークは、ディメンションを超えてアイテムをワイヤレスで充電する方法も提供します！"
@@ -3592,14 +3489,10 @@
 	quest.2C2958E38293717E.title: "&6&lCreate&r 1.21"
 	quest.2C29683DA28A8D47.quest_subtitle: "再処理装置で作成"
 	quest.2C2EF4EBB3C9EAE3.quest_subtitle: "ティア: &a2"
-	quest.2C387BFA6EE6FDB7.quest_desc: ["&cUtherium Crystal&rは&2&lUndergarden&rの&cRotbeast&rからドロップします！"]
-	quest.2C387BFA6EE6FDB7.quest_subtitle: "20"
-	quest.2C387BFA6EE6FDB7.title: "&cUtherium アーマー"
 	quest.2C4299D33D419AA0.quest_desc: ["&2&lオーバーワールド&rから&7&lマイニングディメンション&rに行くために Teleport Pad を設置してください"]
 	quest.2C4299D33D419AA0.title: "&2&lオーバーワールド"
 	quest.2C4ECA4F5B1639F4.quest_desc: ["Light Field はあまり光を見せませんが、Mega Torch のように機能します。\n\nその周辺の設定された範囲内ではモブがスポーンしません。その範囲は約32ブロックの半径です"]
 	quest.2C4ECA4F5B1639F4.title: "&fLight Field"
-	quest.2C5A7E4CD8B57E08.quest_desc: ["Grongle Tree はジャングルのような背の高い木で、Gronglegrowth バイオームにのみ生成されます！\n\nこれらの木は&eGronglet&rがスポーンする場所でもあります"]
 	quest.2C5D78630C7AD57F.quest_desc: ["範囲を増加させ、異なるものに使用すると異なる効果を発揮します"]
 	quest.2C5D78630C7AD57F.quest_subtitle: "近づいてきて！"
 	quest.2C73E3C5113BF2AC.quest_desc: ["ビープビープ 私は羊です"]
@@ -3618,8 +3511,6 @@
 	quest.2CA3707BEE2E3C0D.quest_subtitle: "ダイアモンドミツバチにネザライトのブロックを与える"
 	quest.2CA3707BEE2E3C0D.title: "エンシェントミツバチ（ネザライト）"
 	quest.2CA4D7253DA1825F.quest_subtitle: "ウッドネストを使用してスポーン"
-	quest.2CA9394459C24012.quest_desc: ["Rotbeast はアンダーガーデンのあらゆる場所でスポーンするミニボスです"]
-	quest.2CA9394459C24012.title: "Rotbeast を倒す"
 	quest.2CB69634F6A6E53E.quest_desc: [
 		"中央から大きなビームが出ているので、見逃すことは難しいでしょう"
 		""
@@ -3723,11 +3614,6 @@
 	quest.2E37997A065A29F1.quest_subtitle: "ティア: &c5"
 	quest.2E51F09F6D9E5EF8.quest_desc: ["これはブリーダーミツバチです"]
 	quest.2E51F09F6D9E5EF8.quest_subtitle: "ファーマー + ランチャー"
-	quest.2E596B5A4EA2ABF4.quest_desc: [
-		"あのSmogventが動いているの？いいえ、待って、それは&3S'Mog&rです！&2Mog&rの近い親戚です！\n\n&2Mog&rとまったく同じように行動しますが、こちらはBlue Mogmossをドロップするかもしれません"
-		"{image:atm:textures/questpics/undergarden/undergarden_smog.png width:100 height:100 align:center}"
-	]
-	quest.2E596B5A4EA2ABF4.title: "&3S'Mog&r"
 	quest.2E68E1D96B25336D.quest_desc: ["&6Abras' Open Commanding Conjure&r によって召喚された悪魔に取り憑かれたゾンビ化したピグリンを何体か倒した後、彼らがドロップした Demonic Meat を使用して Pink Chalk をクラフトすることができます。"]
 	quest.2E68E1D96B25336D.title: "&dPink Chalk"
 	quest.2E6D11A5F5626A6C.quest_subtitle: "&fティア 2&r"
@@ -3840,9 +3726,6 @@
 	quest.2F8D117F802FEAF0.quest_desc: ["Commandos は軽装の部隊です。\n\n12のハートを持ち、防具はありません。\n\n武器は &d&lリボルバー&r で、オフハンドに盾を持っています。\n\n死亡時には Apotheosis のステータスと同様に、異なるステータスを持つリボルバーのパーツをドロップします！"]
 	quest.2F8D117F802FEAF0.title: "Commando"
 	quest.2F9B0C642A6BE30C.title: "&fアイアンバックアップ"
-	quest.2FA0F5B348322095.quest_desc: ["&7Cloggrum&r は &2&lUndergarden&r の鉄鉱石です。どこでも生成されます"]
-	quest.2FA0F5B348322095.quest_subtitle: "14"
-	quest.2FA0F5B348322095.title: "&7Cloggrum 防具"
 	quest.2FA6B8A1C8713DE0.quest_desc: ["Tier 6 または Magical Seeds を育てるには、それらが育つ耕地の真下に特定の Crux を設置する必要があります"]
 	quest.2FA6B8A1C8713DE0.title: "&5インサニウム 農地&r"
 	quest.2FB231069D2E4E77.quest_desc: [
@@ -3870,8 +3753,6 @@
 	quest.302E9BC711779A4A.title: "&aウラン&rの準備"
 	quest.3054D016D2EF25FF.quest_subtitle: "金/銀のミツバチのスポーンエッグに溶融エレクトラムをかける"
 	quest.3054D016D2EF25FF.title: "エレクトラムミツバチ"
-	quest.30582B5FBED35FD1.quest_desc: ["&cUtherium&r は採掘するか、&cRot Mobs&r からドロップを入手できます"]
-	quest.30582B5FBED35FD1.title: "&cUtheric&r"
 	quest.3061B67330367CE2.quest_desc: ["もしあなたが Hydra や Ur-Ghast を倒したのなら、&4Fiery Tears/Blood&r のどちらかを手に入れることができます！\n\nこれで &4Fiery Armor&r を作ることができます。鉄の防具を &4Fiery Vials&r のどちらかでアップグレードすることで作れます。\n\nこの防具は &cネザライト&r よりも強力で、あなたを攻撃した不運な相手は炎上してしまいます！"]
 	quest.3061B67330367CE2.quest_subtitle: "24"
 	quest.3061B67330367CE2.title: "&4Fiery Armor"
@@ -4229,11 +4110,6 @@
 		"ナーガを倒すと、次のボス、リッチへの入場が許可されます"
 	]
 	quest.3531B28F14CF72A2.title: "スケールを均等にする時間"
-	quest.353AEEC116A5DEEF.quest_desc: [
-		"Ancient Seas は &2&lUndergarden&r の広大な海です。\n\n汚染物質の量が多いにもかかわらず、不思議なことに水は飲むことができます。\n\nこの水域には &bGwibs&r と &bGwiblings&r が生息しています。そして Glitterkelp も忘れずに！"
-		"{image:atm:textures/questpics/undergarden/undergarden_ancient.png width:200 height:100 align:center}"
-	]
-	quest.353AEEC116A5DEEF.title: "Ancient Sea"
 	quest.354086C858E10154.quest_desc: [
 		"これで私たちの小さなリアクターからシアナイトが得られたので、この廃棄物を何か役立つものに再処理する方法が欲しいところです"
 		""
@@ -4344,11 +4220,6 @@
 	quest.361EF9E4973E3522.quest_subtitle: "20"
 	quest.361EF9E4973E3522.title: "&dシャドウウォーカーの装備"
 	quest.362F4CFD1B8B12B1.quest_desc: ["すべての生物は Ether の中で溶岩のように死んでしまいます。面白いことに、バケツに入れることはできます！\n\nEther を手に入れる唯一の方法は、Ether River で見つけることです。\n\n水が Ether に触れると、Thioquartz ブロックが形成されます！"]
-	quest.36389696767EFB4E.quest_desc: [
-		"Barren Abyss は名前の通り、不毛な場所です...敵対的なモブと小石以外何もありません。\n\n個人的には、小石は他の場所で見つけた方がいいと思います..."
-		"{image:atm:textures/questpics/undergarden/undergarden_barren.png width:200 height:100 align:center}"
-	]
-	quest.36389696767EFB4E.title: "不毛な深淵"
 	quest.36541A2179A7E76B.quest_subtitle: "ベニト石の鉱石をBlazBeeに与える"
 	quest.365D4B1DC953D406.quest_desc: ["&7トロッコ&rディスペンサーは名前の通りの動作をします。前方の&6レール&rに&7トロッコ&rを配置することができます。配置するにはレッドストーン信号が必要です"]
 	quest.365D4B1DC953D406.title: "&7トロッコ&rディスペンサー"
@@ -4500,11 +4371,6 @@
 	quest.37F2BE3C2BAF7C2D.quest_desc: ["タグは Minecraft の重要な要素です。\n\nご存じない方のために説明すると、タグは同じような用途のアイテムをグループ化するための整理ツールとして機能します。例えば、作業台は任意の木材から作れたり、木を最も早く切れるのは任意の斧だったりします。\n\nタグでフィルタリングするには、アイテムを入れて、グループからタグを選択します。例えば、鉄鉱石で鉱石をフィルタリングできます"]
 	quest.3804364077F4BAD4.quest_desc: ["非常に稀に&dピクシー&rは死亡時に&d翼&rを失うことがあります。彼らはもうそれらを必要としません、死んでいるので...でもあなたは彼らを殺したことに罪悪感を感じるべきです！\\n\\n無実の命の損失を悲しむ代わりに、彼らの遺骸で武器をクラフトすることもできます！\\n\\nなんて、あなたは本当にモンスターですね。\\n\\n&dピクシーの杖&rは&dピクシーダスト&rを消費して&dピクシービーム&rを撃ちます！これらは命中した対象にダメージを与え、浮遊と発光を与えます。"]
 	quest.3804364077F4BAD4.title: "&dピクシーの杖"
-	quest.380D3212D1CBA593.quest_desc: [
-		"中型の &cRot Mob&r である &cRotwalker&r。\n\n20ハートを持っています。\n\n他の &cRot Mob&r と同様に、&2Stoneborn&r と &7Forgotten&r を標的にし、&cUtheric Shard&r をドロップします"
-		"{image:atm:textures/questpics/undergarden/undergarden_rotwalker.png width:100 height:200 align:center}"
-	]
-	quest.380D3212D1CBA593.title: "&cRotwalker&r"
 	quest.3813F5C1760C3A79.quest_desc: ["ピグリンブルートをここに含めることは議論を呼ぶかもしれませんが、私はこれをミニボスとして考えています。\n\n彼らは通常の Piglin と一緒に Bastion でスポーンしますが、中立ではなく敵対的です。個人的にはこれが嫌いで、特に彼らを攻撃すると全ての Piglin が敵対的になってしまうからです。\n\n彼らは50ハートを持ち、金の斧であなたを攻撃します。通常、金の斧はほとんどダメージを与えませんが、彼らが使うとなぜか強力です！\n\n何もドロップせず、Bastion の障害物として機能します！"]
 	quest.3813F5C1760C3A79.title: "ピグリンブルートを倒す"
 	quest.38451B61E3FC075B.quest_desc: [
@@ -4694,8 +4560,6 @@
 	quest.3AF2BC9A0E298882.title: "&6&l機械"
 	quest.3AF30E1EC163E2E3.quest_subtitle: "ダイアモンドミツバチにサファイアを与える！"
 	quest.3AF30E1EC163E2E3.title: "サファイアミツバチ"
-	quest.3AF7446592D19FA6.quest_desc: ["&eRegalium&rは&2&lUndergarden&rでのエメラルドに相当します。\n\nアーマーやツールには加工できませんが、他のアイテムと交換するために&2Stoneborn&rとの取引に使用できます"]
-	quest.3AF7446592D19FA6.title: "&eRegalium&r"
 	quest.3B3B38B17CF5D81C.quest_desc: ["&eパッケージフロッグポート&rはかわいくて便利な&6マシン&rで、&eパッケージ&fと&8チェーンコンベア&rを組み合わせるために使用されます！\n\nまず、&eフロッグポート&rを手に持って&8チェーンコンベア&rの&8チェーン&fの一部を右クリックすると、それが&eフロッグポート&rの目的地として設定されます。\n\n次に、設置したらGUIをいじることができます。ここでアドレスの名前を変更したり、&eパッケージ&rを受け取って渡すか、単に&eパッケージ&rを渡すだけかを決めることができます。\n\n移動用に&eパッケージ&rを保持するための18スロットがあります。\n\n&eパッケージ&rのアドレスが&eフロッグポート&fに設定したアドレスと一致しない場合、&eフロッグポート&rは&eパッケージ&rを&8チェーンコンベア&rに送ります。\n\nアドレスが一致する場合、&eパッケージ&rは&eフロッグポート&rに取り込まれます。一致するアドレスがない場合、&eパッケージ&rは単に円を描いて回り続けます！\n\n&eパッケージ&rは&eファネル&fや&eベルト&rを使って&eフロッグポート&rから自動的に送受信することもできます。"]
 	quest.3B3B38B17CF5D81C.title: "&eパッケージフロッグポート"
 	quest.3B3BD39BA02DCA13.quest_desc: ["&6Pocket Piston&rを使用すると、攻撃が敵にさらに遠くまで届きます！\n\n&6Pocket Piston&rと&7Steadfast Boots&r、どちらが勝つか気になりますね？"]
@@ -5277,8 +5141,6 @@
 		"{image:atm:textures/questpics/immersive/immersive_automated.png width:100 height:100 align:center}"
 	]
 	quest.4104C5D003D4705A.title: "&l&6Automated Workbench"
-	quest.4141EF8B8C316118.quest_desc: ["&7Cloggrum&r は &2&lUndergarden&r の鉄です。\n\nどこにでも見つかり、多くのレシピで使用されます。\n\nいくつかのモブからもドロップします！"]
-	quest.4141EF8B8C316118.title: "&7Cloggrum&r"
 	quest.4147D247E4D754D0.quest_desc: [
 		"Gleech は Crystallized Desert でスポーンする小さな生物です。\n\n彼らは執拗にあなたの血を求めており、それは暴力的な方法でも同様です。幸いなことに、彼らは4ハートしか持っていません！\n\n倒すと卵をドロップすることがあり、それは投げることができます"
 		"{image:atm:textures/questpics/eternal/starlight_gleech.png width:100 height:100 align:center}"
@@ -5485,7 +5347,6 @@
 	]
 	quest.43922DB543DC05C0.title: "&lステージ1-3 &bアイスドラゴン"
 	quest.439B5FDAC84271A2.quest_subtitle: "ダイアモンド + 鉄"
-	quest.43A1BC20BB054A14.quest_desc: ["Glitterkelp は Ancient Sea と Icy Sea で成長します。\n\n光るだけであまり用途はありませんが、パイを作ることができます！"]
 	quest.43A5B83862D9E94C.quest_desc: ["&b炎の目&rは&b燃える闘技場&rへ連れて行き、&bイグニス&rと戦うことができます"]
 	quest.43A5B83862D9E94C.title: "&bフレイムの目&r"
 	quest.43CDC28DC56BB3E2.quest_subtitle: "128,000mb"
@@ -5501,11 +5362,6 @@
 	quest.43F08B510FC1C06F.quest_desc: ["Item IO はタンクの中にアイテムを出し入れする機能を提供します。出力と入力を切り替えることができます"]
 	quest.43F08B510FC1C06F.quest_subtitle: "アイテムの出し入れ"
 	quest.43F08B510FC1C06F.title: "Item IO"
-	quest.43FD4AEBB9548E57.quest_desc: [
-		"Smogstem Forest は Indigo Mushroom Bogs の隣のバイオームです。\n\n当然これも青く、インディゴマッシュルームが生えています！ただし、より大きな Smogstem の木があります！"
-		"{image:atm:textures/questpics/undergarden/undergarden_smogstem.png width:200 height:100 align:center}"
-	]
-	quest.43FD4AEBB9548E57.title: "Smogstem Forest"
 	quest.4407BD7B5F033765.quest_desc: ["もう1つの作成可能な &eSpell Book&r で、パターンに従ってこれはさらに高価です。Arcane Clothes、金、エンチャントされた本が必要です。どの本でもかまいませんが、エンチャントされている必要があります！\n\n10個の &3呪文&r スロットがあり、大幅なマナブーストを提供します！"]
 	quest.4407BD7B5F033765.title: "エンチャントされた呪文の本"
 	quest.440B1E1D4951F808.quest_desc: [
@@ -5596,7 +5452,6 @@
 	quest.4564B577CB4EC046.quest_desc: ["何百頭もの牛を屠殺していると、レア ビーフに出会うかもしれません。狂牛病にかかったものではなく、&c不滅の生肉&rのことです！\n\n&c不滅の生肉&rは通常の生の牛肉のように食べることができますが、消費しても削除されません！代わりに、再び食べられるようになるまでクールダウンがあります。\n\n（自動給餌バックパックでも機能します！）"]
 	quest.4564B577CB4EC046.quest_subtitle: "ユニーク"
 	quest.4564B577CB4EC046.title: "&c不滅の生肉&r"
-	quest.4568C2F465EDB960.quest_desc: ["Droopfruit はほぼすべてのバイオームで見つけることができます。上を見上げてください！\n\nほとんどのバイオームの天井に生成され、グロウベリーと同じように成長します"]
 	quest.456B9DD108CF340F.quest_desc: ["物事をより速くします"]
 	quest.456B9DD108CF340F.quest_subtitle: "スピーディー！"
 	quest.457CAE66B0FA4CCF.quest_desc: ["全ての &2バニラ&r 鉱石は Diamond Divination Rod で見つけることができます。全ての鉱石に加えてネザライトも見つけることができます！"]
@@ -5694,8 +5549,6 @@
 		"これは複雑なMODであり、いくつかのガイドが必要かもしれませんが、このクエストがあなたを最後まで導いてくれるはずです"
 	]
 	quest.46DBCB578DA28296.title: "Modern Industrialisation"
-	quest.46DCB235D3FEDA61.quest_desc: ["鉄の道具と同様ですが、これらはすべて攻撃されたものの動きを遅くします。\n\nクワを除いては。でも単なるクワのことを気にしますか？"]
-	quest.46DCB235D3FEDA61.title: "&bFroststeel&r 道具"
 	quest.46E6B1600AA8A61E.quest_desc: [
 		"有効なアップグレード:"
 		"- Mob Scanner"
@@ -5911,8 +5764,6 @@
 	quest.497AE687B7E95DE8.title: "&a森の儀式"
 	quest.497D222F74A52DF5.quest_desc: ["これは私の好みです！鉄は非常に一般的で、その防具は序盤には素晴らしいものです。\n\nゾンビやスケルトンはほとんど脅威ではありません！"]
 	quest.497D222F74A52DF5.quest_subtitle: "15"
-	quest.498483750C18FCD6.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_regalium.png width:100 height:150 align:center}"]
-	quest.498483750C18FCD6.title: "&eRegalium&r"
 	quest.499CF9F39CED8899.quest_desc: ["&bIntegrated Dynamics&r (ID) は、ストレージ、アイテム/パワー/液体の転送などに使用できる物流MODです！\n\nMenril の木は Meneglin バイオームで見つけることができます。\n\nこれらのクエストではMODの基本的な概念をカバーします。さらに詳しく知りたい場合は、このクエストの報酬として与えられるガイドブックを読んでください"]
 	quest.499CF9F39CED8899.quest_subtitle: "Menril を育てる"
 	quest.499CF9F39CED8899.title: "&bIntegrated Dynamics"
@@ -5926,8 +5777,6 @@
 	quest.49D1EA8E812A12F6.quest_desc: ["ただの素敵な植物です。 \\n\\n収集するには沼地の銀の鎌が必要です！ \\n\\nなぜ植物に興味を持ったことがないのかわかりませんが、葦は私にとってクールです。水辺にあることや、ガマがコーンドッグのように見えることかもしれません。わかりませんが、私は好きです。"]
 	quest.49DC0BD7DC1B893C.quest_desc: ["深淵は Starlit Seas 内の深い溝です。これらは -50まで下がっています！\n\n複数の色の石の層で縁取られており、多くの異なるブロック、苔、そして魚が生息しています！"]
 	quest.49DC0BD7DC1B893C.title: "深淵"
-	quest.49EB9FB2133E3219.quest_desc: ["Ancient Armor は&7Forgottens&rが着用している防具で、そこから入手できます。\n\nただし、Ancient Boots はありません。どうやら&7Forgottens&rには足がないようです"]
-	quest.49EB9FB2133E3219.title: "Ancient Armor"
 	quest.49EDAA2F57D3BF1D.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
 	quest.49EE6D2A3684A510.quest_desc: ["ランダムに戦利品のチェストで見つかるこの弓は、命中時に10秒間スロウネスIIIを与えます"]
 	quest.49EE6D2A3684A510.title: "&bIce Bow"
@@ -6185,12 +6034,10 @@
 		"- Blazegold"
 		"- Blaze Ember"
 	]
-	quest.4C5CFA45D9B4F6D3.quest_desc: ["Indigo Mushroom は Smogstem と相性が良く、主に一緒にスポーンします！"]
 	quest.4C647369D976E67E.quest_desc: ["この&c&l杖&rには三つの破壊の様式が宿っている：光線、範囲爆破、そして大爆発なり。Shiftを押しながら右クリックにて切り替えよ！（心配無用、全て爆発を引き起こすのみ！）\\n\\n光線の術は予言の如く、汝が指し示す方向へ巨大なる光線を放ち、その道筋にある全てのブロックと生物を殲滅せん！\\n\\n範囲爆破は汝の前方に十数の魔法陣を召喚し、それぞれが狙いを定めた場所へ爆発の業火を放つなり。\\n\\n大爆発こそが最も愉悦に満ちた様式なり。標的に向かい右クリックを押し続けよ...そのまま握り続けるのだ。少しの時を要するが、全ての線が成長を終えた時、手を離すがよい！\\n\\nドォォォン！巨大なる核爆発が炸裂し、広大なる領域を破壊せん！故に汝の拠点近くでは使用するなかれ。実のところ、これらいずれの様式も拠点の近くでは使うべからず..."]
 	quest.4C647369D976E67E.title: "&c&lExplosive Mana Condensation"
 	quest.4C77ABCD41383F32.quest_desc: ["&cブレイズケーキ&rは&cブレイズバーナー&rを&b超加熱&rするために使用できます！かつてない熱さです！\n\nでも、どうやって焼くのでしょうか？\n\nまず、&4ブレイズケーキベース&rを作る必要があります。これを作るには、卵、砂糖、そして&4シンダーフラワー&rを機械式プレスと盆で処理します。\n\n&4シンダーフラワー&rは&4ネザーラック&rを2つの粉砕ホイールで粉砕することで作られます。\n\nそして、&4ブレイズケーキベース&rができたら、&b注ぎ口&rから&c溶岩&rを注いで&cブレイズケーキ&rを完成させましょう！"]
 	quest.4C77ABCD41383F32.title: "&cブレイズケーキ"
-	quest.4C7E006502E30C20.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
 	quest.4C873491F6F0FFAF.quest_desc: [
 		"&dスピリットファイア&rを使用して、いくつかのオーバーワールドの素材を異世界のバリアントに変換できます。また、&b第三の目&rの効果の下で世界を冒険することによって、いくつかの異世界の素材を見つけることもできます。何を見つけるかは驚くかもしれません。基本的な素材をスピリットファイアに投げ込むことで作成レシピが簡単になります"
 		""
@@ -6260,11 +6107,6 @@
 	quest.4D8190E94851C546.quest_desc: ["通電している &cワイヤー&r（&cエネルギー&r を伝送している &cワイヤー&r）は &6&lSkyhook&r を使用すると痛みを伴います。\n\nグリップを絶縁しない限り！"]
 	quest.4D822D92492E1F53.quest_desc: ["&3Aptrgangr&r は &3Frosted Prison&r 内のミニボスです。\n\n彼らは 800 &4ハート&r を持ち、巨大な斧であなたを攻撃します。\n\n彼らは通常のように斧を振り回したり、あなたの近くの地面に叩きつけることがあります。そうすると、レーザーが発生し、その経路上のすべてにダメージを与えます。彼らはまた &eKobolediator&r に似た突進攻撃も持っています！\n\n倒すと Black Steel Ingot と Nugget、そして腐った肉と骨をドロップします。"]
 	quest.4D822D92492E1F53.title: "&3Aptrgangr"
-	quest.4D836B9D9E3B898F.quest_desc: [
-		"&2Stoneborn&r は村人と鉄ゴーレムの完璧な組み合わせです。\n\n右クリックで取引できます。\n\n敵対的なモブ（または攻撃してきたプレイヤー）と戦います"
-		"{image:atm:textures/questpics/undergarden/undergarden_stoneborn.png width:100 height:150 align:center}"
-	]
-	quest.4D836B9D9E3B898F.title: "&2Stoneborn&r"
 	quest.4D8B82FBA0FFD49E.quest_subtitle: "ティア: &63"
 	quest.4D8C9960BB675221.quest_desc: ["面白い名前ですね！"]
 	quest.4D98D2123BD5BFB3.quest_desc: [
@@ -6329,11 +6171,6 @@
 	quest.4E2C589C7638390F.title: "&3Cursed Bow"
 	quest.4E3355FDCB65BB63.quest_desc: ["&aエヴォーカー&r は Minecraft の強力で危険なミニボスとして知られています。もちろん &l鉄&r はさらに強力で危険なバージョンを追加しました！そしてこの &e本&r は両方からレアドロップとして入手できます！\n\n10個の呪文スロットがありますが、3つは使用済みです。&aFang Strike&r、&aFang Ward&r、&aVex Swarm&r はすべて &e本&r に付属しており、移動できません。\n\nまた &a&lEvocation&r へのブーストも得られます！"]
 	quest.4E3355FDCB65BB63.title: "&a召喚の魔導書"
-	quest.4E3D548E5D8D7D26.quest_desc: [
-		"Forgotten Fields は &2&lUndergarden&r の平原です。\n\n木はありませんが、たくさんの岩、花、モブがいます！\n\n&7Forgotten&r はここではスポーンしません。はい、残念ながらあなたの期待を裏切ってしまいました"
-		"{image:atm:textures/questpics/undergarden/undergarden_field.png width:200 height:100 align:center}"
-	]
-	quest.4E3D548E5D8D7D26.title: "忘れられた平原"
 	quest.4E4692C5E5A3D1A9.quest_desc: ["これは青銅バージョンと同じように機能しますが、液体の転送効率が大幅に向上し、約2倍の水を送ることができます！"]
 	quest.4E4C4C962753B6AB.quest_desc: [
 		"これはModern Industrialisationの始まりです。必要となる全ての青銅製(ブロンズ)マシンにはケーシング(筐体)が必要になります。"
@@ -6435,11 +6272,6 @@
 	]
 	quest.4F35D04721DFC9FF.quest_subtitle: "アヴィアーの円"
 	quest.4F35D04721DFC9FF.title: "&b私たちの最初の&r &d儀式&r"
-	quest.4F3B4990BE6C2A4A.quest_desc: [
-		"&7Scintling&r は &2&lUndergarden&r のどこでも見つかる小さな無害なナメクジです。\n\n雪ゴーレムのように、歩いた跡に痕跡を残します。ただし、こちらはより粘着性があります...\n\n死ぬと Scintling Goo をドロップしますが、その痕跡から収集できるので、殺す必要はありません！"
-		"{image:atm:textures/questpics/undergarden/undergarden_scintling.png width:150 height:100 align:center}"
-	]
-	quest.4F3B4990BE6C2A4A.title: "&7Scintling&r"
 	quest.4F4C1A349F953013.quest_subtitle: "アンダーガーデンで発見"
 	quest.4F5348D0C83C3B0D.quest_desc: ["&3Solar Cells&r は Solar Compressor を作るために使用されます"]
 	quest.4F5348D0C83C3B0D.quest_subtitle: "太陽の電池"
@@ -6461,8 +6293,6 @@
 		"{image:atm:textures/questpics/immersive/immersive_arc.png width:100 height:100 align:center}"
 	]
 	quest.4F56BFE6E4716F6D.title: "&8&lArc Furnace"
-	quest.4F5A2E2A5C7F4837.quest_desc: ["&aForgotten Ingot&r は Catacombs で入手する必要があります。チェストを略奪するか、&aForgotten Guardian&r を倒すかのどちらかです。\n\nまた、Catacomb のチェストで見つかる 鍛冶型も必要になります"]
-	quest.4F5A2E2A5C7F4837.title: "&aForgotten&r"
 	quest.4F66DF6B494BEFF3.quest_desc: ["レイブンフェザーをトーチベリーとグロウストーンと組み合わせると、マジックマップフォーカスが得られます"]
 	quest.4F66DF6B494BEFF3.title: "&eMagic Map Focus"
 	quest.4F7F0A5162D70082.quest_desc: ["&5Creative &aEnergy Cube&r には空と満タンの2種類があるので混乱しないでください。\n\n&a空の Cube&r はエネルギーゴミ箱として機能し、入力されたエネルギーを消去します。\n\n&a満タンの Cube&r は無限のエネルギー貯蔵として機能します。ただし作るには &a空の Energy Cube&r が必要で、それらはとても高価です！\n\n4つの &a空の Energy Cube&r を &6&lATM Star&r でエネルギャイズすることで満タンのものが手に入ります"]
@@ -6564,11 +6394,6 @@
 	quest.50F23B2688D7E699.quest_desc: ["1,000mBの&d反物質&rを&5&l化学結晶化装置&rで処理することで1つの&d反物質ペレット&rを作ることができます。 \\n\\nつまり1,000,000mBの&aポロニウム&rまたは1MmBの&aポロニウム&rが必要です。 \\n\\nそのすべての&aポロニウム&rには5,000,000mBの&8核廃棄物&rと&8核廃棄物&rを作るための&2核分裂燃料&rが必要です。たった5MmBの&2核分裂燃料&r...たったの！ \\n\\nしかしついに、手に入れました！&5&lメカニズム&rの中で最も価値のある&eアイテム&r！&d反物質ペレット&rです。 \\n\\nこれでメカスーツ、&e&lQIO&rのより多くのストレージ、そして&6&lATMスター&rまで作ることができます！"]
 	quest.5103C817381181DE.quest_desc: ["ニューマチック チェストプレートを装備したままエリトラを使用できるようになります"]
 	quest.5103C817381181DE.quest_subtitle: "最大: 1"
-	quest.511144EF336BFAF5.quest_desc: [
-		"Smog Spires は...そう、あなたの予想通り！すべてのスモッグの発生源です！まあ、すべてではありません。&2Mog&rと&3S'mog&rの功績も無視できません。\n\nここでは Blisterberry、粗い深層土、スモッグベントを見つけることができます。でも、近づくことはお勧めしません..."
-		"{image:atm:textures/questpics/undergarden/undergarden_smogspires.png width:200 height:100 align:center}"
-	]
-	quest.511144EF336BFAF5.title: "Smog Spires"
 	quest.511562EA5811306B.title: "ダイヤモンドの釣り竿"
 	quest.51162B9185A45BB1.quest_desc: [
 		"この弓は、スクライブのテーブルを使用してスペルを記述することができます"
@@ -6652,7 +6477,6 @@
 		"このピッケルは迷宮の壁を壊すときに1のダメージを受けるだけで、他のピッケルでは16のダメージを受けます！"
 	]
 	quest.51BC981AB4CFAD95.quest_subtitle: "罠の部屋、入らないでください？"
-	quest.51C59FDF0BD11FDF.quest_desc: ["Wigglewood Tree の定義は、Wigglewood Logs と Leaves を持っているということだけだと思います。どんな方向にも、大きさにも、形にも成長するようです。\n\nWigglewood Forests と Dense Forests で見つけることができます。\n\nピンク色の葉とトウヒに似た茶色の原木を持っています！"]
 	quest.51DE3157DE3E57B8.quest_desc: [
 		"ストレージは素晴らしいですが、原材料が溜まっていて手動で加工やクラフトをしなければならない場合、ストレージシステムがどれほど良いものか？"
 		""
@@ -6662,14 +6486,6 @@
 	]
 	quest.51DE3157DE3E57B8.quest_subtitle: "オーダー受付中！"
 	quest.51DE3157DE3E57B8.title: "自動クラフティング"
-	quest.51E2728C5E35A152.quest_desc: [
-		"Froststeel は Frozen バイオームで生成されます：Frostfields、Frosty Smogstem Forests、そしておそらく Icey Seas です"
-		""
-		"これらのバイオームで Depthrock の代わりに生成される Shiverstone の中に生成されます。Shiverstone は氷のように滑りやすく、少し移動速度が遅くなります"
-		""
-		"また、Muncher の胃の中から Nugget を見つけることもあるかもしれません！"
-	]
-	quest.51E2728C5E35A152.title: "&bFroststeel&r"
 	quest.51E554305FFEBA1D.quest_desc: ["&4ブレイジングヘルシェルフ&rは少しの&cクアンタ&rと&aエテルナ&rを与えますが、&d&l注入&rのために探している安価なオプションではありません！"]
 	quest.51E554305FFEBA1D.title: "&4Blazing Hellshelf"
 	quest.51E77B9CD3FB6DEA.quest_desc: [
@@ -6842,8 +6658,6 @@
 	quest.53F861876B991C36.quest_desc: ["バックパックにジュークボックス GUI を追加します"]
 	quest.53F861876B991C36.quest_subtitle: "さあ、音楽を楽しもう"
 	quest.53F9E5CE7EE6F852.quest_desc: ["Creature Catcher はモブの運搬を可能にします。モブはエンティティタグを使用してブラックリストに登録できます"]
-	quest.53FDC6C536E50A1A.quest_desc: ["&bGwibling&r は海に住む友好的な魚です。 \n\n&bGwib&r よりも小さく、バニラの魚のように行動します！"]
-	quest.53FDC6C536E50A1A.title: "&bGwibling&r"
 	quest.540B857F043C24D5.quest_desc: ["バイオリアクターは Biofuel Generator で作られたバイオ燃料を使用して FE を生成します"]
 	quest.540B857F043C24D5.title: "バイオパワー"
 	quest.541446863A72B96C.title: "&7Common&r Ink"
@@ -7391,11 +7205,6 @@
 	quest.5B36DE3826F26963.title: "&d&l回転力"
 	quest.5B46B5BF4ADB2BE9.quest_desc: ["はい、道を作ることができます。心配いりません！"]
 	quest.5B46B5BF4ADB2BE9.title: "&6オールザモディウム &5合金 &3シャベル"
-	quest.5B4B5C148D63ACA1.quest_desc: [
-		"&aForgotten Minions&rは通常のMobのようにスポーンしません。作成する必要があります。Carved Gloomgourdを&aBlock of Forgotten Ingots&rの上に置くことで作成できます。\n\nスノーゴーレムと同じように行動し、プレイヤーを攻撃せず、代わりに敵対的なMobを攻撃します。\n\n10ハートを持ち、死亡時にアイテムをドロップしません...でも、なぜ殺す必要があるのでしょう？"
-		"{image:atm:textures/questpics/undergarden/undergarden_minion.png width:125 height:100 align:center}"
-	]
-	quest.5B4B5C148D63ACA1.title: "&aForgotten Minions&r"
 	quest.5B52389583A70E66.quest_subtitle: "ティア: &c5"
 	quest.5B556192F060F3F1.quest_desc: ["&5精製黒曜石&rは&5&lメカニズム&r内の多くの&eアイテム&fと&5マシン&r、特に&d&l究極ティア&rで重要になります。 \\nまず、&5黒曜石&fを&3粉砕&rして&5黒曜石の粉&rを得る必要があります。明らかに&4&lクラッシャー&rを使用する必要があります。 \\n\\nそれから、&9&l冶金注入器&rを使用して&5黒曜石の粉&rに&bケミカルダイアモンド&rを&9注入&fできます。最もお得に使うために&b濃縮ダイアモンド&rを使用することをお勧めします！ \\n\\n今度はいくつかの選択肢があります。&d濃縮&rしてより多くの&5ケミカル精製黒曜石&rを得るか..."]
 	quest.5B556192F060F3F1.title: "&5精製黒曜石の粉"
@@ -7551,11 +7360,6 @@
 		""
 		"{image:atm:textures/questpics/ars/spellbook.png width:200 height:150 align:1}"
 	]
-	quest.5D229FA3A5F92954.quest_desc: [
-		"&4Muncher&rは&2&lUndergarden&rの他の敵対的モブと似ていますが、このモブのドロップはとても有用です！\n\nMuncher は死亡時に&7Cloggrum&rと&bFroststeel Nugget&rをドロップすることがあります"
-		"{image:atm:textures/questpics/undergarden/undergarden_muncher.png width:100 height:100 align:center}"
-	]
-	quest.5D229FA3A5F92954.title: "&4Muncher&r"
 	quest.5D46EEC88D662443.quest_subtitle: "&f9 &c攻撃力"
 	quest.5D4E51471F3939E0.quest_desc: [
 		"能力:"
@@ -7654,16 +7458,12 @@
 	quest.5E4FE420B6D2C97F.title: "&eアドバンスドコンパクティングアップグレード&r"
 	quest.5E5D5D28D82F6891.quest_desc: ["&l&9X&cy&aC&8r&aa&cf&9t&r は &lWorld Core&r でたくさんのガラスを追加します！\n\n通り抜けられるものから、発光するもの、より強いものまで！"]
 	quest.5E5D5D28D82F6891.title: "&l&9X&cy&aC&8r&aa&cf&9t&r ガラス"
-	quest.5E63C78CDC44FF95.quest_desc: ["腐った Blisterberry は投げることはできませんが、Blisterbomb にすると投げることができます！\n\nさらに進んで Boomgourd を作ることもでき、これは Blisterberry を至る所に飛ばす TNT のように機能します"]
-	quest.5E63C78CDC44FF95.title: "爆発物！！！"
 	quest.5E6585F7627247E3.quest_desc: [
 		"インターフェースやエクスポートバスなどの対応デバイスにアップグレードとして適用されると、&bクラフトカード&fは、必要な（フィルターされた）アイテムのクラフトリクエストを自動的に送信することができます。クラフトCPUは、プレイヤーが要求したクラフト用に意図されたCPUを占有しないように、これらのリクエストにのみ反応するように設定できます"
 		""
 		"&eレベルエミッター&fにクラフトカードをアップグレードすると、クラフトに直接役立つように赤石信号を発信するように設定できます。これは、与えられたアイテムのクラフトジョブが検出されている間、または特定のアイテムをクラフトするために信号を発信する場合に適用されます"
 	]
 	quest.5E6585F7627247E3.quest_subtitle: "アップグレード形式での自動化！"
-	quest.5E6D7C1D7957DD4D.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_forgotten.png width:100 height:150 align:center}"]
-	quest.5E6D7C1D7957DD4D.title: "&a忘れられし者&r"
 	quest.5E71F8A046C60346.quest_desc: ["PneumaticCraft が発電に関係ないと誰が言ったのでしょうか？\n\n&3空気圧発電機&r を使用すると、圧力を FE に変換できます。使用方法については、ツールチップを読むか PNC:R で確認してください"]
 	quest.5E71F8A046C60346.quest_subtitle: "圧力 = パワー"
 	quest.5E71F8A046C60346.title: "発電"
@@ -7785,11 +7585,6 @@
 	quest.5FA9BC0D8476D322.quest_desc: ["バックパック内の食料で自動的に食事をします"]
 	quest.5FB29F3F4DF17765.quest_desc: ["すべてのモジュールで一度に複数のスタックを移動させたくない場合があります。1つのモジュールだけで移動させたい場合は、Augment を使用してください！これはアップグレードと重ねることはできません...実際、それらを上書きします"]
 	quest.5FC92F3794004A98.quest_subtitle: "Rippling Willow + Soul Tree"
-	quest.5FCA6F5FE97780B7.quest_desc: [
-		"&eGronglet&r は技術的にはモブではなくブロックです。でも私はそれらが大好きなので、含めないわけにはいきません！\n\nGrongle の木にスポーンし、音と光を放出します！装飾用に最適です"
-		"{image:atm:textures/questpics/undergarden/undergarden_gronglet.png width:100 height:100 align:center}"
-	]
-	quest.5FCA6F5FE97780B7.title: "&eGronglet&r"
 	quest.5FD4FB9D24586B9B.quest_desc: ["&9雷の杖&rを手に入れるには何をすべきか、汝は知りたくはないか？\\n\\n強化された棒を握りしめ、天より降り注ぐ&9雷撃&rに打たれることこそが、その鍵なのではないか？\\n\\nそうに違いない！\\n\\n&9&lEmrys&rを手に入れたならば、それを利き手でない方に握り、右クリックを押し続けよ。その結果は、まさに&e電撃的&rなものとなろう！"]
 	quest.5FD4FB9D24586B9B.title: "&9&lEmrys"
 	quest.5FD6A738754F6013.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
@@ -7884,8 +7679,6 @@
 		""
 		"キルで得たアイテムを自動的に燻製にします"
 	]
-	quest.6124C0E9E419694B.quest_desc: ["&7Cloggrum&r ツールを &aForgotten Ingot&r と鍛冶台の鍛冶型でアップグレードします。\n\nこれらは入手可能な最高のツールで、&2&lUndergarden&r のブロックに対してすでに効率が付与されています。\n\n剣と斧は &cRot Beast&r と &aForgotten Guardian&r を除く全ての &2&lUndergarden&r のモブに対してより多くのダメージを与えます！"]
-	quest.6124C0E9E419694B.title: "&aForgotten&r ツール"
 	quest.6140EAA6E042EF7C.quest_desc: ["&6&lSkyhook&r はツールと武器の両方として機能します。\n\nモブを剣のように攻撃することもできますし、拠点内の移動にも使えます！\n\n&cワイヤー&r (&6LV&r、&eMV&r、&5HV&r、絶縁、Hemp、&8Steel&r、&4Redstone&r) に近づいて右クリックを押し続けると、それらに取り付くことができます。そして、移動して &cワイヤー&r に沿って滑ることができます！\n\n通電している &cワイヤー&r で使用したい場合は、アップグレードが必要です！High Torque Motor、Insulated Grip、Heavy Impact Hooks などのアップグレードがあります。\n\n2つのアップグレードを装着できます"]
 	quest.6140EAA6E042EF7C.quest_subtitle: "Booker catch!"
 	quest.6140EAA6E042EF7C.title: "&6&lEngineer's Skyhook"
@@ -8112,11 +7905,6 @@
 	quest.6451D5022BCB5E7E.quest_desc: ["永遠のステーキ、あ、違うMODでした。&cInfinity Ham&r は無限の食料源として機能します。骨から全ての肉を食べると、しばらくすると再生します。お腹を満たすためにアップグレードすることもできます。\n \n&cInfinity Ham&r の2つ目の能力はポーションに漬け込むことです。そうすると、&cHam&r を食べるたびにそのポーション効果を得られます。ただし、全ての肉を食べ切ると効果は失われます"]
 	quest.6451D5022BCB5E7E.quest_subtitle: "廃坑や要塞で見つかる"
 	quest.6451D5022BCB5E7E.title: "&cInfinity Ham"
-	quest.647A87E800C703C3.quest_desc: [
-		"私の一番好きなバイオームです！\n\n巨大な緑のジャングルに、巨大な Gronglegrowth の木々。\n\nそれらの木々の上には &eGronglets&r が見つかります！"
-		"{image:atm:textures/questpics/undergarden/undergarden_grongle.png width:200 height:100 align:center}"
-	]
-	quest.647A87E800C703C3.title: "Gronglegrowth"
 	quest.64860340A5BEBAB9.quest_desc: ["&eテーブルクロス&rは&eアイテム&rを展示したり、&eアイテム&rを販売したりするために使用できます！\n\n店を設置するには、前のクエストからのすべての手順を実行します：&e在庫リンク&f、&e在庫ティッカー&r、座席に乗せたMobまたは&cブレイズバーナー&rを設置します。\n\n次に&eテーブルクロス&rを使ってMobまたは&cブレイズバーナー&rと相互作用させると、&eテーブルクロス&rがその&e在庫ティッカー&rに結びつけられます。\n\n&eテーブルクロス&rを設置すると、販売したい&eアイテム&rを上に置き、価格を下に設定できます。\n\n誰かが&eアイテム&rを購入すると、&e在庫リンク&rにメッセージが送信され、購入された&eアイテム&rを&eパッケージ化&fして価格を受け取ります。"]
 	quest.64860340A5BEBAB9.quest_subtitle: "テーブルクロスを使って"
 	quest.64860340A5BEBAB9.title: "ショップ"
@@ -8295,7 +8083,6 @@
 	]
 	quest.674E2690D66ECD6E.title: "&aサンダーストラック&r &9サンダーストラック&r"
 	quest.674F28BCA2E4A3C8.quest_desc: ["アイテムを移動する際、Router はかなり貪欲になり、その触手が届く全てのアイテムを掴もうとします！\n\nRegulator Augment を使用することで、移動量を制限することができます"]
-	quest.6751F2651063B3A5.quest_desc: ["Blood Mushroom は Bog で見つけることができます。\n\nそれらは Dark Oak の木の形をしており、ほとんどが白色で、一部のブロックにのみ Blood の斑点があります！"]
 	quest.6754612E9AD4B9C0.title: "リアクター（ブレイジング）"
 	quest.67704F7341EDCC49.title: "&bダイアモンドのバックパック"
 	quest.677365A816994C8B.quest_desc: [
@@ -8328,11 +8115,6 @@
 	quest.67940C0774E73217.title: "&eItem Router"
 	quest.679E80EBB9A2AE7E.quest_desc: ["&b液体 Router&r は通過する &b液体&r を仕分けしフィルタリングします。\n\nフィルターと出力面を設定するために UI で設定を行う必要があります。設定が完了すると、入ってくる全ての &b液体&r を設定された場所に送ります！"]
 	quest.679E80EBB9A2AE7E.title: "&b液体 Router"
-	quest.67A2347534269528.quest_desc: [
-		"&9Sploogie&r はめったに出現しませんが、出現すると必ずあなたを悩ませます。\n\nあなたに唾を吐きかけ（不快な吸引音を立てます）が、攻撃すると逃げ出します。子供の Piglin に似ています。\n\n倒すと Depthrock Pebbles しかドロップしません"
-		"{image:atm:textures/questpics/undergarden/undergarden_sploogie.png width:125 height:100 align:center}"
-	]
-	quest.67A2347534269528.title: "&9Sploogie&r"
 	quest.67A46ED73E488CEE.quest_desc: ["&dギアシフト&rは&dクラッチ&rと同様に、システムに接続し&4レッドストーン&r信号で動作します。\n\nただし&d回転力&rを停止させる代わりに、&dギアシフト&rはその回転方向を変更します！\n\n電力が供給された&dギアシフト&rに&e&o時計回り&rで入力すると、&9&o反時計回り&rで出力され、その逆も同様です。"]
 	quest.67A46ED73E488CEE.title: "&dギアシフト"
 	quest.67A587F4BAD76C70.quest_desc: ["最も基本的な &eSpellbook&r で、最も安価でもあります！\n\n合計5つの &3スペル&r しか保持できません"]
@@ -8475,8 +8257,6 @@
 	]
 	quest.690B89D23134B624.title: "&cR&6a&ei&an&9b&5o&dw&r チョーク"
 	quest.690CFF61CE787D43.quest_desc: ["プラスチックは &bIndustrial Foregoing&r のメインリソースです。これで非常に便利なマシンにアクセスできるようになりました！"]
-	quest.690DB8BEF80617E5.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_utherium.png width:100 height:150 align:center}"]
-	quest.690DB8BEF80617E5.title: "&cUtherium&r"
 	quest.69201157ECFBB426.quest_desc: ["&5エンダーマン&r ファームを XP や Apotheosis Gems のために作ると、これらの &3エンダーパール&r が全部余ってしまうのが嫌でした。今では &3エンダーパール&r を &3Ender Generator&r でエネルギーに変換できます。&aエンダーアイ&r を使えばさらに多くのエネルギーを生成できます！"]
 	quest.69201157ECFBB426.title: "&3Ender Generator"
 	quest.69211D34F8182976.quest_desc: ["ヒッポグリフの爪は、ヒッポグリフが死んだ時のレアドロップです。\\n\\nこれを使って剣を作ることができます！\\n\\nこの剣は鉄の剣によく似ていますが、常にスイープ攻撃を行います。\\n\\nこれにより範囲内の近くのすべてのMobに攻撃が当たり、一体だけでなく複数を攻撃できます！ほとんどの剣はフルチャージでのみスイープ攻撃を行いますが、爪の剣は待ちません！\\n\\nこれによりより多くのダメージを与え、ダイアモンドの剣に近い性能になります。"]
@@ -8724,9 +8504,6 @@
 	quest.6C1F7A0B330B3F42.title: "&a&lメカスーツボディアーマー"
 	quest.6C2C135B9B7B9402.quest_desc: ["&d&l注入&rは&5エンチャント&rの特別なバージョンで、皮肉なことに、より良い&5エンチャント&rのために使用されます。\\n\\n適切な量の&aエテルナ&r、&cクオンタ&r、&5アルカナ&rに達すると、&5エンチャント&rは&d&l注入&rを提供します。\\n\\n（必要なレベルを知るにはEMIを確認するか、これらのクエストに従ってください）"]
 	quest.6C2C135B9B7B9402.title: "&l&d注入"
-	quest.6C4B93FE64BD418D.quest_desc: ["&2&lUndergarden&r へ行くのは &c&lネザー&r へ行くのと似ています。ポータルを作る必要があります。\n\nネザーポータルと同じ形と大きさですが、黒曜石の代わりに石レンガの種類が必要です。石レンガ、苔石レンガ、または深層岩レンガです。\n\n形が完成したら、Catalyst を使用してアクティベートできます"]
-	quest.6C4B93FE64BD418D.quest_subtitle: "ポータルの作成"
-	quest.6C4B93FE64BD418D.title: "Undergarden"
 	quest.6C57D64518FF22C0.quest_desc: ["残りの&5エンチャント&rはこの&8Tome&r から来ています。\n\n&5耐久力&r... 他に何があるのかは正直わかりません..."]
 	quest.6C57D64518FF22C0.title: "&8ETC. Tomes"
 	quest.6C5F9D0D447EFB9C.quest_desc: ["&l&2バニラ&rだけだと思いましたか？\\n\\n&6オールザモディウムアーマー&rはより多くの防具ポイントと防具の強靭さを持ち、魔法に対する保護が増加し、&6&lオールザモディウム&rクエストページで読むことができる他のバフもあります！\\n\\nちなみに、これをクラフトするには&cネザライト&rが必要です。"]
@@ -8817,7 +8594,6 @@
 		"ヒント: サイレントギアツールを作るとき、真鍮はシルクタッチ特性を持っています"
 	]
 	quest.6D484150536536B9.quest_subtitle: "ネザーでクリスタリンミツバチを引き寄せる"
-	quest.6D4FB6291CA8D1A6.quest_desc: ["Smogstem の木は現実のバオバブの木のように下半分がとても太いです！\n\n青い葉と灰色の原木を持っています。\nSmogstem Forests、Dense Forests、さらには Indigo Mushroom Bogs など、複数のバイオームで見つけることができます！"]
 	quest.6D54B45CDA70FEAB.quest_desc: ["&bエネルギーカード&fは、ポータブルセルやワイヤレスターミナル（後で説明）などのほとんどの充電可能デバイスに適用でき、&oその&rエネルギーバッファを増加させることができます"]
 	quest.6D6E07564D8FDD8D.quest_desc: [
 		"&9エクストリームリアクター&rは、サイズ、効率性などが完全にカスタマイズ可能なマルチブロックリアクターを提供します。"
@@ -8985,7 +8761,6 @@
 		"その後、セルの空間領域内または初期エンコードに使用されたものと同じサイズのSCS内のブロックは、それぞれオーバーワールドまたは空間ディメンションに戻すことができます。空間領域とSCSの両方にブロックがある場合、これらはそれに応じて場所を交換します"
 	]
 	quest.6F3D0A248B5A9CA2.title: "空間ストレージセル"
-	quest.6F416275B6F6D8F0.quest_desc: ["Blisterberry は Smog Spire で生成されます。\n\nこのような不潔な場所で育つため、一部は腐っています。\n\nそれらを食べることはお勧めしません。他の用途があるかもしれません！"]
 	quest.6F57BE412A7BE84E.quest_desc: ["&9Corrupt Soul&r には2つの用途があります！\n\n1. &l&dティア4 &6Forge&r でのクラフトレシピ。これは今は気にする必要はありません。\n\n2. Edelwood の栽培！\n\nEdelwood の栽培は Edelwood の苗木として機能し、これが現在 Edelwood を入手する唯一の方法です"]
 	quest.6F57BE412A7BE84E.title: "&9Corrupt Soul"
 	quest.6F62B5510FA881CD.quest_desc: ["&7オスミウム&rはYレベル56以下に生成される鉱石です。その鉱石は&aエメラルド&rに似た形で、色は&b青っぽい&7灰色&rです！ \\n\\n&5&lメカニズム&rで使用される多くの&5マシン&rに役立ちます！だからたくさん必要になります！ \\n\\nそれから&7防具&fと&7ツール&rもクラフトできます！&7防具&fと&7剣&rは&cネザライト&rと同じポイントです！&7ピッケル&rは&7鉄のピッケル&rと同じです。"]
@@ -9160,11 +8935,6 @@
 	quest.70F7B018CD61E946.quest_subtitle: "ダークオーク + ジャングル"
 	quest.70FB4088084018D3.quest_desc: [""]
 	quest.70FB4088084018D3.quest_subtitle: "再処理装置で作成"
-	quest.70FD8856BFCD9AEE.quest_desc: [
-		"最大で最も危険な&c腐敗モブ&rです。\n\n80のハートを持っており、これはミニボスとして認定できるでしょう。\n\n他のすべての&c腐敗モブ&rと同様に、&2ストーンボーン&rと&7忘れられし者&rを標的にし、&cウセリックの欠片&rをドロップします"
-		"{image:atm:textures/questpics/undergarden/undergarden_rotbeast.png width:100 height:100 align:center}"
-	]
-	quest.70FD8856BFCD9AEE.title: "&c腐敗ビースト&r"
 	quest.71055E7BBB337C4D.quest_desc: [
 		"&3&lMaledictus&r は &3Cursed Tombstone&r を右クリックすることで、ヴァルハラまたは北欧神話の地獄のような場所から呼び戻すことができます。\n\n彼は 50,400 の &4ハート&r と巨大な翼を持っています。\n\n彼は 2 つの &3Annihilators&r であなたを攻撃し、それらを使ってグラウンドパウンドを行い、もちろん衝撃波を発生させます！\n\n彼の翼は機動性を高め、さらに多くの攻撃を可能にします。彼は突進してきて、進路上のすべての ブロック を破壊したり、攻撃を回避したりすることもできます！\n\n彼は空中に飛び上がり、そこから &3Cursed Bow&r であなたを撃ったり、&3Soul Render&r で降下したりします。&3Cursed Bow&r は 4 本の 矢 をあなたに向けて発射します。&3Soul Render&r を使うと、&3Phantom Halberds&r の雨をあなたに降らせます。"
 		"{image:atm:textures/questpics/cataclysm/cataclysm_maledictus.png width:125 height:100 align:center}"
@@ -9229,11 +8999,6 @@
 	quest.71CF9E59F8F0B4A6.title: "さらに優れた&5マシン&r！"
 	quest.71D133BA3EC6F4FD.quest_desc: ["Extrator は下にあるブロックやアイテムを「成長」させ、上のインベントリに移動させます。\n\nこれは様々な種類の石を生成する丸石ジェネレーター、アメジストジェネレーター、さらにはドラゴンの卵ジェネレーターなどに使用できます！"]
 	quest.71D133BA3EC6F4FD.quest_subtitle: "岩（その他）の自動生成！"
-	quest.71E1454990DEC451.quest_desc: [
-		"&bGwib&rは&bGwibling&rの大きくて怒りっぽいバージョンです。\n\nドロップアイテムはなく、バケツに入れることもできません。痛みしか与えてくれません！"
-		"{image:atm:textures/questpics/undergarden/undergarden_gwib.png width:100 height:100 align:center}"
-	]
-	quest.71E1454990DEC451.title: "&bGwib&r"
 	quest.71E4FD61787DE299.quest_desc: [
 		"古代都市でのみ見つけることができるもう1つのアイテムは&6オールザモディウムの鍛冶型&rです。\n\nこれを入手するには、怪しい粘土をブラシで掃く必要があります。\n\n古代都市の床で見つけることができます。\n"
 		"{image:atm:textures/questpics/allthemodium/all_clay.png width:200 height:100 align:center}"
@@ -9374,7 +9139,6 @@
 	quest.7395B41685F4BC1A.quest_desc: ["&3Flux Compressor&r は電力を使用して大量の圧力を生成できます。単に FE を送り込むだけで圧力の生成が始まります。十分な FE があれば、これが圧力を生成する最も簡単な方法でしょう"]
 	quest.7395B41685F4BC1A.quest_subtitle: "電力 = 圧力"
 	quest.7395B41685F4BC1A.title: "電力から圧力へ"
-	quest.739601B0C43B239B.quest_desc: ["はい、黒色染料を作ることができます！"]
 	quest.73B73870B29DFAD9.quest_desc: ["私たちの仲間！私たちの仲間！\n\n&eVillager Hat&r を装備すると、村人はあなたを同じ村の住人だと思い込み、よそ者税を免除してくれます。村人との取引が安くなります"]
 	quest.73B73870B29DFAD9.quest_subtitle: "頭"
 	quest.73B73870B29DFAD9.title: "&eVillager Hat"
@@ -9424,11 +9188,6 @@
 	quest.74200A48498DD7F8.title: "&e&l太陽光発電機"
 	quest.74297A72584F5D7B.quest_subtitle: "Alder + Wild Cherry"
 	quest.744AC6BD82FC2DEE.quest_subtitle: "&f28&r &4ダメージ&r"
-	quest.744DBE831C120B2F.quest_desc: [
-		"あの岩が動いてる？ああ、待って、あれは岩じゃない、&2Mog&r だ！\n\n&2Mog&r は Depthrock Pebbles で繁殖させることができ、死亡時に Pebbles や Mogmoss をドロップすることがあります！\n\nMogmoss は様々なレシピで使用できます！"
-		"{image:atm:textures/questpics/undergarden/undergarden_mog.png width:100 height:100 align:center}"
-	]
-	quest.744DBE831C120B2F.title: "&2Mog&r"
 	quest.745E616E97838D2E.quest_desc: ["&l待って！&r 動物の大量虐殺を止めてください。PETA が妥協案を出してきました。無実の動物を殺すのを止めれば、&5Creative &4Blood Drop&r をあげます！\n\nこれがあれば、&4Blood&r が必要なコンテナを無限に満たすことができます！\n\nクラフトには4つの &bPromise of Tenacity&r、&6&lATM Star&r、そして &4Blood&r で満たされた4つのアイテムが必要です"]
 	quest.745E616E97838D2E.title: "&5&lCreative &4Blood Drop"
 	quest.7464CA1290B3474B.quest_desc: [
@@ -9556,8 +9315,6 @@
 		"{image:atm:textures/questpics/iceandfire/iaf_hippocampus.png width:150 height:100 align:center}"
 	]
 	quest.760864EE43FB33AC.title: "&bヒッポカンパス"
-	quest.7617737FC179EA1A.quest_desc: ["&bFroststeel&r 防具はダイアモンド防具よりも少し性能が劣りますが、大きなノックバック耐性を得られます。\n\nただし、移動速度デバッフもあるので、あまり動けなくなりそうです！"]
-	quest.7617737FC179EA1A.title: "&bFroststeel&r 防具"
 	quest.761D21C6FBD13EE1.quest_subtitle: "ダイヤモンドミツバチにペリドットを与える！"
 	quest.761D21C6FBD13EE1.title: "ペリドットミツバチ"
 	quest.762581CAE5F5DDC1.quest_desc: [
@@ -9739,8 +9496,6 @@
 		"- Drops Teleporter"
 		"- Instant Break"
 	]
-	quest.788A7A2F1F438B64.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_cloggrum.png width:100 height:150 align:center}"]
-	quest.788A7A2F1F438B64.title: "&7Cloggrum&r"
 	quest.789AF6D0A6321945.quest_desc: [
 		"最も重要で！最も強力で！最も危険な &l&3Artifact&r がこれです！"
 		"{@pagebreak}"
@@ -9873,11 +9628,6 @@
 	quest.79C1105A84B8BF8F.title: "Variable Cards"
 	quest.79C4CF8D7312FC28.quest_desc: ["バニラの最高峰！&5Netherite&r！心配いりません、鍛冶型は必要ありません。ただたくさんの &5Netherite&r が必要です。\n\n5 Ticksごとに1アイテムを精錬し、つまり1秒間に4アイテムを精錬します。はい、もはや S.P.S.（Seconds per Smelt）ではなく、S.P.S.（Smelts per Seconds）になりました。\n\n&dObsidian Furnace&r からクラフトします...待って、これが最後の かまど ではないんですか？"]
 	quest.79C4CF8D7312FC28.title: "&5Netherite Furnace&r"
-	quest.79C652E3FCB88550.quest_desc: [
-		"&5Gloompers&r は技術的には平和的ですが、防御メカニズムを持っているので中立的と考えています！\n\nヒットすると、残留ポーションに似た効果を落とします。\n\n死亡時には脚（とても美味しいです）と、場合によって革を落とします。\n\nGloomgourds で繁殖させることもできます！"
-		"{image:atm:textures/questpics/undergarden/undergarden_gloomper.png width:100 height:100 align:center}"
-	]
-	quest.79C652E3FCB88550.title: "&5Gloomper&r"
 	quest.79CA2F401982C04F.quest_subtitle: "アルカヌス・ビーにルーンブロックを与える"
 	quest.79D2617E01481281.quest_desc: ["AE2 を始めるには、このMODの重要な資源である &bケルタスクォーツ&f が必要です。隕石の中に ケルタスクォーツ の結晶があり、そこから ケルタスクォーツの &e粉末&f と &e結晶&f を採掘できます"]
 	quest.79D2617E01481281.title: "ケルタスクォーツ"
@@ -10151,7 +9901,6 @@
 	quest.7CF13A4941F608E5.quest_desc: ["通常のガラスから、ガラス板付きのガラス、さらにはモザイクまで！"]
 	quest.7CF13A4941F608E5.title: "&l&bChipped&r ガラス"
 	quest.7CFA92CC48D1E7E3.quest_subtitle: "ティア: &c5"
-	quest.7CFEE836C68B3903.quest_subtitle: "&f7.5&r &4ダメージ&r"
 	quest.7D086BC5AC152E27.quest_desc: ["&cサイレン&rは死亡時に&3プリズマリンシャード&f、&3プリズマリンクリスタル&f、そして...&b光る鱗&r！！！をドロップします。\\n\\n&b光る鱗&rは以下のようなアイテムのクラフトに使用できます：&9タイドガーディアンアーマー&f、&cサイレンフルート&f、&9水中呼吸のポーション&r。\\n\\nこれらが豊富に入手できるのは嬉しいですね！"]
 	quest.7D086BC5AC152E27.title: "&b光る鱗"
 	quest.7D0AE6FCB0996218.quest_subtitle: "Teak + Ipe"
@@ -10229,11 +9978,6 @@
 	]
 	quest.7E3C84D7FCEC9D52.quest_subtitle: "1つの元素を2つに分裂"
 	quest.7E3C84D7FCEC9D52.title: "&2&l核分裂リアクター"
-	quest.7E3DA4168D352B42.quest_desc: [
-		"これが最後のキノコの沼地だと約束します！\nこれらのキノコは普通に見えますが、そこから出てくるものが特徴的です！\n\nベールです！間違いなく便利な装飾ブロックです"
-		"{image:atm:textures/questpics/undergarden/undergarden_veil.png width:200 height:100 align:center}"
-	]
-	quest.7E3DA4168D352B42.title: "Veil Mushroom Bog"
 	quest.7E4367252A39BE6C.quest_desc: ["&c&lPowah&r はパワーに関する Mod です！&5&lMekanism&r や &lIndustrial Foregoing&r のような他の Mod のマシンを使用するための FE のような電力を生成します！\n\n作成しなければならない異なるティアがあり、もちろん&6&lStar&r のために最後のティアが必要になります！"]
 	quest.7E4367252A39BE6C.title: "&c&lPowah"
 	quest.7E49C985A0433B20.quest_desc: ["&d&lアルス・ヌーヴォー&r はとても楽しい魔法の Mod で、独自の木材セットがあります！\n\nArchwood は5つの異なる色の木があり、ほとんどのバイオームで生成されますが、主に Archwood バイオームで見つかります！"]
@@ -10637,7 +10381,6 @@
 	task.38B6F45109CB033A.title: "AllRightsReserved"
 	task.38E166AC8F55D42E.title: "アップグレード"
 	task.38E290AC5E011888.title: "ME 高密度スマートケーブル"
-	task.39194D9CDF673768.title: "AllRightsReserved"
 	task.391AB5CA0E5C35FD.title: "ラテックス？うん？"
 	task.395D321BFFDB098A.title: "接続レール"
 	task.39702880D9133E3E.title: "羊毛"
@@ -10706,7 +10449,6 @@
 	task.49F387C7EAD579A2.title: "Macaw コンプリート"
 	task.49F46466DB8EDD61.title: "Iron Chests"
 	task.4A6ADD52B113E3CA.title: "リーフカッターミツバチ"
-	task.4AA225E5056787B8.title: "AllRightsReserved"
 	task.4AEB792F6A939B3A.title: "AllRightsReserved"
 	task.4B13D48FF9D2530E.title: "XyCraft ライト"
 	task.4B274207A9646FE9.title: "Farmer's Delight"

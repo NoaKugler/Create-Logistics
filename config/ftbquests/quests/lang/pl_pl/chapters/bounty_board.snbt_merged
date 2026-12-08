@@ -15,8 +15,6 @@
 	quest.146232B8504789C1.title: "Zabij: 50x Zombie"
 	quest.17F3AC15ADCFB175.title: "&l&9Zlecenia Endu:&r&e Endermany"
 	quest.180B3AFF8C552F3F.title: "Zabij: 100x Witherowych Szkieletów"
-	quest.199932BF623A6785.quest_desc: ["Forgotten Guardian to boss z modyfikacji &aUndergarden&r. \\n\\nSpoczywa w strukturach Katakumb."]
-	quest.199932BF623A6785.title: "Zabij Forgotten Guardiana"
 	quest.1F18B64C84C8809D.title: "&l&9Zlecenia Nadziemne:&r&e Pająki"
 	quest.1F31EBF49079F9D3.quest_desc: ["&aOverhauled Creepers&r to modyfikacja która dodaje do naszego świata wiele nowych Creeperów. \\n\\nKażdy z nich daje inny loot a niektóre są nawet &dprzyjazne&r! \\n\\nMimo to wszystkie nadal boją się kotów..."]
 	quest.1F31EBF49079F9D3.title: "Odnowione Creepery"
@@ -28,8 +26,6 @@
 	quest.2B05A29C62676EB2.title: "&l&9Zlecenia Nadziemne:&r&e Zombie"
 	quest.2BD077EFE77B8EBB.quest_desc: ["Zombie mają różne warianty które pojawiają się na różnych biomach. \\n\\nPosuch - pojawia się na biomach pustynnych. \\nUtopiec - pojawia się pod wodą. \\nGelid - pojawia się na biomach zimowych.\\nThicket - pojawia się na biomach dżunglowych."]
 	quest.2BD077EFE77B8EBB.title: "Warianty Zombie"
-	quest.2CA9394459C24012.quest_desc: ["Rotbeasty to minibossy które pojawiają się po całym &aUndergarden&r."]
-	quest.2CA9394459C24012.title: "Zabij Rotbeasta"
 	quest.2D136FCDA92C92AC.title: "Zabij: 50x Wiedźm"
 	quest.2D7E335B9D780E70.title: "Zabij: 100x Pająków"
 	quest.3371F9248D403664.title: "&l&cZlecenia Piekielne:&r&e Witherowe Szkielety"

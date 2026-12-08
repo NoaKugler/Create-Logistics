@@ -2,9 +2,6 @@
 	quest.004D61425172324F.quest_desc: ["&8锁链盔甲&r比铁甲稍差一些。它在原版&l&2Minecraft&r中的主要用途因其难以获得而显得神秘，只能通过交易和生物掉落获取。\\n\\n当然了，这里是模组世界，所以我们现在可以合成它了！但这反而让它失去了原本存在的意义……"]
 	quest.004D61425172324F.quest_subtitle: "12"
 	quest.004D61425172324F.title: "&8锁链盔甲"
-	quest.041ED280691BB05D.quest_desc: ["&9霜钢&r是&2&l深暗之园&r寒冷生态群系中一种常见的矿石。"]
-	quest.041ED280691BB05D.quest_subtitle: "18"
-	quest.041ED280691BB05D.title: "&9霜钢盔甲"
 	quest.04B31A600004F7CB.quest_desc: ["该任务由&6AllTheMods团队&r或&2社区贡献者&r编写，用于AllTheMods整合包。\\n\\n由于所有&6AllTheMods&r整合包均采用&e保留所有权利&r许可，未经明确许可，此任务不得在任何非&6AllTheMods团队&r发布的公开整合包中使用。\\n\\n此任务已被 intentionally 隐藏，如果你能看到它，说明你正处于编辑模式。"]
 	quest.055CCAE237DF3EEF.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_ironwood.png width:100 height:150 align:center}"]
 	quest.055CCAE237DF3EEF.title: "&8铁木"
@@ -42,8 +39,6 @@
 	quest.15978093237448FE.quest_desc: ["当我们可以将&c下界合金&r升级为&3监守者盔甲&r时，为什么还要升级到&6Allthemodium&r或其他任何东西呢！\\n\\n不过，你需要一些监守者的掉落物才能制作它！"]
 	quest.15978093237448FE.quest_subtitle: "24"
 	quest.15978093237448FE.title: "&3监守者盔甲"
-	quest.16359196D49A6223.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_froststeel.png width:100 height:150 align:center}"]
-	quest.16359196D49A6223.title: "&b霜钢&r"
 	quest.17A68C4E9E9EA2B7.quest_desc: ["&e金甲&r的性能介于铁甲和&7皮甲&r之间。但其耐久度更接近&7皮甲&r。\\n\\n除了穿上一些&e金甲&r能让猪灵对你保持中立外，它没有太多用处。"]
 	quest.17A68C4E9E9EA2B7.quest_subtitle: "11"
 	quest.17A68C4E9E9EA2B7.title: "&e金质盔甲"
@@ -105,9 +100,6 @@
 	quest.2A4FE9644F3B9DC1.quest_desc: ["&2初级精华&r的升级版本。"]
 	quest.2A4FE9644F3B9DC1.quest_subtitle: "26"
 	quest.2A4FE9644F3B9DC1.title: "&c中级精华盔甲"
-	quest.2C387BFA6EE6FDB7.quest_desc: ["&c御腐水晶&r由&2&l深暗之园&r中的&c腐衰凶兽&r掉落！"]
-	quest.2C387BFA6EE6FDB7.quest_subtitle: "20"
-	quest.2C387BFA6EE6FDB7.title: "&c御腐盔甲"
 	quest.2D93888313B03029.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_blue.png width:100 height:150 align:center}"]
 	quest.2D93888313B03029.title: "&9蓝色星辉水晶&r"
 	quest.2E0F82F7E1B74033.quest_desc: ["&d&l元素魔艺&r &2大地盔甲&r！"]
@@ -116,9 +108,6 @@
 	quest.2EAA6BE598C83F24.quest_desc: ["&d&l元素魔艺&r &3水之盔甲&r！"]
 	quest.2EAA6BE598C83F24.quest_subtitle: "15"
 	quest.2EAA6BE598C83F24.title: "&3碧水法师套装"
-	quest.2FA0F5B348322095.quest_desc: ["&7扼塞&r是&2&l深暗之园&r中的铁矿。它随处可见。"]
-	quest.2FA0F5B348322095.quest_subtitle: "14"
-	quest.2FA0F5B348322095.title: "&7扼塞盔甲"
 	quest.3061B67330367CE2.quest_desc: ["如果你以某种方式杀死了九头蛇或暮初恶魂，那么你将获得&4炽热之泪/血液&r，两者都有效！\\n\\n现在你可以制作&4炽铁盔甲&r，通过使用任何一种&4炽热之泪&r升级你的铁甲。\\n\\n现在你的盔甲比&c下界合金&r更强，任何不幸击中你的人都会被点燃！"]
 	quest.3061B67330367CE2.quest_subtitle: "24"
 	quest.3061B67330367CE2.title: "&4炽铁盔甲"
@@ -194,8 +183,6 @@
 	quest.4664AFCFB5618CEB.title: "&b永冻石盔甲"
 	quest.497D222F74A52DF5.quest_desc: ["这才是我喜欢的！铁非常常见，其盔甲在游戏初期非常出色。\\n\\n僵尸和骷髅几乎没有机会！"]
 	quest.497D222F74A52DF5.quest_subtitle: "15"
-	quest.498483750C18FCD6.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_regalium.png width:100 height:150 align:center}"]
-	quest.498483750C18FCD6.title: "&e贵豪&r"
 	quest.4A9CB8778D37049F.quest_desc: ["你需要使用觉醒仪式来获取物品，以便在&4终极精华盔甲&r上进行又一次觉醒仪式。\\n\\n我认为这是值得的；这是你能从&2&l神秘农业&r中获得的最好的盔甲！"]
 	quest.4A9CB8778D37049F.quest_subtitle: "36"
 	quest.4A9CB8778D37049F.title: "&6觉醒终极精华盔甲"
@@ -242,8 +229,6 @@
 	quest.5DDC15AAFD2CAF47.quest_desc: ["&b钻石盔甲&r是&l&2原版&r系列中的下一个，通常也是我们开始附魔的地方！\\n\\n我推荐保护及其各种变种，对于模组物品我们不必太挑剔！"]
 	quest.5DDC15AAFD2CAF47.quest_subtitle: "20"
 	quest.5DDC15AAFD2CAF47.title: "&b钻石盔甲"
-	quest.5E6D7C1D7957DD4D.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_forgotten.png width:100 height:150 align:center}"]
-	quest.5E6D7C1D7957DD4D.title: "&a遗灵&r"
 	quest.5E7CCDE9229A646A.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_allthemodium.png width:100 height:150 align:center}"]
 	quest.5E7CCDE9229A646A.title: "&6Allthemodium&r"
 	quest.606775701551F3EE.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_carminite.png width:100 height:150 align:center}"]
@@ -271,8 +256,6 @@
 	quest.68DABFFB6B3E1A57.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_eye.png width:100 height:150 align:center}"]
 	quest.68DABFFB6B3E1A57.quest_subtitle: "要塞"
 	quest.68DABFFB6B3E1A57.title: "眼眸盔甲纹饰"
-	quest.690DB8BEF80617E5.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_utherium.png width:100 height:150 align:center}"]
-	quest.690DB8BEF80617E5.title: "&c御腐&r"
 	quest.6A21228B0511FF85.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_thermal.png width:100 height:150 align:center}"]
 	quest.6A21228B0511FF85.title: "&6热泉石&r"
 	quest.6B671CB07D046BEC.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_diamond.png width:100 height:150 align:center}"]
@@ -304,8 +287,6 @@
 	quest.76CDF08465700AA2.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_silent.png width:100 height:150 align:center}"]
 	quest.76CDF08465700AA2.quest_subtitle: "远古城市"
 	quest.76CDF08465700AA2.title: "幽静盔甲纹饰"
-	quest.788A7A2F1F438B64.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_cloggrum.png width:100 height:150 align:center}"]
-	quest.788A7A2F1F438B64.title: "&7扼塞&r"
 	quest.79D3055DE0EEA6B0.quest_desc: ["&d&l元素魔艺&r的&c火元素盔甲&r！"]
 	quest.79D3055DE0EEA6B0.quest_subtitle: "15"
 	quest.79D3055DE0EEA6B0.title: "&c炽焰术士套装"

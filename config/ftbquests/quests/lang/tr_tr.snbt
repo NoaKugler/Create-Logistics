@@ -88,8 +88,6 @@
 	quest.03E05018D64DDEE1.title: "&eKırma Kademesi 5"
 	quest.03E6FA4DCB71162E.quest_desc: ["&bRenk Uygulayıcı&f, kabloların dünya içinde boyanmasını sağlayan şarj edilebilir bir araçtır. Aşağı yukarı özel bir &edepolama hücresi&f olarak işlev görür ve vanilla boyaları ya da belirli renkler için &bboya topları&f ile doldurulabilir. Renkleri yıkamak ve kabloları Fluiks varyantlarına geri döndürmek için &ekar topları&f ile birlikte kullanılır.\\n\\nBir kabloya renk uygulamak, tek bir şarjda toplam 3400 kablo segmenti için dahili bataryasından 100AE enerji kullanır."]
 	quest.03E6FA4DCB71162E.title: "Renk Uygulayıcı"
-	quest.041ED280691BB05D.quest_desc: ["&9Froststeel&r, &2&lUndergarden&r'ın Soğuk Biyomlarında yaygın bir Cevherdir. "]
-	quest.041ED280691BB05D.title: "&9Froststeel Zırhı"
 	quest.0484051446480B54.quest_desc: ["Tonlarca hasar verir ve ağaçları keser! Daha ne istiyorsun?"]
 	quest.0484051446480B54.title: "&6Allthemodium &5Alaşımı &3Balta"
 	quest.04D0543FE2820F64.quest_desc: ["Flax String normal İp yerine kullanılabilir."]
@@ -410,8 +408,6 @@
 	quest.1972B36F72808D55.title: "&l&bChipped&r Taşları"
 	quest.1985CFD1F0425E88.quest_subtitle: "Daha Fazla Filtreleme Seçeneği"
 	quest.1985CFD1F0425E88.title: "&eGelişmiş Alma Yükseltmesi"
-	quest.199932BF623A6785.quest_desc: ["Forgotten Guardian, Undergarden'ın Patron'udur. \\n\\nCatacomb Yapısı'nda dinleniyor."]
-	quest.199932BF623A6785.title: "Forgotten Guardian'ı Öldür"
 	quest.19B393433FB0C62F.quest_desc: ["Lavgezer'in &cLav&r üzerinde yürümesinin sırrı Bacaklarında. Bu yüzden Bacaklarını onlardan aldık ve onun yerine senin kullanmanı sağladık! \\n\\nEğilirken &cLav&r'ın üzerinde güvenle yürüyebilirsin! Eğilmeyi bıraktığında &cLav&r'ın içine düşeceksin. Bunlar, ayrıca Magma bloklarının ve diğer sıcak blokların üzerinde güvenle yürümene de izin verir!"]
 	quest.19DFAEB6D88F3580.quest_desc: ["İtici Yükseltmesi, Çekmecelerin eşyaları herhangi bir tarafa itmesini sağlar."]
 	quest.19E356E67EF17E4A.quest_desc: ["Tarihteki en iyi alet! İsviçre çakısı gibi ama daha iyisi! \\n\\nEn Yüksek Madencilik Kademesi, Ağaçları tereyağı gibi keser, yollar yapar ve elbette vurulacak çok şeye vurur!"]
@@ -660,12 +656,8 @@
 	quest.2BD077EFE77B8EBB.title: "Zombi Çeşitleri"
 	quest.2C04B3BA507D5673.quest_desc: ["&bŞablonlar&f, Şablon Sağlayıcı tarafından gerçekleştirilmek üzere kodlanmış tarifi tutan şeydir. Bir tarifi Şablona kodlamak için &bME Şablon Kodlama Terminali&f kullanılmalıdır.\\n\\nŞablonlar, Sağlayıcısının karşısında bir &eMoleküler Derleyici&f kullanılmasını gerektiren normal bir &eüretim&f tarifini veya herhangi bir girdi eşyasının sağlayıcı tarafından başka bir makine bloğuna veya özel üretim tesisine gönderilebileceği daha genel bir '&eişleme&f' tarifini tutacak şekilde ayarlanabilir."]
 	quest.2C04B3BA507D5673.title: "Şablonlar"
-	quest.2C387BFA6EE6FDB7.quest_desc: ["&cUtherium Crystal&r'ler, &2&lUndergarden&r'daki &cRotbeast&r'lerden düşer!"]
-	quest.2C387BFA6EE6FDB7.title: "&cUtherium Zırhı"
 	quest.2C4299D33D419AA0.quest_desc: ["Işınlanma Pedi'ni &2&lAna Dünya&r'ya yerleştirerek &7&lMadencilik Boyutu&r'na git."]
 	quest.2C4299D33D419AA0.title: "&2&lAna Dünya"
-	quest.2CA9394459C24012.quest_desc: ["Rotbeast'ler Undergarden'ın her yerinde ortaya çıkan Mini Patron'lardır."]
-	quest.2CA9394459C24012.title: "Bir Rotbeast Öldür"
 	quest.2CCAA7C0FEDEB573.quest_desc: ["Eğer sen de çoğu kişi gibiysen, peşinde olduğun güç budur. Tek yapman gereken onu olabildiğince yükseğe yerleştirmek ve bedava güç elde etmek. "]
 	quest.2CCAA7C0FEDEB573.title: "Rüzgar Gücü"
 	quest.2CECCA9D05D3EF12.quest_desc: ["&2Eternal Stella&r oldukça pahalıdır. Önce Tier 3 Forge'a ihtiyacın olacak! \\n\\nArdından, kırarak elde edebileceğin &7Stellarite Piece&r'e ihtiyacın olacak. Ve artık kıramayacağın 3 &aXpetried Orb&r elde etmen gerekecek. Bunun yerine onu elde etmek için Black Hole &aEXP&r beslemen gerekecek! \\n\\nSon olarak, &2Eternal Stella&r elde etmek için &6AllTheModium Külçesi&r'ne ihtiyacın olacak. Neden bu kadar pahalı olduğu anlaşılıyor. Çünkü herhangi bir Aletle birleştirilerek Kırılmaz hale getirilebilir!"]
@@ -708,8 +700,6 @@
 	quest.2F76D074AEA84A4D.quest_desc: ["&bModel Çerçevesi&r'yle &dEnder Ejderhası&r'na Sağ Tıklayarak, &dEnder Ejderhası &bVeri Modeli&r yapabilirsin. \\n\\nGörev herhangi bir versiyonuna ihtiyaç duyar. Ancak &d&lEjderha Ruhu&r için, &6Özünün Farkında&r olan &bVeri Modeli&r'ne ihtiyacın var. \\n\\nOnu &6Özünün Farkında&r haline getirmek için &dEjderha&r'yı öldürmeye devam etmen veya bir ton Öngörü yapman gerekir!"]
 	quest.2F76D074AEA84A4D.title: "&dEnder Ejderhası &bVeri Modeli"
 	quest.2F9B0C642A6BE30C.title: "&fDemir Sırt Çantası"
-	quest.2FA0F5B348322095.quest_desc: ["&7Cloggrum&r, &2&lUndergarden&r'ın Demir Cevheridir. Her yerde ortaya çıkar."]
-	quest.2FA0F5B348322095.title: "&7Cloggrum Zırhı"
 	quest.2FB231069D2E4E77.quest_desc: ["Her bir hücre, hücrenin üretildiği &ebileşen&f tarafından belirlenen bir kapasiteye sahiptir.\\n\\nBileşenlerden ilki &b1k ME Depolama Bileşeni&f olup, belirli bir hücre için &e1024&f 'bayt' depolama alanı sağlar. Daha fazlası sonra."]
 	quest.2FB231069D2E4E77.quest_subtitle: "İlk kilobayt."
 	quest.2FB231069D2E4E77.title: "İlk Depolama Hücresinin Oluşturulması"
@@ -1807,7 +1797,6 @@
 	quest.7CC96CE9901F25BB.quest_desc: ["&l&5Forbidden and Arcanus&r başka bir büyü modudur. Bu mod Hephaestus Forge adı verilen Çoklu Blok yapısı etrafında şekillenmektedir.\\n\\nBunu yapmak için forge'un alet ipucundaki talimatları takip et! Yaptıktan sonra Ritüelleri güçlendirmek için 4 Malzemeyi kullanarak onu besleyebilirsin: Aureal, Souls, Blood, ve Experience(Tecrübe).\\n\\nAyrıca Ritüeller aracılığıyla Forge'u yükseltmen gerekecek (tüm bunları JEI'de bulabilirsin)."]
 	quest.7CF13A4941F608E5.quest_desc: ["Normal Camdan, İnce Camlara ve hatta Mozaiklere kadar!"]
 	quest.7CF13A4941F608E5.title: "&l&bChipped&r Camı"
-	quest.7CFEE836C68B3903.quest_subtitle: "&f7.5 &cSaldırı Hasarı"
 	quest.7D1A27CBF1508712.quest_desc: ["&3Snow Queen&r, Glacier Biyomu içinde &bAurora Palace&r'da yaşamaktadır. \\n\\nGlacier Biyomuna girmek için Alpha Yeti'yi öldürmen gerekecek. \\n\\nYenildiğinde, Trophy de dahil olmak üzere bir sürü ganimet düşürecektir!"]
 	quest.7D38BC3DB3406F51.quest_desc: ["Tahta Kazmamız ile taş kırmak sorun olmamalı!\\n\\n&3Kırık Taş&r, cevherlerimizi eritebileceğimiz Ocak üretmek için kullanarak ilerlemenin bir sonraki bölümünü açar.\\n\\nAyrıca &bDemir&r gibi daha iyi cevherleri çıkarmak için kazmanı taşa yükseltmek isteyeceksin!"]
 	quest.7D38BC3DB3406F51.title: "Taş Çağı"

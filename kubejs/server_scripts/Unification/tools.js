@@ -17,16 +17,11 @@ ServerEvents.recipes(allthemods => {
 
     // Shields
     allthemods.remove({ id: 'twilightforest:equipment/knightmetal_shield'})
-    allthemods.remove({ id: 'undergarden:cloggrum_shield'})
 
     allthemods.shaped('twilightforest:knightmetal_shield', ['KSK', 'KKK', ' K '], {
         S: 'minecraft:shield',
         K: '#c:ingots/knightmetal'
     }).id('allthemods:twilightforest/knightmetal_shield')
-    allthemods.shaped('undergarden:cloggrum_shield', ['CSC', 'CCC', ' C '], {
-        S: 'minecraft:shield',
-        C: '#c:ingots/cloggrum'
-    }).id('allthemods:undergarden/cloggrum_shield')
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 10.

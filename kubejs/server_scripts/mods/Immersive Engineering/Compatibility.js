@@ -152,13 +152,6 @@ ServerEvents.recipes(allthemods => {
     let mod = 'biomeswevegone:'
     cloche(crop, mod)
   })
-
-  //Undergarden seeds
-  const underSeeds = [{seed: 'gloomgourd_seeds', render: 'gloomgourd_stem', result: 'gloomgourd', chance: 0.01, count: 1}]
-  underSeeds.forEach(crop => {
-    let mod = 'undergarden:'
-    cloche(crop, mod)
-  })
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 10.

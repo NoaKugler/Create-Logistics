@@ -41,7 +41,6 @@
 	chapter.5C764279146E5E66.title: "Mystical Agriculture"
 	chapter.5D045EF1AB73DF70.title: "Базова енергія"
 	chapter.5E31DF282998B992.title: "PneumaticCraft"
-	chapter.65A95C2312976E49.title: "The Undergarden"
 	chapter.69299302373C4CBC.title: "Integrated Dynamics"
 	chapter.6AEC23C6D526F362.title: "Eternal Starlight"
 	chapter.6AEDA2F9BEB57759.title: "Ars Nouveau"
@@ -125,8 +124,6 @@
 	quest.00AC7CC291A3E590.quest_desc: ["You've probably (definitely) seen structures around the world with what looks like Beacons coming out of them. They're made of cobblestone, have 4 legs supporting them, kinda high in the air! \\n\\nHopefully you know it but they're called &8Dark Temples&r and they have an &aEnviromental Accumulator&r which we need. \\n\\nYou'll have to wait for Thunderstorm to happen to fill your Weather Container. Then, you can make your &3Lightning Bomb&r!"]
 	quest.00AC7CC291A3E590.title: "&3Lightning Bomb"
 	quest.00B7DD3AFC94B037.quest_subtitle: "Beech + Alder"
-	quest.00CB8D60E7831A57.quest_desc: ["Catacombs are massive underground structures made of Depthrock Bricks. They might have a part sticking out of the ground you can find. \\n\\nWithin the huge maze lies &7Forgottens&r, hidden Chests, and the boss: &aForgotten Guardian&r. \\n\\nHope you're prepared for it!"]
-	quest.00CB8D60E7831A57.title: "Catacombs"
 	quest.00D7BCC68D971A53.quest_desc: ["Living creatures nearby will be automatically tracked, even through walls. If it's an aggressive mob you'll get a warning when it targets you."]
 	quest.00D7BCC68D971A53.quest_subtitle: "Max: 1"
 	quest.00DB5495C3A44999.quest_desc: ["Shift+ПКМ по інвентарю, щоб його спорожнити."]
@@ -186,8 +183,6 @@
 	quest.01A90E2541C91DB2.title: "&8Покращення Машин"
 	quest.01AFC11EAAB6CB3B.quest_desc: ["&eBone Reptile Armor&r is made from &eKoboleton Bones&r, &eAncient Metal&r, and for the Helmet a &eKobolediator Skull&r. \\n\\nThese don't appear to do anything special, just give very good stats for cheap Armor!"]
 	quest.01AFC11EAAB6CB3B.title: "&eBone Reptile Armor"
-	quest.01B13BBB41BBB460.quest_desc: ["&cUtherium Armor&r has same stats as Netherite Armor! \\n\\nWithout needing a Smithing Template!"]
-	quest.01B13BBB41BBB460.title: "&cUtherium&r Armor"
 	quest.01B2DDD81065B4EF.quest_subtitle: "Jungle + Cherry"
 	quest.01C0DC225CB25A0C.quest_subtitle: "Додаток Hunter дозволяє лазеру націлюватися на мобів"
 	quest.01C0DC225CB25A0C.title: "Ураження мобів"
@@ -319,9 +314,6 @@
 	]
 	quest.041365A540BF5A03.quest_desc: ["&7Словник&r не допоможе звичайному гравцю: він не копає, не ставить блоки, не майструє, не переправляє, не взаємодіє з чимось напряму. \\n\\nВін потрібен для пошуку тегів! \\n\\nМожна клацнути блок &7Словником&r у руці — теги блоку з'являться у чаті. Так само з істотами. \\n\\nЦього мало? Можна Shift+ПКМ, щоб відкрити &7Словник&r! \\n\\nТут можна переглянути предмети в інвентарі та всі їхні теги: предметні, зілля, чари — нічого не сховається від &7Словника&r!"]
 	quest.041365A540BF5A03.title: "&7Словник"
-	quest.041ED280691BB05D.quest_desc: ["&9Froststeel&r is a common Ore in the Cold Biomes of the &2&lUndergarden&r. "]
-	quest.041ED280691BB05D.quest_subtitle: "18"
-	quest.041ED280691BB05D.title: "&9Froststeel Armor"
 	quest.0436DF3308681913.quest_desc: [
 		"Sitting on the Throne lies the remains of a past &4&lKing&r. But once you come close, and touch them, you will see them reanimate; the &4&lKing&r is dead no longer! But only murder will keep him alive... and well you're the closest living thing. \\n\\n&4&lThe Dead King&r is the hardest Boss, he has 400 &cHearts&r and is the only to have an actual Boss Bar (and music). He can use a variety of &3Spells&r from any class, &2Poison Arrow&r from &2Nature&r to &6Blight&r from &6Holy&r to even &aFangs&r from &aEvokation&r! He can also teleport, summon the dead, and hit you with the &4Blood Staff&r. \\n\\nIf you can kill him he will drop &3Scrolls&r of all sorts, &7Blank Runes&r, and possibly drop the &4Blood Staff&r and Necronomicon."
 		"{image:atm:textures/questpics/iron_spells/spells_king.png width:100 height:200 align:center}"
@@ -396,11 +388,6 @@
 		"{image:atm:textures/questpics/forbidden/forbidden_tier1.png width:100 height:100 align:center}"
 	]
 	quest.050CD33E92601651.title: "&6Кузня &l&92 рівня"
-	quest.050D8480EE9D8E62.quest_desc: [
-		"Wigglewood Forests are forests like all others. \\n\\nJust these Trees like to go as they please."
-		"{image:atm:textures/questpics/undergarden/undergarden_wiggle.png width:200 height:100 align:center}"
-	]
-	quest.050D8480EE9D8E62.title: "Wigglewood Forest"
 	quest.0518551637F76C50.quest_desc: ["For the &9Echoing&r upgrade we'll need a few different Items. \\n\\nCandles which are relatively easy to get! And &9Echo Shards&r... which definitely aren't... \\n\\nThe best chance at getting them is by Looting an &6Ancient City&r, but you can Craft them with a few different Rituals. \\n\\n(Or even later on with &5Enchanting&r!) \\n\\nThe &9Echoing Deepshelves&r will give a whole lot more &5Arcana&r at &515%&r! Along with raising the max &aEterna&r to &a75&r."]
 	quest.0518551637F76C50.title: "&9Echoing Deepshelf"
 	quest.051E0C85E7B71CE0.quest_desc: ["Припускаю, ви вже ходили у шахту, так? Це ж MINEcraft!\\n\\nВи знайдете багато нових руд, які можуть заплутати, але для початку тримайтеся ванільних матеріалів!\\n\\nМіді багато, і вона стане у пригоді для &aOre Hammer&r чи &eПоліпшувачів для скринь&r, тож запасайтеся!\\n\\nЗалізо — мабуть, найважливіша руда, яку варто брати завжди. Світ модованого MC тримається на залізі."]
@@ -502,11 +489,6 @@
 	]
 	quest.06AD25DB96F3A1CC.title: "&cMercury&r Vessel"
 	quest.06B85804163DD18B.quest_desc: ["Скриня Соаріна (Соарін — автор XyCraft) — це скриня XyCraft.\\n\\nВона не зберігає предмети після руйнування! Цікаво, для чого ті квадрати на ній?"]
-	quest.06D13E319C26C949.quest_desc: [
-		"The Blood Mushroom Bog is home to the giant Blood Mushrooms. \\n\\nBlood makes me uneasy so I think I'll keep this description short."
-		"{image:atm:textures/questpics/undergarden/undergarden_blood.png width:200 height:100 align:center}"
-	]
-	quest.06D13E319C26C949.title: "Blood Mushroom Bog"
 	quest.06EA86F9F6C9DECF.quest_subtitle: "Plum + Peach"
 	quest.06EAA74E0A10CBB6.quest_subtitle: "Радіус: &b36&r блоків"
 	quest.06EAA74E0A10CBB6.title: "&9Імперієвий прискорювач зростання"
@@ -523,11 +505,6 @@
 	quest.070CAEAD49B8DBA3.quest_desc: ["For 8 Stacks of &7Compressed Iron Blocks&r and an &6&lATM Star&r you can get the &5Creative &7Compressed Iron Block&r! \\n\\nThis can be set to any temperature you want it to be set to, which can then be used in your Machines. \\n\\n8 Stacks of &7Compressed Iron Blocks&r equals 4,608 &7Compressed Iron Ingots&r... good luck!"]
 	quest.070CAEAD49B8DBA3.title: "&5&lCreative &7Compressed Iron Blocks"
 	quest.072FBEB0F6F1BC48.quest_desc: ["Використовується для підключення шухляд до контролера та для з'єднання Шухляд Енду.\\n\\nЩоб підключити шухляди до контролера, клацніть правою кнопкою по контролеру для початку налаштування. Клацання по шухлядах додасть їх у мережу.\\n\\nТримаючи інструмент, ви побачите, які шухляди підключені до контролера."]
-	quest.073BA8470EA37A00.quest_desc: [
-		"Another Sea, just this one is much colder."
-		"{image:atm:textures/questpics/undergarden/undergarden_icey.png width:200 height:100 align:center}"
-	]
-	quest.073BA8470EA37A00.title: "Icy Sea"
 	quest.074EC1E636CD6605.quest_desc: ["&cNetherite Armor&r is the best &l&2Vanilla&r can get. It has same Armor Points as &bDiamond&r but more Armor Toughness. \\n\\nProbably because you need &bDiamond&r to make it!"]
 	quest.074EC1E636CD6605.quest_subtitle: "20"
 	quest.074EC1E636CD6605.title: "&cNetherite Armor"
@@ -615,7 +592,6 @@
 	quest.08CE14FFED813992.quest_subtitle: "13 Wet Dark Pink Blocks"
 	quest.08D1CC753F6B4283.quest_desc: ["Стародавній вартовий вважався третім босом у Minecraft до появи Боронителя, але я вважаю його мінібосом. \\n\\nСтародавні вартові з'являються в океанічних монументах. Там їх завжди троє, і вони накладають на всіх поблизу ефект Утоми від копання. \\n\\nЯкщо хочете здобути скарби океанічного монумента, доведеться їх знайти й перемогти! (Підказка: я завжди знаходив одного у верхній кімнаті, одного зліва і одного справа!) \\n\\nУ них 80 сердець, а атакують вони як звичайні вартові — лазерами та шипами! \\n\\nПісля смерті випадають: Губки, Призмарин і їхній обід..."]
 	quest.08D1CC753F6B4283.title: "Вбийте Стародавнього вартового"
-	quest.08D9C809CF4062E8.quest_desc: ["Eat em raw, roast them, put them on a Stick. \\n\\nWhat can't you do with Underbeans!"]
 	quest.08DB91D079C5B715.quest_subtitle: "Red Maple + Mahogany"
 	quest.08DDE018A804BFE7.quest_desc: ["&d&lКамера збагачення&r &dЗбагачує &eПредмети&r, які проходять через неї. Просто покладіть &eПредмети&r у &4Червоні слоти&r, а &dЗбагачені предмети&r з'являться у &9Синіх слотах&r. \\n\\nЩо таке &dЗбагачений предмет&r? Або що відбувається, коли &eПредмет&r &dЗбагачується&r? Або отримуємо більше з нього, або змінюється сам &eПредмет&r! \\n\\nМожна отримати 2 пилу з 1 руди. Більше барвників з однієї квітки. Можна навіть змінити стадії &6Міді&r чи зняти &2Мох&r з &7Бруківки&r! \\n\\nУ наступних рівнях &d&lКамер збагачення&r ще більше слотів для &dЗбагачення&f предметів одночасно. \\n\\nТакож з'являється авто-сортування. Натисніть кнопку — і стоси &eПредметів&r рівномірно розподіляться по слотах для більшої ефективності!"]
 	quest.08DDE018A804BFE7.quest_subtitle: "Розбиває сирову руду на пил"
@@ -693,11 +669,6 @@
 		"- Debuff Remover"
 		"- Mental Obliteration"
 	]
-	quest.0A0A991BAC99092C.quest_desc: [
-		"Indigo Mushroom Bog is much more filled Bog than the Blood Mushroom Bog. \\n\\nOf course it has Indigo Mushrooms but also Mini Smogstem Trees and ponds of Virulent Mix. I wonder what it does..."
-		"{image:atm:textures/questpics/undergarden/undergarden_indigo.png width:200 height:100 align:center}"
-	]
-	quest.0A0A991BAC99092C.title: "Indigo Mushroom Bog"
 	quest.0A11725B41AB45F6.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
 	quest.0A1ABE9CF7740AAA.quest_desc: ["The Rings of Discount provides a small bonus to max mana and mana regen. It also reduces the total cost to cast a spell."]
 	quest.0A1ABE9CF7740AAA.title: "Rings of Discount"
@@ -706,11 +677,6 @@
 	quest.0A1D4228271DECA3.quest_desc: ["Куди ти зник?\\n\\nО, ти просто став удвічі меншим. Достатньо малим, щоб пролізти під 1 блок."]
 	quest.0A1D4228271DECA3.quest_subtitle: "Ожерелля"
 	quest.0A1D4228271DECA3.title: "&5Амулет зменшення&r"
-	quest.0A1D6E233C0ECC8E.quest_desc: [
-		"&dNargoyles&r are nasty and hostile Mobs that spawn underground. \\n\\nThey have 7 and a half Hearts and will relentlessly try to kill you. \\n\\nThey drop nothing and just serve as an obstacle for those trying to peacefully mine. "
-		"{image:atm:textures/questpics/undergarden/undergarden_nargoyle.png width:100 height:100 align:center}"
-	]
-	quest.0A1D6E233C0ECC8E.title: "&dNargoyle&r"
 	quest.0A1FBDA0C1314DE1.quest_desc: ["Attuned &bDiamond&r/&aEmeralds&r are &4Mahou&r batteries and you'll need lots of &4Mahou&r for getting &4&lMorgan&r. \\n\\nAttuned &bDiamonds&r hold 2000 &4Mahou&r and Attuned &aEmeralds&r hold 1000. \\n\\nYou'll need 5000 &4Mahou&r for the Ritual, so you might need a few!"]
 	quest.0A1FBDA0C1314DE1.title: "Enough &4Mahou&r? Probably!"
 	quest.0A207A437AF153AA.quest_desc: ["&2Phantom Armor&r has a chance of being found in &2Knight Phantom&r chests."]
@@ -852,11 +818,6 @@
 	quest.0C856BBB1679A7DD.quest_desc: ["На цій сторінці ви знайдете корисні предмети та інформацію, які допоможуть у вашій подорожі!"]
 	quest.0C856BBB1679A7DD.quest_subtitle: "Та інші корисні речі!"
 	quest.0C93D7A607AB8B83.quest_desc: ["Щоб захопити чанки, відкрийте карту натисканням &6M&r, а потім натисніть на іконку &aClaimed Chunks&r у верхньому лівому куті.\\n\\nЩоб захопити чанк, натисніть лівою кнопкою миші та перетягніть для вибору.\\n\\nЩоб примусово завантажити чанк, затисніть Shift і натисніть лівою кнопкою миші по чанку. Якщо все зроблено правильно, ви побачите лінії через чанк."]
-	quest.0C98503A2F20484D.quest_desc: [
-		"Near Frostfields you may find Frosty Smogstem Forests. \\n\\nThese are just like Frostfields just with Smogstem Trees!"
-		"{image:atm:textures/questpics/undergarden/undergarden_frostytrees.png width:200 height:100 align:center}"
-	]
-	quest.0C98503A2F20484D.title: "Frosty Smogstem Forest"
 	quest.0C9DD8E53A1B92C0.quest_desc: [
 		"Valid Upgrades:"
 		"- Ore Miner"
@@ -926,8 +887,6 @@
 	quest.0D6D45DBA64E612D.quest_desc: ["Максимальна затримка спавну — це максимальний час, який може пройти до появи мобів. Як і мінімальна, може бути від 20 до 32 767. Кожен годинник змінює швидкість спавнера на 10. Швидкість вимірюється в тиках, де 20 тиків — це 1 секунда. Отже, найшвидша затримка — 1 секунда між спавнами."]
 	quest.0D6D45DBA64E612D.title: "Максимальна затримка спавну"
 	quest.0D888A4C5EF0073E.quest_subtitle: "Mahogany + Kapok"
-	quest.0D91A6B36BD2F526.quest_desc: ["Upgrade your &7Cloggrum Battleaxe&r to make the greatest weapon &2&lUndergarden&r can give!"]
-	quest.0D91A6B36BD2F526.title: "Ultimate Weapon!"
 	quest.0D9560C8E247F9E7.quest_desc: ["Right-click somewhere and you will be able to pathfind your way back. If you're close enough and have a direct route, a path will appear."]
 	quest.0D9560C8E247F9E7.quest_subtitle: "Max: 1"
 	quest.0D97CDE92F3B1A83.quest_subtitle: "Lead + Diamond/Platinum"
@@ -1067,7 +1026,6 @@
 	]
 	quest.0F8F0F7880235BA2.title: "&cSoul BlackSmith&f: Home of the &c&lNetherite Monstrosity&r"
 	quest.0F8F37D7E12078F5.quest_subtitle: "Завершіть усі поради!"
-	quest.0FA77C28A57E06F1.quest_desc: ["Veiled Mushrooms can only be found in their Bog. \\n\\nThey have Brown Caps which if there is Air below it, it will spawn Mushroom Veils. Hence the name!"]
 	quest.0FAAE744E156D8EF.quest_desc: ["&bМіцеліальний реактор&r складається з усіх міцеліальних генераторів, що працюють одночасно біля блоку реактора, і виробляє загалом &a25MFE/т&r.\n\nВсе звучить добре, але вам потрібно автоматизувати деякі речі, щоб він працював: дізнайтеся, що споживає кожен міцеліальний генератор, і автоматизуйте це. Більшість речей прості, але деякі — не дуже... &oдивимось на Disenchanting Mycelial Generator&r.\n\nАле після повної автоматизації ви не зобов'язані зупинятися на одному — можна створити ще більше реакторів."]
 	quest.0FAAE744E156D8EF.quest_subtitle: "Mycelial Reactor, huh?"
 	quest.0FAF274ADA65B26A.quest_desc: ["Portal Fluid is a mysterious green fluid vital in the opertaion of the Advanced Portal Gun.\\n\\nDropping Portal Fluid Catalyst into Polymorphic Fluid will create Unstable Portal Fluid BUT Unstable Portal Fluid can only exist in the End. Performing Goo Spread with Tier Three goo or higher will convert Unstable Portal Fluid into Portal Fluid."]
@@ -1099,11 +1057,6 @@
 	quest.104049993CC62E7F.title: "Advanced Item Loader"
 	quest.104EBBC08B4733F5.quest_desc: ["&dКамера Симуляції&r — це основна машина у HNN.\\n\\nЯкщо подати живлення, вона буде проводити симуляції на основі &bМоделі Даних&r, яку ви помістили всередину. Необхідна кількість енергії також залежить від Моделі Даних і вказана у підказці до моделі.\\n\\nДля запуску симуляції машині також потрібна хоча б одна &9Матриця Передбачення&r.\\n\\nРезультат симуляції буде виведено на Матрицю. Симуляції завжди дають певний &eУзагальнений Прогноз&r, який можна використати у різних рецептах. Вони також відрізняються залежно від походження моба у Моделі Даних.\\n\\nЯкщо симуляція успішна, ви отримаєте &dПрогноз Моба&r на основі моделі. Чим вищий рівень Моделі Даних, тим більша ймовірність успіху симуляції."]
 	quest.104EBBC08B4733F5.title: "&aСимуляція смертей"
-	quest.1054168AFD8520D4.quest_desc: [
-		"The &aForgotten Guardian&r is a massive Golem made of &aForgotten Ingots&r. \\n\\nIt'll target the Player and will do whatever needed to kill them. \\n\\nThey have 80 Hearts and if you can kill them they will drop &aForgotten Nuggets&r."
-		"{image:atm:textures/questpics/undergarden/undergarden_guardian.png width:100 height:200 align:center}"
-	]
-	quest.1054168AFD8520D4.title: "&aForgotten Guardian&r"
 	quest.105442DA79829777.quest_desc: ["With 8 &7Books&r and an Anvil we can make the &8Tome of Scrapping&r. Well actually 8 of them, but you get the picture! \\n\\nBy combining an Item with the &8Tome&r in an Anvil, we can take half the &5Enchantments&r off the Item. \\n\\nThis will end up breaking and voiding the Item after it is done. I don't recommend using it, rather you should upgrade it!"]
 	quest.105442DA79829777.quest_subtitle: "Half Enchantments, breaks Items"
 	quest.105442DA79829777.title: "&8Tome of Scrapping"
@@ -1148,12 +1101,6 @@
 	quest.117241986C99E475.title: "Redstone Bee"
 	quest.1178E4123E8818E2.quest_desc: ["Sorry, you can't wear these anymore, now they are just Items! \\n\\nBy Right Clicking with them, 2 &eSandstorms&r will spawn. The &eSandstorms&r will circle you and move with you. \\n\\nWhatever is hit by them will be Damaged and Knockbacked."]
 	quest.1178E4123E8818E2.title: "&eBottle O' Sandstorm"
-	quest.1190BB433EFA3945.quest_desc: ["Slingshot is a very fun weapon added by &2&lUndergarden&r. It has 4 Ammo that can be shot: \\n\\nScintling Goo can be fired and when it hits a Mob it'll give them the Gooey Effect. \\n\\nDepthrocks are just normal projectiles. \\n\\nRotten Blisterberries will blow up on impact. \\n\\nAnd &eGronglets&r don't do any damage they just make noise and get shot!"]
-	quest.119242549BD21764.quest_desc: [
-		"&eBrutes&r spawn in a few Biomes and are Neutral. \\n\\nIf hit, all in the area will attack you. Similar to Wolves or Zombified Piglins. \\n\\nOn death they might drop their Tusks, which can act as a replacement for Bones!"
-		"{image:atm:textures/questpics/undergarden/undergarden_brute.png width:100 height:100 align:center}"
-	]
-	quest.119242549BD21764.title: "&eBrutes&r"
 	quest.119BED334E331C25.quest_desc: [
 		"Перший і найпростіший &lпроцес обробки руди&r — це лише 2 &5машини&r! &d&lЗбагачувач&r та &6&lПлавильня&r! \\n\\nМожна використовувати &7блоки руди&f, щоб отримати вдвічі більше &7пилу&f, або &7сиру руду&r, щоб отримати на третину більше. Тобто 3 &7сирої руди&f дають 4 &7пилу&r. \\n\\nКидай &7руду&r у &d&lЗбагачувач&r — отримаєш &7пил&r! Потім &6виплавляй&r цей &7пил&r, щоб отримати &7злитки&r! \\n\\nВітаємо, ти щойно &lобробив руду&r!"
 		"{image:atm:textures/questpics/mek/mek_tier1_1.png width:150 height:50 align:center}"
@@ -1251,8 +1198,6 @@
 		"Для роботи йому потрібна мотика для обробки рослин і скриня або інший інвентар зверху для зберігання врожаю. Зробіть усе це, і якщо він увімкнений — ферма почне працювати!"
 	]
 	quest.12F3A604329EC604.quest_subtitle: "Increases the Efficiency of Machines"
-	quest.130577AD1A1A8222.quest_desc: ["&7Cloggrum&r has stats a little worse than Iron Armor, but it pratically grows on Trees so I think that's fair. \\n\\nThe Boots also help with going through Scintling Goo!"]
-	quest.130577AD1A1A8222.title: "&7Cloggrum&r Armor"
 	quest.1310C1E14C259807.quest_desc: ["Хочете мати власні шухляди? Ці можуть імітувати текстуру будь-якого блоку зовні, а спереду — іншу.\\n\\nДотримуйтесь підказки, щоб дізнатися як це зробити."]
 	quest.13124A7E22999850.quest_subtitle: "Рівень: &e1"
 	quest.131EC039435B8878.quest_desc: [
@@ -1331,11 +1276,6 @@
 	quest.140DE53DC0FCD9F4.quest_subtitle: "GET IN"
 	quest.140DF670162C68DA.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_steeleaf.png width:100 height:150 align:center}"]
 	quest.140DF670162C68DA.title: "&aSteeleaf"
-	quest.141681FE9E524FB0.quest_desc: [
-		"&7Forgottens&r are warriors that spawn within the Catacomb Structure. \\n\\nThey wear Ancient Armor and hold Cloggrum Tools, all which can be dropped upon death. \\n\\nThey will also target and kill &cRot Mobs&r."
-		"{image:atm:textures/questpics/undergarden/undergarden_forgotten.png width:100 height:200 align:center}"
-	]
-	quest.141681FE9E524FB0.title: "&7Forgotten&r"
 	quest.1427B3AB09510D20.quest_desc: ["Craft together your Unassmbled PCB with 2 Capacitors and 2 Transistors to get yourself a &3Finished PCB&r."]
 	quest.1427B3AB09510D20.quest_subtitle: "You did it!"
 	quest.142C67218BD16867.quest_desc: ["Load up your Minigun with this &3Minigun Ammo&r to use it."]
@@ -1419,11 +1359,6 @@
 	quest.15978093237448FE.quest_desc: ["Why upgrade &cNetherite&r to &6Allthemodium&r or even anything else when we can upgrade it to &3Warden Armor&r! \\n\\nYou'll need a few Warden Drops in order to make it though!"]
 	quest.15978093237448FE.quest_subtitle: "24"
 	quest.15978093237448FE.title: "&3Warden Armor"
-	quest.15A8F04BC10E619E.quest_desc: [
-		"Some people hate exploring many different Biomes to get all the different Tree Saplings. \\n\\nClearly the &2&lUndergarden&r Dev did, so he put most of them in the Dense Forest!"
-		"{image:atm:textures/questpics/undergarden/undergarden_dense.png width:200 height:100 align:center}"
-	]
-	quest.15A8F04BC10E619E.title: "Dense Forest"
 	quest.15CD4BFDC56E9510.quest_subtitle: "Більше варіантів фільтрації"
 	quest.15CD4BFDC56E9510.title: "&eПросунуте покращення «Швидкі руки»"
 	quest.15D355EB164EBE68.quest_subtitle: "Needed for Finished PCBs"
@@ -1466,8 +1401,6 @@
 	]
 	quest.162D2286A69D6E07.title: "&6Усемодієві арканічні обладунки"
 	quest.1630CFBFB562C43B.quest_subtitle: "Використовуйте рідке паливо для генерації енергії"
-	quest.16359196D49A6223.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_froststeel.png width:100 height:150 align:center}"]
-	quest.16359196D49A6223.title: "&bFroststeel&r"
 	quest.1636F3F12E92CAEA.quest_desc: [
 		"Щоб скористатися лійкою, спочатку наповніть її водою — для цього натисніть ПКМ по джерелу води. Коли лійка наповнена, утримуйте ПКМ на посіві, щоб полити рослини в радіусі дії лійки."
 		""
@@ -1488,8 +1421,6 @@
 		"{image:atm:textures/questpics/railcraft/rail_wye.png width:100 height:100 align:center}"
 	]
 	quest.1698565EBB68DC85.title: "&6Wye Tracks"
-	quest.16A04B2FC3F0D902.quest_desc: ["&7Cloggrum&r Tools act just like Iron Tools, these just look more like Mud than Iron does! \\n\\nThe Sword does more damage than an Iron Sword though."]
-	quest.16A04B2FC3F0D902.title: "&7Cloggrum&r Tools"
 	quest.16AAC61729C44881.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
 	quest.16B0C1F7B951C19D.quest_desc: ["Тепер, коли є &eпакувальник&r, можна отримати &eпакунки&r! \\n\\nЄ 4 варіанти, але відрізняються лише виглядом. Який випаде — випадково. \\n\\n&eПакунки&r — це &eпредмети&r, які після розміщення на землі стають сутностями. Можна клацнути правою після розміщення, щоб забрати, або зламати — і отримати &eпредмети&r. Можна рухати, як будь-яку сутність! \\n\\n&eПакунки&r можна використовувати для взаємодії з іншою &6технікою&r: наприклад, розміщувати на &8ланцюгівницях&f чи &eстрічках&r!"]
 	quest.16B0C1F7B951C19D.title: "&eКартонні пакунки"
@@ -1583,11 +1514,6 @@
 		""
 		"Provides step assist to the player."
 	]
-	quest.17C2C8F64B4AE6EE.quest_desc: [
-		"&2Dwellers&r are the Cows of &2&lUndergarden&r. \\nThey are Passive and will drop Leather and Dweller Meat on death. \\n\\nThank God they can't be milked, I don't want any milk these &2Dwellers&r make."
-		"{image:atm:textures/questpics/undergarden/undergarden_dweller.png width:100 height:100 align:center}"
-	]
-	quest.17C2C8F64B4AE6EE.title: "&2Dweller&r"
 	quest.17C4F6EC1AFBC3AA.quest_desc: [
 		"&lAbility Type:&r Active"
 		""
@@ -1737,8 +1663,6 @@
 		"Intrinsic Ability:"
 		"- Lava Repair"
 	]
-	quest.199932BF623A6785.quest_desc: ["Забутий вартовий — це бос Undergarden. \\n\\nВін відпочиває у катакомбах."]
-	quest.199932BF623A6785.title: "Вбийте Забутого вартового"
 	quest.199E7C89584C3DB1.quest_subtitle: "Removes Bad Potion Effects"
 	quest.19A2016B54C6FA34.quest_desc: ["Some Machines in &l&6Theurgy&r need Heat to get started! Except &l&6Theurgy&r is very jealous with how their Machines get Heat, you can only use these two Machines as Heat sources. \\n\\n(The Machines that use Heat are: Liquefaction Cauldron, Calcination Oven, &cMercury&r Distiller, and Incubator.)"]
 	quest.19A2016B54C6FA34.quest_subtitle: "Man you're Hot!"
@@ -1836,11 +1760,6 @@
 	quest.1BA3D15FFE7DBE59.quest_desc: ["In &bIndustrial Foregoing&r, one of the main resources is &fLatex.&r Its used to craft Machine Frames, needed to make machines and upgrades.\\n\\nMaking Latex is pretty simple, &aFluid Extractor&r extracts Latex from &6Logs&r (Acacia gives the most).\\n\\n------------------------\\n\\nNow about making Plastic: Plastic results from smelting Dry Rubber - which is made in the &aLatex Processing Unit&r, that transforms Latex into Dry Rubber.\\n\\n&bSo basically Latex -> Dry Rubber -> Plastic."]
 	quest.1BA3D15FFE7DBE59.quest_subtitle: "Latex and Plastic? Huh?"
 	quest.1BA3D15FFE7DBE59.title: "Latex and Plastic? Huh?"
-	quest.1BAE1519E44E40CE.quest_desc: [
-		"Picture the Ancient Sea. Okay now remove all Kelp from it and remove all &bGwibs&r and &bGwiblings&r. \\n\\nThat is the Dead Sea for you!"
-		"{image:atm:textures/questpics/undergarden/undergarden_dead.png width:200 height:100 align:center}"
-	]
-	quest.1BAE1519E44E40CE.title: "Dead Sea"
 	quest.1BC611E39465B026.quest_subtitle: "Wenge + Silver Lime"
 	quest.1BDB369FD243D4C6.quest_desc: [
 		"Arguably the most useful item that you can create in Occultism, the &bIesnium Anvil&r is a super-powerful version of the Vanilla Anvil."
@@ -1863,8 +1782,6 @@
 	quest.1BF02D43986ABB03.title: "Types of &eBelts"
 	quest.1C2309DB4B890E71.quest_desc: ["&bДозатори&r використовуються у системах для наповнення &eпредметів&r &bрідиною&r. \\n\\nСпочатку потрібно наповнити &bдозатор&r, під'єднавши до нього &bтрубу з рідиною&r! \\n\\nПотім, якщо є &eпредмет&r для рідини: відро чи пляшка, він буде наповнений &bрідиною&r з дозатора. \\n\\nВсе відбувається автоматично, &dсила обертання&r не потрібна — працює гравітація!"]
 	quest.1C2309DB4B890E71.title: "&bДозатор"
-	quest.1C232674CD04024D.quest_desc: ["The &2&lUndergarden&r Dimension is full of diverse and disgusting Biomes full of plenty of Vegetation, Mobs: friendly and unfriendly, and of course Ores and Items. \\n\\nHope you're ready for a fight!"]
-	quest.1C232674CD04024D.title: "Welcome to the &2&lUndergarden&r!"
 	quest.1C273D9E046FD18A.quest_desc: ["Використовується для заряджання предметів за допомогою Сфери заряджання."]
 	quest.1C27C74722A19FC1.quest_desc: ["With a ton of super expensive &l&5Mekanism&r Items you can upgrade &5Unobtainium Armor&r to the &aMekaSuit&r! \\n\\nNow it can hold Energy and instead of taking hearts from damage, it will take Energy. \\n\\nYou can use Upgrade Units to make it even better!"]
 	quest.1C27C74722A19FC1.quest_subtitle: "As much Energy you can supply"
@@ -1989,11 +1906,6 @@
 	quest.1E0F92F07FDD162E.quest_desc: ["Вам знадобляться &bНасіннєві основи процвітання&r для створення ресурсних культур."]
 	quest.1E0F92F07FDD162E.quest_subtitle: "Я за основу (насіння)"
 	quest.1E0F92F07FDD162E.title: "&bНасіннєва основа процвітання"
-	quest.1E13D7CE5A9EFF74.quest_desc: [
-		"Frostfields are one of the cold Biomes in the &2&lUndergarden&r. You can tell it is cold by the massive icesicles, Powdered Snow, and Frozen Deepturf! \\n\\nAlso here instead of the usual Depthrock underground you will find Shiverstone. \\n\\nShiverstone acts more like Ice than real Stone. Well atleast when standing on it!"
-		"{image:atm:textures/questpics/undergarden/undergarden_frosty.png width:200 height:100 align:center}"
-	]
-	quest.1E13D7CE5A9EFF74.title: "Frostfields"
 	quest.1E1EB7DC19DDCFB7.quest_desc: ["Щоб створити незеритове спорядження, потрібно знайти &6Ковальський шаблон&r Незеритового покращення у скринях бастіонів.\\n\\nЙого можна поєднати з &cнезеритовим&r злитком і діамантовим спорядженням на &aКовальському столі&r, щоб покращити їх до &cнезеритових&r.\\n\\nПорада: Не використовуйте всі шаблони одразу! Їх можна клонувати за допомогою рецепту."]
 	quest.1E1EB7DC19DDCFB7.title: "&6Незеритове покращення&r"
 	quest.1E2A9446594638E2.quest_desc: ["&5Інгібітор Хорусу&r — ще одна проста &6реліквія&r. Вона телепортує вас до блоку, на який ви дивитесь, якщо він у радіусі дії. Радіус можна збільшити у &6Вікні досліджень&r."]
@@ -2012,8 +1924,6 @@
 	quest.1E414D285E7A5FE2.title: "&cТертієві інструменти"
 	quest.1E499F94A2A193E1.quest_desc: ["Додає інтерфейс доменної печі до ранця."]
 	quest.1E7DC8E0493BE99E.quest_subtitle: "Рівень: &e1"
-	quest.1E81B903137BB62A.quest_desc: ["Normal Tools just won't suffice especially when handling the dangerous Mobs in the &2&lUndergarden&r. \\n\\nWe can craft the &7Cloggrum Shield&r which acts like a normal Shield. \\n\\nBut we will need to get the &7Battleaxe&r as a rare drop from &7Forgottens&r."]
-	quest.1E81B903137BB62A.title: "&7Cloggrum&r Weapons"
 	quest.1E9B2D814F50A265.quest_desc: ["&6Облицьований вітрогін&r — один із найнедооцінених механізмів у &6&lCreate&r. \\n\\nМожна поставити його так, щоб він дивився на тебе, або затиснути Shift і клацнути правою кнопкою, щоб розмістити у протилежний бік. \\n\\nЯкщо подати &dсилу обертання&r &e&oза годинниковою&r, він буде дути повітрям від себе. Якщо подати &dсилу обертання&r &9&oпроти годинникової&r — буде всмоктувати повітря до себе. \\n\\nЦі потоки впливають і на &eпредмети&r, і на істот поруч, і так — чим швидше обертається, тим сильніше дме чи тягне! \\n\\nТакож можна отримати додаткові рецепти, якщо поставити блок перед &6вітрогоном&r. Це вплине на &eпредмети&r, які обдуває &6вітрогін&r. \\n\\nМожна використати &cлаву&r для &6прожарювання&e предметів&r, як у печі: отримувати злитки з руд, камінь із гравію, самородки з інструментів. \\n\\nЯкщо поставити вогонь перед вітрогоном — можна коптити предмети, як у коптильні! \\n\\nЗамість лави можна поставити воду — це вимиває, наприклад, бетонний порошок у бетон. \\n\\nІ нарешті, замість вогню можна використати синій вогонь, щоб «примарити» предмети — це змінює їх на незер-варіанти або зовсім інші речі."]
 	quest.1E9B2D814F50A265.quest_subtitle: "Оце дме!"
 	quest.1E9B2D814F50A265.title: "&6Облицьований вітрогін"
@@ -2075,8 +1985,6 @@
 	quest.1FC7ABEAB5018E79.title: "&4Redstone&r"
 	quest.1FCC474860587169.quest_desc: ["To get later recipes you'll most likely need a &6Smelter Prism&r and don't worry we only need a Tier 1 Forge to get it! \\n\\nYou can check how much of each Stat in the Forge you need in JEI! Plus you'll need 4 &6Blaze Powder&r, 2 &8Coal&r, and an &bArcane Crystal&r. \\n\\nLastly, you'll need &9Elementarium&r which can be found in Jungle Temples, Desert Pyramids, and Underwater Ruins!"]
 	quest.1FCC474860587169.title: "&6Smelter Prism"
-	quest.1FCF946B7BE3C0BD.quest_desc: ["&cUtherium&r Tools are similar to Diamond Tools but the weapons are more effective to &cRot Mobs&r! \\n\\nYou use what they make to do more damage to them! There's probably a dozen of pop culture references I can make with that but I can't think of any..."]
-	quest.1FCF946B7BE3C0BD.title: "&cUtheric&r Tools"
 	quest.1FD60B7448CED1EB.quest_desc: ["This &b&lMacaw&r Mod adds new types of Fences, Gates, and Walls. \\n\\nYes, the barbed wire will hurt you. \\n\\nNo, you can't jump over any of them normally."]
 	quest.1FD60B7448CED1EB.title: "&b&lMacaw's Fences and Walls"
 	quest.1FDC8725105D822A.quest_desc: ["The Kitchen holds many Blocks that can hold, preserve, and Cook Food! \\n\\nMost the Blocks that cook or prepare Food do need Energy, so check out the Electrical Set to learn more!"]
@@ -2272,7 +2180,6 @@
 		"{image:atm:textures/questpics/allthemodium/all_soul.png width:200 height:100 align:center}"
 	]
 	quest.226B8B60AF864FEF.title: "&3Вібранієвий Ковальський шаблон&r"
-	quest.22739522F0D33D7B.quest_desc: ["Gloomgourds spawn and farm like Pumpkins. \\n\\nAlso like Pumpkins they can be made into Pie or even Jack-O-Lanterns! \\n\\nUnlike Pumpkins they can be made into explosives..."]
 	quest.2278A98DCDF713D7.quest_desc: ["Час створити резервуар! Спершу тобі потрібні будівельні блоки та хоча б 1 клапан. Скло й Item IO — за бажанням.\\n\\nРезервуар має бути каркасом із будівельних блоків. Будівельні блоки — це все, що не є прозорим, не піддається гравітації й не є природним ґрунтом чи травою.\\n\\nКамінь, дерево чи метал мають складати каркас і кути. Скло, клапани та Item IO розміщуються у стінах, а всередині має бути порожньо.\\n\\nМаксимальний розмір — 13x13x13. Коли все готово, клацни ПКМ по клапану — він або сформується, або підкаже, що не так."]
 	quest.2278A98DCDF713D7.title: "&lРезервуар"
 	quest.227BEFEF59977CC4.quest_subtitle: "Rosewood + Teak"
@@ -2415,11 +2322,6 @@
 	quest.24C757B8AA6841F6.title: "Making a real &3Trident"
 	quest.24C9BA6DC32CFAD9.quest_desc: ["Вугілля — ваше перше справжнє джерело енергії. Якщо його не вистачає і не можете знайти, альтернативою стане деревне вугілля. "]
 	quest.24C9BA6DC32CFAD9.quest_subtitle: "Перепаліть свої колоди"
-	quest.24D38DA8E86DD897.quest_desc: [
-		"The smallest and weakest of the &cRot Mobs&r. \\n\\nThese have 5 Hearts. \\n\\nLike all &cRot Mobs&r they will target &2Stoneborns&r and &7Forgottens&r and will drop &cUtheric Shards&r."
-		"{image:atm:textures/questpics/undergarden/undergarden_rotling.png width:100 height:100 align:center}"
-	]
-	quest.24D38DA8E86DD897.title: "&cRotling&r"
 	quest.24E658BA47367A44.quest_desc: ["&aЛебідка&r переміщує будь-які блоки, які прикріплені до її &aМотузки&r знизу. Це також перемістить усі блоки, &aСклеєні&r з цим блоком! \\n\\nЯкщо обертати &e&oза годинниковою стрілкою&r за допомогою &dСили обертання&r, вона опускатиме &aМотузку&r, доки не торкнеться іншого блоку або не досягне заданої висоти. \\n\\nЯкщо подати &9&oпроти годинникової стрілки&r &dСилу обертання&r, мотузка підніматиметься до &aЛебідки&r або до заданої точки. \\n\\nЧому я кажу \"заданої точки\"? Бо є налаштування призначення у Режимі Руху! \\n\\nВони визначають, де блоки зупиняться!"]
 	quest.24E658BA47367A44.title: "&aЛебідка"
 	quest.24F3E90C14BFD1B4.quest_desc: ["&7&lModern Industrialization&r is a mod as big as its name! \\n\\nIt has multiple tiers of machines and thankfully we don't need to go to the last one for the &6&lStar&r. \\n\\nInfact now, it is entirely optional! If you'd rather play with &6&lCreate&r to create (get it?) the &6&lATM Star&r you can!"]
@@ -2538,11 +2440,6 @@
 	quest.2786D5AC19163524.quest_desc: ["This block enables smelting recipes in your kitchen multi-block!"]
 	quest.2786D5AC19163524.quest_subtitle: "No Timer Needed"
 	quest.2786D5AC19163524.title: "Honey, there's a Furnace in the Kitchen"
-	quest.278D34BBC13356DF.quest_desc: [
-		"A purple Bog! \\n\\nThese have Ink Mushrooms and Virulent Mix all over!"
-		"{image:atm:textures/questpics/undergarden/undergarden_ink.png width:200 height:100 align:center}"
-	]
-	quest.278D34BBC13356DF.title: "Ink Mushroom Bog"
 	quest.27A0BCE75F198A82.quest_subtitle: "Рівень: &e1"
 	quest.27A4FA38992448A0.quest_desc: [
 		"Flux Networks також дозволяє заряджати ваші предмети бездротово, навіть між вимірами!\\n\\nКоли ви під'єднаєте Plug до вашої енергосистеми, вам потрібно створити &9Flux Controller&r і розмістити його.\\n\\nКлацніть правою кнопкою миші по ньому, щоб відкрити інтерфейс, і перейдіть на вкладку \"Wireless Charging\" (Бездротова зарядка). Тут ви можете обрати, які частини вашого інвентаря будуть заряджатися. Щоб активувати, обов'язково натисніть перемикач унизу для увімкнення бездротової зарядки, а потім натисніть \"Застосувати\"!\\n"
@@ -2850,14 +2747,10 @@
 	quest.2C2958E38293717E.quest_desc: ["Щоб почати з новими &6&lCreate&r &eпредметами&r, нам знадобиться &eкартон&r! \\n\\nВін виготовляється шляхом &6пресування&r маси. \\n\\nМаса створюється &6змішуванням&r 4 саджанців і &9води&f у &6механічному змішувачі&r та &8чаші&r. \\n\\nМожна об'єднувати &eкартон&r у &eкартонні блоки&r, з яких створюються нові &eпредмети&r у &6&lCreate&r... або навіть &eкартонні обладунки&r!"]
 	quest.2C2958E38293717E.title: "&6&lCreate&r 1.21"
 	quest.2C2EF4EBB3C9EAE3.quest_subtitle: "Рівень: &a2"
-	quest.2C387BFA6EE6FDB7.quest_desc: ["&cUtherium Crystals&r drop from &cRotbeasts&r in the &2&lUndergarden&r!"]
-	quest.2C387BFA6EE6FDB7.quest_subtitle: "20"
-	quest.2C387BFA6EE6FDB7.title: "&cUtherium Armor"
 	quest.2C4299D33D419AA0.quest_desc: ["Поставте Телепорт-плиту в &2&lНижньому світі&r, щоб потрапити у &7&lВимір добування&r."]
 	quest.2C4299D33D419AA0.title: "&2&lНижній світ"
 	quest.2C4ECA4F5B1639F4.quest_desc: ["Світлове поле не дає багато світла, але працює як мега смолоскип.\\n\\nМоби не з'являтимуться в радіусі близько 32 блоків."]
 	quest.2C4ECA4F5B1639F4.title: "&fСвітлове поле"
-	quest.2C5A7E4CD8B57E08.quest_desc: ["Grongle Trees are tall Jungle like Trees that only spawn in Gronglegrowth Biomes! \\n\\nThese Trees are also where &eGronglets&r spawn on."]
 	quest.2C5D78630C7AD57F.quest_desc: ["Increases range, does different things when used in different things."]
 	quest.2C5D78630C7AD57F.quest_subtitle: "Come Closer!"
 	quest.2C73E3C5113BF2AC.quest_desc: ["Біп-біп, я — вівця"]
@@ -2876,8 +2769,6 @@
 	quest.2CA3707BEE2E3C0D.quest_subtitle: "Feed Diamond Bee a Block of Netherite"
 	quest.2CA3707BEE2E3C0D.title: "Ancient Bee"
 	quest.2CA4D7253DA1825F.quest_subtitle: "Spawned using a Wood Nest"
-	quest.2CA9394459C24012.quest_desc: ["Гнилозвірі — це мінібоси, які з'являються по всьому Undergarden."]
-	quest.2CA9394459C24012.title: "Вбийте Гнилозвіра"
 	quest.2CB69634F6A6E53E.quest_desc: ["&0Dark Temples&r are hard to miss, considering they have a massive beam of light coming from the center.\\n\\nIn the center of the &9Dark Temple&r is a &aEnvironmental Accumulator&r.\\n\\nWe can use this to empower and create several items that we'll need along the way, including &dLightning Bombs&r!"]
 	quest.2CB69634F6A6E53E.title: "&l&0Dark Temples"
 	quest.2CC56A4F06E53307.quest_desc: [
@@ -2963,11 +2854,6 @@
 	quest.2E37997A065A29F1.quest_subtitle: "Рівень: &c5"
 	quest.2E51F09F6D9E5EF8.quest_desc: ["This is the Breeder Bee."]
 	quest.2E51F09F6D9E5EF8.quest_subtitle: "Farmer + Rancher"
-	quest.2E596B5A4EA2ABF4.quest_desc: [
-		"Is that Smogvent moving? No wait it's just a &3S'Mog&r! The close cousin of the &2Mog&r! \\n\\nThey act exactly like &2Mogs&r just these might drop Blue Mogmoss."
-		"{image:atm:textures/questpics/undergarden/undergarden_smog.png width:100 height:100 align:center}"
-	]
-	quest.2E596B5A4EA2ABF4.title: "&3S'Mog&r"
 	quest.2E68E1D96B25336D.quest_desc: ["After fighting through a few Demon Possessed Zombified Piglins summoned by &6Abras' Open Commanding Conjure&r, you can use the Demonic Meat dropped by them to craft some Pink Chalk."]
 	quest.2E68E1D96B25336D.title: "&dPink Chalk"
 	quest.2E6D11A5F5626A6C.quest_subtitle: "Рівень: &f2"
@@ -3056,9 +2942,6 @@
 	quest.2F8D117F802FEAF0.quest_desc: ["Commandos are the light troops. \\n\\nThey have 12 Hearts and no Armor. \\n\\nTheir weapon is a &d&lRevolver&r and a Shield they hold in their Offhand. \\n\\nOn death they will drop Revolver parts with different stats, similar to Apotheosis stats!"]
 	quest.2F8D117F802FEAF0.title: "Commando"
 	quest.2F9B0C642A6BE30C.title: "&fЗалізний ранець"
-	quest.2FA0F5B348322095.quest_desc: ["&7Cloggrum&r is the Iron Ore of &2&lUndergarden&r. It spawns everywhere."]
-	quest.2FA0F5B348322095.quest_subtitle: "14"
-	quest.2FA0F5B348322095.title: "&7Cloggrum Armor"
 	quest.2FA6B8A1C8713DE0.quest_desc: ["Щоб вирощувати насіння 6 рівня або магічне насіння, потрібно розмістити відповідну Основу безпосередньо під ріллею."]
 	quest.2FA6B8A1C8713DE0.title: "&5Інсанієва рілля"
 	quest.2FB231069D2E4E77.quest_desc: ["Each individual cell has a certain capacity dictated by the &ecomponent&f that the cell has been crafted with.\\n\\nThe first of the components is the &b1k ME Storage Component&f, providing &e1024&f 'bytes' of storage for a given cell. More on that later."]
@@ -3079,8 +2962,6 @@
 	quest.3029E1E133B91ED8.title: "&6Механічний бур"
 	quest.3054D016D2EF25FF.quest_subtitle: "Gold + Silver"
 	quest.3054D016D2EF25FF.title: "Electrum Bee"
-	quest.30582B5FBED35FD1.quest_desc: ["&cUtherium&r can either be Mined or dropped from &cRot Mobs&r. "]
-	quest.30582B5FBED35FD1.title: "&cUtheric&r"
 	quest.3061B67330367CE2.quest_desc: ["If you've somehow slain the Hydra or Ur-Ghast, then you'll have access to &4Fiery Tears/Blood&r, either work! \\n\\nNow you can make &4Fiery Armor&r, by upgrading your Iron Armor with either of the &4Fiery Vials&r. \\n\\nNow your Armor is stronger than &cNetherite&r and anyone unfortunate to hit you will be set ablaze!"]
 	quest.3061B67330367CE2.quest_subtitle: "24"
 	quest.3061B67330367CE2.title: "&4Fiery Armor"
@@ -3375,11 +3256,6 @@
 	quest.3525D5DCC3A534D9.title: "&9Рийні кігті&r"
 	quest.3531B28F14CF72A2.quest_desc: ["The first boss you'll have to kill on your adventure in the &9Twilight Forest&r can be found within the Courtyard.\\n\\nThe &2Naga&r is a green serpent made up of multiple segments, as you deal damage to it, it's segments will disappear.\\n\\nKilling the &2Naga&r will drop some nice items and grant you entry to the home of the next boss, the Lich."]
 	quest.3531B28F14CF72A2.title: "&2Evening The Scales"
-	quest.353AEEC116A5DEEF.quest_desc: [
-		"Ancient Seas are wide open Seas in the &2&lUndergarden&r. \\n\\nSomehow even with the amount of pollutants the Water is safe to drink. \\n\\nThe Water also holds &bGwibs&r and &bGwiblings&r. And can't forget Glitterkelp!"
-		"{image:atm:textures/questpics/undergarden/undergarden_ancient.png width:200 height:100 align:center}"
-	]
-	quest.353AEEC116A5DEEF.title: "Ancient Sea"
 	quest.354086C858E10154.quest_desc: [
 		"Now that we have some Cyanite from our baby reactor, we'll want a way to reprocess that waste into something useful."
 		""
@@ -3460,11 +3336,6 @@
 	quest.361EF9E4973E3522.quest_subtitle: "20"
 	quest.361EF9E4973E3522.title: "&dShadow-Walker Outfit"
 	quest.362F4CFD1B8B12B1.quest_desc: ["All living things will die in Ether as if it were Lava. Funny enough you can put it in a Bucket though! \\n\\nThe only way to get it is finding it in the Ether River. \\n\\nWhen Water touches Ether it will form Thioquartz Blocks!"]
-	quest.36389696767EFB4E.quest_desc: [
-		"The Barren Abyss is as the name suggests, barren... It holds nothing but Hostile Mobs and Pebbles. \\n\\nPersonally I'd rather find Pebbles anywhere else..."
-		"{image:atm:textures/questpics/undergarden/undergarden_barren.png width:200 height:100 align:center}"
-	]
-	quest.36389696767EFB4E.title: "Barren Abyss"
 	quest.365D4B1DC953D406.quest_desc: ["The &7Cart&r Dispenser will do as the name suggests. It can dispense any &7Carts&r onto the &6Tracks&r in front of it. Needs a Redstone signal to dispense."]
 	quest.365D4B1DC953D406.title: "&7Cart&r Dispenser"
 	quest.367E891A50991436.quest_desc: ["Using &cSevira's Permanent Confinement&r, we can combine several different Wither materials and some Netherite to create three Witherite Dust. With these, we can create ourselfs the highest form of Foundation Chalk, Black Chalk."]
@@ -3592,11 +3463,6 @@
 	]
 	quest.37EBB8E0D6E5F821.title: "Ласкаво просимо до &9Hostile Neural Networks&r!"
 	quest.37F2BE3C2BAF7C2D.quest_desc: ["Теги — важлива частина Minecraft. \\n\\nДля тих, хто не знає: вони допомагають організовувати подібні предмети для однакових завдань. Наприклад, верстак можна зробити з будь-яких дощок, а дерева рубати будь-якою сокирою. \\n\\nЩоб фільтрувати за тегом, покладіть предмет, потім виберіть тег із груп. Наприклад, залізна руда для руд."]
-	quest.380D3212D1CBA593.quest_desc: [
-		"The medium sized &cRot Mob&r, the &cRotwalker&r. \\n\\nThey have 20 Hearts. \\n\\nLike all &cRot Mobs&r they will target &2Stoneborns&r and &7Forgottens&r and will drop &cUtheric Shards&r."
-		"{image:atm:textures/questpics/undergarden/undergarden_rotwalker.png width:100 height:200 align:center}"
-	]
-	quest.380D3212D1CBA593.title: "&cRotwalker&r"
 	quest.3813F5C1760C3A79.quest_desc: ["Брутальні піґліни тут можуть викликати суперечки, але я вважаю їх мінібосами. \\n\\nВони з'являються у бастіонах разом зі звичайними піґлінами, але ці — агресивні, а не нейтральні. Особисто мені це не подобається, бо якщо вдарити одного, всі піґліни стануть ворожими. \\n\\nУ них 50 сердець і золота сокира. Зазвичай золоті сокири слабкі, але в їхніх руках — це справжня зброя! \\n\\nЗ них нічого не випадає, і вони радше перешкода у бастіонах!"]
 	quest.3813F5C1760C3A79.title: "Вбийте Брутального піґліна"
 	quest.38451B61E3FC075B.quest_desc: [
@@ -3757,8 +3623,6 @@
 	quest.3AF2BC9A0E298882.title: "&6&lМеханізми"
 	quest.3AF30E1EC163E2E3.quest_subtitle: "Feed a Diamond Bee a Sapphire"
 	quest.3AF30E1EC163E2E3.title: "Sapphire Bee"
-	quest.3AF7446592D19FA6.quest_desc: ["&eRegalium&r is the Emerald equivalent in &2&lUndergarden&r. \\n\\nIt can't be made into Armor or Tools but it can be used to trade with &2Stoneborns&r for other Items."]
-	quest.3AF7446592D19FA6.title: "&eRegalium&r"
 	quest.3B3B38B17CF5D81C.quest_desc: ["&eПакужаби&r — це милі й корисні &6механізми&r для роботи з &eпакунками&f та &8ланцюгівницями&r! \\n\\nСпочатку клацни правою по частині &8ланцюга &fна &8ланцюгівниці&r з &eпакужабою&r у руці — це встановить адресу призначення. \\n\\nПісля розміщення можна налаштувати GUI: змінити назву адреси, визначити, чи приймає і віддає &eпакунки&r, чи лише віддає. \\n\\nЄ 18 слотів для зберігання &eпакунків&r для транспортування. \\n\\nЯкщо адреса &eпакунка&r не збігається з адресою &eпакужаби&f, вона відправить &eпакунок&r на &8ланцюгівницю&r. \\n\\nЯкщо збігається — &eпакунок&r забирається у &eпакужабу&r. Якщо жодна не збігається — &eпакунок&r просто крутиться по колу! \\n\\n&eПакунки&r можна автоматично відправляти і забирати з &eпакужаб&r за допомогою &eпередавачів &fта &eстрічок&r."]
 	quest.3B3B38B17CF5D81C.title: "&eПакужаба"
 	quest.3B3BD39BA02DCA13.quest_desc: ["З &6Кишеньковим поршнем&r твої атаки відкидатимуть ворогів значно далі! \\n\\nЦікаво, хто переможе: &6Кишеньковий поршень&r чи &7Непохитні шипи&r?"]
@@ -4166,8 +4030,6 @@
 		"{image:atm:textures/questpics/immersive/immersive_automated.png width:100 height:100 align:center}"
 	]
 	quest.4104C5D003D4705A.title: "&l&6Automated Workbench"
-	quest.4141EF8B8C316118.quest_desc: ["&7Cloggrum&r is the Iron of the &2&lUndergarden&r. \\n\\nIt is found everywhere and is used in a dozen different recipes. \\n\\nHeck even some Mobs drop it!"]
-	quest.4141EF8B8C316118.title: "&7Cloggrum&r"
 	quest.4147D247E4D754D0.quest_desc: [
 		"Gleeches are tiny little mobs that spawn in the Crystallized Desert. \\n\\nThey relentlessly want your blood and that means even through violent ways. Thankfully they only have 4 Hearts! \\n\\nOn death they might drop their Eggs which can be thrown as a projectile."
 		"{image:atm:textures/questpics/eternal/starlight_gleech.png width:100 height:100 align:center}"
@@ -4318,7 +4180,6 @@
 	quest.437DB2CE10D33A08.quest_desc: ["You'll need to grab yourself a &6Glowstone Nest&r and head to the Nether to capture this bee!"]
 	quest.437DB2CE10D33A08.title: "Glowing Bee"
 	quest.437F4945AFBE0825.quest_desc: ["Коли ви натискаєте ПКМ на Імпортер або Експортер, відкривається меню. Це меню в основному використовується для фільтрації: наприклад, якщо у вас є Картка Змінної з налаштуванням на Кругляк, ваш Експортер буде відправляти лише Кругляк.\\n\\nЗліва від змінних, коли ви їх вставляєте, є маленький «+». Натиснувши на нього, відкриється ще одне вікно. Тут можна змінювати швидкість передачі, щоб надсилати &dНЕСКІНЧЕННУ&r кількість предметів/рідини/енергії, а також виконувати інші дії.\\n\\nУ верхньому лівому куті є налаштування — вони здебільшого такі ж, як і налаштування інтерфейсу."]
-	quest.43A1BC20BB054A14.quest_desc: ["Glitterkelp grows in Ancient and Icy Seas. \\n\\nThey don't do much but Glow and can be crafted into Pie!"]
 	quest.43A5B83862D9E94C.quest_desc: ["The &bEye of Flame&r will take you to the &bBurning Arena&r to fight the &b&lIgnis&r."]
 	quest.43A5B83862D9E94C.title: "&bEye of Flame&r"
 	quest.43CDC28DC56BB3E2.quest_subtitle: "128,000mb"
@@ -4331,11 +4192,6 @@
 	quest.43F08B510FC1C06F.quest_desc: ["Item IO дозволяють переміщувати предмети в резервуар і з нього. Можна перемикати на вхід або вихід."]
 	quest.43F08B510FC1C06F.quest_subtitle: "Куди надходять і звідки виходять предмети"
 	quest.43F08B510FC1C06F.title: "Item IO"
-	quest.43FD4AEBB9548E57.quest_desc: [
-		"Smogstem Forest is a neighboring Biome to Indigo Mushroom Bogs. \\n\\nOf course it is also Blue and has Indigo Mushrooms in it! Just has bigger Smogstem Trees!"
-		"{image:atm:textures/questpics/undergarden/undergarden_smogstem.png width:200 height:100 align:center}"
-	]
-	quest.43FD4AEBB9548E57.title: "Smogstem Forest"
 	quest.4407BD7B5F033765.quest_desc: ["Another Craftable &eSpell Book&r and following the pattern this one is even more expensive. It requires Arcane Clothes, Gold, and an Enchanted Book. It's not picky on which Book just needs to be Enchanted! \\n\\nIt has 10 &3Spell&r Slots and grants a huge Mana Boost!"]
 	quest.4407BD7B5F033765.title: "Enchanted Spell Book"
 	quest.440B1E1D4951F808.quest_desc: [
@@ -4402,7 +4258,6 @@
 	quest.4564B577CB4EC046.quest_desc: ["Коли забиваєш сотні корів, можеш знайти рідкісну яловичину. Не з коров'ячим сказом, а саме &cВічну яловичину&r!\\n\\n&cВічну яловичину&r можна їсти як звичайну сиру яловичину, але вона не зникає після споживання! Замість цього буде час відновлення перед наступним вживанням.\\n\\n(Працює і з рюкзаками для автопоїдання!)"]
 	quest.4564B577CB4EC046.quest_subtitle: "Унікальний"
 	quest.4564B577CB4EC046.title: "&cВічна яловичина&r"
-	quest.4568C2F465EDB960.quest_desc: ["Droopfruit can spawn pretty much in any Biome just look up! \\n\\nThey spawn on the roof of most Biomes and will grow similar to Glowberries."]
 	quest.456B9DD108CF340F.quest_desc: ["Makes things faster."]
 	quest.456B9DD108CF340F.quest_subtitle: "Speedy!"
 	quest.457CAE66B0FA4CCF.quest_desc: ["All &2Vanilla&r Ores can be found with the Diamond Divination Rod. Being able to find all plus Netherite!"]
@@ -4478,8 +4333,6 @@
 		"This is a complicated mod and you may need some guides but this quest should hopefully get you through to the end."
 	]
 	quest.46DBCB578DA28296.title: "Modern Industrialisation"
-	quest.46DCB235D3FEDA61.quest_desc: ["Similar to Iron Tools just all of these slow down whoever is hit by them. \\n\\nWell besides the Hoe, but do you really care about a simple hoe?"]
-	quest.46DCB235D3FEDA61.title: "&bFroststeel&r Tools"
 	quest.46E6B1600AA8A61E.quest_desc: [
 		"Valid Upgrades:"
 		"- Mob Scanner"
@@ -4649,8 +4502,6 @@
 	quest.497AE687B7E95DE8.title: "&aРитуал Лісу"
 	quest.497D222F74A52DF5.quest_desc: ["Now this is what I like! Iron is very common and its Armor is incredible for early game. \\n\\nZombies and Skeletons stand just about no chance!"]
 	quest.497D222F74A52DF5.quest_subtitle: "15"
-	quest.498483750C18FCD6.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_regalium.png width:100 height:150 align:center}"]
-	quest.498483750C18FCD6.title: "&eRegalium&r"
 	quest.499CF9F39CED8899.quest_desc: ["&bIntegrated Dynamics&r (ID) — це логістичний мод, який дозволяє зберігати, передавати предмети/енергію/рідини та багато іншого!\\n\\nДерева менрілу можна знайти у біомах Менеґлін.\\n\\nЦі квести охоплюють основні поняття мода, а якщо хочете дізнатися більше — прочитайте гайдбук, який ви отримаєте як нагороду за цей квест."]
 	quest.499CF9F39CED8899.quest_subtitle: "Вирощування менрілу"
 	quest.499CF9F39CED8899.title: "&bIntegrated Dynamics"
@@ -4665,8 +4516,6 @@
 	quest.49D1EA8E812A12F6.quest_desc: ["It's just a neat plant. \\n\\nYou'll need a Swamp Silver Sickle to collect it! \\n\\nI don't know why I've never cared about plants but Reeds are cool to me. Maybe it's the being by Water, or Cattails looking like Corndogs. I don't know but I like them."]
 	quest.49DC0BD7DC1B893C.quest_desc: ["The Abyss are deep trenches within Starlit Seas. These going as far down as -50! \\n\\nThey have multiple colored layers of Stone lining them and hold many different Blocks, Mosses, and Fish!"]
 	quest.49DC0BD7DC1B893C.title: "The Abyss"
-	quest.49EB9FB2133E3219.quest_desc: ["Ancient Armor is what's worn by &7Forgottens&r, and is where you can get it from. \\n\\nThere isn't any Ancient Boots though, apparently &7Forgottens&r don't have feet."]
-	quest.49EB9FB2133E3219.title: "Ancient Armor"
 	quest.49EDAA2F57D3BF1D.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
 	quest.49EE6D2A3684A510.quest_desc: ["The &bIce bow&r can be found randomly in loot chests, it will inflict Slowness III for 10 seconds on hit."]
 	quest.49EE6D2A3684A510.title: "&bIce Bow"
@@ -4875,12 +4724,10 @@
 		"- Blazegold"
 		"- Blaze Ember"
 	]
-	quest.4C5CFA45D9B4F6D3.quest_desc: ["Indigo Mushrooms are apparently bestfriends with Smogstem and will spawn mainly with them! "]
 	quest.4C647369D976E67E.quest_desc: ["This &c&lStaff&r has 3 Modes: Beam, AOE, or Big Explosion, each changed via Shift Right Click! (Don't worry all cause Explosions!) \\n\\nBeam works as foretold, it'll shoot a giant Beam to where you are pointing, annihlating every Block and Mob in its way! \\n\\nAOE summons a dozen circles in front of you, each shooting an Explosive blast to where it is aimed. \\n\\nBig Explosion is the most fun Mode, simply Hold Right Click at a target... keep holding. It'll take a little bit, once all the lines are done growing. Then, release! \\n\\nBOOM! a massive nuke will go off! Destroying a giant area, so don't use near your base. Infact don't use any of these Modes near it..."]
 	quest.4C647369D976E67E.title: "&c&lExplosive Mana Condensation"
 	quest.4C77ABCD41383F32.quest_desc: ["&cТорти пломеня&r можна використовувати для &bнадрозігріву&r &cпальників пломеня&r! Такого жару ще не було! \\n\\nАле як їх спекти? \\n\\nСпочатку потрібно зробити &4основу торта пломеня&r. Для цього оброби яйце, цукор і &4золу&r у механічному пресі та чаші. \\n\\n&4Зола&r створюється дробленням &4незераку&r у двох дробильних колесах. \\n\\nКоли є основа, наповни її &cлавою&r з &bдозатора&r — і отримаєш &cторт пломеня&r!"]
 	quest.4C77ABCD41383F32.title: "&cТорт пломеня"
-	quest.4C7E006502E30C20.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
 	quest.4C873491F6F0FFAF.quest_desc: [
 		"Using &dSpiritfire&r, we can convert several Overworld mats into their Otherworld variants. You can also find several Otherworld mats by going under the effects of the &bThird Eye&r and adventuring into the world. You might be surprised what you find. To make it easier, there are crafting recipes for the basic materials by throwing them into &dSpiritfire&r."
 		""
@@ -4953,11 +4800,6 @@
 	quest.4D8190E94851C546.quest_desc: ["Live &cWires&r (&cWires&r transporting &cEnergy&r are Live &cWires&r) will hurt you when using a &6&lSkyhook&r on them. \\n\\nUnless you Insulate your Grip!"]
 	quest.4D822D92492E1F53.quest_desc: ["The &3Aptrgangr&r is the mini boss within the &3Frosted Prison&r. \\n\\nThey have 800 &4Hearts&r and will attack you with their giant Axe. \\n\\nThey can swing their Axe like normal, or they might smash it on the ground near you. When they do that, lasers will spawn damaging all in their path. They also have a charge attack similar to the &eKobolediator&r! \\n\\nOn death they will drop Black Steel Ingots and Nuggets, and Rotten Flesh and Bones."]
 	quest.4D822D92492E1F53.title: "&3Aptrgangr"
-	quest.4D836B9D9E3B898F.quest_desc: [
-		"&2Stoneborns&r are the perfect mix of Villagers and Iron Golems. \\n\\nYou can trade with them by Right Clicking them. \\n\\nAnd they will fight off Hostile Mobs (or Players who hit them)."
-		"{image:atm:textures/questpics/undergarden/undergarden_stoneborn.png width:100 height:150 align:center}"
-	]
-	quest.4D836B9D9E3B898F.title: "&2Stoneborn&r"
 	quest.4D8B82FBA0FFD49E.quest_subtitle: "Рівень: &63"
 	quest.4D8C9960BB675221.quest_desc: ["It has a funny name!"]
 	quest.4D98D2123BD5BFB3.quest_desc: [
@@ -5013,11 +4855,6 @@
 	quest.4E2C589C7638390F.title: "&3Cursed Bow"
 	quest.4E3355FDCB65BB63.quest_desc: ["&aEvokers&r are known as being a powerful and deadly Miniboss of Minecraft. So of course &lIron&r added an even more powerful and deadly version! And yes this &eBook&r is a rare drop from both! \\n\\nIt has 10 Spell Slots but 3 are occupied. &aFang Strike&r, &aFang Ward&r, and &aVex Swarm&r all come with the &eBook&r and can not be moved. \\n\\nAlso gives a boost to &a&lEvocation&r!"]
 	quest.4E3355FDCB65BB63.title: "&aGrimore of Evokation"
-	quest.4E3D548E5D8D7D26.quest_desc: [
-		"Forgotten Fields are the Plains of the &2&lUndergarden&r. \\n\\nThey don't have Trees but they have plenty of Rocks, Flowers, and Mobs! \\n\\nThey do not spawn &7Forgottens&r though, yeah sorry to ruin your enthusiasm."
-		"{image:atm:textures/questpics/undergarden/undergarden_field.png width:200 height:100 align:center}"
-	]
-	quest.4E3D548E5D8D7D26.title: "Forgotten Fields"
 	quest.4E4692C5E5A3D1A9.quest_desc: ["This functions identically to the bronze version, but is much more efficient at transferring fluids, resulting in around 2x as much water getting pumped through it!"]
 	quest.4E4C4C962753B6AB.quest_desc: [
 		"This is the beginning of Modern Industrialisation. You will need a casing for every bronze machine you will need."
@@ -5098,11 +4935,6 @@
 	]
 	quest.4F35D04721DFC9FF.quest_subtitle: "Aviar's Circle"
 	quest.4F35D04721DFC9FF.title: "&bOur First &dRitual"
-	quest.4F3B4990BE6C2A4A.quest_desc: [
-		"&7Scintlings&r are little innocent Slugs found everywhere in the &2&lUndergarden&r. \\n\\nThey act like Snow Golems as in they leave a trail wherever they walk. Just this one is more Gooey... \\n\\nOn death they drop Scintling Goo, but you can just farm it from their trails, so why kill them!"
-		"{image:atm:textures/questpics/undergarden/undergarden_scintling.png width:150 height:100 align:center}"
-	]
-	quest.4F3B4990BE6C2A4A.title: "&7Scintling&r"
 	quest.4F5348D0C83C3B0D.quest_desc: ["&3Solar Cells&r are used to make Solar Compressors."]
 	quest.4F5348D0C83C3B0D.quest_subtitle: "The Sun's Cells"
 	quest.4F5348D0C83C3B0D.title: "Solar Cells"
@@ -5123,8 +4955,6 @@
 		"{image:atm:textures/questpics/immersive/immersive_arc.png width:100 height:100 align:center}"
 	]
 	quest.4F56BFE6E4716F6D.title: "&8&lArc Furnace"
-	quest.4F5A2E2A5C7F4837.quest_desc: ["&aForgotten Ingots&r need to be obtained through the Catacombs; whether it be looting the Chests or killing the &aForgotten Guardian&r. \\n\\nYou'll also need a Smithing Template which is found in Catacomb Chests."]
-	quest.4F5A2E2A5C7F4837.title: "&aForgotten&r"
 	quest.4F66DF6B494BEFF3.quest_desc: ["Combining a &8Raven Feather&r with &eTorchberries&r and &6Glowstone&r will give you a &eMagic Map Focus&r."]
 	quest.4F66DF6B494BEFF3.title: "&eMagic Map Focus"
 	quest.4F7F0A5162D70082.quest_desc: ["Don't be confused there is a full and empty &5Creative &aEnergy Cube&r. \\n\\n&aEmpty Cubes&r work as an Energy Trash Can, voiding any Energy coming into it. \\n\\n&aFull Cubes&r work as an infinite energy storage. You'll need &aempty Energy Cubes&r to make it though... and those are expensive! \\n\\nEnergizing 4 &aempty Energy Cubes&r with an &6&lATM Star&r you can get the full one."]
@@ -5210,11 +5040,6 @@
 	quest.50F1C4521D282C60.title: "Bulwark"
 	quest.5103C817381181DE.quest_desc: ["Allows you to use an Elytra while still having your Pneumatic Chestplate on."]
 	quest.5103C817381181DE.quest_subtitle: "Max: 1"
-	quest.511144EF336BFAF5.quest_desc: [
-		"The Smog Spires are... yep you guessed it! Where all the Smog comes from! Well not all, we can't discredit the &2Mogs&r and &3S'mogs&r. \\n\\nHere you will find Blisterberries, Coarse Deepsoil, and Smog Vents. I wouldn't recommend going near them though..."
-		"{image:atm:textures/questpics/undergarden/undergarden_smogspires.png width:200 height:100 align:center}"
-	]
-	quest.511144EF336BFAF5.title: "Smog Spires"
 	quest.511562EA5811306B.title: "Diamond Fishing Rod"
 	quest.51162B9185A45BB1.quest_desc: ["This bow can be inscribed with a spell using a Scribe's Table. \\n\\nAt the cost of mana, arrows will become Spell Arrows and will apply the spell on their target. \\n\\nIf you have no arrows, a spell arrow that deals 0 damage will be cast. If there is not enough mana, regular arrows will be fired instead. \\n\\nThe &9Enchanter's Bow&r can also use special Augment Arrows that empower the inscribed spell."]
 	quest.51236544BFEF487B.quest_desc: ["It is time to find &eMeteorites&f that contain &bSky Stone&f. These can be either on the surface or underground, and contain a &bMysterious Cube&f in its center.\\n\\nThis cube contains all of the different &ePresses&f used in the Inscriber to make AE2's special crafting components.\\n\\nThe easiest way to locate a meteorite is by crafting a &eMeteorite Compass&r by placing a compass inside of a Charger."]
@@ -5267,7 +5092,6 @@
 	quest.51B24CC5E9332C1E.title: "Revenge of the &dSpirits"
 	quest.51BC981AB4CFAD95.quest_desc: ["The Mazebreaker is a special pickaxe that is rarely found in Labyrinths.\\n\\nThis pickaxe will take 1 damage when breaking Maze Walls, instead of the 16 damage for all other pickaxes!"]
 	quest.51BC981AB4CFAD95.quest_subtitle: "Trapped Chamber, do not enter?"
-	quest.51C59FDF0BD11FDF.quest_desc: ["I'm pretty sure the only definition of what a Wigglewood Tree is that it has Wigglewood Logs and Leaves. They seem to grow in any direction, size, and shape. \\n\\nYou can find them in Wigglewood Forests and Dense Forests. \\n\\nThey have pretty pink Leaves and brown Logs similar to Spruce!"]
 	quest.51DE3157DE3E57B8.quest_desc: [
 		"Storage is nice and all that, but what good is a storage system if it's clogged up with raw materials needing to be crafted and processed into something and you're still stuck with having to do so manually? "
 		""
@@ -5277,8 +5101,6 @@
 	]
 	quest.51DE3157DE3E57B8.quest_subtitle: "Order up"
 	quest.51DE3157DE3E57B8.title: "Auto-Crafting"
-	quest.51E2728C5E35A152.quest_desc: ["Froststeel spawns in the Frozen Biomes: Frostfields, Frosty Smogstem Forests, and probably Icey Seas. \\n\\nIt spawns in Shiverstone which replaces Depthrock in these Biomes. The Shiverstone will act similar to Ice as in it is slippery and slows you down a little. \\n\\nYou might also find some Nuggets in Munchers bellies!"]
-	quest.51E2728C5E35A152.title: "&bFroststeel&r"
 	quest.51E554305FFEBA1D.quest_desc: ["&4Blazing Hellshelves&r give a bit of &cQuanta&r and &aEterna&r but they aren't the cheap option we are looking for, for our &d&lInfusions&r!"]
 	quest.51E554305FFEBA1D.title: "&4Blazing Hellshelf"
 	quest.51E77B9CD3FB6DEA.quest_desc: ["This isn't necessary but I find it very helpful. \\n\\nThe Digging Claws increases your Pickaxe Tier, for your Hands. So you can Mine up to Iron Ore with just your Fists! \\n\\nThat also includes mining things like Stone, Terracotta, and Concrete. And you can even mine those with the Blocks in your Hands. \\n\\nHonestly it basically is needed."]
@@ -5420,8 +5242,6 @@
 	quest.53F861876B991C36.quest_desc: ["Додає інтерфейс програвача до ранця."]
 	quest.53F861876B991C36.quest_subtitle: "Тепер ми джемуємо"
 	quest.53F9E5CE7EE6F852.quest_desc: ["The Creature Catcher allows for the transport of mobs. Mobs can be blacklisted via an entitiy tag."]
-	quest.53FDC6C536E50A1A.quest_desc: ["&bGwiblings&r are friendly fish in the Seas. \\n\\nThey are smaller than &bGwibs&r and act like Vanilla Fish!"]
-	quest.53FDC6C536E50A1A.title: "&bGwibling&r"
 	quest.540B857F043C24D5.quest_desc: ["The Bioreactor uses Biofuel made from the Biofuel Generator to generate FE."]
 	quest.540B857F043C24D5.title: "Bio Power"
 	quest.541446863A72B96C.title: "&7Common&r Ink"
@@ -5814,11 +5634,6 @@
 	quest.5B36DE3826F26963.title: "&d&lСила обертання"
 	quest.5B46B5BF4ADB2BE9.quest_desc: ["Так, вона створює стежки — не хвилюйтеся!"]
 	quest.5B46B5BF4ADB2BE9.title: "&3Лопата&r з &6Усемодієвого &5Сплаву"
-	quest.5B4B5C148D63ACA1.quest_desc: [
-		"&aForgotten Minions&r aren't spawned like normal Mobs, they need to be created. They are created by placing a Carved Gloomgourd over a &aBlock of Forgotten Ingots&r. \\n\\nThey act similar to Snow Golems, they won't ever attack you and instead shoot at Hostile Mobs. \\n\\nThey have 10 Hearts and don't drop anything on death... but like why would you kill them?"
-		"{image:atm:textures/questpics/undergarden/undergarden_minion.png width:125 height:100 align:center}"
-	]
-	quest.5B4B5C148D63ACA1.title: "&aForgotten Minions&r"
 	quest.5B52389583A70E66.quest_subtitle: "Рівень: &c5"
 	quest.5B556192F060F3F1.quest_desc: ["&5Очищений обсидіан&r важливий для багатьох &eПредметів &fта &5Машин&r у &5&lMekanism&r, особливо на &d&lОстаточному рівні&r. \\nСпочатку потрібно &3Подрібнити &5Обсидіан&f, щоб отримати &5Пил обсидіану&r. Для цього потрібна &4&lДробарка&r. \\n\\nДалі використайте &9&lМеталургійний наповнювач&r, щоб &9Наповнити&f &5Пил обсидіану&r &bХімічним діамантом&r. Рекомендую використовувати &bЗбагачені діаманти&r для максимальної вигоди! \\n\\nДалі можна або &dЗбагачити&r для отримання більшої кількості &5Хімічного очищеного обсидіану&r, або..."]
 	quest.5B556192F060F3F1.title: "&5Пил очищеного обсидіану"
@@ -5924,11 +5739,6 @@
 		""
 		"{image:atm:textures/questpics/ars/spellbook.png width:200 height:150 align:1}"
 	]
-	quest.5D229FA3A5F92954.quest_desc: [
-		"&4Munchers&r are similar to any other Hostile Mobs in the &2&lUndergarden&r, but this ones drops makes it much more useful! \\n\\nThe Muncher can drop &7Cloggrum&r and &bFroststeel Nuggets&r on death."
-		"{image:atm:textures/questpics/undergarden/undergarden_muncher.png width:100 height:100 align:center}"
-	]
-	quest.5D229FA3A5F92954.title: "&4Muncher&r"
 	quest.5D46EEC88D662443.quest_subtitle: "&f9 &cшкоди"
 	quest.5D4E51471F3939E0.quest_desc: [
 		"Abilites:"
@@ -6012,12 +5822,8 @@
 	quest.5E4FE420B6D2C97F.title: "&eПросунуте покращення «Компактність»"
 	quest.5E5D5D28D82F6891.quest_desc: ["&l&9X&cy&aC&8r&aa&cf&9t&r adds plenty of Glasses with it's &lWorld Core&r! \\n\\nFrom ones you can walk through, to glowing ones, to stronger ones!"]
 	quest.5E5D5D28D82F6891.title: "&l&9X&cy&aC&8r&aa&cf&9t&r Glass"
-	quest.5E63C78CDC44FF95.quest_desc: ["Rotten Blisterberries can't be thrown but when made into Blisterbombs they can be! \\n\\nYou can even go farther and make Boomgourds which will act like TNT that throws Blisterberries everywhere."]
-	quest.5E63C78CDC44FF95.title: "Explosives!!!"
 	quest.5E6585F7627247E3.quest_desc: ["When applied as an upgrade to any supported device such as an Interface or Export Bus, the &bCrafting Card&f allows the device in question to automatically send out its own crafting requests for a required (filtered) item. Crafting CPUs can be set to respond only to these requests to prevent taking up CPUs meant for player-requested crafts.\\n\\nWhen the &eLevel Emitter&f is upgraded with the Crafting Card, it can be configured to emit redstone in order to directly facilitate in crafting, by emitting a signal either &owhile&r a crafting job for its given item is detected or specifically &oto&r craft the item. The latter would apply for cases where the only thing needed to make a given item is a redstone signal, without even requiring a crafting pattern."]
 	quest.5E6585F7627247E3.quest_subtitle: "Automation in upgrade form!"
-	quest.5E6D7C1D7957DD4D.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_forgotten.png width:100 height:150 align:center}"]
-	quest.5E6D7C1D7957DD4D.title: "&aForgotten&r"
 	quest.5E71F8A046C60346.quest_desc: ["Whoever told you PneumaticCraft wasn't about generating power?\\n\\nThe &3Pneumatic Dynamo&r allows you to turn your pressure in FE. Read the tooltip or read about it in the PNC:R to learn how it works."]
 	quest.5E71F8A046C60346.quest_subtitle: "Pressure = Power"
 	quest.5E71F8A046C60346.title: "Generating Power"
@@ -6130,11 +5936,6 @@
 	quest.5FA9BC0D8476D322.quest_desc: ["Автоматично годує вас їжею з ранця."]
 	quest.5FB29F3F4DF17765.quest_desc: ["Іноді не потрібно, щоб кожен модуль переміщував кілька стосів одночасно, тому якщо потрібно, щоб лише один модуль це робив — використовуйте доповнення! Але воно не сумується з покращеннями, а навіть їх перекриває."]
 	quest.5FC92F3794004A98.quest_subtitle: "Rippling Willow + Soul Tree"
-	quest.5FCA6F5FE97780B7.quest_desc: [
-		"&eGronglets&r are technically Blocks not Mobs. But I love them too much to not include them! \\n\\nThey spawn on Grongle Trees and emit Noise and Light! Definitely perfect for decoration."
-		"{image:atm:textures/questpics/undergarden/undergarden_gronglet.png width:100 height:100 align:center}"
-	]
-	quest.5FCA6F5FE97780B7.title: "&eGronglets&r"
 	quest.5FD4FB9D24586B9B.quest_desc: ["I wonder what you need to do to get a &9Lightning Staff&r? \\n\\nCould it be getting struck by &9Lightning&r while holding the Strengthened Stick?\\n\\nI think so! \\n\\nOnce you have &9&lEmrys&r hold it in your off hand and hold Right Click, the results will be SHOCKING!"]
 	quest.5FD4FB9D24586B9B.title: "&9&lEmrys"
 	quest.5FD6A738754F6013.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
@@ -6199,8 +6000,6 @@
 		""
 		"Automatically smokes items dropped by kills."
 	]
-	quest.6124C0E9E419694B.quest_desc: ["Upgrade &7Cloggrum&r Tools with &aForgotten Ingots&r and a Smithing Template. \\n\\nThese are the best Tools you can get, they come with Efficiency on them already just for &2&lUndergarden&r Blocks. \\n\\nAnd the Sword and Axe will deal more damage to all &2&lUndergarden&r Mobs but the &cRot Beast&r and &aForgotten Guardian&r!"]
-	quest.6124C0E9E419694B.title: "&aForgotten&r Tools"
 	quest.6134991F25B25B42.quest_desc: ["&lЗбирачі&r не лише дозволяють створювати &aнові предмети&r, а й підвищують вихід для деяких інших предметів."]
 	quest.6134991F25B25B42.quest_subtitle: "Більше, ніж просто верстак"
 	quest.6134991F25B25B42.title: "Збираємо разом"
@@ -6384,11 +6183,6 @@
 	quest.6451D5022BCB5E7E.quest_desc: ["Вічний стейк... ой, не той мод. &cНескінченна шинка&r — це нескінченне джерело їжі. З'їжте все м'ясо з кістки, і воно відновиться з часом. Можна покращити, щоб насичувала ще більше. \\n \\nДруга здібність &cНескінченної шинки&r — маринування у зіллях. Кожного разу, коли ви їсте з &cшинки&r, ви отримуєте ефект цього зілля. Якщо з'їсти все м'ясо — ефект зникне."]
 	quest.6451D5022BCB5E7E.quest_subtitle: "Знаходиться у Шахтах або Фортецях"
 	quest.6451D5022BCB5E7E.title: "&cНескінченна шинка"
-	quest.647A87E800C703C3.quest_desc: [
-		"My favorite Biome by far! \\n\\nA giant Green Jungle with huge Gronglegrowth Trees. \\n\\nOn those Trees you can find &eGronglets&r!"
-		"{image:atm:textures/questpics/undergarden/undergarden_grongle.png width:200 height:100 align:center}"
-	]
-	quest.647A87E800C703C3.title: "Gronglegrowth"
 	quest.64860340A5BEBAB9.quest_desc: ["&eСкатертини&r можна використовувати для демонстрації &eпредметів&r або для їх продажу! \\n\\nЩоб налаштувати магазин, виконай усі кроки з попереднього завдання: розмісти &eскладські сполучники&f, &eскладських замовників&r і моба на сидінні або &cпальнику пломеня&r. \\n\\nТепер скористайся &eскатертиною&r, щоб взаємодіяти з мобом або &cпальником пломеня&r — це прив'яже &eскатертину&r до &eскладського замовника&r. \\n\\nПостав &eскатертину&r, і ти зможеш розмістити зверху &eпредмети&r для продажу, а ціну — знизу. \\n\\nКоли хтось купить &eпредмет&r, буде надіслано повідомлення до &eскладського сполучника&r, який &eупакує&f куплені &eпредмети&r і забере ціну."]
 	quest.64860340A5BEBAB9.quest_subtitle: "Зі скатертинами"
 	quest.64860340A5BEBAB9.title: "Готовий до бізнесу"
@@ -6526,7 +6320,6 @@
 	quest.674E2690D66ECD6E.quest_desc: ["When it's a thunderstorm, throwing in a &aWeather Container&r into the &aEnvironmental Accumulator&r will harness the power of the storm.\\n\\nUsing this, we can create items that allow us to control Lightning at will.\\n\\nYou will need a Lightning Bomb to craft the &6ATM Star&r."]
 	quest.674E2690D66ECD6E.title: "&aYou've Been &9Thunderstruck"
 	quest.674F28BCA2E4A3C8.quest_desc: ["Під час переміщення предметів роутери можуть бути дуже жадібними, забираючи все, що можуть! \\n\\nЗ регулятором-доповненням ви можете обмежити кількість переміщуваного."]
-	quest.6751F2651063B3A5.quest_desc: ["Blood Mushrooms can be found within their Bogs. \\n\\nThey are shaped like Dark Oak Trees and are mostly White with only some blocks having Blood spots on them!"]
 	quest.6754612E9AD4B9C0.title: "Реактор (Пломеніючий)"
 	quest.67704F7341EDCC49.title: "&bДіамантовий ранець"
 	quest.677365A816994C8B.quest_desc: [
@@ -6556,11 +6349,6 @@
 	quest.67940C0774E73217.title: "&eItem Router"
 	quest.679E80EBB9A2AE7E.quest_desc: ["&bFluid Routers&r sort and filter &bFluids&r passing through. \\n\\nYou'll need to set configs within its UI to set the Filters and which Side. Once you do that, it will take all &bFluids&r coming in and send them to where they are set to go!"]
 	quest.679E80EBB9A2AE7E.title: "&bFluid Router"
-	quest.67A2347534269528.quest_desc: [
-		"&9Sploogies&r can rarely spawn but when they do they are destined to annoy you. \\n\\nThey will shoot spit at you (and make disgusting sucking noises) but if you hit them they will run away; similar to a baby Piglin. \\n\\nThey only drop Depthrock Pebbles on death."
-		"{image:atm:textures/questpics/undergarden/undergarden_sploogie.png width:125 height:100 align:center}"
-	]
-	quest.67A2347534269528.title: "&9Sploogie&r"
 	quest.67A46ED73E488CEE.quest_desc: ["&dПеремикання передач&r працює схоже на &dзчеплення&r: під'єднується до системи і керується &4редстоуном&r. \\n\\nАле замість зупинки &dсили обертання&r, &dперемикач&r змінює її напрямок! \\n\\nЯкщо подати &e&oза годинниковою&r на живлений &dперемикач&r, на виході буде &9&oпроти годинникової&r, і навпаки."]
 	quest.67A46ED73E488CEE.title: "&dПеремикання передач"
 	quest.67A587F4BAD76C70.quest_desc: ["The most basic &eSpellbook&r, which also makes it the cheapest! \\n\\nIt can only hold a total of 5 &3Spells&r."]
@@ -6664,8 +6452,6 @@
 	]
 	quest.690B89D23134B624.title: "&cR&6a&ei&an&9b&5o&dw&r Chalk"
 	quest.690CFF61CE787D43.quest_desc: ["Plastic is the main resource of &bIndustrial Foregoing&r, you now have access to some very useful machines!"]
-	quest.690DB8BEF80617E5.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_utherium.png width:100 height:150 align:center}"]
-	quest.690DB8BEF80617E5.title: "&cUtherium&r"
 	quest.69201157ECFBB426.quest_desc: ["I always hate when I have an &5Endermen&r Farm for either XP or Apotheosis Gems but end up with all these &3Ender Pearls&r (hehe end up, &3ender pearls&r). Now you can use those &3Ender Pearls&r for Energy with the &3Ender Generator&r. You can even make &aEyes of Ender&r for even more Energy!"]
 	quest.69201157ECFBB426.title: "&3Ender Generator"
 	quest.692183ACBB2AABF7.quest_desc: ["Реліквії — це рідкісні знахідки у вашому світі &2&lMinecraft&r! \\n\\nЇх можна використовувати у &6&lКузні&r, у квадратах навколо центрального слоту — чим вищий рівень, тим більше відкривається! \\n\\nАбо використовуйте їх у &l&bКлібано&r. \\n\\nДеякі доступні лише у творчому режимі, але не хвилюйтесь — ми знаємо, як ви любите свої ОП-предмети, і шукаємо способи їх додати!"]
@@ -6843,9 +6629,6 @@
 	quest.6C1BBA559963B3DF.title: "Little Book o' &cDemons"
 	quest.6C2C135B9B7B9402.quest_desc: ["&d&lInfusion&r is a special version of &5Enchanting&r which ironically is used for better &5Enchantments&r. \\n\\nWhen the right amount of &aEterna&r, &cQuanta&r, and &5Arcana&r is reached the &5Enchantments&r will offer &d&lInfusion&r. \\n\\n(To know the Levels needed you can check EMI or follow these Quests)"]
 	quest.6C2C135B9B7B9402.title: "&l&dInfusing"
-	quest.6C4B93FE64BD418D.quest_desc: ["Getting to the &2&lUndergarden&r is similar to getting to &c&lThe Nether&r. You'll need to craft a Portal. \\n\\nIt is the same shape and size as Nether Portals but instead of Obsidian you'll need a varient of Stone Bricks. Stone Bricks, Mossy Stone Bricks, or Deepslate Bricks. \\n\\nOnce formed, you can activate it by using the Catalyst on it. "]
-	quest.6C4B93FE64BD418D.quest_subtitle: "Making the Portal"
-	quest.6C4B93FE64BD418D.title: "The Undergarden"
 	quest.6C57D64518FF22C0.quest_desc: ["The rest of the &5Enchantments&r come from this &8Tome&r. \\n\\n&5Unbreaking&r... I don't really know what else..."]
 	quest.6C57D64518FF22C0.title: "&8ETC. Tomes"
 	quest.6C5F9D0D447EFB9C.quest_desc: ["What you think &l&2Vanilla&r was all we got? \\n\\n&6Усемодієві обладунки&r has more Armor Points and Armor Toughness, plus increased Protection against Magic and other buffs you can read about in &6&lAllthemodium&r Quest Page! \\n\\nBTW you will need &cNetherite&r to craft it."]
@@ -6911,7 +6694,6 @@
 		"Tip: Brass has the Silk Touch trait when making a Silent Gear tool."
 	]
 	quest.6D484150536536B9.quest_subtitle: "Lures in Crystalline Bees in the Nether"
-	quest.6D4FB6291CA8D1A6.quest_desc: ["Smogstem Trees are much thicker on their bottom halves, similar to Baobab Trees in real life! \\n\\nThey have Blue Leaves with Grey Logs. \\nYou can find them in multiple Biomes: Smogstem Forests, Dense Forests, and even in Indigo Mushroom Bogs!"]
 	quest.6D54B45CDA70FEAB.quest_desc: ["The &bEnergy Card&f can be applied to most chargeable devices like Portable Cells and Wireless Terminals (covered later) to also increase &otheir&r energy buffer."]
 	quest.6D6E07564D8FDD8D.quest_desc: ["&aExtreme Reactors&r пропонує багатоблочні реактори, які можна повністю налаштовувати за розміром, ефективністю та іншими параметрами.\\n\\nЩоб дізнатися більше про початок роботи з Extreme Reactors, перегляньте розділ квестів для цього мода!"]
 	quest.6D6E07564D8FDD8D.quest_subtitle: "Налаштовувані реактори!"
@@ -7042,7 +6824,6 @@
 		"From then on, any blocks contained either within the cell's region of space or in an SCS with the same size as the one used for the initial encoding can be moved back into the overworld or into the spatial dimension respectively. If there are blocks both within the spatial region and within the SCS, these will simply swap places accordingly."
 	]
 	quest.6F3D0A248B5A9CA2.title: "Spatial Storage Cell"
-	quest.6F416275B6F6D8F0.quest_desc: ["Blisterberries spawn in Smog Spires. \\n\\nBecause they grow in such a disgusting area some will come Rotten. \\n\\nI don't recommend eating those, maybe they can be useful for something else!"]
 	quest.6F57BE412A7BE84E.quest_desc: ["&9Зіпсовані душі&r потрібні для двох речей! \\n\\n1. Крафт з &6Кузнею &l&94 рівня, але це поки не важливо. \\n\\n2. Зростаючий едельвуд! \\n\\nЗростаючий едельвуд — це його паросток і єдиний спосіб отримати едельвуд зараз."]
 	quest.6F57BE412A7BE84E.title: "&9Зіпсовані душі"
 	quest.6F62B5510FA881CD.quest_desc: ["&7Осмій&r — руда, що з'являється нижче Y=56. За формою схожа на &aСмарагд&r, але має &bБлакитно-сірий&r колір! \\n\\nВін знадобиться для багатьох &5Машин&r у &5&lMekanism&r! Тож запасайтеся! \\n\\nЗ нього також можна створити &7Обладунки &fта &7Інструменти&r! &7Обладунки &fта &7Меч&r мають такі ж характеристики, як &cНезеритові&r! &7Кайло&r — як залізне."]
@@ -7178,11 +6959,6 @@
 	quest.70ED849A2EB44DEE.quest_subtitle: "Рівень: &b3"
 	quest.70F7B018CD61E946.quest_subtitle: "Dark Oak + Jungle"
 	quest.70FAD4013FA8A14A.quest_subtitle: "Збільште швидкість обробки"
-	quest.70FD8856BFCD9AEE.quest_desc: [
-		"The largest and most dangerous &cRot Mob&r. \\n\\nThey have 80 Hearts, which I think qualifies as a Miniboss. \\n\\nLike all &cRot Mobs&r they will target &2Stoneborns&r and &7Forgottens&r and will drop &cUtheric Shards&r."
-		"{image:atm:textures/questpics/undergarden/undergarden_rotbeast.png width:100 height:100 align:center}"
-	]
-	quest.70FD8856BFCD9AEE.title: "&cRotbeast&r"
 	quest.71055E7BBB337C4D.quest_desc: [
 		"The &3&lMaledictus&r can be brought back from Valhalla or whatever the Norse version of Hell is, by Right Clicking the &3Cursed Tombstone&r. \\n\\nHe has 50,400 &4Hearts&r and massive Wings. \\n\\nHe will swing at you with his 2 &3Annihilators&r and can even ground pound you with them, making a Shockwave of course! \\n\\nHis Wings allow him to manevure and do many more attacks. He can charge at you, breaking all Blocks in his way or even dodge attacks! \\n\\nHe can fly into the air and from there can either shoot at you with his &3Cursed Bow&r or drop down with his &3Soul Render&r. The &3Cursed Bow&r will shoot 4 Arrows at you. With his &3Soul Render&r he will bring a shower of &3Phantom Halberds&r down on you."
 		"{image:atm:textures/questpics/cataclysm/cataclysm_maledictus.png width:125 height:100 align:center}"
@@ -7242,11 +7018,6 @@
 	quest.71CF9E59F8F0B4A6.title: "Ще кращі &5Машини&r!"
 	quest.71D133BA3EC6F4FD.quest_desc: ["Екстрактор буде «вирощувати» блок або предмет під собою та переміщувати його до інвентаря над ним.\\n\\nЦе можна використати для генератора каменю, який працює з багатьма видами каменю, генератора аметисту чи навіть генератора яйця дракона, а також інших блоків!"]
 	quest.71D133BA3EC6F4FD.quest_subtitle: "Ферма для каменю! (і не тільки)"
-	quest.71E1454990DEC451.quest_desc: [
-		"&bGwibs&r are larger and angrier versions of &bGwiblings&r. \\n\\nThey don't have any Drops nor can they be placed in Buckets. All they offer is pain!"
-		"{image:atm:textures/questpics/undergarden/undergarden_gwib.png width:100 height:100 align:center}"
-	]
-	quest.71E1454990DEC451.title: "&bGwib&r"
 	quest.71E4FD61787DE299.quest_desc: [
 		"Ще один предмет, який можна знайти лише у Стародавніх містах — це &6Усемодієвий Ковальський шаблон&r.\\n\\nЩоб отримати його, потрібно почистити підозрілу глину.\\n\\nЇї можна знайти у підлозі Стародавнього міста.\\n"
 		"{image:atm:textures/questpics/allthemodium/all_clay.png width:200 height:100 align:center}"
@@ -7373,7 +7144,6 @@
 	quest.7395B41685F4BC1A.quest_desc: ["The &3Flux Compressor&r can create a ton of pressure using power. Simply pump some FE in and it will start generating some. If you have enough FE to spare, this is probably the easiest way to generate pressure."]
 	quest.7395B41685F4BC1A.quest_subtitle: "Power = Pressure"
 	quest.7395B41685F4BC1A.title: "Pressure from Power"
-	quest.739601B0C43B239B.quest_desc: ["Yes they can make Black Dye!"]
 	quest.73B73870B29DFAD9.quest_desc: ["Один із нас! Один із нас! \\n\\n&eСільський капелюх&r змушує селян думати, що ти з їхнього села, тому вони скасовують податок для чужинців. Торгівля з селянами стає дешевшою."]
 	quest.73B73870B29DFAD9.quest_subtitle: "Голова"
 	quest.73B73870B29DFAD9.title: "&eСільський капелюх"
@@ -7419,11 +7189,6 @@
 	quest.74200A48498DD7F8.title: "&e&lСонячний генератор"
 	quest.74297A72584F5D7B.quest_subtitle: "Alder + Wild Cherry"
 	quest.744AC6BD82FC2DEE.quest_subtitle: "&f36 &cшкоди"
-	quest.744DBE831C120B2F.quest_desc: [
-		"Is that rock moving? Oh wait that isn't a rock, it's a &2Mog&r! \\n\\n&2Mogs&r can be bred together with Depthrock Pebbles and on death might drop more Pebbles or Mogmoss! \\n\\nMogmoss can be used in many different recipes!"
-		"{image:atm:textures/questpics/undergarden/undergarden_mog.png width:100 height:100 align:center}"
-	]
-	quest.744DBE831C120B2F.title: "&2Mog&r"
 	quest.745E616E97838D2E.quest_desc: ["&lWait!&r Stop the mass genocide of animals it appears that PETA has given a compromise. You stop killing innocent animals and they will give you the &5Creative &4Blood Drop&r! \\n\\nWith this you can fill any container that needs &4Blood&r infinitely! \\n\\nTo craft it you'll need 4 &bPromise of Tenacity&r, an &6&lATM Star&r, along with 4 other Items that need to be full of &4Blood&r. "]
 	quest.745E616E97838D2E.title: "&5&lCreative &4Blood Drop"
 	quest.7464CA1290B3474B.quest_desc: [
@@ -7534,8 +7299,6 @@
 	quest.75FE0B514448865B.title: "&lПокращення"
 	quest.76062D375E4CC8DD.quest_desc: ["Ми вже бачили фільтри та кругове розподілення, а тепер бачимо обидва разом! Це корисно для збереження порядку предметів, наприклад, при створенні насіння Mystical Agriculture!"]
 	quest.76071C22A73A2026.title: "&cТертієва рілля"
-	quest.7617737FC179EA1A.quest_desc: ["&bFroststeel&r Armor is slightly worse than Diamond Armor but it also gives big Knockback Resistance. \\n\\nIt also gives Speed debuff though, looks like we ain't moving much!"]
-	quest.7617737FC179EA1A.title: "&bFroststeel&r Armor"
 	quest.761D21C6FBD13EE1.quest_subtitle: "Feed a Diamond Bee Peridot"
 	quest.761D21C6FBD13EE1.title: "Peridot Bee"
 	quest.762581CAE5F5DDC1.quest_desc: [
@@ -7669,8 +7432,6 @@
 		"- Drops Teleporter"
 		"- Instant Break"
 	]
-	quest.788A7A2F1F438B64.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_cloggrum.png width:100 height:150 align:center}"]
-	quest.788A7A2F1F438B64.title: "&7Cloggrum&r"
 	quest.789AF6D0A6321945.quest_desc: [
 		"Найважливіший! Наймогутніший! Найнебезпечніший &l&3Артефакт&r з усіх!"
 		"{@pagebreak}"
@@ -7784,11 +7545,6 @@
 	quest.79C1105A84B8BF8F.title: "Картки змінних"
 	quest.79C4CF8D7312FC28.quest_desc: ["The best Vanilla gets! &5Netherite&r! Don't worry you won't need Smithing Template for it, just a lotta &5Netherite&r. \\n \\nIt smelts an item every 5 Ticks which means 4 Items Smelted every Second. Yes it's no longer S.P.S. (Seconds per Smelt) it's now S.P.S. (Smelts per Seconds). \\n \\nCrafted from &dObsidian Furnace&r... wait this isn't the final Furnace?"]
 	quest.79C4CF8D7312FC28.title: "&5Netherite Furnace&r"
-	quest.79C652E3FCB88550.quest_desc: [
-		"&5Gloompers&r are technically Passive but they have a defense mechanism against you so I consider them Neutral! \\n\\nWhen hit they will drop an Effect similar to a Lingering Potion. \\n\\nOn death they will drop their Legs (which are very tasty) and possibly Leather. \\n\\nThey can also be bred with Gloomgourds!"
-		"{image:atm:textures/questpics/undergarden/undergarden_gloomper.png width:100 height:100 align:center}"
-	]
-	quest.79C652E3FCB88550.title: "&5Gloomper&r"
 	quest.79D2617E01481281.quest_desc: ["To get started with AE2, you will need to mine an important resource for the mod known as &bCertus Quartz&f. You will find Certus Quartz Crystals in Meteroites that you can mine for Certus Quartz &eDust&f and &eCrystals&f."]
 	quest.79D2617E01481281.title: "Certus Quartz"
 	quest.79D3055DE0EEA6B0.quest_desc: ["&d&lArs Elemental&r &cFire Armor&r!"]
@@ -7988,7 +7744,6 @@
 	quest.7CF13A4941F608E5.quest_desc: ["From normal Glass, to Glass with Panes, to even Mosaics!"]
 	quest.7CF13A4941F608E5.title: "&l&bChipped&r Glass"
 	quest.7CFA92CC48D1E7E3.quest_subtitle: "Рівень: &c5"
-	quest.7CFEE836C68B3903.quest_subtitle: "&f7.5 &cшкоди"
 	quest.7D0AE6FCB0996218.quest_subtitle: "Teak + Ipe"
 	quest.7D1A27CBF1508712.quest_desc: ["The &3Snow Queen&r lives in the &bAurora Palace&r within the Glacier Biome. \\n\\nYou'll need to kill the Alpha Yeti in order to enter the Glacier Biome. \\n\\nOnce usurped, she will drop a ton of loot, Trophy included!"]
 	quest.7D1A27CBF1508712.title: "&3Snow Queen &eTrophy"
@@ -8040,11 +7795,6 @@
 	quest.7E13007340A818C5.quest_desc: ["This is a Tier 1 Pillar Cap for the Starlight Charger."]
 	quest.7E13007340A818C5.title: "Tier 1 Starlight Charger Pillar Cap"
 	quest.7E39FB9F3E973009.title: "Ether Gas"
-	quest.7E3DA4168D352B42.quest_desc: [
-		"I promise this is the last Mushroom Bog! \\nThese Mushrooms look pretty normal, their gimmick though is what comes from them! \\n\\nThe Veils! Definitely a useful decoration Block."
-		"{image:atm:textures/questpics/undergarden/undergarden_veil.png width:200 height:100 align:center}"
-	]
-	quest.7E3DA4168D352B42.title: "Veil Mushroom Bog"
 	quest.7E4367252A39BE6C.quest_desc: ["&c&lPowah&r is about power! Generating Power like FE to use Machines from other Mods like &5&lMekanism&r or &lIndustrial Foregoing&r! \\n\\nThere's different Tiers you'll have to craft up to and of course we'll need the last one for the &6&lStar&r!"]
 	quest.7E4367252A39BE6C.title: "&c&lPowah"
 	quest.7E49C985A0433B20.quest_desc: ["&d&lArs Nouveau&r is a very fun magic Mod and with it brings its own set of Wood! \\n\\nArchwood comes in 5 different colors of trees that spawn in most Biomes but mostly in their Archwood Biome!"]
@@ -8397,7 +8147,6 @@
 	task.38B6F45109CB033A.title: "AllRightsReserved"
 	task.38E166AC8F55D42E.title: "Upgrades"
 	task.38E290AC5E011888.title: "ME Dense Smart Cables"
-	task.39194D9CDF673768.title: "AllRightsReserved"
 	task.391AB5CA0E5C35FD.title: "Understanding Latex and Plastic"
 	task.395D321BFFDB098A.title: "Junction Tracks"
 	task.39702880D9133E3E.title: "Вовна"
@@ -8465,7 +8214,6 @@
 	task.49F387C7EAD579A2.title: "Completed Macaw"
 	task.49F46466DB8EDD61.title: "Залізні скрині"
 	task.4A6ADD52B113E3CA.title: "Leafcutter Bee"
-	task.4AA225E5056787B8.title: "AllRightsReserved"
 	task.4AEB792F6A939B3A.title: "AllRightsReserved"
 	task.4B13D48FF9D2530E.title: "XyCraft Lights"
 	task.4B274207A9646FE9.title: "Farmer's Delight"

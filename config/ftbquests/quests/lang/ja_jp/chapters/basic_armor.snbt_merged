@@ -2,9 +2,6 @@
 	quest.004D61425172324F.quest_desc: ["&8チェーンメイルアーマー&r は鉄より少し性能が劣ります。&l&2Minecraft&r での主な特徴は、村人との取引やモブドロップでしか入手できない希少性でした。\n\nもちろんこれは MOD 版なので、今では作れます！これによってその特別感は失われてしまいましたが..."]
 	quest.004D61425172324F.quest_subtitle: "12"
 	quest.004D61425172324F.title: "&8チェーンメイルアーマー"
-	quest.041ED280691BB05D.quest_desc: ["&9Froststeel&r は &2&lUndergarden&r の寒冷バイオームでよく見られる鉱石です"]
-	quest.041ED280691BB05D.quest_subtitle: "18"
-	quest.041ED280691BB05D.title: "&9Froststeel 防具"
 	quest.04B31A600004F7CB.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
 	quest.055CCAE237DF3EEF.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_ironwood.png width:100 height:150 align:center}"]
 	quest.055CCAE237DF3EEF.title: "&8Ironwood"
@@ -42,8 +39,6 @@
 	quest.15978093237448FE.quest_desc: ["&cネザライト&rを&6オールザモディウム&rやその他にアップグレードする必要はありません。&3ウォーデンアーマー&rにアップグレードしましょう！\\n\\nただし、作るにはいくつかのウォーデンドロップが必要です！"]
 	quest.15978093237448FE.quest_subtitle: "24"
 	quest.15978093237448FE.title: "&3ウォーデン アーマー"
-	quest.16359196D49A6223.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_froststeel.png width:100 height:150 align:center}"]
-	quest.16359196D49A6223.title: "&bFroststeel&r"
 	quest.17A68C4E9E9EA2B7.quest_desc: ["&e金の防具&r は鉄と &7革&r の中間に位置します。しかし、耐久性は &7革&r により近いです。\n\n&e金の防具&r を装備していると Piglin が中立的になる以外には、あまり用途がありません"]
 	quest.17A68C4E9E9EA2B7.quest_subtitle: "11"
 	quest.17A68C4E9E9EA2B7.title: "&e金の防具"
@@ -105,9 +100,6 @@
 	quest.2A4FE9644F3B9DC1.quest_desc: ["&2Prudentium&rのアップグレード版"]
 	quest.2A4FE9644F3B9DC1.quest_subtitle: "26"
 	quest.2A4FE9644F3B9DC1.title: "&cTertium アーマー"
-	quest.2C387BFA6EE6FDB7.quest_desc: ["&cUtherium Crystal&rは&2&lUndergarden&rの&cRotbeast&rからドロップします！"]
-	quest.2C387BFA6EE6FDB7.quest_subtitle: "20"
-	quest.2C387BFA6EE6FDB7.title: "&cUtherium アーマー"
 	quest.2D93888313B03029.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_blue.png width:100 height:150 align:center}"]
 	quest.2D93888313B03029.title: "&9Blue Starlight Crystal&r"
 	quest.2E0F82F7E1B74033.quest_desc: ["&d&lArs Elemental&r &2Earth アーマー&r！"]
@@ -116,9 +108,6 @@
 	quest.2EAA6BE598C83F24.quest_desc: ["&d&lArs Elemental&r &3Water 防具&r！"]
 	quest.2EAA6BE598C83F24.quest_subtitle: "15"
 	quest.2EAA6BE598C83F24.title: "&3Aquamancer 装備"
-	quest.2FA0F5B348322095.quest_desc: ["&7Cloggrum&r は &2&lUndergarden&r の鉄鉱石です。どこでも生成されます"]
-	quest.2FA0F5B348322095.quest_subtitle: "14"
-	quest.2FA0F5B348322095.title: "&7Cloggrum 防具"
 	quest.3061B67330367CE2.quest_desc: ["もしあなたが Hydra や Ur-Ghast を倒したのなら、&4Fiery Tears/Blood&r のどちらかを手に入れることができます！\n\nこれで &4Fiery Armor&r を作ることができます。鉄の防具を &4Fiery Vials&r のどちらかでアップグレードすることで作れます。\n\nこの防具は &cネザライト&r よりも強力で、あなたを攻撃した不運な相手は炎上してしまいます！"]
 	quest.3061B67330367CE2.quest_subtitle: "24"
 	quest.3061B67330367CE2.title: "&4Fiery Armor"
@@ -194,8 +183,6 @@
 	quest.4664AFCFB5618CEB.title: "&bGlacite 防具"
 	quest.497D222F74A52DF5.quest_desc: ["これは私の好みです！鉄は非常に一般的で、その防具は序盤には素晴らしいものです。\n\nゾンビやスケルトンはほとんど脅威ではありません！"]
 	quest.497D222F74A52DF5.quest_subtitle: "15"
-	quest.498483750C18FCD6.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_regalium.png width:100 height:150 align:center}"]
-	quest.498483750C18FCD6.title: "&eRegalium&r"
 	quest.4A9CB8778D37049F.quest_desc: ["&4Supremium Armor&r に対して別の Awakening Ritual を行うためのアイテムを入手するには、Awakening Ritual を使用する必要があります。\n\nそれだけの価値はあると思います。これは &2&lMystical&r から入手できる最高の防具です！"]
 	quest.4A9CB8778D37049F.quest_subtitle: "36"
 	quest.4A9CB8778D37049F.title: "&6Awakened Supremium Armor"
@@ -242,8 +229,6 @@
 	quest.5DDC15AAFD2CAF47.quest_desc: ["&bダイアモンドの防具&rは&l&2バニラ&rの連鎖の次のステップです。ここで通常エンチャントも始めます！\n\nProtectionとその様々な形態をお勧めします。MODでは選り好みする必要はありません！"]
 	quest.5DDC15AAFD2CAF47.quest_subtitle: "20"
 	quest.5DDC15AAFD2CAF47.title: "&bダイアモンドの防具"
-	quest.5E6D7C1D7957DD4D.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_forgotten.png width:100 height:150 align:center}"]
-	quest.5E6D7C1D7957DD4D.title: "&a忘れられし者&r"
 	quest.5E7CCDE9229A646A.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_allthemodium.png width:100 height:150 align:center}"]
 	quest.5E7CCDE9229A646A.title: "&6オールザモディウム&r"
 	quest.606775701551F3EE.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_carminite.png width:100 height:150 align:center}"]
@@ -271,8 +256,6 @@
 	quest.68DABFFB6B3E1A57.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_eye.png width:100 height:150 align:center}"]
 	quest.68DABFFB6B3E1A57.quest_subtitle: "要塞"
 	quest.68DABFFB6B3E1A57.title: "目のアーマートリム"
-	quest.690DB8BEF80617E5.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_utherium.png width:100 height:150 align:center}"]
-	quest.690DB8BEF80617E5.title: "&cUtherium&r"
 	quest.6A21228B0511FF85.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_thermal.png width:100 height:150 align:center}"]
 	quest.6A21228B0511FF85.title: "&6Thermal Springstone&r"
 	quest.6B671CB07D046BEC.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_diamond.png width:100 height:150 align:center}"]
@@ -304,8 +287,6 @@
 	quest.76CDF08465700AA2.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_silent.png width:100 height:150 align:center}"]
 	quest.76CDF08465700AA2.quest_subtitle: "古代都市"
 	quest.76CDF08465700AA2.title: "Silence アーマートリム"
-	quest.788A7A2F1F438B64.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_cloggrum.png width:100 height:150 align:center}"]
-	quest.788A7A2F1F438B64.title: "&7Cloggrum&r"
 	quest.79D3055DE0EEA6B0.quest_desc: ["&d&lArs Elemental&r &c火のアーマー&r！"]
 	quest.79D3055DE0EEA6B0.quest_subtitle: "15"
 	quest.79D3055DE0EEA6B0.title: "&c炎使いの装備"

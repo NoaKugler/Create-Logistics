@@ -1745,44 +1745,6 @@
 		{
 			icon: {
 				components: {
-					"!ftbquests:icon": { }
-					"ftbquests:entity_face": "undergarden:forgotten_guardian"
-				}
-				id: "ftbquests:custom_icon"
-			}
-			id: "199932BF623A6785"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "60C889EE9A26BB7D"
-					table_id: 4196188979167302596L
-					type: "random"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "721928BA80B3CDEC"
-					table_id: 4196188979167302596L
-					type: "random"
-				}
-				{
-					id: "00FCD620346CD937"
-					type: "xp"
-					xp: 500
-				}
-			]
-			size: 1.5d
-			tasks: [{
-				entity: "undergarden:forgotten_guardian"
-				id: "4A68FB4E1FED5F47"
-				type: "kill"
-				value: 1L
-			}]
-			x: 2.25d
-			y: 4.0d
-		}
-		{
-			icon: {
-				components: {
 					"ftbquests:icon": "minecraft:textures/entity_icon/illager/ravager.png"
 				}
 				id: "ftbquests:custom_icon"
@@ -1841,38 +1803,6 @@
 			}]
 			x: 1.5d
 			y: 5.5d
-		}
-		{
-			icon: {
-				components: {
-					"!ftbquests:icon": { }
-					"ftbquests:entity_face": "undergarden:rotbeast"
-				}
-				id: "ftbquests:custom_icon"
-			}
-			id: "2CA9394459C24012"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "460EB4768EF41335"
-					table_id: 4196188979167302596L
-					type: "random"
-				}
-				{
-					id: "4CB0208C2757B1F3"
-					type: "xp"
-					xp: 250
-				}
-			]
-			size: 1.5d
-			tasks: [{
-				entity: "undergarden:rotbeast"
-				id: "42474723672C2787"
-				type: "kill"
-				value: 1L
-			}]
-			x: 0.0d
-			y: 6.875000000000007d
 		}
 	]
 }

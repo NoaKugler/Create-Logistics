@@ -1,8 +1,6 @@
 {
 	quest.004D61425172324F.quest_desc: ["&8Zincir Zırh&r Demir'den biraz daha kötü. &l&2Minecraft&r'daki ana kullanımı, bulunması zor olmasıydı. Sadece Ticaretlerden ve Yaratıklardan Düşürülerek elde edilebilir. \\n\\nTabii ki bu değiştirildi. Bu yüzden şimdi üretilebilir! Bu da onun amacını ortadan kaldırıyor..."]
 	quest.004D61425172324F.title: "&8Zincir Zırh"
-	quest.041ED280691BB05D.quest_desc: ["&9Froststeel&r, &2&lUndergarden&r'ın Soğuk Biyomlarında yaygın bir Cevherdir. "]
-	quest.041ED280691BB05D.title: "&9Froststeel Zırhı"
 	quest.074EC1E636CD6605.quest_desc: ["&cNetherit Zırh&r'ı, &l&2Vanilla&r'dan elde edebileceğin en iyi Zırh'tır. &bElmas&r ile aynı Zırh Puanına sahip ama daha fazla Zırh Sertliğine sahiptir. \\n\\nMuhtemelen bunu yapmak için &bElmas&r'a ihtiyacın olduğu içindir!"]
 	quest.074EC1E636CD6605.title: "&cNetherit Zırh"
 	quest.0ABB2264CBB82470.quest_desc: ["&d&lArs&r Zırhlarının, Demir Zırhı."]
@@ -59,14 +57,10 @@
 	quest.28408BFAA54E4FC6.title: "&7Deri Zırh"
 	quest.2A4FE9644F3B9DC1.quest_desc: ["&2Prudentium&r'un yükseltilmiş versiyonu."]
 	quest.2A4FE9644F3B9DC1.title: "&cTertium Zırh"
-	quest.2C387BFA6EE6FDB7.quest_desc: ["&cUtherium Crystal&r'ler, &2&lUndergarden&r'daki &cRotbeast&r'lerden düşer!"]
-	quest.2C387BFA6EE6FDB7.title: "&cUtherium Zırhı"
 	quest.2E0F82F7E1B74033.quest_desc: ["&d&lArs Elemental&r &2Toprak Zırhı&r!"]
 	quest.2E0F82F7E1B74033.title: "&2Geomancer Kıyafetleri"
 	quest.2EAA6BE598C83F24.quest_desc: ["&d&lArs Elemental&r &3Su Zırhı&r!"]
 	quest.2EAA6BE598C83F24.title: "&3Aquamancer Kıyafetleri"
-	quest.2FA0F5B348322095.quest_desc: ["&7Cloggrum&r, &2&lUndergarden&r'ın Demir Cevheridir. Her yerde ortaya çıkar."]
-	quest.2FA0F5B348322095.title: "&7Cloggrum Zırhı"
 	quest.3061B67330367CE2.quest_desc: ["Eğer bir şekilde Hydra ya da Ur-Ghast öldürdüysen, o zaman &4Fiery Tears/Blood&r'a erişebilirsin. Her ikisi de işe yarar! \\n\\nArtık Demir Zırhını, &4Fiery Şişe&r'lerden biriyle yükselterek &4Fiery Zırh&r yapabilirsin. \\n\\nArtık Zırhın &cNetherit&r'den daha güçlü oldu ve sana vuran talihsiz herkes alev alev yanacak!"]
 	quest.3061B67330367CE2.title: "&4Fiery Zırhı"
 	quest.30A61E1A1EFA81E6.quest_desc: ["&2Steeleaf&r teknik olarak bir Külçedir. &9&lThe Twilight Forest&r içindeki Sandıklarda bulunur. \\nZırhın her parçası farklı bir Büyü verir!"]

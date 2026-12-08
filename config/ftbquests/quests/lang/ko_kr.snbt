@@ -40,7 +40,6 @@
 	chapter.5C764279146E5E66.title: "신비농업"
 	chapter.5D045EF1AB73DF70.title: "기본 힘"
 	chapter.5E31DF282998B992.title: "뉴매틱크래프트"
-	chapter.65A95C2312976E49.title: "지하정원"
 	chapter.69299302373C4CBC.title: "Integrated Dynamics"
 	chapter.6AEC23C6D526F362.title: "영원한 별빛"
 	chapter.6AEDA2F9BEB57759.title: "아르스 누보"
@@ -114,8 +113,6 @@
 	quest.00AC7CC291A3E590.quest_desc: ["아마도 (분명히) 세계 곳곳에서 신호기처럼 보이는 것이 솟아나오는 구조물을 보셨을 겁니다. 그것들은 조약돌로 만들어졌고, 4개의 다리가 그것들을 지지하며, 꽤 높이 떠 있습니다! \\n\\n부디 알고 계시길 바라지만, 그것들은 &8어둠의 사원&r이라고 불리며, 우리에게 필요한 &a환경 축전기&r를 가지고 있습니다. \\n\\n날씨 컨테이너를 채우려면 뇌우가 치기를 기다려야 합니다. 그런 다음 &3번개 폭탄&r을 만들 수 있습니다!"]
 	quest.00AC7CC291A3E590.title: "&3번개 폭탄"
 	quest.00B7DD3AFC94B037.quest_subtitle: "너도밤나무 + 오리나무"
-	quest.00CB8D60E7831A57.quest_desc: ["지하 묘지는 깊은돌 벽돌로 만들어진 거대한 지하 구조물입니다. 찾을 수 있는 지상으로 튀어나온 부분이 있을 수도 있습니다.\\n\\n거대한 미로 안에는 &7잊혀진 자&r와 숨겨진 상자, 그리고 보스인 &a잊혀진 가디언&r이(가) 있습니다.\\n\\n준비되셨기를 바랍니다!"]
-	quest.00CB8D60E7831A57.title: "지하 묘지"
 	quest.00D7BCC68D971A53.quest_desc: ["가까이 있는 살아있는 생물은 벽을 뚫고도 자동으로 추적됩니다. 공격적인 몹일 경우, 몹이 당신을 공격 대상으로 삼을 때 경고를 받게 됩니다."]
 	quest.00D7BCC68D971A53.quest_subtitle: "최대: 1"
 	quest.00DB5495C3A44999.quest_desc: ["인벤토리를 비우려면 Shift 키를 누른 채 마우스 우클릭하세요."]
@@ -172,8 +169,6 @@
 	quest.019CA0E35F888222.title: "&e고급 넣기 기능"
 	quest.01AFC11EAAB6CB3B.quest_desc: ["&e본 렙타일 갑옷&r은 &e코볼레톤 뼈다귀&r, &e고대 금속&r으로 만들어졌으며, 투구는 &e코볼레디에이터 해골&r로 만들어졌습니다.\\n\\n이것들은 특별한 기능을 제공하지는 않지만, 저렴한 갑옷에 비해 매우 좋은 능력치를 제공합니다!"]
 	quest.01AFC11EAAB6CB3B.title: "&e본 렙타일 갑옷"
-	quest.01B13BBB41BBB460.quest_desc: ["&c유테리움 갑옷&r은 네더라이트 갑옷과 동일한 능력치를 가집니다!\\n\\n대장장이 형판이 필요 없이요!"]
-	quest.01B13BBB41BBB460.title: "&c우테리움&r 갑옷"
 	quest.01B2DDD81065B4EF.quest_subtitle: "정글 + 벚나무"
 	quest.01C169A7FA424F6E.quest_subtitle: "티어: &a2"
 	quest.01C5D8357D8B0D62.quest_desc: ["감지 레일이 어떻게 작동하는지 안다면 이 모듈에 대한 설명이 필요 없을 겁니다.\\n\\n기본적으로 특정 아이템이 라우터 안에 있으면 라우터에서 레드스톤 신호를 방출합니다.\\n\\n모듈에서는 아이템, 신호가 나오는 위치, 신호의 강도를 설정할 수 있습니다."]
@@ -298,9 +293,6 @@
 		"고유 능력:"
 		"- 용암 수리"
 	]
-	quest.041ED280691BB05D.quest_desc: ["&9서리철&r은 &2&l지하정원&r의 추운 생물 군계에서 흔한 광석입니다."]
-	quest.041ED280691BB05D.quest_subtitle: "18"
-	quest.041ED280691BB05D.title: "&9서리철 갑옷"
 	quest.0436DF3308681913.quest_desc: [
 		"왕좌에는 과거 &4&l왕&r의 유해가 놓여 있습니다. 하지만 가까이 다가가 만지는 순간, 그들은 되살아날 것입니다. &4&l왕&r은 더 이상 죽지 않았습니다! 하지만 오직 살인만이 그를 alive...유지할 수 있으며, 당신은 가장 가까이 있는 살아있는 무언가입니다.\\n\\n&4&l죽은 왕&r은 가장 어려운 보스이며, 400개의 &c하트&r를 가지고 있고 실제 보스 바(및 음악)를 가진 유일한 존재입니다. 그는 모든 클래스의 다양한 &3마법&r을 사용할 수 있습니다. &2자연&r의 &2독 화살&r부터 &6신성&r의 &6고사&r, 심지어 &a소환&r의 &a송곳니&r까지! 그는 또한 순간이동을 하고, 죽은 자를 소환하고, &4피의 지팡이&r로 당신을 공격할 수 있습니다.\\n\\n그를 죽일 수 있다면 그는 모든 종류의 &3두루마리&r, &7빈 룬&r을 떨어뜨리고, &4피의 지팡이&r와 네크로노미콘을 떨어뜨릴 수도 있습니다."
 		"{image:atm:textures/questpics/iron_spells/spells_king.png width:100 height:200 align:center}"
@@ -372,11 +364,6 @@
 		"{image:atm:textures/questpics/forbidden/forbidden_tier1.png width:100 height:100 align:center}"
 	]
 	quest.050CD33E92601651.title: "&l&32티어 &6Forge"
-	quest.050D8480EE9D8E62.quest_desc: [
-		"흔들나무 숲은 다른 모든 숲과 같습니다.\\n\\n다만 이 나무들은 제멋대로 움직이는 것을 좋아합니다."
-		"{image:atm:textures/questpics/undergarden/undergarden_wiggle.png width:200 height:100 align:center}"
-	]
-	quest.050D8480EE9D8E62.title: "흔들나무 숲"
 	quest.0518551637F76C50.quest_desc: ["약간 비싸지만 &9메아리치는 깊은 선반&r은 훨씬 더 나은 &b바다 선반&r과 같습니다. (참고로 Enchanting...에서 더 진행하려면 워든을 꽤 많이 처치해야 합니다. 미리 경고했어야 했네요). 또한 최대 &a에테르나&r를 &a75&r까지 증가시킵니다."]
 	quest.0518551637F76C50.title: "&9메아리치는 깊은 선반"
 	quest.051E0C85E7B71CE0.quest_desc: ["당신이 광산에서 나왔다고 가정해도 되겠죠? 결국 마인크래프트니까요. \\n\\n당신을 혼란스럽게 할 수 있는 수많은 새로운 광물들을 발견하게 될 텐데, 시작하기 위해 바닐라 재료들을 고수할 수 있습니다!\\n\\n구리는 풍부하고 &a광물 망치&r 또는 &e서랍 상위 버전으로 변환&r과 같은 것들에 유용하게 사용될 수 있으니, 충분히 챙겨두세요!\\n\\n철은 아마도 당신이 마주칠 때마다 얻고 싶어하는 가장 중요한 광물 중 하나일 것입니다. 모드가 적용된 MC의 세계는 거의 철로 돌아갑니다."]
@@ -473,11 +460,6 @@
 	]
 	quest.06AD25DB96F3A1CC.title: "&c수은&r 용기"
 	quest.06B85804163DD18B.quest_desc: ["소아린 상자(소아린은 XyCraft의 제작자입니다)는 XyCraft의 상자입니다.\\n\\n블록을 파괴할 때 아이템을 보관하지 않습니다! 저 사각형들은 무슨 역할을 할까요?"]
-	quest.06D13E319C26C949.quest_desc: [
-		"핏빛 버섯 습지는 거대한 핏빛 버섯의 Home입니다.\\n\\n피는 저를 불안하게 하므로 이 Description을 짧게 유지해야 할 것 같습니다."
-		"{image:atm:textures/questpics/undergarden/undergarden_blood.png width:200 height:100 align:center}"
-	]
-	quest.06D13E319C26C949.title: "핏빛 버섯 습지"
 	quest.06EA86F9F6C9DECF.quest_subtitle: "자두 + 복숭아"
 	quest.06EAA74E0A10CBB6.quest_subtitle: "범위: &b36&r 블록"
 	quest.06EAA74E0A10CBB6.title: "&9임퍼륨 성장 가속기"
@@ -492,11 +474,6 @@
 	quest.070CAEAD49B8DBA3.quest_desc: ["&7압축된 철 블록&r 8 스택과 &6&lATM의 별&r이 있으면 &5크리에이티브 &7압축된 철 블록&r을 얻을 수 있습니다! \\n\\n원하는 온도로 설정할 수 있으며, 이는 기계에서 사용할 수 있습니다.\\n\\n&7압축된 철 블록&r 8 스택은 &7압축된 철 주괴&r 4,608개와 같습니다... 행운을 빌어요!"]
 	quest.070CAEAD49B8DBA3.title: "&5&l크리에이티브 &7압축된 철 블록"
 	quest.072FBEB0F6F1BC48.quest_desc: ["서랍을 컨트롤러에 연결하고 엔더 서랍을 연결하는 데 사용됩니다.\\n\\n서랍을 컨트롤러에 연결하려면 컨트롤러 블록을 우클릭하여 구성을 시작하세요. 서랍을 우클릭하면 네트워크에 추가됩니다.\\n\\n도구를 들고 있으면 어떤 서랍이 컨트롤러에 연결되어 있는지 보여줍니다."]
-	quest.073BA8470EA37A00.quest_desc: [
-		"또 다른 바다, 단지 이 바다는 훨씬 더 춥습니다."
-		"{image:atm:textures/questpics/undergarden/undergarden_icey.png width:200 height:100 align:center}"
-	]
-	quest.073BA8470EA37A00.title: "빙해"
 	quest.074EC1E636CD6605.quest_desc: ["&c네더라이트 갑옷&r은 &l&2바닐라&r에서 얻을 수 있는 최고의 갑옷입니다. &b다이아몬드&r와 동일한 방어력을 가지지만, 갑옷 강도는 더 높습니다.\\n\\n아마도 &b다이아몬드&r가 있어야 만들 수 있기 때문일 겁니다!"]
 	quest.074EC1E636CD6605.quest_subtitle: "20"
 	quest.074EC1E636CD6605.title: "&c네더라이트 갑옷"
@@ -577,7 +554,6 @@
 	quest.08CE14FFED813992.quest_subtitle: "젖은 짙은 분홍색 블록 13개"
 	quest.08D1CC753F6B4283.quest_desc: ["엘더 가디언은 워든 이전에 Minecraft의 세 번째 보스로 여겨졌지만, 저는 그를 미니 보스로 생각합니다.\\n\\n엘더 가디언은 바다 유적에 스폰됩니다. 그들은 그곳에 3마리가 스폰되며 근처에 있는 누구에게나 채굴 피로를 가합니다.\\n\\n만약 당신이 바다 유적의 보물을 원한다면, 그들을 찾아 죽여야 합니다! (팁: 저는 항상 맨 위 방에 1마리, 맨 왼쪽, 맨 오른쪽에 1마리씩 있는 것을 발견했습니다!)\\n\\n그들은 80 하트를 가지고 있으며 일반 가디언처럼 레이저와 가시로 공격합니다!\\n\\n죽으면 그들은 스펀지, 프리즈머린, 그리고 그들의 lunch...을 드롭합니다."]
 	quest.08D1CC753F6B4283.title: "엘더 가디언 처치"
-	quest.08D9C809CF4062E8.quest_desc: ["생으로 먹거나, 굽거나, 막대기에 꽂아 드세요.\\n\\n지하콩으로 할 수 없는 게 뭘까요!"]
 	quest.08DB91D079C5B715.quest_subtitle: "붉은 단풍나무 + 마호가니"
 	quest.08DDE018A804BFE7.quest_desc: ["이 기계는 분쇄기 또는 파쇄기처럼 작동하며, 광물을 분해하여 가루로 만듭니다.\\n\\n이것은 3개의 원광을 분해하여 4개의 가루로 만듭니다.\\n\\n이것은 광물 공장의 시작입니다. 또한 공장 기계로 상위 버전으로 변환하여 사용 슬롯을 늘릴 수도 있습니다."]
 	quest.08DDE018A804BFE7.quest_subtitle: "원광을 가루로 분쇄합니다"
@@ -646,11 +622,6 @@
 		"- 디버프 제거기"
 		"- 정신 말살"
 	]
-	quest.0A0A991BAC99092C.quest_desc: [
-		"쪽빛 버섯 습지는 핏빛 버섯 습지보다 훨씬 더 많은 습지로 채워져 있습니다. \\n\\n물론 쪽빛 버섯뿐만 아니라 작은 스모그스템 나무와 유독성 혼합물 연못도 있습니다. 그게 무엇일지 궁금하네요 does..."
-		"{image:atm:textures/questpics/undergarden/undergarden_indigo.png width:200 height:100 align:center}"
-	]
-	quest.0A0A991BAC99092C.title: "쪽빛 버섯 습지"
 	quest.0A11725B41AB45F6.quest_desc: ["이 퀘스트는 &6AllTheMods Staff&r 또는 AllTheMods 모드팩에서 사용하기 위해 &2커뮤니티 기여자&r가 작성했습니다. \\n\\n모든 &6AllTheMods&r 팩은 &eAll Rights Reserved&r에 따라 라이선스가 부여되므로, 이 퀘스트는 &6AllTheMods Team&r에서 명시적인 허가 없이 출시되지 않은 공개 팩에서 사용할 수 없습니다.\\n\\n이 퀘스트는 의도적으로 숨겨져 있습니다. 이 메시지가 보인다면 편집 모드에 있는 것입니다."]
 	quest.0A1ABE9CF7740AAA.quest_desc: ["할인의 반지는 최대 마나와 마나 재생에 약간의 보너스를 제공합니다. 또한 주문 시전의 총 비용을 줄여줍니다."]
 	quest.0A1ABE9CF7740AAA.title: "할인의 반지들"
@@ -659,11 +630,6 @@
 	quest.0A1D4228271DECA3.quest_desc: ["어디 갔었어?\\n\\n아, 이전 크기의 절반이 되었네. 1 블록 틈새 아래로 들어갈 수 있을 만큼 작아졌어."]
 	quest.0A1D4228271DECA3.quest_subtitle: "목걸이"
 	quest.0A1D4228271DECA3.title: "&5축소의 부적&r"
-	quest.0A1D6E233C0ECC8E.quest_desc: [
-		"&d나고일&r은 지하에서 생성되는 불쾌하고 적대적인 몹입니다.\\n\\n그들은 7개 반의 하트를 가지고 있으며 끈질기게 당신을 죽이려고 할 것입니다.\\n\\n그들은 아무것도 드롭하지 않으며 평화롭게 광산 작업을 하려는 사람들에게 장애물 역할을 할 뿐입니다."
-		"{image:atm:textures/questpics/undergarden/undergarden_nargoyle.png width:100 height:100 align:center}"
-	]
-	quest.0A1D6E233C0ECC8E.title: "&d나고일&r"
 	quest.0A1FBDA0C1314DE1.quest_desc: ["조율된 &b다이아몬드&r/&a에메랄드&r는 &4마법&r 배터리이며 &4&l모르간&r을 얻으려면 많은 &4마법&r이 필요합니다. \\n\\n조율된 &b다이아몬드&r는 2000 &4마법&r을 홀드하고 조율된 &a에메랄드&r는 1000을 홀드합니다. \\n\\n의식을 위해서는 5000 &4마법&r이 필요하므로 몇 개 필요할 수도 있습니다!"]
 	quest.0A1FBDA0C1314DE1.title: "&4마법&r 충분해? 아마도!"
 	quest.0A207A437AF153AA.quest_desc: ["&2팬텀 갑옷&r은 &2팬텀 기사&r 상자에서 발견될 확률이 있습니다."]
@@ -796,11 +762,6 @@
 	quest.0C856BBB1679A7DD.quest_desc: ["이 페이지에서는 여정에 도움이 될 유용한 아이템과 정보를 찾을 수 있습니다!"]
 	quest.0C856BBB1679A7DD.quest_subtitle: "그리고 다른 유용한 아이템들!"
 	quest.0C93D7A607AB8B83.quest_desc: ["청크를 소유하려면 &6M&r 키를 눌러 지도를 열고, 왼쪽 상단의 &a소유한 청크&r 아이콘을 클릭하세요.\\n\\n청크를 소유하려면, 좌클릭 후 드래그하여 소유하세요.\\n\\n청크를 강제 로드하려면, Shift 키를 누른 상태로 청크를 좌클릭하세요. 제대로 되었다면, 청크에 걸쳐 선이 보일 것입니다."]
-	quest.0C98503A2F20484D.quest_desc: [
-		"서리 밭 근처에서 서리 낀 안개줄기 숲을 발견할 수 있습니다.\\n\\n이곳은 안개줄기 나무가 있는 서리 밭과 같습니다!"
-		"{image:atm:textures/questpics/undergarden/undergarden_frostytrees.png width:200 height:100 align:center}"
-	]
-	quest.0C98503A2F20484D.title: "서리가 내린 안개줄기 숲"
 	quest.0C9DD8E53A1B92C0.quest_desc: [
 		"사용 가능한 상위 버전으로 변환:"
 		"- 광석 채굴기"
@@ -868,8 +829,6 @@
 	quest.0D6D45DBA64E612D.quest_desc: ["최대 생성 지연은 몹이 생성되는 데 걸릴 수 있는 최대 시간입니다. 최소값과 마찬가지로 20에서 32,767까지 설정할 수 있습니다. 각 시계는 스포너의 속도를 10씩 수정합니다. 속도는 틱 단위로 표시되며 20틱은 1초와 같습니다. 따라서 가장 빠른 생성 지연은 각각 1초 간격입니다."]
 	quest.0D6D45DBA64E612D.title: "최대 생성 지연"
 	quest.0D888A4C5EF0073E.quest_subtitle: "마호가니 + 카폭"
-	quest.0D91A6B36BD2F526.quest_desc: ["&7크로그룸 전투 도끼&r를 업그레이드하여 &2&l지하정원&r이 줄 수 있는 최고의 무기를 만드세요!"]
-	quest.0D91A6B36BD2F526.title: "궁극 무기!"
 	quest.0D9560C8E247F9E7.quest_desc: ["어딘가를 우클릭하면 되돌아가는 길을 찾을 수 있습니다. 충분히 가깝고 직접적인 경로가 있다면 경로가 나타납니다."]
 	quest.0D9560C8E247F9E7.quest_subtitle: "최대: 1"
 	quest.0D97CDE92F3B1A83.quest_subtitle: "납 + 다이아몬드/백금"
@@ -997,7 +956,6 @@
 	]
 	quest.0F8F0F7880235BA2.title: "&c영혼 대장장이&f: &c&l네더라이트 괴물&r의 Home"
 	quest.0F8F37D7E12078F5.quest_subtitle: "모든 팁을 완료하세요!"
-	quest.0FA77C28A57E06F1.quest_desc: ["장막 버섯은 늪지에서만 발견할 수 있습니다.\\n\\n이 버섯은 갈색 머리를 가지고 있는데, 만약 그 아래에 공기가 있다면 버섯 장막을 생성합니다. 그래서 이름이 그렇게 붙었습니다!"]
 	quest.0FAAE744E156D8EF.quest_desc: ["&b균사 리액터&r는 리액터 블록 근처에서 동시에 작동하는 모든 균사 발전기로 구성되며, 총 &a25MFE/t&r를 생산합니다.\\n\\n모든 것이 좋아 보이지만, 작동시키려면 몇 가지를 자동화해야 합니다. 각 균사 발전기가 작동하는 데 무엇을 소비하는지 확인하고 자동화하세요. 대부분은 간단하지만, 다른 것들은 그렇지 않습니다. much... &o마법 해제 균사 발전기를 보면 알 수 있죠&r.\\n\\n하지만 모든 것을 자동화한 후에는 하나에서 멈출 필요가 없습니다. 더 많은 리액터를 만들 수 있습니다."]
 	quest.0FAAE744E156D8EF.quest_subtitle: "균사 리액터라, 흐음?"
 	quest.0FAF274ADA65B26A.quest_desc: ["차원문 액체는 고급 차원문 총 작동에 필수적인 신비로운 초록색 액체입니다.\\n\\n차원문 액체 카탈리스트를 다형성 액체에 떨어뜨리면 불안정한 차원문 액체가 생성되지만, 불안정한 차원문 액체는 엔드에서만 존재할 수 있습니다. 3티어 이상의 끈적이 퍼뜨리기를 수행하면 불안정한 차원문 액체가 차원문 액체로 변환됩니다."]
@@ -1029,11 +987,6 @@
 	quest.104049993CC62E7F.title: "고급 아이템 로더"
 	quest.104EBBC08B4733F5.quest_desc: ["&d시뮬레이션 챔버&r는 HNN의 주요 기계입니다.\\n\\n전원이 공급되면 내부에 배치된 &b데이터 모델&r을 기반으로 시뮬레이션을 실행합니다. 필요한 전력 또한 내부에 배치된 데이터 모델에 따라 다르며, 모델의 툴팁에서 확인할 수 있습니다.\\n\\n또한 이 기계는 시뮬레이션을 실행하려면 최소한 하나의 &9예측 모형&r이 필요합니다.\\n\\n시뮬레이션 결과는 매트릭스에 출력됩니다. 시뮬레이션은 항상 다양한 제작 레시피에 사용될 수 있는 일종의 &e일반화된 예측&r을 생성합니다. 또한 데이터 모델에 있는 몹의 출처에 따라 달라집니다.\\n\\n시뮬레이션에 성공하면 모델을 기반으로 &d몹 예측&r을 받게 됩니다. 사용된 데이터 모델의 티어가 높을수록 시뮬레이션 성공률이 높아집니다."]
 	quest.104EBBC08B4733F5.title: "&a죽음 시뮬레이션 중"
-	quest.1054168AFD8520D4.quest_desc: [
-		"&a잊혀진 수호자&r는 &a잊혀진 주괴&r로 만들어진 거대한 골렘입니다.\\n\\n이들은 플레이어를 과녁으로 삼아 플레이어를 죽이기 위해 필요한 모든 것을 할 것입니다.\\n\\n이들은 80 하트의 체력을 가지고 있으며, 처치하면 &a잊혀진 조각&r을 드롭합니다."
-		"{image:atm:textures/questpics/undergarden/undergarden_guardian.png width:100 height:200 align:center}"
-	]
-	quest.1054168AFD8520D4.title: "&a잊혀진 수호자&r"
 	quest.10672B5991E5FC34.quest_desc: ["내 물건이니 만지지 마세요.\\n\\n업그레이드를 넣은 후에는 당신만 라우터를 사용하고 망가뜨릴 수 있습니다."]
 	quest.106884349C9FF3BA.quest_desc: ["정말 일부 빛의 근원은 너무 못생겼어요!\\n\\n바꿔봅시다!"]
 	quest.106884349C9FF3BA.title: "&l&b금 간&r 조명"
@@ -1072,12 +1025,6 @@
 	quest.117241986C99E475.title: "레드스톤 벌"
 	quest.1178E4123E8818E2.quest_desc: ["죄송합니다. 이제 이것들을 더 이상 착용할 수 없습니다. 이제 그냥 아이템일 뿐입니다! \\n\\n이것들을 우클릭하면 &e모래폭풍&r 2개가 생성됩니다. &e모래폭풍&r은 당신 주위를 돌면서 당신과 함께 움직입니다. \\n\\n모래폭풍에 맞은 것은 무엇이든 피해를 입고 밀쳐집니다."]
 	quest.1178E4123E8818E2.title: "&e모래폭풍 병"
-	quest.1190BB433EFA3945.quest_desc: ["총알총은 &2&l언더가든&r에서 추가한 매우 재미있는 무기입니다. 발사할 수 있는 4가지 탄약이 있습니다.\\n\\n정원 민달팽이 끈적이는 발사할 수 있으며 몹에 맞으면 끈적임 효과를 줍니다.\\n\\n깊은돌은 일반적인 투사체입니다.\\n\\n썩은 물집딸기는 충돌 시 폭발합니다.\\n\\n그리고 &e그롱이&r는 피해를 주지 않고 소리만 내며 발사됩니다!"]
-	quest.119242549BD21764.quest_desc: [
-		"&e짐승&r은 몇몇 생물 군계에서 생성되며 중립적입니다.\\n\\n공격받으면 해당 지역의 모든 짐승이 당신을 공격합니다. 늑대나 좀비화된 피글린과 유사합니다.\\n\\n죽을 때 뼈를 대신할 수 있는 엄니를 떨어뜨릴 수 있습니다!"
-		"{image:atm:textures/questpics/undergarden/undergarden_brute.png width:100 height:100 align:center}"
-	]
-	quest.119242549BD21764.title: "&e짐승들&r"
 	quest.11A0593C0E2E6A35.quest_desc: ["&eEziveus' Spectral Compulsion&r을 사용하여 다양한 자연 블록에 불어넣어 &2자연 페이스트&r를 만들 수 있습니다. 이 페이스트를 불순한 하얀색 분필과 결합하여 초록색 분필을 만드세요."]
 	quest.11A0593C0E2E6A35.title: "&2초록색 분필"
 	quest.11B0B93D725ABE43.quest_desc: ["Silent Gear 장비는 &9수리 키트&r를 사용하여 수리할 수 있습니다.\\n\\n아이템을 수리하려면 제작 구역에 수리 키트를 놓고 도구를 수리하는 데 필요한 재료를 함께 넣으세요. 그러면 수리 키트가 \"채워집니다\".\\n\\n도구를 수리하려면 채워진 수리 키트를 제작 구역에서 수리하려는 도구와 결합하세요."]
@@ -1143,8 +1090,6 @@
 	quest.12D3C7FC4B3DAB23.quest_subtitle: "환경 감시"
 	quest.12ED1EE85E146A4B.quest_desc: ["수확기 파일런은 매우 간단한 자동 농장처럼 작동합니다. 파일런을 물 근원 위에 놓거나 안에 넣으면, 설정된 주변 지역에서 완전히 자란 작물을 자동으로 수확하고 다시 심습니다.\\n\\n해당 지역은 파일런 주변의 3x3, 5x5, 7x7 또는 9x9 블록으로 설정할 수 있습니다.\\n\\n작물에 사용할 괭이가 필요하며, 작물을 넣을 상자와 같은 보관함이 위에 있어야 합니다. 이 모든 것을 갖추고 켜져 있다면 농사를 시작할 것입니다!\\n\\n(릴리패드나 비료와 같은 많은 수정자를 사용할 때 매우 빠르게 농사를 지으면 TPS를 많이 잡아먹을 수 있으니 주의하세요)."]
 	quest.12F3A604329EC604.quest_subtitle: "기계의 효율을 증가시킵니다."
-	quest.130577AD1A1A8222.quest_desc: ["&7클로그럼&r은 철 갑옷보다 스탯이 약간 낮지만, 나무에서 자라나는 것이나 마찬가지이므로 공평하다고 생각합니다.\\n\\n또한 부츠는 정원 민달팽이 끈적이 속을 지나가는 데 도움이 됩니다!"]
-	quest.130577AD1A1A8222.title: "&7클로그룸&r 갑옷"
 	quest.1310C1E14C259807.quest_desc: ["사용자 지정 서랍을 갖고 싶으신가요? 더 이상 찾아보지 마세요. 이 서랍들은 겉면은 블록의 텍스처를, 앞면은 다른 텍스처를 모방할 수 있습니다.\\n\\n사용 방법은 툴팁을 참조하세요."]
 	quest.13124A7E22999850.quest_subtitle: "티어: &e1"
 	quest.131EC039435B8878.quest_desc: [
@@ -1224,11 +1169,6 @@
 	quest.140DE53DC0FCD9F4.quest_subtitle: "탑승"
 	quest.140DF670162C68DA.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_steeleaf.png width:100 height:150 align:center}"]
 	quest.140DF670162C68DA.title: "&a강철잎"
-	quest.141681FE9E524FB0.quest_desc: [
-		"&7잊혀진 자&r들은 지하 묘지 구조물 내에서 생성되는 전사입니다.\\n\\n그들은 고대 갑옷을 입고 클로그럼 도구를 들고 있으며, 이 모든 것은 죽을 때 떨어뜨릴 수 있습니다.\\n\\n그들은 또한 &cRot 몹&r을(를) 목표로 삼아 죽일 것입니다."
-		"{image:atm:textures/questpics/undergarden/undergarden_forgotten.png width:100 height:200 align:center}"
-	]
-	quest.141681FE9E524FB0.title: "&7잊혀진&r"
 	quest.1427B3AB09510D20.quest_desc: ["조립되지 않은 PCB를 커패시터 2개와 트랜지스터 2개와 함께 조합하여 &3완성된 PCB&r를 얻으세요."]
 	quest.1427B3AB09510D20.quest_subtitle: "해냈어요!"
 	quest.142C67218BD16867.quest_desc: ["미니건을 사용하려면 이 &3미니건 탄약&r을 장전하세요."]
@@ -1310,11 +1250,6 @@
 	quest.15978093237448FE.quest_desc: ["왜 &c네더라이트&r를 &6올더모듐&r으로, 아니면 다른 것으로 업그레이드하겠어요? &3워든 갑옷&r으로 업그레이드할 수 있는데! \\n\\n만들려면 워든 떨굼 설정 몇 개가 필요할 거예요!"]
 	quest.15978093237448FE.quest_subtitle: "24"
 	quest.15978093237448FE.title: "&3워든 갑옷"
-	quest.15A8F04BC10E619E.quest_desc: [
-		"어떤 사람들은 서로 다른 모든 나무 [묘목]을 얻기 위해 여러 다른 [생물 군계]를 탐험하는 것을 싫어합니다. \\n\\n분명히 &2&l[언더가든]&r 개발자는 그랬기 때문에 대부분을 울창한 [숲]에 넣었습니다!"
-		"{image:atm:textures/questpics/undergarden/undergarden_dense.png width:200 height:100 align:center}"
-	]
-	quest.15A8F04BC10E619E.title: "울창한 숲"
 	quest.15CD4BFDC56E9510.quest_subtitle: "기타 필터링 설정"
 	quest.15CD4BFDC56E9510.title: "&e고급 도구 전환 기능"
 	quest.15D355EB164EBE68.quest_subtitle: "완성된 PCB에 필요함"
@@ -1354,8 +1289,6 @@
 		"{image:atm:textures/questpics/allthemodium/all_armor_allarcane.png width:100 height:175 align:center}"
 	]
 	quest.162D2286A69D6E07.title: "&6올더모듐 비전술사 갑옷"
-	quest.16359196D49A6223.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_froststeel.png width:100 height:150 align:center}"]
-	quest.16359196D49A6223.title: "&b프로스트강철&r"
 	quest.1636F3F12E92CAEA.quest_desc: [
 		"물뿌리개를 사용하려면 물 근원 블록을 우클릭하여 물로 채워야 합니다. 물로 채워지면 작물에 대고 우클릭을 홀드하여 물뿌리개의 AOE 내에 있는 작물에 물을 줄 수 있습니다."
 		""
@@ -1376,8 +1309,6 @@
 		"{image:atm:textures/questpics/railcraft/rail_wye.png width:100 height:100 align:center}"
 	]
 	quest.1698565EBB68DC85.title: "&6Y자 선로"
-	quest.16A04B2FC3F0D902.quest_desc: ["&7클로그럼&r 도구는 철 도구와 똑같이 작동하지만, 철보다 진흙처럼 보입니다! \\n\\n하지만 검은 철 검보다 더 많은 피해를 줍니다."]
-	quest.16A04B2FC3F0D902.title: "&7클로그럼&r 도구"
 	quest.16AAC61729C44881.quest_desc: ["이 퀘스트는 &6AllTheMods Staff&r 또는 AllTheMods 모드팩에서 사용하기 위해 &2커뮤니티 기여자&r가 제작했습니다.\\n\\n모든 &6AllTheMods&r 팩은 &eAll Rights Reserved&r에 따라 라이선스가 부여되므로, 이 퀘스트는 명시적인 허가 없이 &6AllTheMods Team&r에서 출시하지 않은 공개 팩에서 사용할 수 없습니다.\\n\\n이 퀘스트는 의도적으로 숨겨져 있습니다. 이 메시지가 보인다면 편집 모드에 있는 것입니다."]
 	quest.16B4A00948D1F60D.quest_desc: ["이 퀘스트는 &6AllTheMods Staff&r 또는 AllTheMods 모드팩에서 사용하기 위해 &2커뮤니티 기여자&r가 제작했습니다.\\n\\n모든 &6AllTheMods&r 팩은 &eAll Rights Reserved&r에 따라 라이선스가 부여되므로, 이 퀘스트는 명시적인 허가 없이 &6AllTheMods Team&r에서 출시하지 않은 공개 팩에서 사용할 수 없습니다.\\n\\n이 퀘스트는 의도적으로 숨겨져 있습니다. 이 메시지가 보인다면 편집 모드에 있는 것입니다."]
 	quest.16B88F46021E956D.quest_desc: ["&l&6신성 마법&r에는 기계가 있으므로 당연히 물류가 필요합니다! &c수은&r을 사용하여 &c수은 전선&r 및 기타 아이템을 사용하여 아이템과 액체를 장소에서 장소로 이동할 수 있습니다! 전선은 실제로 아이템을 이동시키는 것입니다."]
@@ -1463,11 +1394,6 @@
 		""
 		"플레이어에게 걸음 보조를 제공합니다."
 	]
-	quest.17C2C8F64B4AE6EE.quest_desc: [
-		"&2토착종&r은 &2&l언더가든&r의 소입니다. 죽을 때 가죽과 토착종 고기를 드롭하는 패시브 몹입니다.\\n\\n정말 다행히도 우유를 짤 수는 없습니다. 저는 이 &2토착종&r이 만드는 우유는 마시고 싶지 않습니다."
-		"{image:atm:textures/questpics/undergarden/undergarden_dweller.png width:100 height:100 align:center}"
-	]
-	quest.17C2C8F64B4AE6EE.title: "&2토착종&r"
 	quest.17C4F6EC1AFBC3AA.quest_desc: [
 		"&l능력 유형:&r 활성"
 		""
@@ -1604,8 +1530,6 @@
 		"고유 능력:"
 		"- 용암 수리"
 	]
-	quest.199932BF623A6785.quest_desc: ["잊혀진 가디언은 지하정원의 보스입니다.\\n\\n그는 지하 묘지 구조물에서 잠들어 있습니다."]
-	quest.199932BF623A6785.title: "잊혀진 가디언을 처치하세요"
 	quest.199E7C89584C3DB1.quest_subtitle: "나쁜 물약 효과 제거"
 	quest.19A2016B54C6FA34.quest_desc: ["&l&6신성 마법&r의 일부 기계는 시작하려면 열이 필요합니다! &l&6신성 마법&r은 기계가 열을 얻는 방식에 매우 질투가 많아서 이 두 기계만 열원으로 사용할 수 있습니다.\\n\\n(열을 사용하는 기계는 액화 가마솥, 하소 오븐, &c수은&r 증류기, 주민 보육기입니다.)"]
 	quest.19A2016B54C6FA34.quest_subtitle: "어이, 너 정말 인기 많네!"
@@ -1699,11 +1623,6 @@
 	quest.1BA3D15FFE7DBE59.quest_desc: ["&b인더스트리얼 포어고잉&r에서 주요 자원 중 하나는 &f라텍스&r입니다. 이것은 기계와 상위 버전으로 변환을 만드는 데 필요한 기계 틀을 제작하는 데 사용됩니다.\\n\\n라텍스 생산은 매우 간단합니다. &a유체 추출기&r가 &6통나무&r에서 라텍스를 추출합니다 (아카시아가 가장 많이 줍니다).\\n\\n------------------------\\n\\n이제 플라스틱 생산에 대해 설명하겠습니다. 플라스틱은 드라이 러버를 제련하여 얻을 수 있습니다. 드라이 러버는 &a라텍스 처리 장치&r에서 만들어지며, 라텍스를 드라이 러버로 변환합니다.\\n\\n&b기본적으로 라텍스 -> 드라이 러버 -> 플라스틱입니다."]
 	quest.1BA3D15FFE7DBE59.quest_subtitle: "라텍스와 플라스틱? 으음?"
 	quest.1BA3D15FFE7DBE59.title: "라텍스와 플라스틱? 으음?"
-	quest.1BAE1519E44E40CE.quest_desc: [
-		"고대 바다를 상상해 보세요. 자, 이제 그곳에서 모든 켈프를 제거하고 모든 &b정원메기&r와 &b새끼 정원메기&r를 제거하세요.\\n\\n그것이 바로 당신을 위한 죽은 바다입니다!"
-		"{image:atm:textures/questpics/undergarden/undergarden_dead.png width:200 height:100 align:center}"
-	]
-	quest.1BAE1519E44E40CE.title: "죽은 바다"
 	quest.1BC611E39465B026.quest_subtitle: "벵게 + 은색 연두색 라임"
 	quest.1BDB369FD243D4C6.quest_desc: [
 		"오컬티즘에서 만들 수 있는 가장 유용한 아이템이라고 할 수 있는 &b아이에스니움 모루&r는 바닐라 모루의 매우 강력한 버전입니다."
@@ -1725,8 +1644,6 @@
 	quest.1BF02D43986ABB03.quest_desc: ["&e벨트&r는 다양한 모양, 크기 및 용도로 제공됩니다! \\n\\n첫째, 모든 &e컨베이어 벨트&r는 &8강철 비계&r와 함께 제작하여 덮개를 씌울 수 있습니다. &e덮개 벨트&r는 &e아이템&r이 벨트 위에 있는 동안 플레이어가 줍지 못하게 합니다. \\n\\n&e벨트&r의 가장 간단한 첫 번째 버전은 &e수직 벨트&r입니다. 이것은 단순히 &e아이템&r을 위로 옮깁니다! \\n\\n&e분할 벨트&r는 들어오는 &e아이템&r의 방향을 나눕니다. 모든 &e아이템&r에 대해 전환됩니다. 1개는 왼손, 1개는 오른손, 1개는 왼손, 1개는 오른손으로 갑니다. \\n\\n&e떨어뜨리는 벨트&r는 &e아이템&r을 아래의 인벤토리로 떨어뜨리거나, 빈 공간이 있으면 &e아이템&r을 그냥 떨어뜨립니다. 이것들은 &4레드스톤&r으로 설정하여 &e아이템&r을 떨어뜨리지 않도록 할 수 있습니다. \\n\\n마지막은 &e추출 벨트&r입니다. 이것은 자동으로 인벤토리에서 &e아이템&r을 꺼내어 &e벨트&r에 배치합니다. 이것들은 일부 기계와 함께 사용할 수도 있습니다!"]
 	quest.1BF02D43986ABB03.title: "&e벨트의 종류"
 	quest.1C2309DB4B890E71.quest_desc: ["&n&5주입기&r는 아이템을 액체로 채우는 데 사용됩니다. 아이템을 홀드하기 위해 아래에 아이템 거치대를 사용하는 것이 best입니다."]
-	quest.1C232674CD04024D.quest_desc: ["&2&l언더가든&r 차원은 다양하고 혐오스러운 생물 군계로 가득 차 있으며, 풍부한 초목, 몹: 친근한 몹과 적대적인 몹, 그리고 물론 광물과 아이템이 있습니다.\\n\\n싸울 준비가 되었기를 바랍니다!"]
-	quest.1C232674CD04024D.title: "&2&l언더가든&r에 오신 것을 환영합니다!"
 	quest.1C273D9E046FD18A.quest_desc: ["에너자이징 오브를 사용하여 아이템에 에너지를 공급하는 데 사용됩니다."]
 	quest.1C27C74722A19FC1.quest_desc: ["엄청나게 비싼 &l&5Mekanism&r 아이템을 사용하여 &5언옵테이니움 갑옷&r을 &a메카수트&r로 상위 버전으로 변환할 수 있습니다! \\n\\n이제 에너지를 담을 수 있고 피해로 인해 하트를 잃는 대신 에너지를 소모합니다.\\n\\n상위 버전 변환 장치를 사용하여 훨씬 더 좋게 만들 수도 있습니다!"]
 	quest.1C27C74722A19FC1.quest_subtitle: "공급할 수 있는 만큼의 에너지"
@@ -1848,11 +1765,6 @@
 	quest.1E0F92F07FDD162E.quest_desc: ["자원 작물을 만들려면 &b번영 씨앗 베이스&r가 필요합니다."]
 	quest.1E0F92F07FDD162E.quest_subtitle: "나는 그 (시드) 아래쪽 가로띠에 푹 빠져있어"
 	quest.1E0F92F07FDD162E.title: "&b번영 씨앗 베이스"
-	quest.1E13D7CE5A9EFF74.quest_desc: [
-		"서리 밭은 &2&l언더가든&r의 추운 생물 군계 중 하나입니다. 거대한 고드름, 가루눈, 그리고 얼어붙은 심층잔디를 보면 춥다는 것을 알 수 있습니다! \\n\\n또한 여기에서는 일반적인 지하의 깊은돌 대신 시버돌을 찾을 수 있습니다.\\n\\n시버돌은 실제 돌보다 얼음처럼 작용합니다. 적어도 그 위에 서 있을 때는요!"
-		"{image:atm:textures/questpics/undergarden/undergarden_frosty.png width:200 height:100 align:center}"
-	]
-	quest.1E13D7CE5A9EFF74.title: "프로스트필드"
 	quest.1E1EB7DC19DDCFB7.quest_desc: ["네더라이트 도구와 갑옷을 만들려면 요새 안 상자에서 &6네더라이트 대장장이 형판&r을 찾아야 합니다.\\n\\n이것들은 &c네더라이트&r 주괴와 다이아몬드 도구 또는 갑옷과 함께 &a대장장이 작업대&r에서 결합하여 &c네더라이트&r로 상위 버전으로 변환할 수 있습니다.\\n\\n팁: 모든 형판을 한 번에 사용하지 마세요! 제작법을 사용하여 다른 형판을 만들어 복제본을 만들 수 있습니다."]
 	quest.1E1EB7DC19DDCFB7.title: "&6네더라이트 템플릿&r"
 	quest.1E2A9446594638E2.quest_desc: ["&5후렴 억제기&r는 또 다른 간단한 &6유물&r입니다. 범위 내에 있다면 보고 있는 블록으로 순간이동할 수 있습니다. &6연구 창&r에서 범위를 상위 버전으로 변환할 수 있습니다."]
@@ -1871,8 +1783,6 @@
 	quest.1E414D285E7A5FE2.title: "&cTertium 도구"
 	quest.1E499F94A2A193E1.quest_desc: ["배낭에 용광로 GUI를 추가합니다."]
 	quest.1E7DC8E0493BE99E.quest_subtitle: "티어: &e1"
-	quest.1E81B903137BB62A.quest_desc: ["일반 &2도구&l로는 특히 &r언더가든&7의 위험한 &r몹&7을 다루기에 충분하지 않습니다. \\n\\n저희는 일반 &r방패&7처럼 작동하는 &r클로그럼 방패를 제작할 수 있습니다. \\n\\n하지만 &2잊혀진 자&l에게서 희귀하게 얻을 수 있는 &r전투 도끼&7를 얻어야 합니다."]
-	quest.1E81B903137BB62A.title: "&7클로그럼&r 무기"
 	quest.1E9B2D814F50A265.quest_desc: ["&n&5선풍기&r는 회전시키면 아이템과 개체를 끌어당기거나 밀어내는 데 사용됩니다. 화살표는 향하는 방향을 나타내고 회전 방향은 밀어낼지 끌어당길지를 결정합니다."]
 	quest.1E9BD4B74DAEA9FC.quest_desc: ["벌들을 이 벌집으로 유인하려면 꿀 간식 대신 튀긴 후렴과가 필요합니다."]
 	quest.1E9BD4B74DAEA9FC.quest_subtitle: "엔드에 설치하면 엔더 벌을 유인합니다."
@@ -1930,8 +1840,6 @@
 	quest.1FC7ABEAB5018E79.title: "&4레드스톤&r"
 	quest.1FCC474860587169.quest_desc: ["나중에 나올 제작법을 얻으려면 &6제련로 프리즘&r이 필요할 가능성이 높으며, 걱정하지 마세요. 티어 1 Forge만 있으면 됩니다! \\n\\nJEI에서 Forge에 필요한 각 스탯의 양을 확인할 수 있습니다! 또한 &6블레이즈 가루&r 4개, &8석탄&r 2개, &b아케인 크리스탈&r 1개가 필요합니다. \\n\\n마지막으로, &9엘리멘타리움&r이 필요합니다. 이것은 정글 사원, 사막 피라미드, 해저 유적에서 찾을 수 있습니다!"]
 	quest.1FCC474860587169.title: "&6제련로 프리즘"
-	quest.1FCF946B7BE3C0BD.quest_desc: ["&c유테리움&r 도구는 다이아몬드 도구와 비슷하지만, 무기는 &c썩은 몹&r에게 더 효과적입니다! \\n\\n그들이 만든 것으로 그들에게 더 많은 피해를 줄 수 있습니다! 그걸로 팝 문화 레퍼런스를 12개 정도 만들 수 있을 것 같지만, 생각이 안 나네요any..."]
-	quest.1FCF946B7BE3C0BD.title: "&c유서릭&r 도구"
 	quest.1FD60B7448CED1EB.quest_desc: ["이 &b&l마카우&r 모드는 새로운 유형의 울타리, 문, 그리고 벽을 추가합니다.\\n\\n네, 미늘 철선은 당신을 다치게 할 것입니다.\\n\\n아니요, 당신은 그것들 중 어떤 것도 보통으로는 점프해서 넘을 수 없습니다."]
 	quest.1FD60B7448CED1EB.title: "&b&l마카우의 울타리 및 담장"
 	quest.1FDC8725105D822A.quest_desc: ["주방에는 음식을 담고, 보존하고, 요리할 수 있는 많은 블록이 있습니다! \\n\\n음식을 요리하거나 준비하는 대부분의 블록은 에너지가 필요하므로 전기 설정을 확인하여 자세히 알아보세요!"]
@@ -2105,7 +2013,6 @@
 		"{image:atm:textures/questpics/allthemodium/all_soul.png width:200 height:100 align:center}"
 	]
 	quest.226B8B60AF864FEF.title: "&3바이브라늄 대장장이 형판&r"
-	quest.22739522F0D33D7B.quest_desc: ["우울호박은 호박처럼 생성되고 농사를 지을 수 있습니다.\\n\\n또한 호박처럼 파이를 만들거나 잭오랜턴을 만들 수도 있습니다!\\n\\n호박과는 달리 explosives...으로 만들 수도 있습니다."]
 	quest.2278A98DCDF713D7.quest_desc: ["이제 탱크를 만들 시간입니다! 먼저 건축 블록과 밸브가 최소 1개 필요합니다. 유리와 아이템 IO는 선택 사항입니다.\\n\\n탱크는 건축 블록 틀로 만들어야 합니다. 건축 블록은 투명하거나, 중력의 영향을 받거나, 자연적인 흙 또는 잔디가 아닌 모든 것입니다.\\n\\n돌, 나무 또는 금속과 같은 아이템으로 틀과 모서리를 만들어야 합니다. 유리, 밸브, 아이템 IO는 벽에 배치해야 하며 내부는 비어 있어야 합니다.\\n\\n크기는 13x13x13까지만 가능합니다. 모두 완료되면 밸브를 우클릭하면 'Formed(형성됨)'라고 표시되거나 문제점을 알려줍니다."]
 	quest.2278A98DCDF713D7.title: "&l탱크"
 	quest.227BEFEF59977CC4.quest_subtitle: "장미목 + 티크"
@@ -2230,11 +2137,6 @@
 	quest.24C757B8AA6841F6.title: "진짜 삼지창 만들기"
 	quest.24C9BA6DC32CFAD9.quest_desc: ["석탄은 당신의 첫 번째 진정한 힘의 근원입니다. 석탄이 부족하고 찾을 수 없다면 숯이 더 나은 대안이 될 것입니다."]
 	quest.24C9BA6DC32CFAD9.quest_subtitle: "통나무를 제련하세요"
-	quest.24D38DA8E86DD897.quest_desc: [
-		"가장 작고 약한 &c썩은 몹&r입니다. \\n\\n이들은 하트 5개를 가지고 있습니다. \\n\\n모든 &c썩은 몹&r과 마찬가지로 &2돌부족&r과 &7잊혀진 자&r를 과녁으로 삼고 &c유서릭 파편&r을 드롭합니다."
-		"{image:atm:textures/questpics/undergarden/undergarden_rotling.png width:100 height:100 align:center}"
-	]
-	quest.24D38DA8E86DD897.title: "&c부패귀&r"
 	quest.24E658BA47367A44.quest_desc: ["&n&5밧줄 도르래&r는 블록을 위 또는 아래로 움직일 수 있으며, 블록끼리 접착될 수 있습니다."]
 	quest.24F3E90C14BFD1B4.quest_desc: ["&7&l모던 인더스트리얼라이제이션&r은 이름만큼이나 큰 모드입니다! \\n\\n이것은 여러 티어의 기계를 가지고 있으며 다행히도 &6&l별&r을 얻기 위해 마지막 티어까지 갈 필요는 없습니다."]
 	quest.24F3E90C14BFD1B4.title: "&7&l모던 인더스트리얼라이제이션"
@@ -2348,11 +2250,6 @@
 	quest.2786D5AC19163524.quest_desc: ["이 블록은 당신의 주방 멀티 블록에서 제련 제작법을 활성화합니다!"]
 	quest.2786D5AC19163524.quest_subtitle: "타이머 불필요"
 	quest.2786D5AC19163524.title: "여보, 부엌에 화로가 있어요"
-	quest.278D34BBC13356DF.quest_desc: [
-		"보라색 습지입니다!\\n\\n이곳에는 새까만 버섯과 유독성 혼합물이 널려 있습니다!"
-		"{image:atm:textures/questpics/undergarden/undergarden_ink.png width:200 height:100 align:center}"
-	]
-	quest.278D34BBC13356DF.title: "새까만 버섯 습지"
 	quest.27A0BCE75F198A82.quest_subtitle: "티어: &e1"
 	quest.27A4FA38992448A0.quest_desc: [
 		"플럭스 네트워크는 또한 차원을 넘어서도 아이템을 무선으로 충전할 수 있는 방법을 제공합니다! \\n\\n전력 시스템에 플러그를 부착했다면 &9플럭스 컨트롤러&r를 만들어서 배치해야 합니다.\\n\\n그것을 우클릭하여 인터페이스를 열고 \"무선 충전\" 탭으로 이동합니다. 거기에서 충전 상태를 유지하려는 보관함의 각 섹션을 선택할 수 있습니다. 작동시키려면 하단의 토글 버튼을 눌러 무선 충전을 활성화한 다음 적용을 클릭하세요!"
@@ -2647,14 +2544,10 @@
 	quest.2C04B3BA507D5673.title: "패턴"
 	quest.2C0984E03F308959.quest_subtitle: "분홍색 이페 + 행운"
 	quest.2C2EF4EBB3C9EAE3.quest_subtitle: "티어: &a2"
-	quest.2C387BFA6EE6FDB7.quest_desc: ["&c우테리움 수정&r은 &c부패수&r에게서 &2&l지하정원&r에서 드롭됩니다!"]
-	quest.2C387BFA6EE6FDB7.quest_subtitle: "20"
-	quest.2C387BFA6EE6FDB7.title: "&c유테리움 갑옷"
 	quest.2C4299D33D419AA0.quest_desc: ["&2 &l오버월드&r에 텔레포트 패드를 설치하여 &7 &l채굴 차원&r으로 이동하세요."]
 	quest.2C4299D33D419AA0.title: "&2&l오버월드"
 	quest.2C4ECA4F5B1639F4.quest_desc: ["빛의 밭은 많은 빛을 보여주지는 않지만, 메가 횃불처럼 작동합니다.\\n\\n몹은 주변 설정된 영역에서 생성되지 않습니다. 해당 영역은 약 32 블록 반경입니다."]
 	quest.2C4ECA4F5B1639F4.title: "&f빛의 밭"
-	quest.2C5A7E4CD8B57E08.quest_desc: ["그롱글 &e나무&r는 그롱글생장지 생물 군계에서만 생성되는 키 큰 정글과 같은 &e나무&r입니다! \\n\\n이 &e나무&r는 또한 &e그롱이&r가 생성되는 곳입니다."]
 	quest.2C5D78630C7AD57F.quest_desc: ["범위를 증가시키고, 다른 것에 사용했을 때 다른 동작을 수행합니다."]
 	quest.2C5D78630C7AD57F.quest_subtitle: "더 가까이 오세요!"
 	quest.2C73E3C5113BF2AC.quest_desc: ["삐 삐, 나는 양이야"]
@@ -2673,8 +2566,6 @@
 	quest.2CA3707BEE2E3C0D.quest_subtitle: "다이아몬드 벌에게 네더라이트 블록을 먹이세요"
 	quest.2CA3707BEE2E3C0D.title: "고대 벌"
 	quest.2CA4D7253DA1825F.quest_subtitle: "나무 둥지를 사용하여 생성됨"
-	quest.2CA9394459C24012.quest_desc: ["부패수는 지하정원 전역에서 생성되는 미니 보스입니다."]
-	quest.2CA9394459C24012.title: "부패수 처치"
 	quest.2CB69634F6A6E53E.quest_desc: ["&0어둠의 사원&r은 중앙에서 나오는 거대한 광선 기둥을 고려할 때 놓치기 어렵습니다.\\n\\n&9어둠의 사원&r 중앙에는 &a환경 축전기&r가 있습니다.\\n\\n이것을 사용하여 &d번개 폭탄&r을 포함하여, 우리가 가는 길에 필요한 여러 아이템에 힘을 실어주고 생성할 수 있습니다!"]
 	quest.2CB69634F6A6E53E.title: "&l&0어둠의 사원"
 	quest.2CC56A4F06E53307.quest_desc: [
@@ -2755,11 +2646,6 @@
 	quest.2E37997A065A29F1.quest_subtitle: "티어: &c5"
 	quest.2E51F09F6D9E5EF8.quest_desc: ["이것은 주민 교배기 꿀벌입니다."]
 	quest.2E51F09F6D9E5EF8.quest_subtitle: "농부 + 목장장"
-	quest.2E596B5A4EA2ABF4.quest_desc: [
-		"저 스모그 통풍구가 움직이나요? 아니, 잠깐, 그냥 &3S'모그&r군요! &2모그&r의 가까운 사촌입니다! \\n\\n&2모그&r와 똑같이 행동하지만, 파란색 모구이끼를 드롭할 수도 있습니다."
-		"{image:atm:textures/questpics/undergarden/undergarden_smog.png width:100 height:100 align:center}"
-	]
-	quest.2E596B5A4EA2ABF4.title: "&3S'모그&r"
 	quest.2E68E1D96B25336D.quest_desc: ["&6Abras' Open Commanding Conjure&r가 소환한 악마에 홀린 좀비화 피글린 몇 마리와 싸운 후, 그들이 떨어뜨린 악마 고기를 사용하여 분홍색 분필을 만들 수 있습니다."]
 	quest.2E68E1D96B25336D.title: "&d분홍색 분필"
 	quest.2E6D11A5F5626A6C.quest_subtitle: "티어: &f2"
@@ -2846,9 +2732,6 @@
 	quest.2F8D117F802FEAF0.quest_desc: ["특공대는 경보병입니다.\\n\\n그들은 12개의 하트와 갑옷이 없습니다.\\n\\n그들의 무기는 &d&l리볼버&r와 보조 장비 슬롯에 홀드하는 방패입니다.\\n\\n사망 시 어포테오시스 스탯과 유사하게 다양한 스탯의 리볼버 부품을 드롭합니다!"]
 	quest.2F8D117F802FEAF0.title: "코만도"
 	quest.2F9B0C642A6BE30C.title: "&f철 배낭"
-	quest.2FA0F5B348322095.quest_desc: ["&7클로그럼&r은 &2&l언더가든&r의 철 광석입니다. 모든 곳에 스폰됩니다."]
-	quest.2FA0F5B348322095.quest_subtitle: "14"
-	quest.2FA0F5B348322095.title: "&7클로그룸 갑옷"
 	quest.2FA6B8A1C8713DE0.quest_desc: ["티어 6 또는 마법이 걸린 시드를 키우려면 시드가 자라는 농지 바로 아래에 특정 크럭스가 있어야 합니다."]
 	quest.2FA6B8A1C8713DE0.title: "&5인사늄 경작지"
 	quest.2FB231069D2E4E77.quest_desc: ["각각의 셀은 셀이 &e부품&f으로 &b제작&f되었는지에 따라 결정되는 특정 &e저장량&f을 가집니다.\\n\\n부품 중 첫 번째는 &b1k ME 저장 요소&f이며, 주어진 셀에 대해 &e1024&f '바이트'의 저장 공간을 제공합니다. 자세한 내용은 나중에 설명합니다."]
@@ -2868,8 +2751,6 @@
 	quest.3029E1E133B91ED8.quest_desc: ["&n&5드릴&r은 앞에 있는 모든 블록을 파괴합니다. 연결된 인벤토리가 있다면 아이템이 그 안에 저장됩니다."]
 	quest.3054D016D2EF25FF.quest_subtitle: "금 + 은"
 	quest.3054D016D2EF25FF.title: "호박금 벌"
-	quest.30582B5FBED35FD1.quest_desc: ["&c유테리움&r은 채굴하거나 &c썩은 몹&r에게서 얻을 수 있습니다."]
-	quest.30582B5FBED35FD1.title: "&c유서릭&r"
 	quest.3061B67330367CE2.quest_desc: ["어떻게든 히드라 또는 우르-가스트를 처치했다면 &4파이어리 눈물/피&r를 얻을 수 있습니다. 둘 다 괜찮습니다! \\n\\n이제 &4파이어리 갑옷&r을 만들 수 있습니다. &4파이어리 바이알&r 중 하나로 철 갑옷을 업그레이드하세요.\\n\\n이제 갑옷은 &c네더라이트&r보다 강해졌고, 불행히도 당신을 때리는 사람은 누구든 불이 붙을 것입니다!"]
 	quest.3061B67330367CE2.quest_subtitle: "24"
 	quest.3061B67330367CE2.title: "&4파이어리 갑옷"
@@ -3150,11 +3031,6 @@
 	quest.3525D5DCC3A534D9.title: "&9두더쥐 발톱&r"
 	quest.3531B28F14CF72A2.quest_desc: ["&9황혼의 숲&r 모험에서 처음으로 처치해야 할 보스는 안뜰에서 찾을 수 있습니다.\\n\\n&2나가&r는 여러 개의 마디로 이루어진 초록색 뱀이며, 피해를 입힐수록 마디가 사라집니다.\\n\\n&2나가&r를 처치하면 좋은 아이템이 드롭되고 다음 보스인 리치의 home으로 가는 입구를 얻을 수 있습니다."]
 	quest.3531B28F14CF72A2.title: "&2나가 사냥꾼"
-	quest.353AEEC116A5DEEF.quest_desc: [
-		"고대 바다는 &2&l언더가든&r에 있는 넓게 트인 바다입니다.\\n\\n어떻게 된 건지 오염 물질의 양에도 불구하고 물은 마시기에 안전합니다.\\n\\n또한 물에는 &b정원메기&r와 &b새끼 정원메기&r가 있습니다. 그리고 반짝이 켈프를 잊을 수 없죠!"
-		"{image:atm:textures/questpics/undergarden/undergarden_ancient.png width:200 height:100 align:center}"
-	]
-	quest.353AEEC116A5DEEF.title: "고대 바다"
 	quest.354086C858E10154.quest_desc: [
 		"이제 아기 원자로에서 얻은 사이아나이트가 있으니, 그 폐기물을 유용한 것으로 재처리할 방법을 찾아야 합니다."
 		""
@@ -3227,11 +3103,6 @@
 	quest.361EF9E4973E3522.quest_subtitle: "20"
 	quest.361EF9E4973E3522.title: "&d섀도우 워커 의상"
 	quest.362F4CFD1B8B12B1.quest_desc: ["모든 생물은 마치 용암처럼 에테르 속에서 죽을 것입니다. 재미있게도 양동이에 담을 수는 있습니다! \\n\\n에테르를 얻는 유일한 방법은 에테르 강에서 찾는 것입니다.\\n\\n물이 에테르에 닿으면 싸이오 석영 블록이 생성됩니다!"]
-	quest.36389696767EFB4E.quest_desc: [
-		"메마른 심연은 이름에서 알 수 있듯이 barren... 적대적인 몹과 돌멩이 외에는 아무것도 없습니다. \\n\\n개인적으로 저는 어디에서든 돌멩이를 찾는 것이 더 좋습니다 else..."
-		"{image:atm:textures/questpics/undergarden/undergarden_barren.png width:200 height:100 align:center}"
-	]
-	quest.36389696767EFB4E.title: "메마른 심연"
 	quest.365D4B1DC953D406.quest_desc: ["&7수레&r 발사기는 이름에서 알 수 있듯이 작동합니다. 앞쪽의 &6선로&r에 모든 종류의 &7수레&r를 발사할 수 있습니다. 발사하려면 레드스톤 신호가 필요합니다."]
 	quest.365D4B1DC953D406.title: "&7수레&r 발사기"
 	quest.367E891A50991436.quest_desc: ["&cSevira's Permanent Confinement&r을 사용하여 여러 가지 다른 위더 재료와 약간의 네더라이트를 결합하여 세 개의 위더라이트 가루를 만들 수 있습니다. 이것들로 우리는 최고의 형태의 기초 분필인 검은색 분필을 만들 수 있습니다."]
@@ -3350,11 +3221,6 @@
 	]
 	quest.37EBB8E0D6E5F821.title: "&9호스타일 뉴럴 네트워크&r에 오신 것을 환영합니다!"
 	quest.37F2BE3C2BAF7C2D.quest_desc: ["태그는 Minecraft의 필수적인 부분입니다.\\n\\n태그가 무엇인지 모르는 사람들을 위해 설명하자면, 태그는 동일한 작업을 위해 유사한 아이템을 선택하는 데 도움이 되는 구성 도구 역할을 합니다. 예를 들어, 모든 종류의 판자로 제작대를 만들거나, 모든 종류의 도끼로 나무를 가장 빠르게 벨 수 있습니다.\\n\\n태그로 필터링하려면 아이템을 넣고 그룹에서 태그를 선택하세요. 광물에 철 광석을 사용하는 것과 같습니다."]
-	quest.380D3212D1CBA593.quest_desc: [
-		"중간 크기의 &c썩은 몹&r, &c부패자&r입니다.\\n\\n그들은 20 하트를 가지고 있습니다.\\n\\n모든 &c썩은 몹&r처럼 그들은 &2돌부족&r과 &7잊혀진 자&r를 과녁으로 삼고 &c유서릭 파편&r을 드롭합니다."
-		"{image:atm:textures/questpics/undergarden/undergarden_rotwalker.png width:100 height:200 align:center}"
-	]
-	quest.380D3212D1CBA593.title: "&c부패자&r"
 	quest.3813F5C1760C3A79.quest_desc: ["난폭한 피글린이 여기에 있는 것은 논란의 여지가 있을 수 있지만, 저는 그들을 미니 보스로 생각합니다.\\n\\n그들은 일반 피글린과 함께 요새에서 생성되지만, 중립적이지 않고 적대적입니다. 개인적으로 저는 그 점이 싫습니다. 특히 그들을 때리면 모든 피글린이 당신에게 적대적으로 변하기 때문입니다.\\n\\n그들은 50하트를 가지고 있으며 당신을 때릴 금 도끼를 가지고 있습니다. 보통 금 도끼는 거의 피해를 주지 않지만, 그들이 사용할 때는 어쩐지 엄청납니다!\\n\\n그들은 아무것도 드롭하지 않고 요새의 장애물처럼 행동합니다!"]
 	quest.3813F5C1760C3A79.title: "난폭한 피글린을 죽이세요"
 	quest.38451B61E3FC075B.quest_desc: [
@@ -3503,8 +3369,6 @@
 	]
 	quest.3AF30E1EC163E2E3.quest_subtitle: "다이아몬드 벌에게 사파이어를 먹이세요"
 	quest.3AF30E1EC163E2E3.title: "사파이어 벌"
-	quest.3AF7446592D19FA6.quest_desc: ["&e리가리움&r은 &2&l언더가든&r에서 에메랄드와 같습니다.\\n\\n방어구나 도구로는 만들 수 없지만, 다른 아이템을 얻기 위해 &2스톤본&r과 거래하는 데 사용할 수 있습니다."]
-	quest.3AF7446592D19FA6.title: "&e리가리움&r"
 	quest.3B3BD39BA02DCA13.quest_desc: ["&6휴대용 피스톤&r을 사용하면 공격이 적에게 훨씬 더 멀리 적중합니다! \\n\\n어느 쪽이 이길까요, &6휴대용 피스톤&r 아니면 &7굳건한 부츠&r?"]
 	quest.3B3BD39BA02DCA13.quest_subtitle: "손"
 	quest.3B3BD39BA02DCA13.title: "&6휴대용 피스톤&r"
@@ -3895,8 +3759,6 @@
 		"{image:atm:textures/questpics/immersive/immersive_automated.png width:100 height:100 align:center}"
 	]
 	quest.4104C5D003D4705A.title: "&l&6자동화된 작업대"
-	quest.4141EF8B8C316118.quest_desc: ["&7클로그럼&r은 &2&l언더가든&r의 철입니다.\\n\\n그것은 모두 발견되며 수십 가지의 다양한 제작법에 사용됩니다.\\n\\n심지어 일부 몹도 그것을 드롭합니다!"]
-	quest.4141EF8B8C316118.title: "&7클로그럼&r"
 	quest.4147D247E4D754D0.quest_desc: [
 		"글리치(Gleeches)는 수정 사막에서 생성되는 아주 작은 몹입니다.\\n\\n그들은 끈질기게 당신의 피를 원하며, 심지어 폭력적인 방법도 사용합니다. 다행히도 그들은 단지 4 하트만을 가지고 있습니다!\\n\\n죽을 때 투사체로 던질 수 있는 알을 드롭할 수도 있습니다."
 		"{image:atm:textures/questpics/eternal/starlight_gleech.png width:100 height:100 align:center}"
@@ -4039,7 +3901,6 @@
 	quest.437DB2CE10D33A08.quest_desc: ["이 벌을 잡으려면 &6발광석 둥지&r를 구해서 네더로 가야 합니다!"]
 	quest.437DB2CE10D33A08.title: "발광 꿀벌"
 	quest.437F4945AFBE0825.quest_desc: ["임포터 또는 익스포터를 우클릭하면 메뉴가 나타납니다. 이 메뉴는 주로 필터링을 위한 것으로, 예를 들어 변수 카드가 조약돌로 설정되어 있다면 익스포터는 조약돌만 전송합니다.\\n\\n변수를 넣을 때 변수 왼쪽에 작은 \"+\"가 있는데, 클릭하면 또 다른 GUI가 열립니다. 여기에서 전송 &d무한&r 아이템/액체/에너지를 전송할 수 있도록 전송 비율을 변경할 수 있을 뿐만 아니라 다른 작업도 수행할 수 있습니다.\\n\\n왼쪽 상단에는 설정이 있는데, 이는 대부분 인터페이스 설정과 동일합니다."]
-	quest.43A1BC20BB054A14.quest_desc: ["반짝이 켈프는 고대 바다와 빙해에서 자랍니다.\\n\\n별다른 기능은 없지만 빛나며 파이로 제작할 수 있습니다!"]
 	quest.43A5B83862D9E94C.quest_desc: ["&b불의 눈&r은 &b&l이그니스&r와 싸우기 위해 &b타오르는 경기장&r으로 당신을 데려갈 것입니다."]
 	quest.43A5B83862D9E94C.title: "&b불의 눈&r"
 	quest.43CDC28DC56BB3E2.quest_subtitle: "128,000mb"
@@ -4052,11 +3913,6 @@
 	quest.43F08B510FC1C06F.quest_desc: ["아이템 IO는 탱크 안팎으로 아이템을 전송하는 능력을 제공합니다. 출력 및 입력을 위해 토글할 수 있습니다."]
 	quest.43F08B510FC1C06F.quest_subtitle: "아이템이 오고 가는 곳"
 	quest.43F08B510FC1C06F.title: "아이템 IO"
-	quest.43FD4AEBB9548E57.quest_desc: [
-		"안개줄기 숲은 쪽빛 버섯 습지와 이웃한 생물 군계입니다.\\n\\n물론 파란색이기도 하고 쪽빛 버섯도 있습니다! 더 큰 스모그스템 나무가 있을 뿐입니다!"
-		"{image:atm:textures/questpics/undergarden/undergarden_smogstem.png width:200 height:100 align:center}"
-	]
-	quest.43FD4AEBB9548E57.title: "안개줄기 숲"
 	quest.4407BD7B5F033765.quest_desc: ["또 다른 제작 가능한 &e주문서&r이며, 패턴에 따라 이것은 훨씬 더 비쌉니다. 신비한 천, 금, 그리고 마법이 부여된 책이 필요합니다. 어떤 책인지는 까다롭지 않으며, 단지 마법이 부여되기만 하면 됩니다! \\n\\n10개의 &3주문&r 슬롯이 있으며 엄청난 마나 촉진을 부여합니다!"]
 	quest.4407BD7B5F033765.title: "마법이 부여된 주문서"
 	quest.440B1E1D4951F808.quest_desc: [
@@ -4117,7 +3973,6 @@
 	quest.4564B577CB4EC046.quest_desc: ["수백 마리의 소를 도축하다 보면 &c영원한 익히지 않은 소고기&r를 발견할 수도 있습니다. 광우병에 걸린 소고기가 아니라, &c영원한 익히지 않은 소고기&r 말입니다! \\n\\n&c영원한 익히지 않은 소고기&r는 일반 익히지 않은 소고기처럼 먹을 수 있지만, 소모되지 않습니다! 대신 다시 먹기 전에 재사용 대기시간이 있습니다.\\n\\n(자동 공급 백팩에도 적용됩니다!)"]
 	quest.4564B577CB4EC046.quest_subtitle: "고유한"
 	quest.4564B577CB4EC046.title: "&c영원한 익히지 않은 소고기&r"
-	quest.4568C2F465EDB960.quest_desc: ["늘어진열매는 거의 모든 생물 군계에서 생성될 수 있습니다. 위를 보세요!\\n\\n대부분의 생물 군계 지붕에서 생성되며, 빛나는 열매와 유사하게 그로우합니다."]
 	quest.456B9DD108CF340F.quest_desc: ["더 빠르게 만듭니다."]
 	quest.456B9DD108CF340F.quest_subtitle: "속도 증가!"
 	quest.457CAE66B0FA4CCF.quest_desc: ["다이아몬드 점봉으로 모든 &2바닐라&r 광물을 찾을 수 있습니다. 네더라이트까지 모두 찾을 수 있습니다!"]
@@ -4190,8 +4045,6 @@
 		"이것은 복잡한 모드이므로 가이드가 필요할 수 있지만, 이 퀘스트를 통해 마지막까지 진행할 수 있기를 바랍니다."
 	]
 	quest.46DBCB578DA28296.title: "모던 인더스트리얼라이제이션"
-	quest.46DCB235D3FEDA61.quest_desc: ["철 도구와 유사하게, 이 도구들은 맞은 사람의 속도를 늦춥니다.\\n\\n괭이는 제외하고 말이죠. 하지만 단순한 괭이에 신경 쓰시나요?"]
-	quest.46DCB235D3FEDA61.title: "&b프로스트강철&r 도구"
 	quest.46E6B1600AA8A61E.quest_desc: [
 		"유효한 상위 버전 변환:"
 		"- 몹 스캐너"
@@ -4338,8 +4191,6 @@
 	quest.497AE687B7E95DE8.title: "&a숲의 의식"
 	quest.497D222F74A52DF5.quest_desc: ["이것이 바로 내가 좋아하는 것이지! 철은 매우 일반적이며 초반 게임에 그 갑옷은 엄청나게 좋습니다.\\n\\n좀비와 스켈레톤은 거의 기회가 없습니다!"]
 	quest.497D222F74A52DF5.quest_subtitle: "15"
-	quest.498483750C18FCD6.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_regalium.png width:100 height:150 align:center}"]
-	quest.498483750C18FCD6.title: "&e리가리움&r"
 	quest.499CF9F39CED8899.quest_desc: ["&bIntegerated Dynamics&r(ID)는 보관, 아이템/힘/액체 전송 등을 위해 사용될 수 있는 물류 모드입니다!\\n\\n멘릴 나무는 메네글린 생물 군계에서 찾을 수 있습니다.\\n\\n이 퀘스트는 모드의 몇 가지 기본 개념을 다룰 것입니다. 더 자세히 알고 싶다면 이 퀘스트의 보상으로 주어지는 가이드북을 읽어보세요."]
 	quest.499CF9F39CED8899.quest_subtitle: "멘릴 성장"
 	quest.499CF9F39CED8899.title: "&bIntegerated Dynamics"
@@ -4353,8 +4204,6 @@
 	quest.49D1EA8E812A12F6.quest_desc: ["그것은 그냥 멋진 식물입니다.\\n\\n제가 왜 식물에 관심을 가져본 적이 없는지는 모르겠지만, 갈대는 저에게 멋있습니다. 아마도 물가에 있어서이거나, 솜방망이가 콘도그처럼 생겨서일 수도 있습니다. 이유는 모르겠지만 저는 그것들이 좋습니다."]
 	quest.49DC0BD7DC1B893C.quest_desc: ["심연은 별빛 바다 내부에 있는 깊은 해구입니다. 이 해구들은 -50까지 깊숙이 뻗어 있습니다!\\n\\n심연은 여러 색깔의 돌 레이어로 내벽이 덮여 있으며, 다양한 블록, 이끼, 물고기를 담고 있습니다!"]
 	quest.49DC0BD7DC1B893C.title: "심연"
-	quest.49EB9FB2133E3219.quest_desc: ["고대 갑옷은 &7잊혀진 자&r들이 입는 것이며, 그들에게서 얻을 수 있습니다.\\n\\n하지만 고대 부츠는 없습니다. &7잊혀진 자&r들은 발이 없는 것 같습니다."]
-	quest.49EB9FB2133E3219.title: "고대 갑옷"
 	quest.49EDAA2F57D3BF1D.quest_desc: ["이 퀘스트는 &6AllTheMods Staff&r 또는 AllTheMods 모드팩에서 사용하기 위해 &2커뮤니티 기여자&r가 작성했습니다.\\n\\n모든 &6AllTheMods&r 팩은 &eAll Rights Reserved&r에 따라 라이선스가 부여되므로, 이 퀘스트는 &6AllTheMods Team&r에서 명시적인 허가 없이 공개적으로 배포된 팩에서 사용할 수 없습니다.\\n\\n이 퀘스트는 의도적으로 숨겨져 있습니다. 이 퀘스트가 보인다면 편집 모드에 있는 것입니다."]
 	quest.49EE6D2A3684A510.quest_desc: ["&b얼음 활&r은 전리품 상자에서 무작위로 발견할 수 있으며, 피격 시 10초 동안 속도 감소 III을 가합니다."]
 	quest.49EE6D2A3684A510.title: "&b얼음 활"
@@ -4552,11 +4401,9 @@
 		"- 블레이즈골드"
 		"- 블레이즈 불씨"
 	]
-	quest.4C5CFA45D9B4F6D3.quest_desc: ["쪽빛 버섯은 스모그스템과 가장 친한 친구인 것 같으며 주로 함께 생성됩니다!"]
 	quest.4C647369D976E67E.quest_desc: ["이 &c&l지팡이&r는 3가지 모드가 있습니다: 광선, AOE 또는 큰 폭발이며, Shift + 우클릭으로 각 모드를 변경할 수 있습니다! (모두 폭발을 유발하니 걱정 마세요!) \\n\\n광선은 예고된 대로 작동하며, 당신이 가리키는 곳으로 거대한 광선을 발사하여, 그 경로에 있는 모든 블록과 몹을 파괴합니다! \\n\\nAOE는 당신 앞에 12개의 원형을 소환하며, 각 원형은 조준된 곳으로 폭발성 폭발을 발사합니다. \\n\\n큰 폭발은 가장 재미있는 모드입니다. 단순히 우클릭을 target... 누른 채로 계속 누르고 계세요. 약간의 시간이 걸릴 것이고, 모든 줄이 다 자라면, 해제하세요! \\n\\n쾅! 거대한 핵폭탄이 터질 것입니다! 거대한 영역을 파괴하므로, 당신의 기지 근처에서는 사용하지 마세요. 사실 이러한 모드들을 it... 근처에서 사용하지 마세요."]
 	quest.4C647369D976E67E.title: "&c&l폭발적인 마나 응축"
 	quest.4C77ABCD41383F32.quest_desc: ["&n&5블레이즈 케이크&r는 색채 혼합물을 제작하기 위해 블레이즈 버너를 과열하는 데 사용됩니다."]
-	quest.4C7E006502E30C20.quest_desc: ["이 퀘스트는 &6AllTheMods Staff&r 또는 AllTheMods 모드팩에서 사용하기 위해 &2커뮤니티 기여자&r가 작성했습니다.\\n\\n모든 &6AllTheMods&r 팩은 &eAll Rights Reserved&r에 따라 라이선스가 부여되므로, 이 퀘스트는 &6AllTheMods Team&r에서 명시적인 허가 없이 출시되지 않은 공개 팩에서 사용할 수 없습니다.\\n\\n이 퀘스트는 의도적으로 숨겨져 있습니다. 이 퀘스트가 보인다면 편집 모드에 있는 것입니다."]
 	quest.4C873491F6F0FFAF.quest_desc: [
 		"&d스피릿파이어&r를 사용하여 여러 오버월드 재료를 디 아더월드 종류로 변환할 수 있습니다. &b제3의 눈&r 효과를 받고 세계를 탐험하여 여러 디 아더월드 재료를 찾을 수도 있습니다. 무엇을 찾을지 놀라실 수도 있습니다. 더 쉽게 만들 수 있도록 &d스피릿파이어&r에 던져서 기본 재료를 제작하는 제작법이 있습니다."
 		""
@@ -4628,11 +4475,6 @@
 	quest.4D8190E94851C546.quest_desc: ["전기가 흐르는 &c전선&r (&c전선&r은 &c에너지&r를 운반하며 전기가 흐르는 &c전선&r입니다)에 &6&l스카이훅&r을 사용하면 피해를 입을 수 있습니다.\\n\\n손잡이를 절연 처리하지 않으면 말이죠!"]
 	quest.4D822D92492E1F53.quest_desc: ["&3아프트강그&r는 &3서리 감옥&r에 있는 미니 보스입니다.\\n\\n체력은 800 &4하트&r이며 거대한 도끼로 당신을 공격할 것입니다.\\n\\n일반적인 방식으로 도끼를 휘두르거나, 당신 근처의 땅에 내리찍을 수도 있습니다. 땅에 내리찍으면 경로에 있는 모든 대상에게 피해를 주는 레이저가 생성됩니다. 또한 &e코볼레디에이터&r와 유사한 돌진 공격도 합니다!\\n\\n죽으면 검은색 강철 주괴와 작은 조각, 썩은 살점과 뼈다귀를 드롭합니다."]
 	quest.4D822D92492E1F53.title: "&3아프트강그"
-	quest.4D836B9D9E3B898F.quest_desc: [
-		"&2돌부족&r은 주민과 철 골렘의 완벽한 조합입니다.\\n\\n오른쪽 클릭하여 그들과 거래할 수 있습니다.\\n\\n그리고 그들은 적대적인 몹(또는 그들을 때린 플레이어)과 싸울 것입니다."
-		"{image:atm:textures/questpics/undergarden/undergarden_stoneborn.png width:100 height:150 align:center}"
-	]
-	quest.4D836B9D9E3B898F.title: "&2돌결속&r"
 	quest.4D8B82FBA0FFD49E.quest_subtitle: "티어: &63"
 	quest.4D8C9960BB675221.quest_desc: ["이름이 재미있네요!"]
 	quest.4D98D2123BD5BFB3.quest_desc: [
@@ -4688,11 +4530,6 @@
 	quest.4E2C589C7638390F.title: "&3저주받은 활"
 	quest.4E3355FDCB65BB63.quest_desc: ["&a소환사&r는 Minecraft에서 강력하고 치명적인 미니 보스로 알려져 있습니다. 그래서 당연히 &lIron&r은 훨씬 더 강력하고 치명적인 버전을 추가했습니다! 그리고 네, 이 &e책&r은 둘 다에서 희귀한 드롭으로 나옵니다! \\n\\n10개의 주문 슬롯이 있지만 3개는 이미 사용 중입니다. &a송곳니 타격&r, &a송곳니 보호&r 및 &a벡스 떼&r는 모두 &e책&r과 함께 제공되며 이동할 수 없습니다.\\n\\n또한 &a&l소환&r에 대한 증가 효과를 제공합니다!"]
 	quest.4E3355FDCB65BB63.title: "&a소환의 마도서"
-	quest.4E3D548E5D8D7D26.quest_desc: [
-		"잊혀진 &2&l평야&r는 &2&l언더가든&r의 평원입니다. \\n\\n그곳에는 &2&l나무&r는 없지만 바위, 꽃, 그리고 &2&l몹&r이 풍부합니다!\\n\\n하지만 &7잊혀진 자&r는 생성되지 않습니다. 열정을 망쳐서 죄송합니다."
-		"{image:atm:textures/questpics/undergarden/undergarden_field.png width:200 height:100 align:center}"
-	]
-	quest.4E3D548E5D8D7D26.title: "잊혀진 평야"
 	quest.4E4692C5E5A3D1A9.quest_desc: ["이것은 청동 버전과 동일하게 작동하지만, 액체 전송에 훨씬 효율적이며, 결과적으로 약 2배 더 많은 물이 펌프를 통해 퍼 올려집니다!"]
 	quest.4E4C4C962753B6AB.quest_desc: [
 		"이것은 모던 인더스트리얼라이제이션의 시작입니다. 필요한 모든 청동 기계에 케이싱이 필요할 것입니다."
@@ -4760,11 +4597,6 @@
 	]
 	quest.4F35D04721DFC9FF.quest_subtitle: "아비아르의 원형"
 	quest.4F35D04721DFC9FF.title: "&b우리의 첫 번째 &d의식"
-	quest.4F3B4990BE6C2A4A.quest_desc: [
-		"&7정원 민달팽이&r는 &2&l언더가든&r의 모든 곳에서 발견되는 작고 순수한 민달팽이입니다. \\n\\n그들은 눈 골렘처럼 행동하며, 걸어가는 곳마다 흔적을 남깁니다. 단지 이것은 좀 더 Gooey...입니다.\\n\\n죽을 때 정원 민달팽이 끈적이를 드롭하지만, 그들의 흔적에서 농사를 지을 수 있으니 왜 죽이겠어요!"
-		"{image:atm:textures/questpics/undergarden/undergarden_scintling.png width:150 height:100 align:center}"
-	]
-	quest.4F3B4990BE6C2A4A.title: "&7정원 민달팽이&r"
 	quest.4F5348D0C83C3B0D.quest_desc: ["&3태양광 셀&r은 태양열 압축기를 만드는 데 사용됩니다."]
 	quest.4F5348D0C83C3B0D.quest_subtitle: "태양의 셀"
 	quest.4F5348D0C83C3B0D.title: "태양광 셀"
@@ -4785,8 +4617,6 @@
 		"{image:atm:textures/questpics/immersive/immersive_arc.png width:100 height:100 align:center}"
 	]
 	quest.4F56BFE6E4716F6D.title: "&8&l아크 화로"
-	quest.4F5A2E2A5C7F4837.quest_desc: ["&a잊혀진 주괴&r는 지하 묘지를 통해 얻어야 합니다. 상자를 약탈하거나 &a잊혀진 가디언&r을 처치해야 합니다. \\n\\n또한 지하 묘지 상자에서 발견되는 대장장이 형판도 필요합니다."]
-	quest.4F5A2E2A5C7F4837.title: "&a잊혀진&r"
 	quest.4F66DF6B494BEFF3.quest_desc: ["&8까마귀 깃털&r과 &e횃불딸기&r 그리고 &6발광석&r을 조합하면 &e마법의 지도 집중체&r를 얻을 수 있습니다."]
 	quest.4F66DF6B494BEFF3.title: "&e마법의 지도 깃털"
 	quest.4F7F0A5162D70082.quest_desc: ["혼동하지 마세요. 꽉 찬 &5크리에이티브 &a에너지 큐브&r와 비어 있는 에너지 큐브가 있습니다. \\n\\n&a빈 큐브&r는 에너지 쓰레기통처럼 작동하여 들어오는 모든 에너지를 무효화합니다. \\n\\n&a꽉 찬 큐브&r는 무한 에너지 저장소 역할을 합니다. &a빈 에너지 큐브&r를 만들어야 though...하며, 이는 비쌉니다!\\n\\n&6&lATM의 별&r로 4개의 &a빈 에너지 큐브&r에 에너지를 공급하면 꽉 찬 큐브를 얻을 수 있습니다."]
@@ -4865,11 +4695,6 @@
 	quest.50F1C4521D282C60.title: "불가워크"
 	quest.5103C817381181DE.quest_desc: ["공압 흉갑을 착용한 상태에서도 겉날개를 사용할 수 있습니다."]
 	quest.5103C817381181DE.quest_subtitle: "최대: 1"
-	quest.511144EF336BFAF5.quest_desc: [
-		"안개 첨탑are... 네, 예상하셨다시피! 모든 안개가 나오는 곳입니다! 전부는 아니지만 &2Mogs&r와 &3S'mogs&r의 공을 무시할 수 없습니다. \\n\\n여기에서 물집딸기, 거친 깊은흙, 안개 배출구를 찾을 수 있습니다. 가까이 가지 않는 것이 좋습니다though..."
-		"{image:atm:textures/questpics/undergarden/undergarden_smogspires.png width:200 height:100 align:center}"
-	]
-	quest.511144EF336BFAF5.title: "안개 첨탑"
 	quest.511562EA5811306B.title: "다이아몬드 낚싯대"
 	quest.51162B9185A45BB1.quest_desc: ["이 활은 필기 작업대를 사용하여 주문을 새길 수 있습니다.\\n\\n마나 &9비용&r으로 화살은 주문 화살이 되어 과녁에 주문을 적용합니다.\\n\\n화살이 없으면 0 피해를 주는 주문 화살이 시전됩니다. 마나가 충분하지 않으면 일반 화살이 대신 발사됩니다.\\n\\n&9마법부여자의 활&r은 새겨진 주문의 힘을 증강하는 특별한 증강 화살을 사용할 수도 있습니다."]
 	quest.51236544BFEF487B.quest_desc: ["&e운석&f을 찾아 &b하늘 돌&f을 찾을 시간입니다. 이것들은 땅 위나 지하에 있을 수 있으며, 중앙에 &b신비한 큐브&f를 포함하고 있습니다.\\n\\n이 큐브는 AE2의 특별한 제작 부품을 만드는 회로 인쇄기에 사용되는 모든 종류의 &e프레스&f를 담고 있습니다.\\n\\n운석을 찾는 가장 쉬운 방법은 &e운석 탐지기&r를 제작하는 것인데, 충전기에 나침반을 넣으면 됩니다."]
@@ -4910,7 +4735,6 @@
 	quest.51B24CC5E9332C1E.title: "&d영혼의 복수"
 	quest.51BC981AB4CFAD95.quest_desc: ["미로 파괴자는 미로에서 드물게 발견되는 특별한 곡괭이입니다.\\n\\n이 곡괭이는 미로 벽을 부술 때 다른 모든 곡괭이와 달리 16의 피해를 받는 대신 1의 피해만 받습니다!"]
 	quest.51BC981AB4CFAD95.quest_subtitle: "함정 방, 들어가지 마시오?"
-	quest.51C59FDF0BD11FDF.quest_desc: ["제 생각에 흔들나무의 유일한 정의는 흔들나무 원목과 잎을 가지고 있다는 것입니다. 그것들은 어떤 방향, 크기, 모양으로든 자라는 것 같습니다.\\n\\n흔들나무 숲과 울창한 숲에서 찾을 수 있습니다.\\n\\n그것들은 예쁜 분홍색 잎과 가문비나무와 유사한 갈색 통나무를 가지고 있습니다!"]
 	quest.51DE3157DE3E57B8.quest_desc: [
 		"저장소는 훌륭하지만, 제작되고 무언가로 처리되어야 할 원자재로 막혀 있고 여전히 수동으로 처리해야 한다면 저장 시스템이 무슨 소용이 있겠습니까?"
 		""
@@ -4920,8 +4744,6 @@
 	]
 	quest.51DE3157DE3E57B8.quest_subtitle: "여기 주문이요"
 	quest.51DE3157DE3E57B8.title: "자동 제작"
-	quest.51E2728C5E35A152.quest_desc: ["프로스트강철은 얼어붙은 생물 군계인 프로스트필드, 프로스티 스모그스템 숲, 그리고 아마도 얼음 바다에서 스폰됩니다.\\n\\n이것은 해당 생물 군계에서 깊은돌을 대체하는 쉬버돌에서 스폰됩니다. 쉬버돌은 미끄러워서 약간 느려지게 하는 얼음과 유사하게 작동합니다.\\n\\n작귀의 배에서 작은 조각을 발견할 수도 있습니다!"]
-	quest.51E2728C5E35A152.title: "&b프로스트강철&r"
 	quest.51E554305FFEBA1D.quest_desc: ["&4불타는 지옥장&r은 &4주입된 지옥장&r의 상위 버전입니다. 최대 &a에테르나&r를 &a65&r로 증가시킵니다. 부정적인 마법 부여 단서는 일반 마법 부여에는 약간 좋지 않지만, 대신 더 나은 주입에 사용할 수 있습니다."]
 	quest.51E554305FFEBA1D.title: "&4타오르는 지옥장"
 	quest.51E77B9CD3FB6DEA.quest_desc: ["이것은 필수는 아니지만 저는 매우 유용하다고 생각합니다.\\n\\n두더쥐 발톱은 손으로 사용하는 곡괭이의 티어를 증가시킵니다. 따라서 주먹만으로 철 광석까지 채굴할 수 있습니다!\\n\\n여기에는 돌, 테라코타, 콘크리트와 같은 것들을 채굴하는 것도 포함됩니다. 그리고 손에 든 블록으로도 채굴할 수 있습니다.\\n\\n솔직히 이건 거의 필수입니다."]
@@ -5060,8 +4882,6 @@
 	quest.53F861876B991C36.quest_desc: ["배낭에 주크박스 GUI를 추가합니다."]
 	quest.53F861876B991C36.quest_subtitle: "자, 이제 신나게 즐겨 보자."
 	quest.53F9E5CE7EE6F852.quest_desc: ["생물 포획기를 사용하면 몹을 수송할 수 있습니다. 엔티티 태그를 통해 몹을 블랙리스트에 올릴 수 있습니다."]
-	quest.53FDC6C536E50A1A.quest_desc: ["&b정원메기 새끼&r는 바다에 사는 친근한 물고기입니다.\\n\\n&b정원메기&r보다 작고 바닐라 물고기처럼 행동합니다!"]
-	quest.53FDC6C536E50A1A.title: "&b작은 정원메기&r"
 	quest.540B857F043C24D5.quest_desc: ["바이오 리액터는 바이오연료 발전기에서 만든 바이오연료를 사용하여 FE를 생성합니다."]
 	quest.540B857F043C24D5.title: "바이오 파워"
 	quest.541446863A72B96C.title: "&7일반&r 잉크"
@@ -5446,11 +5266,6 @@
 	quest.5B36DE3826F26963.quest_desc: ["&n&5축&r은 기어의 속도를 변경하지 않고 회전 동력을 전송합니다."]
 	quest.5B46B5BF4ADB2BE9.quest_desc: ["네, 길을 만들 수 있으니 걱정 마세요!"]
 	quest.5B46B5BF4ADB2BE9.title: "&6올더모듐 &5합금 &3삽"
-	quest.5B4B5C148D63ACA1.quest_desc: [
-		"&a잊혀진 미니언&r은 일반 몹처럼 생성되지 않고, 만들어야 합니다. 잊혀진 미니언은 &a잊혀진 주괴 블록&r 위에 잘라낸 Gloomgourd를 놓아서 만들 수 있습니다.\\n\\n잊혀진 미니언은 눈 골렘과 유사하게 행동하며, 절대 당신을 공격하지 않고 대신 적대적인 몹을 공격합니다.\\n\\n잊혀진 미니언은 하트 10개를 가지고 있으며 death... 아무것도 드롭하지 않습니다. 하지만 왜 굳이 죽이려고 하시나요?"
-		"{image:atm:textures/questpics/undergarden/undergarden_minion.png width:125 height:100 align:center}"
-	]
-	quest.5B4B5C148D63ACA1.title: "&a잊혀진 미니언&r"
 	quest.5B52389583A70E66.quest_subtitle: "티어: &c5"
 	quest.5B5FC539BD1F4A73.quest_desc: ["이 파일런은 몹 스폰을 막는 데 특화되어 있습니다.\\n\\n몹 필터를 사용하여 특정 몹의 스폰만 차단하거나, 생명력 없는 필터를 사용하여 모든 몹 스폰을 차단할 수 있습니다!\\n\\n여러 몹 필터를 쌓아서 더 많은 스폰을 차단할 수 있습니다. 또한 몹 스폰을 얼마나 멀리까지 차단할지 작동 영역을 변경할 수 있습니다.\\n\\n생명력 없는 필터를 사용하면 이러한 모든 설정을 무시합니다."]
 	quest.5B910F1389C0B915.quest_desc: [
@@ -5536,11 +5351,6 @@
 		""
 		"{image:atm:textures/questpics/ars/spellbook.png width:200 height:150 align:1}"
 	]
-	quest.5D229FA3A5F92954.quest_desc: [
-		"&4작귀&r는 &2&l언더가든&r의 다른 적대적인 몹과 유사하지만, 이 몹이 떨구는 아이템은 훨씬 유용합니다! \\n\\n작귀는 죽을 때 &7클로그럼&r과 &b서리강철 조각&r을 떨굴 수 있습니다."
-		"{image:atm:textures/questpics/undergarden/undergarden_muncher.png width:100 height:100 align:center}"
-	]
-	quest.5D229FA3A5F92954.title: "&4작귀&r"
 	quest.5D46EEC88D662443.quest_subtitle: "&f9 &c공격 피해"
 	quest.5D4E51471F3939E0.quest_desc: [
 		"능력:"
@@ -5620,12 +5430,8 @@
 	quest.5E4FE420B6D2C97F.title: "&e고급 압축 기능"
 	quest.5E5D5D28D82F6891.quest_desc: ["&l&9X&cy&aC&8r&aa&cf&9t&r는 &l월드 코어&r로 다양한 유리를 추가합니다! \\n\\n걸어 다닐 수 있는 것부터, 발광하는 것, 더 튼튼한 것까지!"]
 	quest.5E5D5D28D82F6891.title: "&l&9X&cy&aC&8r&aa&cf&9t&r 유리"
-	quest.5E63C78CDC44FF95.quest_desc: ["썩은 물집딸기는 던질 수 없지만 발포 폭탄으로 만들면 던질 수 있습니다! \\n\\n더 나아가 폭탄호박을 만들어 모든 곳에 물집딸기를 던지는 TNT처럼 작동하게 할 수도 있습니다."]
-	quest.5E63C78CDC44FF95.title: "폭발물!!!"
 	quest.5E6585F7627247E3.quest_desc: ["인터페이스 또는 익스포트 버스와 같이 지원되는 모든 장치에 상위 버전으로 변환하여 적용하면 &b제작 카드&f를 통해 해당 장치는 필요한 (필터링된) 아이템에 대한 자체 제작 요청을 자동으로 보낼 수 있습니다. 제작 CPU는 플레이어가 요청한 제작에 사용되는 CPU를 점유하지 않도록 이러한 요청에만 응답하도록 설정할 수 있습니다.\\n\\n&e레벨 방출기&f가 제작 카드로 업그레이드되면 주어진 아이템에 대한 제작 작업이 &o진행되는 동안&r 또는 특정 아이템을 &o제작하기&r 위해 신호를 방출하여 제작을 직접 용이하게 하기 위해 레드스톤을 방출하도록 구성할 수 있습니다. 후자는 제작 패턴조차 필요 없이 주어진 아이템을 만드는 데 필요한 유일한 것이 레드스톤 신호인 경우에 적용됩니다."]
 	quest.5E6585F7627247E3.quest_subtitle: "상위 버전으로 변환된 자동화!"
-	quest.5E6D7C1D7957DD4D.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_forgotten.png width:100 height:150 align:center}"]
-	quest.5E6D7C1D7957DD4D.title: "&a잊혀진&r"
 	quest.5E71F8A046C60346.quest_desc: ["누가 당신에게 뉴매틱크래프트가 힘을 생성하는 것이 아니라고 말했나요?\\n\\n&3뉴매틱 다이나모&r를 사용하면 압력을 FE로 전환할 수 있습니다. 툴팁을 읽거나 PNC:R에서 작동 방식에 대해 읽어보세요."]
 	quest.5E71F8A046C60346.quest_subtitle: "압력 = 힘"
 	quest.5E71F8A046C60346.title: "전력 생성 중"
@@ -5735,11 +5541,6 @@
 	quest.5FA9BC0D8476D322.quest_desc: ["배낭 안의 음식으로 당신을 자동으로 먹여줍니다."]
 	quest.5FB29F3F4DF17765.quest_desc: ["때로는 모든 모듈이 한 번에 여러 스택을 이동하는 것을 원하지 않을 수 있습니다. 따라서 모듈 1개만 그렇게 하도록 하려면 증강을 사용하세요! 이것은 상위 버전으로 변환과 함께 스택되지 않으며 though... 사실 그것들을 오버라이드합니다."]
 	quest.5FC92F3794004A98.quest_subtitle: "물결치는 버드나무 + 영혼 나무"
-	quest.5FCA6F5FE97780B7.quest_desc: [
-		"&e그롱이&r는 기술적으로 몹이 아닌 블록입니다. 하지만 너무나 좋아해서 포함하지 않을 수 없었습니다! \\n\\n그롱글 나무에서 생성되며 소음과 빛을 방출합니다! 장식용으로 완벽합니다."
-		"{image:atm:textures/questpics/undergarden/undergarden_gronglet.png width:100 height:100 align:center}"
-	]
-	quest.5FCA6F5FE97780B7.title: "&e그롱이들&r"
 	quest.5FD4FB9D24586B9B.quest_desc: ["&9번개 지팡이&r를 얻으려면 무엇을 해야 할까요? \\n\\n강화된 막대기를 들고 있는 동안 &9번개&r에 맞는 것일까요?\\n\\n제 생각에는 맞는 것 같습니다!\\n\\n일단 &9&l엠리스&r를 얻으면 보조 장비에 들고 마우스 오른쪽 버튼을 누르세요. 결과는 충격적일 겁니다!"]
 	quest.5FD4FB9D24586B9B.title: "&9&l엠리스"
 	quest.5FD6A738754F6013.quest_desc: ["이 퀘스트는 &6AllTheMods Staff&r 또는 &2커뮤니티 기여자&r가 AllTheMods 모드팩에서 사용하도록 제작했습니다.\\n\\n모든 &6AllTheMods&r 팩은 &eAll Rights Reserved&r에 따라 라이선스가 부여되므로, 이 퀘스트는 &6AllTheMods Team&r에서 해제한 공개 팩이 아닌 다른 팩에서 명시적인 권한 없이 사용할 수 없습니다.\\n\\n이 퀘스트는 의도적으로 숨겨져 있습니다. 이 퀘스트가 보인다면 편집 모드에 있는 것입니다."]
@@ -5795,8 +5596,6 @@
 		""
 		"처치 시 떨어뜨린 아이템을 자동으로 훈연합니다."
 	]
-	quest.6124C0E9E419694B.quest_desc: ["&7클로그럼&r 도구를 &a잊혀진 주괴&r와 대장장이 형판으로 상위 버전으로 변환하세요. \\n\\n이것들은 얻을 수 있는 best 도구이며, &2&l지하정원&r 블록에 대한 효율이 이미 적용되어 있습니다. \\n\\n그리고 검과 도끼는 모든 &2&l지하정원&r 몹에게 더 많은 피해를 주지만, &cRot Beast&r와 &a잊혀진 가디언&r에게는 그렇지 않습니다!"]
-	quest.6124C0E9E419694B.title: "&a잊혀진&r 도구"
 	quest.6140EAA6E042EF7C.quest_desc: ["&6&l엔지니어의 스카이훅&r은 도구와 무기 둘 다로 작동합니다.\\n\\n마치 검처럼 몹을 때릴 수도 있고, 기지 주변을 이동하는 데 사용할 수도 있습니다!\\n\\n&c전선&r (&6LV&r, &eMV&r, &5HV&r, 절연 처리된, 헴프, &8강철&r, &4레드스톤&r)에 가까워지면, 우클릭을 홀드하여 부착할 수 있습니다. 그런 다음, 움직여서 &c전선&r을 타고 내려갈 수 있습니다!\\n\\n활성 &c전선&r에서 사용하려면 몇 가지 상위 버전으로 변환이 필요합니다! 높은 회전력 모터, 절연 처리된 혼합된 손잡이, 헤비 임팩트 훅과 같은 상위 버전으로 변환이 필요합니다.\\n\\n2개의 상위 버전으로 변환을 홀드할 수 있습니다."]
 	quest.6140EAA6E042EF7C.quest_subtitle: "부커 잡아!"
 	quest.6140EAA6E042EF7C.title: "&6&l엔지니어의 스카이훅"
@@ -5965,11 +5764,6 @@
 	quest.6451D5022BCB5E7E.quest_desc: ["영원한 스테이크, 아, 잠깐, 모드가 잘못됐네. &c무한한 햄&r은 무한한 식량 근원 역할을 합니다. 뼈에서 모든 고기를 먹으면 잠시 후 재생성됩니다. 배를 더 채우도록 상위 버전으로 변환할 수 있습니다.\\n\\n&c무한한 햄&r의 두 번째 능력은 물약에 재워두는 것입니다. 그렇게 하면 &c햄&r을 먹을 때마다 해당 물약 효과를 얻게 됩니다. 고기를 전부 먹으면 효과는 사라집니다."]
 	quest.6451D5022BCB5E7E.quest_subtitle: "광산 수갱 또는 스트롱홀드에서 발견됨"
 	quest.6451D5022BCB5E7E.title: "&c무한한 햄"
-	quest.647A87E800C703C3.quest_desc: [
-		"단연코 제가 가장 좋아하는 생물 군계입니다! \\n\\n거대한 그롱글생장지 나무가 있는 거대한 초록색 정글입니다. \\n\\n저 나무들에서 &e그롱이&r를 찾을 수 있습니다!"
-		"{image:atm:textures/questpics/undergarden/undergarden_grongle.png width:200 height:100 align:center}"
-	]
-	quest.647A87E800C703C3.title: "그롱글생장지"
 	quest.649167FC31EB916E.quest_desc: ["&3식물성 오일&r은 작물 또는 씨앗을 &3열공압 처리 공장&r에 넣어 만들 수 있습니다."]
 	quest.649167FC31EB916E.quest_subtitle: "더 나은 오일"
 	quest.649167FC31EB916E.title: "식물성 기름"
@@ -6096,7 +5890,6 @@
 	quest.674E2690D66ECD6E.quest_desc: ["뇌우가 칠 때, &a환경 축전기&r에 &a날씨 컨테이너&r를 던져 넣으면 폭풍의 힘을 활용할 수 있습니다.\\n\\n이것을 사용하여, 우리는 번개를 마음대로 제어할 수 있게 해주는 아이템을 생성할 수 있습니다.\\n\\n&6ATM의 별&r을 제작하려면 번개 폭탄이 필요합니다."]
 	quest.674E2690D66ECD6E.title: "&a당신은 &9벼락을 맞았습니다"
 	quest.674F28BCA2E4A3C8.quest_desc: ["아이템을 옮길 때 라우터는 매우 탐욕스러워져서, 닿을 수 있는 모든 아이템을 닥치는 대로 가져가려고 합니다!\\n\\n조절기 가오하를 사용하면 옮기는 양을 제한할 수 있습니다."]
-	quest.6751F2651063B3A5.quest_desc: ["핏빛 버섯은 핏빛 버섯 습지에서 발견할 수 있습니다.\\n\\n핏빛 버섯은 흑단나무처럼 생겼으며 대부분 하얀색이고 일부 블록에만 피 얼룩이 있습니다!"]
 	quest.6754612E9AD4B9C0.title: "원자로 (불타는)"
 	quest.67704F7341EDCC49.title: "&b다이아몬드 배낭"
 	quest.677365A816994C8B.quest_desc: [
@@ -6126,11 +5919,6 @@
 	quest.67940C0774E73217.title: "&e아이템 라우터"
 	quest.679E80EBB9A2AE7E.quest_desc: ["&b유체 라우터&r는 통과하는 &b액체&r를 정렬하고 필터링합니다.\\n\\n필터와 어느 쪽 면으로 설정할지 UI 내에서 설정을 해야 합니다. 설정이 완료되면 들어오는 모든 &b액체&r를 설정된 위치로 보냅니다!"]
 	quest.679E80EBB9A2AE7E.title: "&b유체 라우터"
-	quest.67A2347534269528.quest_desc: [
-		"&9스푸루지&r는 드물게 생성되지만, 일단 생성되면 당신을 짜증나게 할 운명입니다.\\n\\n스푸루지는 당신에게 침을 뱉을 것이고 (역겨운 소리를 낼 것입니다) 당신이 스푸루지를 때리면 아기 피글린처럼 도망갈 것입니다.\\n\\n스푸루지는 죽을 때 깊은돌 돌멩이만 드롭합니다."
-		"{image:atm:textures/questpics/undergarden/undergarden_sploogie.png width:125 height:100 align:center}"
-	]
-	quest.67A2347534269528.title: "&9스푸루지&r"
 	quest.67A46ED73E488CEE.quest_desc: ["&n&5기어쉬프트&r는 레드스톤 신호가 가해지면 회전 방향을 되돌립니다."]
 	quest.67A587F4BAD76C70.quest_desc: ["가장 기본적인 &e주문서&r이며, 가장 저렴하기도 합니다! \\n\\n총 5개의 &3주문&r만 담을 수 있습니다."]
 	quest.67A587F4BAD76C70.title: "약한 일지"
@@ -6223,8 +6011,6 @@
 	]
 	quest.690B89D23134B624.title: "&c무&6지&e개&a색&9 &5분&d필&r"
 	quest.690CFF61CE787D43.quest_desc: ["플라스틱은 &b인더스트리얼 포어고잉&r의 주요 자원이며, 이제 매우 유용한 일부 기계에 액세스할 수 있습니다!"]
-	quest.690DB8BEF80617E5.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_utherium.png width:100 height:150 align:center}"]
-	quest.690DB8BEF80617E5.title: "&c우테리움&r"
 	quest.69201157ECFBB426.quest_desc: ["저는 XP나 어포테오시스 젬을 얻기 위해 &5엔더맨&r 농장을 만들었을 때 항상 이 많은 &3엔더 진주&r를 얻게 되는 것이 싫습니다. (hehe end up, &3엔더 진주&r). 이제 &3엔더 발전기&r로 이 &3엔더 진주&r를 에너지로 사용할 수 있습니다. 훨씬 더 많은 에너지를 얻기 위해 &a엔더의 눈&r을 만들 수도 있습니다!"]
 	quest.69201157ECFBB426.title: "&3엔더 발전기"
 	quest.692183ACBB2AABF7.quest_desc: ["유물은 당신의 &2&lMinecraft&r 세계에서 희귀하게 발견되는 물건입니다! \\n\\n이것들은 &6&lForge&r에서 중앙 슬롯 주변의 칸에 사용할 수 있으며, 티어를 상위 버전으로 변환할수록 더 많이 열립니다! \\n\\n또는 &l&b클리바노&r에서 사용할 수도 있습니다. \\n\\n일부는 크리에이티브 모드에서만 사용할 수 있습니다. 여러분이 OP 아이템을 얼마나 좋아하는지 알고 있으며 추가할 방법을 찾아볼 것입니다!"]
@@ -6390,9 +6176,6 @@
 	]
 	quest.6C1BBA559963B3DF.title: "조그만 &c악마 책"
 	quest.6C2C135B9B7B9402.quest_desc: ["주입은 아이러니하게도 더 나은 마법 부여를 위해 사용되는 마법 부여의 특별한 버전입니다. 적절한 양의 &a에테르나&r, &c콴타&r 및 &5아르카나&r에 도달하면 마법 부여가 주입을 제공합니다. (필요한 레벨을 확인하려면 EMI를 확인하거나 다음 퀘스트를 따르세요.)"]
-	quest.6C4B93FE64BD418D.quest_desc: ["&2&l언더가든&r에 가는 것은 &c&l네더&r에 가는 것과 유사합니다. 차원문을 제작해야 합니다.\\n\\n네더 차원문과 모양과 크기는 동일하지만 흑요석 대신 다양한 종류의 돌 벽돌이 필요합니다. 돌 벽돌, 이끼 낀 돌 벽돌 또는 심층암 벽돌을 사용하세요.\\n\\n일단 형태가 만들어지면, 카탈리스트를 사용하여 작동시킬 수 있습니다."]
-	quest.6C4B93FE64BD418D.quest_subtitle: "차원문 만들기"
-	quest.6C4B93FE64BD418D.title: "지하정원"
 	quest.6C5F9D0D447EFB9C.quest_desc: ["우리가 가진 것이 전부 &l&2바닐라&r라고 생각하셨나요? \\n\\n&6올더모듐 갑옷&r은 더 많은 방어 포인트와 갑옷 강도를 가지고 있으며, &6&l올더모듐&r 퀘스트 페이지에서 읽을 수 있는 마법 및 기타 강화 효과에 대한 향상된 보호 기능도 있습니다!\\n\\n참고로, 이것을 제작하려면 &c네더라이트&r가 필요합니다."]
 	quest.6C5F9D0D447EFB9C.quest_subtitle: "24"
 	quest.6C5F9D0D447EFB9C.title: "&6올더모듐 갑옷"
@@ -6455,7 +6238,6 @@
 		"팁: 황동은 Silent Gear 도구를 만들 때 섬세한 손길 특성을 가지고 있습니다."
 	]
 	quest.6D484150536536B9.quest_subtitle: "네더의 크리스탈린 벌에 미끼 사용"
-	quest.6D4FB6291CA8D1A6.quest_desc: ["안개줄기 나무는 실제 바오밥 나무와 유사하게 밑부분이 훨씬 두껍습니다!\\n\\n그것들은 회색 통나무와 파란색 잎을 가지고 있습니다.\\n안개줄기 숲, 고밀도 숲, 심지어 쪽빛 버섯 습지와 같은 여러 생물 군계에서 찾을 수 있습니다!"]
 	quest.6D54B45CDA70FEAB.quest_desc: ["&b에너지 카드&f는 휴대용 셀 및 무선 터미널(나중에 설명)과 같은 대부분의 충전식 장치에 적용하여 &o해당&r 에너지 버퍼를 늘릴 수도 있습니다."]
 	quest.6D6E07564D8FDD8D.quest_desc: ["&a익스트림 리액터&r는 크기, 효율 등에서 완전히 사용자 지정 가능한 멀티 블록 원자로를 제공합니다.\\n\\n익스트림 리액터 시작에 대해 더 자세히 알아보려면 해당 모드의 퀘스트 챕터를 확인하세요!"]
 	quest.6D6E07564D8FDD8D.quest_subtitle: "사용자 지정이 가능한 원자로!"
@@ -6579,7 +6361,6 @@
 		"그 후부터 셀의 공간 영역 내에 있거나 초기 인코딩에 사용된 것과 동일한 크기의 SCS 내에 포함된 모든 블록은 각각 오버월드 또는 시공간 차원으로 다시 이동할 수 있습니다. 시공간 영역과 SCS 내에 모두 블록이 있는 경우, 이들은 단순히 그에 따라 위치를 교체합니다."
 	]
 	quest.6F3D0A248B5A9CA2.title: "시공 저장 셀"
-	quest.6F416275B6F6D8F0.quest_desc: ["물집딸기는 안개 첨탑에서 생성됩니다.\\n\\n그것들은 매우 혐오스러운 영역에서 자라기 때문에 일부는 썩어서 나타날 것입니다.\\n\\n저는 그것들을 먹는 것을 권장하지 않습니다. 어쩌면 다른 무언가에 유용할 수도 있습니다!"]
 	quest.6F57BE412A7BE84E.quest_desc: ["&9타락한 영혼&r은 2가지 용도로 사용됩니다! \\n\\n1. &l&d티어 4 &6Forge&r를 이용한 제작법. 지금은 걱정할 필요가 없습니다.\\n\\n2. 에델우드 키우기!\\n\\n에델우드 키우기는 에델우드의 묘목 역할을 하며, 이것이 현재 에델우드를 얻는 유일한 방법입니다."]
 	quest.6F57BE412A7BE84E.title: "&9타락한 영혼"
 	quest.6F62B5510FA881CD.quest_subtitle: "기본 조합 주괴"
@@ -6708,11 +6489,6 @@
 	quest.70E4EBA7C9901007.quest_subtitle: "티어: &b4"
 	quest.70ED849A2EB44DEE.quest_subtitle: "티어: &b3"
 	quest.70F7B018CD61E946.quest_subtitle: "짙은 참나무 + 정글"
-	quest.70FD8856BFCD9AEE.quest_desc: [
-		"가장 크고 위험한 &c썩은 몹&r입니다. \\n\\n80개의 하트를 가지고 있는데, 제 생각에는 미니 보스라고 할 수 있을 것 같습니다. \\n\\n모든 &c썩은 몹&r처럼 &2스톤본&r과 &7잊혀진 자&r를 과녁으로 삼고 &c유서릭 파편&r을 드롭합니다."
-		"{image:atm:textures/questpics/undergarden/undergarden_rotbeast.png width:100 height:100 align:center}"
-	]
-	quest.70FD8856BFCD9AEE.title: "&c부패수&r"
 	quest.71055E7BBB337C4D.quest_desc: [
 		"&3&l말레딕투스&r는 &3저주받은 묘비&r를 우클릭하여 발할라, 혹은 북유럽 신화의 지옥에서 되살릴 수 있습니다.\\n\\n그는 50,400 &4하트&r와 거대한 날개를 가지고 있습니다.\\n\\n그는 2개의 &3섬멸자&r로 당신을 휘두르거나, 심지어 그것들로 지면 강타를 하여 충격파를 일으킬 수도 있습니다!\\n\\n그의 날개는 그가 조종하고 더 많은 공격을 할 수 있게 합니다. 그는 당신에게 돌진하여 그의 앞을 가로막는 모든 &3블록&r을 파괴하거나 심지어 공격을 피할 수도 있습니다!\\n\\n그는 공중으로 날아올라 그곳에서 &3저주받은 활&r로 당신을 쏘거나 &3영혼 파쇄기&r로 떨어질 수 있습니다. &3저주받은 활&r은 당신에게 4개의 &3화살&r을 쏠 것입니다. 그의 &3영혼 파쇄기&r로 그는 당신에게 &3팬텀 핼버드&r의 소나기를 퍼부을 것입니다."
 		"{image:atm:textures/questpics/cataclysm/cataclysm_maledictus.png width:125 height:100 align:center}"
@@ -6769,11 +6545,6 @@
 	quest.71C58666D4BC2508.quest_desc: ["부싯돌과 부시처럼 작동합니다!"]
 	quest.71D133BA3EC6F4FD.quest_desc: ["추출기는 바로 아래에 있는 블록 또는 아이템을 \"그로우\"시키고 바로 위에 있는 인벤토리로 이동시킵니다.\\n\\n이것은 여러 유형의 돌과 함께 작동하는 조약돌 발전기, 자수정 발전기, 심지어 다른 것들과 함께 드래곤 알 발전기에도 사용될 수 있습니다!"]
 	quest.71D133BA3EC6F4FD.quest_subtitle: "돌 농사! (기타)"
-	quest.71E1454990DEC451.quest_desc: [
-		"&b정원메기&r는 &b꼬마 정원메기&r보다 더 크고 사나운 버전입니다.\\n\\n떨굼 설정도 없고 양동이에 넣을 수도 없습니다. 그들이 제공하는 것은 오직 고통뿐입니다!"
-		"{image:atm:textures/questpics/undergarden/undergarden_gwib.png width:100 height:100 align:center}"
-	]
-	quest.71E1454990DEC451.title: "&b정원메기&r"
 	quest.71E4FD61787DE299.quest_desc: [
 		"고대 도시에서만 찾을 수 있는 또 다른 아이템은 &6올더모듐 대장장이 형판&r입니다.\\n\\n얻으려면 수상한 점토를 솔질해야 합니다.\\n\\n고대 도시의 바닥에서 찾을 수 있습니다."
 		"{image:atm:textures/questpics/allthemodium/all_clay.png width:200 height:100 align:center}"
@@ -6883,7 +6654,6 @@
 	quest.7395B41685F4BC1A.quest_desc: ["&3플럭스 압축기&r는 전력을 사용하여 엄청난 압력을 생성할 수 있습니다. FE를 펌프로 공급하기만 하면 압력 생성을 시작합니다. 여분의 FE가 충분하다면, 이것이 아마도 압력을 생성하는 가장 쉬운 방법일 것입니다."]
 	quest.7395B41685F4BC1A.quest_subtitle: "힘 = 압력"
 	quest.7395B41685F4BC1A.title: "힘에서 나오는 압력"
-	quest.739601B0C43B239B.quest_desc: ["네, 검은색 염료를 만들 수 있습니다!"]
 	quest.73B73870B29DFAD9.quest_desc: ["우리 중 하나! 우리 중 하나!\\n\\n&e주민 농부의 모자&r는 주민들이 당신을 같은 마을 사람이라고 믿게 하여 외부인 세금을 없애줍니다. 주민과의 거래가 더 저렴해집니다."]
 	quest.73B73870B29DFAD9.quest_subtitle: "머리"
 	quest.73B73870B29DFAD9.title: "&e주민 농부의 모자"
@@ -6925,11 +6695,6 @@
 	quest.74200A48498DD7F8.quest_subtitle: "약 51FE/t를 생성합니다"
 	quest.74297A72584F5D7B.quest_subtitle: "오리나무 + 야생 벚나무"
 	quest.744AC6BD82FC2DEE.quest_subtitle: "&f36 &c공격 피해"
-	quest.744DBE831C120B2F.quest_desc: [
-		"저 바위가 움직이나? 아, 잠깐, 저건 바위가 아니야, &2모그&r야! \\n\\n&2모그&r는 깊은돌 돌멩이로 함께 번식할 수 있으며 죽을 때 더 많은 돌멩이 또는 모구이끼를 드롭할 수 있습니다!\\n\\n모구이끼는 여러 가지 다양한 제작법에 사용될 수 있습니다!"
-		"{image:atm:textures/questpics/undergarden/undergarden_mog.png width:100 height:100 align:center}"
-	]
-	quest.744DBE831C120B2F.title: "&2멍&r"
 	quest.745E616E97838D2E.quest_desc: ["&l잠깐!&r 동물 대량 학살을 멈추세요. PETA에서 타협안을 제시한 것 같습니다. 무고한 동물을 죽이는 것을 멈추면 그들이 &5크리에이티브&4 피 드롭&r을 줄 것입니다! \\n\\n이것으로 &4피&r가 필요한 모든 컨테이너를 무한히 채울 수 있습니다!\\n\\n이것을 제작하려면 &b끈기의 약속&r 4개, &6&lATM의 별&r 1개, 그리고 &4피&r로 가득 채워야 하는 다른 아이템 4개가 필요합니다."]
 	quest.745E616E97838D2E.title: "&5&l크리에이티브 &4피 드롭"
 	quest.7464CA1290B3474B.quest_desc: [
@@ -7015,8 +6780,6 @@
 	quest.75FE0B514448865B.title: "&l업그레이드"
 	quest.76062D375E4CC8DD.quest_desc: ["필터와 라운드 로빈을 살펴봤으니, 이제 둘 다 살펴보겠습니다! 이것은 신비농업 시드 제작 시처럼 아이템을 선택한 순서대로 유지하는 데 유용합니다!"]
 	quest.76071C22A73A2026.title: "&c터튬 경작지"
-	quest.7617737FC179EA1A.quest_desc: ["&b프로스트강철&r 갑옷은 다이아몬드 갑옷보다 약간 성능이 떨어지지만, 밀치기 저항을 크게 제공합니다.\\n\\n하지만 속도 감소 디버프도 주는데, 움직임이 둔해질 것 같네요!"]
-	quest.7617737FC179EA1A.title: "&b서리철&r 갑옷"
 	quest.761D21C6FBD13EE1.quest_subtitle: "다이아몬드 벌에게 페리도트를 먹이세요"
 	quest.761D21C6FBD13EE1.title: "페리도트 벌"
 	quest.762581CAE5F5DDC1.quest_desc: [
@@ -7132,8 +6895,6 @@
 		"- 텔레포터 떨굼"
 		"- 즉시 파괴"
 	]
-	quest.788A7A2F1F438B64.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_cloggrum.png width:100 height:150 align:center}"]
-	quest.788A7A2F1F438B64.title: "&7클로그럼&r"
 	quest.789AF6D0A6321945.quest_desc: [
 		"단연코 가장 중요합니다! 가장 강력합니다! 가장 &l&3위험한&r 아티팩트입니다!"
 		"{@pagebreak}"
@@ -7234,11 +6995,6 @@
 	quest.79C1105A84B8BF8F.title: "변수 카드"
 	quest.79C4CF8D7312FC28.quest_desc: ["바닐라가 얻을 수 있는 최고! &5네더라이트&r! 걱정 마세요. 대장장이 형판은 필요 없고, &5네더라이트&r만 많이 있으면 됩니다. \\n\\n5 틱마다 아이템 하나를 제련하므로 매 &5Second&r마다 4개의 아이템이 제련됩니다. 네, 더 이상 S.P.S.(제련 당 &5Second&r)가 아니라 S.P.S.(초당 제련)입니다. \\n\\n&d흑요석 화로&r로 제작... 잠깐, 이게 최종 화로가 아닌가요?"]
 	quest.79C4CF8D7312FC28.title: "&5네더라이트 화로&r"
-	quest.79C652E3FCB88550.quest_desc: [
-		"&5우울두꺼비&r는 기술적으로 패시브이지만 당신에 대한 방어 메커니즘을 가지고 있으므로 저는 그들을 중립으로 간주합니다! \\n\\n맞으면 잔류형 물약과 유사한 효과를 드롭합니다. \\n\\n죽으면 다리(매우 맛있습니다)와 가죽을 드롭할 수 있습니다. \\n\\n또한 우울호리병박으로 번식할 수도 있습니다!"
-		"{image:atm:textures/questpics/undergarden/undergarden_gloomper.png width:100 height:100 align:center}"
-	]
-	quest.79C652E3FCB88550.title: "&5우울두꺼비&r"
 	quest.79D2617E01481281.quest_desc: ["AE2를 시작하려면 &b서투스 석영&f이라고 하는 모드의 중요한 자원을 채굴해야 합니다. 서투스 석영 &e가루&f와 &e수정&f을 채굴할 수 있는 운석에서 서투스 석영 수정을 찾을 수 있습니다."]
 	quest.79D2617E01481281.title: "커투스 석영"
 	quest.79D3055DE0EEA6B0.quest_desc: ["&d&l아르스 엘리멘탈&r &cFire 갑옷&r!"]
@@ -7407,7 +7163,6 @@
 	quest.7CF13A4941F608E5.quest_desc: ["일반 유리부터 유리판, 심지어 모자이크까지!"]
 	quest.7CF13A4941F608E5.title: "&l&b금 간&r 유리"
 	quest.7CFA92CC48D1E7E3.quest_subtitle: "티어: &c5"
-	quest.7CFEE836C68B3903.quest_subtitle: "&f7.5 &c공격 피해"
 	quest.7D0AE6FCB0996218.quest_subtitle: "티크 + 이페"
 	quest.7D1A27CBF1508712.quest_desc: ["&3눈의 여왕&r은 빙하 생물 군계 내의 &b오로라 궁전&r에 살고 있습니다.\\n\\n빙하 생물 군계에 들어가려면 우두머리 예티를 처치해야 합니다.\\n\\n왕좌를 빼앗기면 트로피를 포함한 엄청난 양의 전리품을 드롭할 것입니다!"]
 	quest.7D1A27CBF1508712.title: "&3눈의 여왕 &e트로피"
@@ -7456,11 +7211,6 @@
 	quest.7E13007340A818C5.quest_desc: ["이것은 별빛 충전기용 1티어 기둥 덮개입니다."]
 	quest.7E13007340A818C5.title: "1티어 별빛 충전기 기둥 덮개"
 	quest.7E39FB9F3E973009.title: "에테르 가스"
-	quest.7E3DA4168D352B42.quest_desc: [
-		"이것이 마지막 버섯 늪지대라는 것을 약속합니다! \\n이 버섯들은 꽤 평범해 보이지만, 핵심은 그것들로부터 나오는 것에 있습니다!\\n\\n베일입니다! 확실히 유용한 장식 블록입니다."
-		"{image:atm:textures/questpics/undergarden/undergarden_veil.png width:200 height:100 align:center}"
-	]
-	quest.7E3DA4168D352B42.title: "장막 버섯 습지"
 	quest.7E4367252A39BE6C.quest_desc: ["&c&l파와&r는 힘에 관한 것입니다! &5&lMekanism&r 또는 &l인더스트리얼 포어고잉&r과 같은 다른 모드의 기계를 사용하기 위해 FE와 같은 힘을 생성합니다! \\n\\n제작해야 할 다양한 티어가 있으며 물론 &6&l별&r을 위해 마지막 티어가 필요합니다!"]
 	quest.7E4367252A39BE6C.title: "&c&l파와"
 	quest.7E49C985A0433B20.quest_desc: ["&d&lArs Nouveau&r는 매우 재미있는 마법이 걸린 모드이며, 자체적인 나무 세트를 제공합니다! \\n\\n아치나무는 대부분의 생물 군계, 특히 아치나무 생물 군계에서 생성되는 5가지 다른 색상의 나무로 제공됩니다!"]
@@ -7799,7 +7549,6 @@
 	task.38B6F45109CB033A.title: "AllRightsReserved"
 	task.38E166AC8F55D42E.title: "업그레이드"
 	task.38E290AC5E011888.title: "ME 조밀 스마트 케이블"
-	task.39194D9CDF673768.title: "AllRightsReserved"
 	task.391AB5CA0E5C35FD.title: "라텍스와 플라스틱에 대한 이해"
 	task.395D321BFFDB098A.title: "정션 선로"
 	task.39702880D9133E3E.title: "양털"
@@ -7864,7 +7613,6 @@
 	task.49F387C7EAD579A2.title: "마카우 완료됨"
 	task.49F46466DB8EDD61.title: "철 상자"
 	task.4A6ADD52B113E3CA.title: "잎 절단 벌"
-	task.4AA225E5056787B8.title: "AllRightsReserved"
 	task.4AEB792F6A939B3A.title: "AllRightsReserved"
 	task.4B13D48FF9D2530E.title: "XyCraft 조명"
 	task.4B274207A9646FE9.title: "농부의 기쁨"

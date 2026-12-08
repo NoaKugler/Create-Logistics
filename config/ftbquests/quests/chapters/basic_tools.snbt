@@ -575,23 +575,6 @@
 		}
 		{
 			dependencies: ["5151CDD8FCDE7A07"]
-			id: "7CFEE836C68B3903"
-			optional: true
-			rewards: [{
-				id: "28898D7B2B50943C"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				id: "6ACBFDD957AE32EB"
-				item: { count: 1, id: "undergarden:utherium_sword" }
-				type: "item"
-			}]
-			x: -0.5d
-			y: 5.5d
-		}
-		{
-			dependencies: ["5151CDD8FCDE7A07"]
 			id: "7EDF2CC08FC774F9"
 			optional: true
 			rewards: [{
@@ -873,7 +856,7 @@
 			}]
 			tasks: [{
 				id: "30921D2007B35206"
-				item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:swamp_silver_pickaxe)item(aquaculture:neptunium_pickaxe)item(deeperdarker:resonarium_pickaxe)item(undergarden:utherium_pickaxe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:swamp_silver_pickaxe)item(aquaculture:neptunium_pickaxe)item(deeperdarker:resonarium_pickaxe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -890,7 +873,7 @@
 			}]
 			tasks: [{
 				id: "735F8BA70FBE24BF"
-				item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:froststeel_pickaxe)item(undergarden:cloggrum_pickaxe)item(eternal_starlight:thermal_springstone_pickaxe)item(eternal_starlight:glacite_pickaxe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:thermal_springstone_pickaxe)item(eternal_starlight:glacite_pickaxe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -907,7 +890,7 @@
 			}]
 			tasks: [{
 				id: "63EB4BCA531A9F2A"
-				item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:forgotten_pickaxe)item(deeperdarker:warden_pickaxe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(deeperdarker:warden_pickaxe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -0.5d
@@ -1123,7 +1106,7 @@
 			}]
 			tasks: [{
 				id: "20210147BF5613E5"
-				item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:thermal_springstone_sword)item(eternal_starlight:swamp_silver_sword)item(eternal_starlight:shattered_sword)item(eternal_starlight:energy_sword)item(undergarden:froststeel_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:thermal_springstone_sword)item(eternal_starlight:swamp_silver_sword)item(eternal_starlight:shattered_sword)item(eternal_starlight:energy_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -1174,7 +1157,7 @@
 			}]
 			tasks: [{
 				id: "04048BE5351DB782"
-				item: { components: { "ftbfiltersystem:filter": "or(item(deeperdarker:resonarium_sword)item(undergarden:forgotten_sword)item(undergarden:cloggrum_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(deeperdarker:resonarium_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 2.0d

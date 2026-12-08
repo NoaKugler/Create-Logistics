@@ -48,7 +48,6 @@
 	chapter.5C764279146E5E66.title: "Mystical Agriculture"
 	chapter.5D045EF1AB73DF70.title: "Tenaga Dasar"
 	chapter.5E31DF282998B992.title: "PneumaticCraft"
-	chapter.65A95C2312976E49.title: "The Undergarden"
 	chapter.69299302373C4CBC.title: "Integrated Dynamics"
 	chapter.6AEC23C6D526F362.title: "Eternal Starlight"
 	chapter.6AEDA2F9BEB57759.title: "Ars Nouveau"
@@ -159,8 +158,6 @@
 	quest.00B7DD3AFC94B037.quest_subtitle: "Beech + Alder"
 	quest.00C95A190BE2CBF9.quest_desc: ["Untuk mendapatkan &#994ABAStyrene&r, kamu harus mereaksikan &#C2C969Iron Dust&r dengan &#69C9B6EthylBenzene&r dan Uap (Steam). &#69C9B6EthylBenzene&r adalah produk dari penyulingan &#CDCF95Steam Cracked Naptha&r."]
 	quest.00C95A190BE2CBF9.title: "Penyulingan Tingkat Lanjut"
-	quest.00CB8D60E7831A57.quest_desc: ["Catacomb adalah struktur bawah tanah masif yang terbuat dari Depthrock Brick. Terkadang ada bagian yang mencuat ke permukaan tanah yang bisa kamu temukan. \\n\\nDi dalam labirin raksasa ini terdapat &7Forgottens&r, peti tersembunyi, dan sang bos: &aForgotten Guardian&r. \\n\\nSemoga kamu sudah bersiap menghadapinya!"]
-	quest.00CB8D60E7831A57.title: "Catacombs"
 	quest.00D7BCC68D971A53.quest_desc: ["Makhluk hidup di sekitar akan dilacak secara otomatis, bahkan menembus dinding. Jika itu adalah mob agresif, kamu akan mendapat peringatan saat mereka membidikmu."]
 	quest.00D7BCC68D971A53.quest_subtitle: "Maks: 1"
 	quest.00D80AA4CDD8335C.quest_desc: ["&6&lPriest&r tidak cukup &6Suci&r untukmu? Kamu bisa Craft &6Lightbringer Chestplate&r! \\n\\nPertama, kamu perlu &6Priest Robes&r yang bisa di-Craft. \\n\\nKamu butuh 3 &bMithril Weave&r yang dibuat dari &bMithril&r dan Rantai. \\n\\nLalu, kamu harus mendapatkan &dDivine Soulshard&r dan kamu bisa Craft &6Chestplate&r-nya. \\n\\n&6Chestplate&r ini punya Armor Points yang sama dengan &6Priest Robes&r, tapi yang lainnya jadi jauh lebih baik! \\n\\nKamu dapat Armor Toughness, Knockback Resistance, dan tentu saja lebih banyak &3Spell Power&r dan Mana."]
@@ -236,8 +233,6 @@
 	quest.01A90E2541C91DB2.title: "&8Machine Upgrades"
 	quest.01AFC11EAAB6CB3B.quest_desc: ["&eBone Reptile Armor&r terbuat dari &eKoboleton Bone&r, &eAncient Metal&r, dan untuk Helm-nya menggunakan &eKobolediator Skull&r. \\n\\nArmor ini tidak memiliki kemampuan spesial, tapi memberikan statistik yang sangat bagus untuk harga yang tergolong murah!"]
 	quest.01AFC11EAAB6CB3B.title: "&eBone Reptile Armor"
-	quest.01B13BBB41BBB460.quest_desc: ["&cUtherium Armor&r memiliki statistik yang sama dengan Armor Netherite! \\n\\nTanpa perlu menggunakan Smithing Template!"]
-	quest.01B13BBB41BBB460.title: "Armor &cUtherium&r"
 	quest.01B2DDD81065B4EF.quest_subtitle: "Jungle + Cherry"
 	quest.01C169A7FA424F6E.quest_subtitle: "Tingkat: &a2"
 	quest.01C5D8357D8B0D62.quest_desc: ["Jika kamu tahu cara kerja Detector Rail, maka Module ini akan sangat mudah dimengerti. \\n\\nIntinya, jika item tertentu ada di dalam Router, ia akan memancarkan sinyal Redstone. \\n\\nDi dalam Module ini, kamu bisa mengatur item apa yang dideteksi, dari arah mana sinyal berasal, dan seberapa kuat sinyalnya."]
@@ -414,9 +409,6 @@
 	quest.041365A540BF5A03.title: "&7Dictionary"
 	quest.041CDB45450A67E0.quest_subtitle: "Padukan (Alloy) Telur Spawn Platinum Bee dengan Telur Spawn Ancient Bee"
 	quest.041CDB45450A67E0.title: "Duratium Bee"
-	quest.041ED280691BB05D.quest_desc: ["&9Froststeel&r adalah bijih (Ore) yang umum ditemukan di biome dingin dalam dimensi &2&lUndergarden&r. "]
-	quest.041ED280691BB05D.quest_subtitle: "18"
-	quest.041ED280691BB05D.title: "&9Froststeel Armor"
 	quest.0436DF3308681913.quest_desc: [
 		"Duduk di Tahta tergeletak sisa-sisa &4&lRaja&r masa lalu. Tapi begitu kamu mendekat dan menyentuh mereka, kamu akan melihat mereka bangkit kembali; &4&lRaja&r tidak lagi mati! Tapi hanya pembunuhan yang akan membuatnya tetap hidup... dan kamu adalah makhluk hidup terdekat. \\n\\n&4&lThe Dead King&r adalah Boss tersulit, dia punya 400 &cHeart&r dan satu-satunya yang punya Boss Bar (dan musik). Dia bisa pakai berbagai &3Spell&r dari kelas mana pun, &2Poison Arrow&r dari &2Nature&r sampai &6Blight&r dari &6Holy&r bahkan &aFang&r dari &aEvokation&r! Dia juga bisa teleport, memanggil yang mati, dan memukulmu dengan &4Blood Staff&r. \\n\\nKalau kamu bisa membunuhnya dia akan menjatuhkan &3Scroll&r berbagai jenis, &7Blank Rune&r, dan mungkin menjatuhkan &4Blood Staff&r dan Necronomicon."
 		"{image:atm:textures/questpics/iron_spells/spells_king.png width:100 height:200 align:center}"
@@ -517,11 +509,6 @@
 		"{image:atm:textures/questpics/forbidden/forbidden_tier1.png width:100 height:100 align:center}"
 	]
 	quest.050CD33E92601651.title: "&l&3Tier 2 &6Forge"
-	quest.050D8480EE9D8E62.quest_desc: [
-		"Wigglewood Forest adalah hutan seperti hutan lainnya. \\n\\nHanya saja pohon-pohon di sini suka tumbuh sesuka hati."
-		"{image:atm:textures/questpics/undergarden/undergarden_wiggle.png width:200 height:100 align:center}"
-	]
-	quest.050D8480EE9D8E62.title: "Wigglewood Forest"
 	quest.05113AC92BC1B192.quest_desc: [
 		"&a&lHydra&r adalah salah satu monster paling tangguh yang ditawarin &b&lIce &fdan &cFire&r. \\n\\nMereka bisa Hijau, Teal, atau Merah. Semuanya Kadal Berkepala 3 tanpa tangan atau kaki. \\n\\n&a&lHydra&r punya lebih dari 450 &4Hearts&r tapi cuma 2 &7Armor Points&r. \\n\\nMereka punya lumayan banyak Serangan, yang paling simpel ya Gigitan. Mereka juga bisa pake &aNapas Racun&r di depan mereka, mirip kayak &dNapas Naga&r. Yang paling bahaya itu pas mereka pake &aBisa&r-nya, yang bikin Serangan lain mereka sekarang kasih efek &aRacun&r! \\n\\nPas kena Damage yang cukup banyak, &a&lHydra&r bakal kehilangan Kepala. Kecuali mereka lagi &cTerbakar&r, Kepala yang hilang bakal numbuh 2 lagi. Makin banyak Kepala, makin besar Damage yang mereka bisa kasih... ayo kita cegah itu! Karena Regenerasi itu juga mereka sembuh dari hampir semua Damage yang mereka terima, jadi kamu pasti butuh &cApi&r! \\n\\nNgomong-ngomong, mereka bisa punya sampai 9 Kepala. Udah gue bilang bawa &cApi&r kan?"
 		"{image:atm:textures/questpics/iceandfire/iaf_hydra.png width:200 height:100 align:center}"
@@ -647,11 +634,6 @@
 	quest.06B6786122F3DAF9.quest_subtitle: "Tidur hanya untuk yang lemah"
 	quest.06B6786122F3DAF9.title: "&e&lPerilaku (Behavior)"
 	quest.06B85804163DD18B.quest_desc: ["Soaryn Box (Soaryn adalah pembuat mod XyCraft) adalah peti khas dari XyCraft.\\n\\nPeti ini tidak akan menjatuhkan isinya saat bloknya dihancurkan! Kira-kira apa ya fungsi kotak-kotak di atasnya?"]
-	quest.06D13E319C26C949.quest_desc: [
-		"Blood Mushroom Bog adalah rumah bagi Jamur Darah raksasa. \\n\\nDarah membuatku tidak nyaman, jadi aku akan mempersingkat deskripsi ini."
-		"{image:atm:textures/questpics/undergarden/undergarden_blood.png width:200 height:100 align:center}"
-	]
-	quest.06D13E319C26C949.title: "Blood Mushroom Bog"
 	quest.06EA86F9F6C9DECF.quest_subtitle: "Plum + Peach"
 	quest.06EAA74E0A10CBB6.quest_subtitle: "Jangkauan: &b36&r Blok"
 	quest.06EAA74E0A10CBB6.title: "&9Imperium Pemacu Pertumbuhan"
@@ -671,11 +653,6 @@
 	quest.070CAEAD49B8DBA3.title: "&5&lCreative &7Compressed Iron Blocks"
 	quest.070F8045CC14B50D.title: "Draconic Projectile Penetration Module"
 	quest.072FBEB0F6F1BC48.quest_desc: ["Digunakan untuk menghubungkan Drawer ke Controller dan untuk menghubungkan antar Ender Drawer.\\n\\nUntuk menghubungkan Drawer ke Controller, klik kanan blok Controller untuk memulai konfigurasi. Klik kanan pada Drawer akan menambahkannya ke jaringan.\\n\\nMemegang alat ini akan menunjukkan Drawer mana saja yang sudah terhubung ke Controller."]
-	quest.073BA8470EA37A00.quest_desc: [
-		"Lautan lainnya, hanya saja yang satu ini jauh lebih dingin."
-		"{image:atm:textures/questpics/undergarden/undergarden_icey.png width:200 height:100 align:center}"
-	]
-	quest.073BA8470EA37A00.title: "Icy Sea"
 	quest.0741FABE57CA1A7D.quest_desc: ["&9Hippocamtus&r adalah prajurit kuda laut perkasa yang menjaga &9Acropolis&r. \\n\\nMereka mengenakan banyak armor dan memegang Tombak serta Perisai. \\n\\nMereka punya 85 &4HP (Darah)&r dan 18 Poin Armor. \\n\\nPerisai mereka akan menahan serangan dan tombak mereka digunakan untuk menghabisimu. Mereka bisa mengayun, menusuk, bahkan melakukan jurus spesial yang akan mengunci posisimu sementara mereka menusukmu berkali-kali. \\n\\nSama seperti &9Cindaria&r, mereka akan menjatuhkan &9Lacrima&r."]
 	quest.0741FABE57CA1A7D.title: "&9Hippocamtus"
 	quest.074EC1E636CD6605.quest_desc: ["&cNetherite Armor&r adalah set terbaik yang bisa kamu dapatkan di &l&2Vanilla&r. Poin Armor-nya sama dengan &bDiamond&r, tapi memiliki Armor Toughness yang lebih tinggi. \\n\\nMungkin karena kamu butuh &bDiamond&r untuk membuatnya!"]
@@ -780,7 +757,6 @@
 	quest.08CE14FFED813992.quest_subtitle: "13 Blok Pink Tua Basah"
 	quest.08D1CC753F6B4283.quest_desc: ["Elder Guardian sempat dianggap sebagai Bos ketiga Minecraft sebelum adanya Warden, tapi aku menganggapnya sebagai Minibos. \\n\\nElder Guardian muncul di Ocean Monument. Ada tiga dari mereka yang muncul di sana dan akan memberikan efek Mining Fatigue kepada siapa pun di sekitarnya. \\n\\nJika kamu menginginkan harta karun di Ocean Monument, kamu harus menemukan dan membunuh mereka! (Tips: Aku selalu menemukan 1 di ruangan atas, 1 di sisi kiri jauh, dan 1 di sisi kanan jauh!) \\n\\nMereka punya 80 HP dan menyerang seperti Guardian normal, yaitu dengan Laser dan Thorns! \\n\\nSaat mati mereka akan menjatuhkan: Sponge, Prismarine, dan jatah makan siang mereka..."]
 	quest.08D1CC753F6B4283.title: "Kalahkan Elder Guardian"
-	quest.08D9C809CF4062E8.quest_desc: ["Makan mentah, panggang, atau tusuk seperti sate. \\n\\nApa sih yang nggak bisa dilakukan dengan Underbean!"]
 	quest.08DB91D079C5B715.quest_subtitle: "Red Maple + Mahogany"
 	quest.08DDE018A804BFE7.quest_desc: ["&d&lEnrichment Chamber&r bakal &dEnrich &eItem&r yang lewat di dalamnya. Tinggal taruh &eItem&r di &4Slot Merah&r dan hasil &dEnriched Item&r bakal keluar di &9Slot Biru&r. \\n\\nApa sih &dEnriched Item&r itu? Atau apa yang terjadi pas &eItem&r di-&dEnrich&r? Antara kita dapat lebih banyak item dari bahan dasarnya atau ngerubah &eItem&r itu sendiri! \\n\\nKita bisa dapat 2 Dust dari 1 Ore. Kita bisa dapat lebih banyak Dye dari satu Bunga. Kita bahkan bisa ngerubah fase &6Copper&r atau bersihin &2Lumut&r dari &7Cobblestone&r! \\n\\nDengan Tier &d&lEnrichment Chamber&r yang lebih tinggi, kita dapat slot lebih banyak buat &dEnrich&f banyak &eItem&r sekaligus. \\n\\nKita juga dapat fitur Auto-Sort lewat tombol ini! Kita bisa atur supaya tumpukan &eItem&r dibagi rata ke tiap slot biar &d&lMesin&r-nya lebih efisien."]
 	quest.08DDE018A804BFE7.quest_subtitle: "Hancurkan Raw Ore jadi Dust"
@@ -877,11 +853,6 @@
 		"- Penghapus Debuff"
 		"- Penghancuran Mental"
 	]
-	quest.0A0A991BAC99092C.quest_desc: [
-		"Indigo Mushroom Bog adalah rawa yang jauh lebih padat dibanding Blood Mushroom Bog. \\n\\nTentu saja ada Jamur Indigo, tapi juga ada Pohon Smogstem Kecil dan kolam Virulent Mix. Penasaran apa fungsinya..."
-		"{image:atm:textures/questpics/undergarden/undergarden_indigo.png width:200 height:100 align:center}"
-	]
-	quest.0A0A991BAC99092C.title: "Indigo Mushroom Bog"
 	quest.0A11725B41AB45F6.quest_desc: ["Quest ini ditulis oleh &6Staf AllTheMods&r, atau &2Kontributor Komunitas&r untuk digunakan dalam Modpack AllTheMods. \\n\\nKarena semua pack &6AllTheMods&r dilisensikan di bawah &eAll Rights Reserved&r, quest ini tidak diperbolehkan untuk digunakan dalam pack publik mana pun yang tidak dirilis oleh &6Tim AllTheMods&r tanpa izin eksplisit. \\n\\nQuest ini sengaja disembunyikan; jika kamu melihat ini, berarti kamu sedang dalam mode pengeditan."]
 	quest.0A1ABE9CF7740AAA.quest_desc: ["Rings of Discount memberikan bonus kecil untuk mana maksimal dan regenerasi mana. Cincin ini juga mengurangi total biaya mana untuk merapal mantra."]
 	quest.0A1ABE9CF7740AAA.title: "Rings of Discount"
@@ -890,11 +861,6 @@
 	quest.0A1D4228271DECA3.quest_desc: ["Ke mana kamu pergi?\\n\\nOh, ternyata ukuranmu cuma jadi setengah dari biasanya. Cukup kecil untuk masuk ke celah setinggi 1 blok."]
 	quest.0A1D4228271DECA3.quest_subtitle: "Kalung"
 	quest.0A1D4228271DECA3.title: "&5Charm of Shrinking&r"
-	quest.0A1D6E233C0ECC8E.quest_desc: [
-		"&dNargoyle&r adalah mob jahat dan agresif yang muncul di bawah tanah. \\n\\nMereka punya 7 setengah HP dan akan terus mengejarmu tanpa henti. \\n\\nMereka tidak menjatuhkan apa pun dan hanya menjadi pengganggu saat kamu sedang menambang dengan tenang. "
-		"{image:atm:textures/questpics/undergarden/undergarden_nargoyle.png width:100 height:100 align:center}"
-	]
-	quest.0A1D6E233C0ECC8E.title: "&dNargoyle&r"
 	quest.0A1FBDA0C1314DE1.quest_desc: ["Attuned &bDiamond&r/&aEmerald&r adalah baterai &4Mahou&r dan butuh banyak &4Mahou&r untuk mendapat &4&lMorgan&r. \\n\\nAttuned &bDiamond&r menampung 2000 &4Mahou&r dan Attuned &aEmerald&r menampung 1000. \\n\\nButuh 5000 &4Mahou&r untuk Ritual, jadi mungkin butuh beberapa!"]
 	quest.0A1FBDA0C1314DE1.title: "Cukup &4Mahou&r? Mungkin!"
 	quest.0A207A437AF153AA.quest_desc: ["&2Phantom Armor&r berpeluang ditemukan di dalam peti &2Knight Phantom&r."]
@@ -1072,11 +1038,6 @@
 	quest.0C856BBB1679A7DD.quest_subtitle: "Dan Item Bermanfaat Lainnya!"
 	quest.0C93D7A607AB8B83.quest_desc: ["Untuk mengklaim chunk, buka peta menggunakan tombol &6M&r, lalu klik ikon &aClaimed Chunks&r di pojok kiri atas.\\n\\nUntuk mengklaim chunk, klik kiri dan tahan untuk menarik area yang ingin diklaim.\\n\\nUntuk memaksa pemuatan (force load) suatu chunk, gunakan shift-klik kiri pada chunk tersebut. Jika berhasil, kamu akan melihat garis-garis di seluruh chunk tersebut."]
 	quest.0C94D76B87E49FFD.title: "Pengolahan Besi"
-	quest.0C98503A2F20484D.quest_desc: [
-		"Di dekat Frostfields, kamu mungkin menemukan Frosty Smogstem Forest. \\n\\nTempat ini mirip Frostfields tapi dipenuhi dengan Pohon Smogstem!"
-		"{image:atm:textures/questpics/undergarden/undergarden_frostytrees.png width:200 height:100 align:center}"
-	]
-	quest.0C98503A2F20484D.title: "Frosty Smogstem Forest"
 	quest.0C9DD8E53A1B92C0.quest_desc: [
 		"Upgrade yang Tersedia:"
 		"- Penambang Bijih"
@@ -1166,8 +1127,6 @@
 	quest.0D888A4C5EF0073E.quest_subtitle: "Mahogany + Kapok"
 	quest.0D8B4DAB82ABEF9D.quest_desc: ["Quantum Accelerator menambah 12 thread co-processing masing-masing ke multiblock Quantum Computer. Penting dicatat bahwa semua job crafting yang dijalankan Quantum Computer bisa berbagi semua co-processor, jadi investasi banyak di ini ide bagus."]
 	quest.0D8B4DAB82ABEF9D.title: "Co-Processing Luar Biasa: Quantum Computer Accelerator"
-	quest.0D91A6B36BD2F526.quest_desc: ["Tingkatkan &7Cloggrum Battleaxe&r milikmu untuk membuat senjata terhebat yang bisa diberikan &2&lUndergarden&r!"]
-	quest.0D91A6B36BD2F526.title: "Senjata Pamungkas!"
 	quest.0D9560C8E247F9E7.quest_desc: ["Klik Kanan pada suatu tempat dan kamu akan bisa melacak jalan pulang. Jika kamu cukup dekat dan memiliki rute langsung, sebuah jalur akan muncul di layar."]
 	quest.0D9560C8E247F9E7.quest_subtitle: "Maks: 1"
 	quest.0D97CDE92F3B1A83.quest_subtitle: "Tuangkan Molten Enderium ke atas telur lebah lead/diamond/platinum"
@@ -1333,7 +1292,6 @@
 	quest.0F97EFAFD6E68F8D.title: "&eExcavation Escalation &7Unit"
 	quest.0F9DCF36112C9922.quest_desc: ["&9Armor Penjaga Pasang&r dibuat dari &bSisik Mengkilap&r dan &9Sisik Ular Laut&r. \\n\\nWarna &9Sisik Ular Laut&r bakal nentuin Warna &9Armor Penjaga Pasang&r. Dan gak bisa campur Warna! \\n\\nTotal Armor Points dari &9Armor Penjaga Pasang&r itu 23, yang lebih banyak dari &cNetherite&r! \\n\\nSetiap bagian Armor juga kasih kamu &9Water Breathing&r. Bahkan kalo kamu cuma pake &9Boots&r-nya. Mereka juga kasih level &4Strength&r buat setiap bagian Armor yang dipake. Set lengkap kasih &4Strength IV&r!"]
 	quest.0F9DCF36112C9922.title: "&9Armor Penjaga Pasang"
-	quest.0FA77C28A57E06F1.quest_desc: ["Veiled Mushroom hanya bisa ditemukan di rawanya sendiri. \\n\\nJamur ini punya tudung cokelat yang jika ada celah udara di bawahnya, akan menumbuhkan tudung jamur menjuntai (Mushroom Veil). Itulah asal namanya!"]
 	quest.0FAAE744E156D8EF.quest_desc: ["&bMycelial Reactor&r terdiri dari semua Mycelial Generator yang bekerja bersamaan, dekat block reactor, dan menghasilkan total &a25MFE/t&r.\\n\\nSemuanya terdengar bagus, tapi perlu mengotomasi beberapa hal untuk membuatnya bekerja, lihat apa yang dikonsumsi setiap Mycelial Generator untuk bekerja, dan otomasi itu, kebanyakan hal sederhana, tapi yang lain, tidak terlalu... &olihat Disenchanting Mycelial Generator&r.\\n\\nTapi setelah semua diotomasi, tidak perlu berhenti di satu, bisa membuat lebih banyak reactor."]
 	quest.0FAAE744E156D8EF.quest_subtitle: "Mycelial Reactor, huh?"
 	quest.0FAF274ADA65B26A.quest_desc: ["Cairan Portal adalah cairan hijau misterius yang vital untuk pengoperasian Pistol Portal Tingkat Lanjut.\\n\\nMenjatuhkan Katalis Cairan Portal ke dalam Cairan Polimorfik akan membuat Cairan Portal Tidak Stabil TAPI Cairan Portal Tidak Stabil hanya bisa ada di Akhir. Melakukan Penyebaran Lendir dengan lendir Tingkat Tiga atau lebih tinggi akan mengubah Cairan Portal Tidak Stabil menjadi Cairan Portal."]
@@ -1378,11 +1336,6 @@
 	quest.104BF57D4A006688.title: "Sculk Bee"
 	quest.104EBBC08B4733F5.quest_desc: ["&dSimulation Chamber&r adalah mesin utama di HNN.\\n\\nKalau diberi power, akan menjalankan simulasi berdasarkan &bData Model&r yang dimasukkan. Power yang dibutuhkan juga tergantung Data Model yang dipasang, dan bisa dilihat di tooltip Model. \\n\\nMesin ini juga butuh setidaknya satu &9Prediction Matrix&r untuk menjalankan simulasi.\\n\\nHasil simulasi akan keluar ke Matrix. Simulasi akan selalu menghasilkan semacam &eGeneralized Prediction&r, yang bisa dipakai di berbagai resep crafting. Hasilnya juga bervariasi tergantung asal mob di Data Model.\\n\\nKalau simulasi berhasil, akan dapat &dMob Prediction&r berdasarkan modelnya. Semakin tinggi tier Data Model yang dipakai, semakin tinggi tingkat keberhasilan simulasi."]
 	quest.104EBBC08B4733F5.title: "&aMensimulasikan Kematian"
-	quest.1054168AFD8520D4.quest_desc: [
-		"&aForgotten Guardian&r adalah Golem raksasa yang terbuat dari &aForgotten Ingot&r. \\n\\nIa akan menyerang pemain dan melakukan apa pun untuk menghabisi mereka. \\n\\nMereka punya 80 HP dan jika kamu berhasil membunuhnya, ia akan menjatuhkan &aForgotten Nugget&r."
-		"{image:atm:textures/questpics/undergarden/undergarden_guardian.png width:100 height:200 align:center}"
-	]
-	quest.1054168AFD8520D4.title: "&aForgotten Guardian&r"
 	quest.105442DA79829777.quest_desc: ["Dengan 8 &7Book&r dan sebuah Anvil, kita bisa membuat &8Tome of Scrapping&r. Sebenarnya hasilnya jadi 8 buah, tapi kamu paham lah maksudnya! \\n\\nDengan menggabungkan sebuah item dengan &8Tome&r ini di Anvil, kita bisa mengambil setengah dari &5Enchantment&r yang ada pada item tersebut. \\n\\nProses ini akan menghancurkan dan melenyapkan item aslinya setelah selesai. Aku tidak menyarankan memakainya, lebih baik kamu upgrade saja!"]
 	quest.105442DA79829777.quest_subtitle: "Mengambil setengah Enchantment, menghancurkan item"
 	quest.105442DA79829777.title: "&8Tome of Scrapping"
@@ -1450,12 +1403,6 @@
 	quest.1187F9D4F4E0D254.quest_desc: ["&3Wrench&r adalah alat yang bisa melakukan dua hal:\\n- Memutar blok.\\n- Menghancurkan cover Refined Storage.\\n\\nCukup tekan sneak + klik kanan saat menggunakan Wrench."]
 	quest.1187F9D4F4E0D254.quest_subtitle: "Putar-putar terus"
 	quest.1187F9D4F4E0D254.title: "&3Wrench"
-	quest.1190BB433EFA3945.quest_desc: ["Slingshot (Ketapel) adalah senjata seru dari &2&lUndergarden&r. Ada 4 jenis amunisi yang bisa ditembakkan: \\n\\nScintling Goo bisa ditembakkan dan memberikan efek Gooey ke mob. \\n\\nDepthrock hanyalah proyektil normal. \\n\\nRotten Blisterberry akan meledak saat mengenai target. \\n\\nDan &eGronglet&r tidak memberikan damage, mereka hanya berisik saat ditembakkan!"]
-	quest.119242549BD21764.quest_desc: [
-		"&eBrute&r muncul di beberapa biome dan bersifat Netral. \\n\\nJika dipukul, semua yang ada di area akan menyerangmu. Mirip seperti Serigala atau Zombified Piglin. \\n\\nSaat mati, mereka mungkin menjatuhkan gadingnya yang bisa digunakan sebagai pengganti Tulang (Bone)!"
-		"{image:atm:textures/questpics/undergarden/undergarden_brute.png width:100 height:100 align:center}"
-	]
-	quest.119242549BD21764.title: "&eBrute&r"
 	quest.119BED334E331C25.quest_desc: [
 		"Pengolahan bijih (&lOre Processing&r) yang paling awal dan simpel cuma butuh 2 &5Mesin&r! &d&lEnricher&r dan &6&lSmelter&r! \\n\\nKita bisa pakai &7Ore Block&f buat dapat dua kali lipat &7Dust &fatau pakai &7Raw Ore&r buat dapat sepertiga lebih banyak. Jadi 3 &7Raw Ore&f dapat 4 &7Dust&r. \\n\\nTaruh &7Ore&r-nya ke &d&lEnricher&r nanti dapat &7Dust&r! Terus, &6Smelt &f(bakar) &7Dust&r itu biar jadi &7Ingot&r! \\n\\nSelamat, kamu baru aja lakuin &lOre Processing&r!"
 		"{image:atm:textures/questpics/mek/mek_tier1_1.png width:150 height:50 align:center}"
@@ -1596,8 +1543,6 @@
 		""
 		"Untuk mengisi daya &#DBA15ASteam Drill&r, kamu bisa menahan bor di atas &6bahan bakar&r di inventarismu lalu &7Klik Kanan&r. &9Air&r bisa diisi dengan cara &7Klik Kanan&r pada sumber air di dunia atau dengan membawa ember air."
 	]
-	quest.130577AD1A1A8222.quest_desc: ["&7Cloggrum&r punya statistik sedikit di bawah Armor Besi, tapi karena ia praktis tumbuh di pepohonan, kurasa itu cukup adil. \\n\\nSepatunya juga membantumu berjalan melewati Scintling Goo!"]
-	quest.130577AD1A1A8222.title: "Armor &7Cloggrum&r"
 	quest.1310C1E14C259807.quest_desc: ["Ingin Drawer dengan tampilan kustom? Rak ini bisa meniru tekstur blok lain di bagian luar dan tekstur berbeda di bagian depan.\\n\\nIkuti instruksi pada tooltip untuk cara melakukannya."]
 	quest.131164DA08BB87B3.quest_desc: ["Hippogryth bisa di-Tame! \\n\\nTinggal dari jarak jauh pake Kaki Kelinci. Lempar beberapa Kaki Kelinci deket mereka dan mereka bakal Makan. \\n\\nMereka kayak kebanyakan Mob yang di-Tame pake Makanan, entah mereka cuma butuh 1 Kaki Kelinci atau mungkin butuh satu Stack penuh Kaki Kelinci! \\n\\nPas mereka rebahan, itu tandanya mereka udah Jinak. Terus, kamu bisa Shift Klik Kanan buat buka Inventory-nya. Sekarang kita bisa kasih Sadel buat Naik dia, Chest buat Nyimpen Barang, dan bahkan Armor! \\n\\nPas Terbang kamu bisa pake Space Bar buat Terbang ke atas, ini butuh waktu buat akselerasi. WASD buat gerak maju, mundur, kiri, atau kanan. Dan (X) buat turun. \\n\\nKita bahkan bisa pake (G) buat Nyerang Mob kayak sama &eCacing Maut&r!"]
 	quest.131164DA08BB87B3.title: "Kuasai &bLangit&r dengan Hippogryth"
@@ -1711,11 +1656,6 @@
 	quest.140DE53DC0FCD9F4.title: "ME Annihilation Plane"
 	quest.140DF670162C68DA.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_steeleaf.png width:100 height:150 align:center}"]
 	quest.140DF670162C68DA.title: "&aSteeleaf"
-	quest.141681FE9E524FB0.quest_desc: [
-		"&7Forgotten&r adalah prajurit yang muncul di dalam struktur Catacomb. \\n\\nMereka memakai Ancient Armor dan memegang peralatan Cloggrum, semuanya bisa dijatuhkan saat mereka mati. \\n\\nMereka juga akan menyerang dan membunuh para &cRot Mobs&r."
-		"{image:atm:textures/questpics/undergarden/undergarden_forgotten.png width:100 height:200 align:center}"
-	]
-	quest.141681FE9E524FB0.title: "&7Forgotten&r"
 	quest.141D68BAD039784B.quest_desc: ["&6&lThermoelectric Boiler&r bisa dipake buat dapetin &6Superheated Sodium&r sama &9Air&r terus daur ulang jadi Sodium sama Steam! \\n\\nTapi gimana cara masukin &6Superheated Sodium&r sama &9Air&r ke &6&lBoiler&r? \\n\\nPake &6Boiler Port&r! Kita perlu pake &3Configurator&r buat ngubah config &6Port&r. \\n\\n&6Superheated Sodium&r sama &9Air&r bakal dimasukin lewat Input &6Port&r (Port Input terpisah). \\n\\nSodium yang udah dingin, bakal dikeluarin lewat Output &6Port&r. Dan Steam dapet &6Port&r Output Steam sendiri!"]
 	quest.141D68BAD039784B.title: "&6Boiler Port"
 	quest.1427B3AB09510D20.quest_desc: ["Crafting bersama Unassembled PCB milikmu dengan 2 Kapasitor dan 2 Transistor untuk mendapatkan &3Finished PCB&r (PCB Jadi)."]
@@ -1821,11 +1761,6 @@
 	quest.15978093237448FE.quest_desc: ["Kenapa harus upgrade &cNetherite&r ke &6Allthemodium&r kalau kamu bisa meng-upgrade-nya menjadi &3Warden Armor&r! \\n\\nTapi kamu butuh beberapa drop dari Warden untuk membuatnya!"]
 	quest.15978093237448FE.quest_subtitle: "24"
 	quest.15978093237448FE.title: "&3Warden Armor"
-	quest.15A8F04BC10E619E.quest_desc: [
-		"Beberapa orang benci menjelajahi banyak biome berbeda hanya untuk mencari semua jenis bibit pohon. \\n\\nSepertinya pembuat &2&lUndergarden&r juga merasakannya, jadi ia menaruh hampir semuanya di Dense Forest!"
-		"{image:atm:textures/questpics/undergarden/undergarden_dense.png width:200 height:100 align:center}"
-	]
-	quest.15A8F04BC10E619E.title: "Dense Forest"
 	quest.15C9CCCC8E06D430.quest_subtitle: "Berikan blok Black Quartz ke Crystalline Bee"
 	quest.15C9CCCC8E06D430.title: "Black Quartz Bee"
 	quest.15CD4BFDC56E9510.quest_subtitle: "Lebih Banyak Opsi Filter"
@@ -1875,8 +1810,6 @@
 		"{image:atm:textures/questpics/allthemodium/all_armor_allarcane.png width:100 height:175 align:center}"
 	]
 	quest.162D2286A69D6E07.title: "&6Allthemodium Arcanist Armor"
-	quest.16359196D49A6223.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_froststeel.png width:100 height:150 align:center}"]
-	quest.16359196D49A6223.title: "&bFroststeel&r"
 	quest.1636F3F12E92CAEA.quest_desc: [
 		"Buat pake Kaleng Penyiram kamu harus isi dulu pakai Air dengan klik kanan di blok sumber Air. Kalau udah keisi Air kamu bisa tahan klik kanan di tanaman buat nyiram tanaman dalam area AOE Kaleng Penyiram."
 		""
@@ -1906,8 +1839,6 @@
 	quest.1698565EBB68DC85.title: "&6Jalur Wye"
 	quest.16987C41D4F5BA47.quest_subtitle: "Dibuat di Alloy Smelter"
 	quest.16987C41D4F5BA47.title: "Copper Alloy Bee"
-	quest.16A04B2FC3F0D902.quest_desc: ["Peralatan &7Cloggrum&r berfungsi seperti peralatan Besi, hanya saja warnanya lebih mirip lumpur dibanding besi! \\n\\nTapi pedangnya menghasilkan damage lebih besar dibanding Pedang Besi."]
-	quest.16A04B2FC3F0D902.title: "Peralatan &7Cloggrum&r"
 	quest.16A2CC83C99B1F86.quest_desc: [
 		"&9Angler Fish&r muncul di &9Kolam Air&r dalam &bBlooming Caverns&r. \\n\\nMereka bertindak seperti Ikan normal, jelas butuh &9Air&r untuk bernapas. \\n\\nMereka punya 3 &4Hearts&r dan akan menyerangmu saat kamu dekat. \\n\\nMereka sayangnya tidak drop apa-apa saat mati... maaf ya Ikan!"
 		"{image:atm:textures/questpics/deepndark/dnd_fish.png width:100 height:120 align:center}"
@@ -2037,11 +1968,6 @@
 	]
 	quest.17B18040EFA37F86.quest_subtitle: "Berikan sebuah Polonium Pellet ke Radioactive Bee"
 	quest.17B18040EFA37F86.title: "Wasted Radioactive Bee"
-	quest.17C2C8F64B4AE6EE.quest_desc: [
-		"&2Dweller&r adalah 'Sapi' di dimensi &2&lUndergarden&r. \\nMereka bersifat Pasif dan menjatuhkan Leather serta Dweller Meat saat mati. \\n\\nSyukurlah mereka tidak bisa diperah, aku tidak mau meminum susu yang dihasilkan para &2Dweller&r ini."
-		"{image:atm:textures/questpics/undergarden/undergarden_dweller.png width:100 height:100 align:center}"
-	]
-	quest.17C2C8F64B4AE6EE.title: "&2Dweller&r"
 	quest.17C4F6EC1AFBC3AA.quest_desc: [
 		"&lTipe Kemampuan:&r Aktif"
 		""
@@ -2210,8 +2136,6 @@
 		"Kemampuan Intrinsik:"
 		"- Perbaikan Lava"
 	]
-	quest.199932BF623A6785.quest_desc: ["Forgotten Guardian adalah Bos dari Undergarden. \\n\\nIa bersemayam di dalam struktur Catacomb."]
-	quest.199932BF623A6785.title: "Kalahkan Forgotten Guardian"
 	quest.199E7C89584C3DB1.quest_subtitle: "Menghilangkan Efek Potion Buruk"
 	quest.19A2016B54C6FA34.quest_desc: ["Beberapa mesin di &l&6Theurgy&r butuh panas (Heat) untuk mulai bekerja! Bedanya, &l&6Theurgy&r sangat pemilih soal sumber panasnya; kamu hanya bisa menggunakan dua jenis mesin ini sebagai sumber panas. \\n\\n(Mesin yang membutuhkan panas adalah: Liquefaction Cauldron, Calcination Oven, &cMercury&r Distiller, dan Incubator.)"]
 	quest.19A2016B54C6FA34.quest_subtitle: "Panas Banget, Cuy!"
@@ -2346,11 +2270,6 @@
 	quest.1BA3D15FFE7DBE59.quest_desc: ["Di &bIndustrial Foregoing&r, salah satu resource utama adalah &fLatex.&r Dipakai untuk craft Machine Frame, yang diperlukan untuk membuat mesin dan upgrade.\\n\\nMembuat Latex cukup sederhana, &aFluid Extractor&r mengekstrak Latex dari &6Log&r (Acacia memberikan paling banyak).\\n\\n------------------------\\n\\nSekarang tentang membuat Plastic: Plastic dihasilkan dari smelting Dry Rubber - yang dibuat di &aLatex Processing Unit&r, yang mengubah Latex jadi Dry Rubber.\\n\\n&bJadi pada dasarnya Latex -> Dry Rubber -> Plastic."]
 	quest.1BA3D15FFE7DBE59.quest_subtitle: "Latex dan Plastic? Huh?"
 	quest.1BA3D15FFE7DBE59.title: "Latex dan Plastic? Huh?"
-	quest.1BAE1519E44E40CE.quest_desc: [
-		"Bayangkan Ancient Sea. Oke, sekarang hilangkan semua Kelp dan semua &bGwib&r serta &bGwibling&r dari sana. \\n\\nItulah yang namanya Dead Sea!"
-		"{image:atm:textures/questpics/undergarden/undergarden_dead.png width:200 height:100 align:center}"
-	]
-	quest.1BAE1519E44E40CE.title: "Dead Sea"
 	quest.1BC611E39465B026.quest_subtitle: "Wenge + Silver Lime"
 	quest.1BDB369FD243D4C6.quest_desc: [
 		"Bisa dibilang item paling berguna yang bisa kamu buat di Occultism, &bIesnium Anvil&r adalah versi super kuat dari Anvil Vanilla."
@@ -2376,8 +2295,6 @@
 	quest.1C0F4D1610530FEC.title: "Fire Dragonsteel Bee"
 	quest.1C2309DB4B890E71.quest_desc: ["&bCerat&r digunakan dalam sistem untuk mengisi &eItem&r dengan &bCairan&r. \\n\\nPertama, isi &bCerat&r dengan &bMenghubungkan Pipa Cairan&r ke dalamnya! \\n\\nKemudian, jika ada &eItem&r yang bisa menampung &bCairan&r — Ember atau Botol — maka akan diisi dengan &bCairan&r yang ada di Cerat. \\n\\nPengisian terjadi otomatis, tidak butuh Tenaga Rotasi karena menggunakan Gravitasi!"]
 	quest.1C2309DB4B890E71.title: "&bCerat"
-	quest.1C232674CD04024D.quest_desc: ["Dimensi &2&lUndergarden&r penuh dengan biome yang beragam dan menjijikkan, lengkap dengan banyak vegetasi, mob yang ramah maupun tidak, serta tentu saja bijih dan item unik. \\n\\nSemoga kamu siap bertarung!"]
-	quest.1C232674CD04024D.title: "Selamat Datang di &2&lUndergarden&r!"
 	quest.1C273D9E046FD18A.quest_desc: ["Digunakan untuk memberikan energi (energize) pada item menggunakan Energizing Orb."]
 	quest.1C27C74722A19FC1.quest_desc: ["Dengan banyak item super mahal dari &l&5Mekanism&r, kamu bisa meningkatkan &5Unobtainium Armor&r menjadi &aMekaSuit&r! \\n\\nSekarang armor ini bisa menyimpan Energi; alih-alih kehilangan darah saat terkena damage, energinya yang akan berkurang. \\n\\nKamu bisa menggunakan Upgrade Unit untuk membuatnya lebih hebat lagi!"]
 	quest.1C27C74722A19FC1.quest_subtitle: "Sebanyak energi yang bisa kamu suplai"
@@ -2521,11 +2438,6 @@
 	quest.1E0F92F07FDD162E.quest_desc: ["Kamu butuh &bProsperity Seed Bases&r buat bikin tanaman resource."]
 	quest.1E0F92F07FDD162E.quest_subtitle: "Ini semua tentang Seed Base"
 	quest.1E0F92F07FDD162E.title: "&bBasis Benih Prosperity"
-	quest.1E13D7CE5A9EFF74.quest_desc: [
-		"Frostfields adalah salah satu biome dingin di &2&lUndergarden&r. Kamu bisa tahu itu dingin dari bongkahan es masif, Powdered Snow, dan Frozen Deepturf! \\n\\nSelain itu, alih-alih Depthrock biasa, di bawah tanah sini kamu akan menemukan Shiverstone. \\n\\nShiverstone bertindak lebih seperti Es daripada batu sungguhan, setidaknya saat kamu berdiri di atasnya!"
-		"{image:atm:textures/questpics/undergarden/undergarden_frosty.png width:200 height:100 align:center}"
-	]
-	quest.1E13D7CE5A9EFF74.title: "Frostfields"
 	quest.1E1EB7DC19DDCFB7.quest_desc: ["Untuk membuat tool dan armor Netherite perlu menemukan &6Netherite Smithing Template&r di chest yang ada di dalam Bastion.\\n\\nIni bisa digabungkan dengan ingot &cNetherite&r dan tool atau armor Diamond di &aSmithing Table&r untuk upgrade ke &cNetherite&r.\\n\\nTip: Jangan pakai semua template sekaligus! Bisa membuat duplikat dengan menggunakan resep untuk membuat yang lain."]
 	quest.1E1EB7DC19DDCFB7.title: "&6Netherite Template&r"
 	quest.1E22A0D5F4B2EB0D.quest_subtitle: "Membekukan Argon dengan Helium"
@@ -2554,8 +2466,6 @@
 	]
 	quest.1E535784A9D3DE89.quest_desc: ["Ini adalah hal-hal dari ExtendedAE yang gak butuh Entro Crystal."]
 	quest.1E7DC8E0493BE99E.quest_subtitle: "Tingkat: &e1"
-	quest.1E81B903137BB62A.quest_desc: ["Peralatan normal tidak akan cukup, terutama saat berhadapan dengan mob berbahaya di &2&lUndergarden&r. \\n\\nKita bisa men-craft &7Cloggrum Shield&r yang berfungsi seperti perisai normal. \\n\\nTapi kamu harus mendapatkan &7Battleaxe&r sebagai drop langka dari &7Forgotten&r."]
-	quest.1E81B903137BB62A.title: "Senjata &7Cloggrum&r"
 	quest.1E9B2D814F50A265.quest_desc: ["&6Kipas Berselubung&r adalah salah satu Mesin yang paling kurang diapresiasi di &6&lCreate&r. \\n\\nKamu bisa meletakkannya dan ia akan menghadapmu, atau Shift + Klik Kanan untuk memasangnya menghadap menjauhimu. \\n\\nKetika diberi &dTenaga Rotasi&r &e&oSearah Jarum Jam&r, ia akan meniup udara menjauhinya. Ketika diberi &dTenaga Rotasi&r &9&oBerlawanan Jarum Jam&r ia akan menyedot udara ke arahnya. \\n\\nHisapan dan tiupan ini juga mempengaruhi &eItem&r dan Entitas di dekatnya — semakin cepat berputar, semakin kuat hisap dan tiupnya! \\n\\nKita juga mendapat Resep tambahan dengan menaruh Blok di depan &6Kipas&r. Ini akan mempengaruhi &eItem&r yang terkena tiupan &6Kipas&r. \\n\\nGunakan &cLava&r untuk &6Membakar&e Item&r seperti Tungku — menghasilkan Ingot dari Bijih, Batu dari Cobble, dan Nugget dari Peralatan. \\n\\nKalau taruh Api di depan Kipas, bisa mengasapi Item. Seperti memasaknya! \\n\\nSelain Lava, bisa juga taruh Air di depannya. Ini akan mencuci apapun yang ada di depannya, seperti mengubah Bubuk Beton menjadi Beton. \\n\\nDan terakhir, taruh Api Jiwa sebagai pengganti Api untuk merasuki Item! Ini akan mengubah Item menjadi varian Nether atau Item yang benar-benar berbeda."]
 	quest.1E9B2D814F50A265.quest_subtitle: "Ini benar-benar meniup!"
 	quest.1E9B2D814F50A265.title: "&6Kipas Berselubung"
@@ -2633,8 +2543,6 @@
 	quest.1FC88A3BFCE6C9D7.title: "&8Motorized Servo &7Unit"
 	quest.1FCC474860587169.quest_desc: ["Buat dapetin resep selanjutnya kamu kemungkinan besar butuh &6Smelter Prism&r dan jangan khawatir kita cuma butuh Tier 1 Forge buat dapetin! \\n\\nKamu bisa cek berapa banyak Stat yang dibutuhin di Forge lewat JEI! Plus kamu butuh 4 &6Blaze Powder&r, 2 &8Coal&r, dan &bArcane Crystal&r. \\n\\nTerakhir, kamu butuh &9Elementarium&r yang bisa ditemuin di Jungle Temple, Desert Pyramid, dan Underwater Ruins!"]
 	quest.1FCC474860587169.title: "&6Smelter Prism"
-	quest.1FCF946B7BE3C0BD.quest_desc: ["Peralatan &cUtherium&r mirip dengan peralatan Diamond, tapi senjatanya jauh lebih efektif melawan &cRot Mobs&r! \\n\\nKamu menggunakan material mereka untuk memberikan damage lebih besar kepada mereka!"]
-	quest.1FCF946B7BE3C0BD.title: "Peralatan &cUtheric&r"
 	quest.1FD60B7448CED1EB.quest_desc: ["Mod &b&lMacaw&r ini menambahkan tipe baru untuk Pagar, Gerbang, dan Dinding. \\n\\nYa, kawat berduri itu akan melukaimu. \\n\\nTidak, kamu tidak bisa melompati mereka secara normal."]
 	quest.1FD60B7448CED1EB.title: "Pagar dan Dinding &b&lMacaw's"
 	quest.1FDC8725105D822A.quest_desc: ["Set Dapur memiliki banyak blok yang bisa menyimpan, mengawetkan, dan memasak makanan! \\n\\nSebagian besar blok yang memasak atau menyiapkan makanan membutuhkan energi, jadi cek Set Elektrik untuk mempelajari lebih lanjut!"]
@@ -2864,7 +2772,6 @@
 		"{image:atm:textures/questpics/allthemodium/all_soul.png width:200 height:100 align:center}"
 	]
 	quest.226B8B60AF864FEF.title: "&3Vibranium Smithing Template&r"
-	quest.22739522F0D33D7B.quest_desc: ["Gloomgourd tumbuh dan difarm seperti Labu (Pumpkin). \\n\\nSama seperti labu, mereka bisa dibuat menjadi Pie atau Jack-O-Lantern! \\n\\nBedanya, labu yang satu ini bisa dibuat menjadi bahan peledak..."]
 	quest.2278A98DCDF713D7.quest_desc: ["Sekarang saatnya membuat Tank! Pertama, kamu butuh Building Block dan setidaknya 1 Valve. Kaca dan Item IO bersifat opsional.\\n\\nTank harus dibuat dengan kerangka dari building block. Building block adalah blok apa pun yang tidak transparan, tidak terpengaruh gravitasi, dan bukan Dirt atau Grass alami.\\n\\nItem seperti batu, kayu, atau logam harus membentuk kerangka dan tepiannya. Kaca, Valve, dan Item IO diletakkan di dinding dan bagian dalamnya harus kosong.\\n\\nUkuran maksimalnya adalah 13x13x13. Setelah selesai, klik kanan pada Valve dan ia akan memberikan pesan 'Formed' atau memberitahu masalahnya."]
 	quest.2278A98DCDF713D7.title: "&lThe Tank"
 	quest.227BEFEF59977CC4.quest_subtitle: "Rosewood + Teak"
@@ -3033,11 +2940,6 @@
 	quest.24C9BA6DC32CFAD9.quest_subtitle: "Smelt log yang ada"
 	quest.24D11ED5F4EEDC48.quest_desc: ["Bagi yang baru mengenal &6&lApotheosis&r, &9Socket&r bisa jadi membingungkan dan menjengkelkan. \\n\\nSingkatnya, Senjata dan Armor butuh &9Socket&r agar bisa dipasangi &aGem&r. \\n\\nTapi gimana kalau item-nya nggak punya &9Socket&r? \\n\\nKamu butuh &9Sigil of Socketing&r! \\n\\nGabungkan item dan &9Sigil&r di &8&lSmithing Table&r, dan boom, kamu bisa mendapatkan hingga 2 &9Socket&r."]
 	quest.24D11ED5F4EEDC48.title: "&9Sigil of Socketing"
-	quest.24D38DA8E86DD897.quest_desc: [
-		"Yang terkecil dan terlemah di antara para &cRot Mobs&r. \\n\\nMereka punya 5 HP. \\n\\nSeperti semua &cRot Mobs&r, mereka akan menyerang &2Stoneborn&r serta &7Forgotten&r dan menjatuhkan &cUtheric Shard&r."
-		"{image:atm:textures/questpics/undergarden/undergarden_rotling.png width:100 height:100 align:center}"
-	]
-	quest.24D38DA8E86DD897.title: "&cRotling&r"
 	quest.24D3F605315ADB03.quest_desc: ["&9Wireless Universal Grid&r memungkinkanmu mengakses penyimpanan jaringan, antarmuka crafting bawaan, dan antrean crafting, semuanya secara nirkabel."]
 	quest.24D3F605315ADB03.title: "&dWireless Universal Grid"
 	quest.24E658BA47367A44.quest_desc: ["&aKatrol Tali&r akan menggerakkan Blok yang terhubung ke &aTali&r di bagian bawahnya. Blok yang di-&aGlue&r ke Blok tersebut juga ikut bergerak! \\n\\nKetika digerakkan &e&oSearah Jarum Jam&r oleh &dTenaga Rotasi&r, &aTali&r akan turun hingga menyentuh Blok lain, atau sampai batas yang ditentukan. \\n\\nKetika diberi &dTenaga Rotasi&r &9&oBerlawanan Jarum Jam&r, &aTali&r akan ditarik ke arah &aKatrol&r hingga mencapainya atau sampai batas yang ditentukan. \\n\\nKenapa terus bilang \"sampai batas yang ditentukan\"? Karena ada pengaturan tujuan dengan Mode Gerak! \\n\\nIni menentukan di mana Blok-blok berhenti!"]
@@ -3176,11 +3078,6 @@
 	quest.2786D5AC19163524.quest_desc: ["Blok ini aktifkan resep smelting di multi-block kitchen kamu!"]
 	quest.2786D5AC19163524.quest_subtitle: "Gak Perlu Timer"
 	quest.2786D5AC19163524.title: "Sayang, ada Furnace di Kitchen"
-	quest.278D34BBC13356DF.quest_desc: [
-		"Rawa berwarna ungu! \\n\\nDi sini terdapat Jamur Tinta dan Virulent Mix di mana-mana!"
-		"{image:atm:textures/questpics/undergarden/undergarden_ink.png width:200 height:100 align:center}"
-	]
-	quest.278D34BBC13356DF.title: "Ink Mushroom Bog"
 	quest.27A0BCE75F198A82.quest_subtitle: "Tingkat: &e1"
 	quest.27A4FA38992448A0.quest_desc: [
 		"Flux Networks juga menyediakan cara untuk mengisi daya item kamu secara nirkabel, bahkan lintas dimensi!\\n\\nSetelah kamu memiliki Plug yang terhubung ke sistem daya, buatlah &9Flux Controller&r dan pasang. \\n\\nKlik kanan untuk membuka antarmuka, dan buka tab \"Wireless Charging\". Dari sana, kamu bisa memilih bagian inventaris mana yang ingin terus diisi dayanya. Untuk mengaktifkan, pastikan tekan tombol toggle di bagian bawah untuk menyalakan Wireless Charging, lalu klik apply!\\n"
@@ -3551,14 +3448,10 @@
 	quest.2C29683DA28A8D47.quest_subtitle: "Dibuat di Reprocessor"
 	quest.2C29683DA28A8D47.title: "Insanite Bee"
 	quest.2C2EF4EBB3C9EAE3.quest_subtitle: "Tingkat: &a2"
-	quest.2C387BFA6EE6FDB7.quest_desc: ["&cUtherium Crystal&r dijatuhkan oleh &cRotbeast&r di dalam &2&lUndergarden&r!"]
-	quest.2C387BFA6EE6FDB7.quest_subtitle: "20"
-	quest.2C387BFA6EE6FDB7.title: "&cUtherium Armor"
 	quest.2C4299D33D419AA0.quest_desc: ["Letakkan Teleport Pad di &2&lOverworld&r untuk pergi ke &7&lMining Dimension&r."]
 	quest.2C4299D33D419AA0.title: "&2&lOverworld"
 	quest.2C4ECA4F5B1639F4.quest_desc: ["Light Field memang tidak memancarkan banyak cahaya, tapi fungsinya mirip seperti Mega Torch.\\n\\nMob tidak akan muncul di area tertentu di sekitarnya, dengan radius sekitar 32 blok."]
 	quest.2C4ECA4F5B1639F4.title: "&fLight Field"
-	quest.2C5A7E4CD8B57E08.quest_desc: ["Pohon Grongle adalah pohon tinggi mirip pohon hutan rimba yang hanya muncul di biome Gronglegrowth! \\n\\nDi pohon inilah para &eGronglet&r biasanya muncul."]
 	quest.2C5D78630C7AD57F.quest_desc: ["Meningkatkan jangkauan, memberikan efek berbeda tergantung di mana ia dipasang."]
 	quest.2C5D78630C7AD57F.quest_subtitle: "Sini Dekat!"
 	quest.2C73E3C5113BF2AC.quest_desc: ["Beep beep aku Domba"]
@@ -3572,8 +3465,6 @@
 	quest.2CA3707BEE2E3C0D.quest_subtitle: "Berikan Diamond Bee sebuah blok Netherite"
 	quest.2CA3707BEE2E3C0D.title: "Ancient Bee"
 	quest.2CA4D7253DA1825F.quest_subtitle: "Muncul menggunakan Wood Nest"
-	quest.2CA9394459C24012.quest_desc: ["Rotbeast adalah Minibos yang muncul di seluruh penjuru Undergarden."]
-	quest.2CA9394459C24012.title: "Kalahkan Rotbeast"
 	quest.2CB69634F6A6E53E.quest_desc: ["&0Dark Temple&r susah buat dilewatin, mengingat mereka punya beam cahaya gede dari tengah.\\n\\nDi tengah &9Dark Temple&r ada &aEnvironmental Accumulator&r.\\n\\nKita bisa pake ini buat nge-empower dan bikin beberapa item yang kita butuhin, termasuk &dLightning Bomb&r!"]
 	quest.2CB69634F6A6E53E.title: "&l&0Dark Temple"
 	quest.2CC56A4F06E53307.quest_desc: [
@@ -3700,11 +3591,6 @@
 	quest.2E37997A065A29F1.quest_subtitle: "Tingkat: &c5"
 	quest.2E51F09F6D9E5EF8.quest_desc: ["Ini adalah lebah khusus untuk perkawinan (Breeder)."]
 	quest.2E51F09F6D9E5EF8.quest_subtitle: "Farmer + Rancher"
-	quest.2E596B5A4EA2ABF4.quest_desc: [
-		"Apakah lubang asap (Smogvent) itu bergerak? Bukan, itu cuma seekor &3S'Mog&r! Sepupu dekat dari &2Mog&r! \\n\\nMereka bertindak persis seperti &2Mog&r, hanya saja yang ini mungkin menjatuhkan Blue Mogmoss."
-		"{image:atm:textures/questpics/undergarden/undergarden_smog.png width:100 height:100 align:center}"
-	]
-	quest.2E596B5A4EA2ABF4.title: "&3S'Mog&r"
 	quest.2E5E129F25707C5D.quest_desc: ["&6Sigil of Supremacy&r!\\n\\nSigil lain yang tidak bisa di-craft, mirip dengan &cMalice&r. Seperti &cMalice&r, sigil ini bisa memperkuat affix. Bedanya, sigil ini memperkuat SETIAP affix pada gear tersebut tanpa mengorbankan affix lainnya.\\n\\nKamu bisa mendapatkannya dengan menyelesaikan 100 gelombang di Endless Gateway of Apothic Invaders."]
 	quest.2E61219FC0BAB675.quest_subtitle: "Sampai +5 Jangkauan"
 	quest.2E68E1D96B25336D.quest_desc: ["Setelah bertarung melawan beberapa Zombified Piglin yang dirasuki setan yang dipanggil oleh &6Odus' Open Convocation&r, kamu bisa menggunakan Demonic Meat yang dijatuhkan mereka untuk membuat Pink Chalk."]
@@ -3804,9 +3690,6 @@
 	quest.2F8D117F802FEAF0.quest_desc: ["Komando adalah pasukan ringan. \\n\\nMereka memiliki 12 Hati dan tanpa Armor. \\n\\nSenjata mereka adalah &d&lRevolver&r dan Perisai yang mereka pegang di Tangan Kedua. \\n\\nSaat mati mereka akan menjatuhkan bagian Revolver dengan statistik berbeda, mirip dengan statistik Apotheosis!"]
 	quest.2F8D117F802FEAF0.title: "Komando"
 	quest.2F9B0C642A6BE30C.title: "&fIron Backpack"
-	quest.2FA0F5B348322095.quest_desc: ["&7Cloggrum&r adalah 'Bijih Besi' versi &2&lUndergarden&r. Bijih ini muncul di mana-mana."]
-	quest.2FA0F5B348322095.quest_subtitle: "14"
-	quest.2FA0F5B348322095.title: "&7Cloggrum Armor"
 	quest.2FA6B8A1C8713DE0.quest_desc: ["Buat nanem Benih Tingkat 6 atau Ajaib kamu harus taro Crux tertentu langsung di bawah Lahan Pertanian tempat mereka numbuh."]
 	quest.2FA6B8A1C8713DE0.title: "&5Lahan Pertanian Insanium"
 	quest.2FB231069D2E4E77.quest_desc: ["Setiap cell individu memiliki kapasitas tertentu yang ditentukan oleh &ekomponen&f yang digunakan saat pembuatannya.\\n\\nKomponen pertama adalah &bKomponen Penyimpanan ME 1k&f, yang menyediakan &e1024&f 'byte' penyimpanan untuk satu cell. Penjelasan lebih lanjut akan menyusul."]
@@ -3833,7 +3716,6 @@
 	quest.302E9BC711779A4A.title: "Persiapan &aUranium"
 	quest.3054D016D2EF25FF.quest_subtitle: "Tuangkan Molten Electrum ke atas telur lebah Gold/Silver"
 	quest.3054D016D2EF25FF.title: "Electrum Bee"
-	quest.30582B5FBED35FD1.quest_desc: ["&cUtherium&r bisa didapatkan dengan menambang atau sebagai drop dari &cRot Mobs&r. "]
 	quest.30582B5FDED35FD1.title: "&cUtheric&r"
 	quest.3061B67330367CE2.quest_desc: ["Jika kamu berhasil membunuh Hydra atau Ur-Ghast, kamu akan mendapatkan akses ke &4Fiery Tears/Blood&r! \\n\\nSekarang kamu bisa membuat &4Fiery Armor&r dengan meningkatkan Iron Armor-mu menggunakan salah satu dari &4Fiery Vial&r tersebut. \\n\\nKini armormu lebih kuat dari &cNetherite&r dan siapa pun yang berani memukulmu akan langsung terbakar!"]
 	quest.3061B67330367CE2.quest_subtitle: "24"
@@ -4181,11 +4063,6 @@
 	quest.352A226915809E1B.quest_desc: ["&#A57DE3Packer&r sekarang memungkinkan kita menggabungkan &#7DD2E3Stainless Steel&r, &#B37DE3Tungsten&r, dan &#E37DDBTitanium Ingot&r menjadi &#3946E3Mixed Blastproof Ingot&r yang baru."]
 	quest.3531B28F14CF72A2.quest_desc: ["Bos pertama yang harus kamu bunuh dalam petualanganmu di &9Twilight Forest&r dapat ditemukan di dalam Courtyard.\\n\\n&2Naga&r adalah ular hijau yang terdiri dari beberapa segmen; seiring kamu memberikan damage, segmen tubuhnya akan menghilang.\\n\\nMembunuh &2Naga&r akan menjatuhkan item bagus dan memberimu izin masuk ke rumah bos berikutnya, sang Lich."]
 	quest.3531B28F14CF72A2.title: "&2Menyamakan Kedudukan"
-	quest.353AEEC116A5DEEF.quest_desc: [
-		"Ancient Sea adalah lautan luas yang terbuka di &2&lUndergarden&r. \\n\\nEntah bagaimana meski banyak polutan, airnya aman untuk diminum. \\n\\nAirnya juga menjadi rumah bagi &bGwib&r dan &bGwibling&r. Dan jangan lupakan Glitterkelp!"
-		"{image:atm:textures/questpics/undergarden/undergarden_ancient.png width:200 height:100 align:center}"
-	]
-	quest.353AEEC116A5DEEF.title: "Ancient Sea"
 	quest.354086C858E10154.quest_desc: [
 		"Sekarang kita punya Cyanite dari baby reactor, kita mau cara buat reprocess waste itu jadi sesuatu yang berguna."
 		""
@@ -4318,11 +4195,6 @@
 	]
 	quest.3621155A4138EBCA.title: "Matter Condenser dalam Cell: Void Cell"
 	quest.362F4CFD1B8B12B1.quest_desc: ["Semua makhluk hidup bakal mati di Ether seolah itu Lava. Lucunya kamu bisa masukin ke Bucket! \\n\\nSatu-satunya cara dapetin adalah nemuin di Ether River. \\n\\nKalau Air kena Ether bakal terbentuk Thioquartz Block!"]
-	quest.36389696767EFB4E.quest_desc: [
-		"Barren Abyss sesuai namanya, sangat gersang... Tidak ada apa pun kecuali Mob Agresif dan Pebble (Kerikil). \\n\\nSecara pribadi, aku lebih memilih mencari kerikil di tempat lain..."
-		"{image:atm:textures/questpics/undergarden/undergarden_barren.png width:200 height:100 align:center}"
-	]
-	quest.36389696767EFB4E.title: "Barren Abyss"
 	quest.36541A2179A7E76B.quest_subtitle: "Berikan bijih Benitoite ke BlazBee"
 	quest.36541A2179A7E76B.title: "Benitoite Bee"
 	quest.365D4B1DC953D406.quest_desc: ["&7Cart&r Dispenser bekerja sesuai namanya. Alat ini bisa mengeluarkan &7Cart&r apa pun ke &6Rel&r di depannya. Membutuhkan sinyal Redstone untuk bekerja."]
@@ -4494,11 +4366,6 @@
 	quest.37F2BE3C2BAF7C2D.quest_desc: ["Tag adalah bagian esensial dari Minecraft. \\n\\nBagi yang belum tahu, Tag berfungsi sebagai alat organisasi untuk memilih item yang serupa untuk tugas yang sama. Contohnya, Meja Crafting bisa dibuat dengan Papan (Planks) apa saja. \\n\\nUntuk memfilter berdasarkan Tag, masukkan sebuah item, lalu pilih tag dari grupnya. Contohnya Iron Ore untuk kategori bijih."]
 	quest.3804364077F4BAD4.quest_desc: ["Sangat jarang &dPixie&r mungkin kehilangan &dSayap&r mereka pas Mati. Mereka gak bakal butuh lagi, mereka Mati... tapi kamu tetep harus merasa bersalah buat Bunuh mereka! \\n\\nAtau daripada berkabung kehilangan nyawa yang tak bersalah kamu bisa Craft Senjata dari sisa-sisa mereka! \\n\\nWah, kamu monster banget. \\n\\n&dTongkat Pixie&r bakal pake &dDebu Pixie&r buat Tembak &dSinar Pixie&r! Ini bakal Damage dan kasih Levitation dan Glowing ke apapun yang kena."]
 	quest.3804364077F4BAD4.title: "&dTongkat Pixie"
-	quest.380D3212D1CBA593.quest_desc: [
-		"&cRot Mob&r berukuran sedang, yaitu &cRotwalker&r. \\n\\nMereka punya 20 HP. \\n\\nSeperti semua &cRot Mobs&r, mereka akan menyerang &2Stoneborn&r serta &7Forgotten&r dan menjatuhkan &cUtheric Shard&r."
-		"{image:atm:textures/questpics/undergarden/undergarden_rotwalker.png width:100 height:200 align:center}"
-	]
-	quest.380D3212D1CBA593.title: "&cRotwalker&r"
 	quest.3813F5C1760C3A79.quest_desc: ["Memasukkan Piglin Brute ke sini mungkin menimbulkan kontroversi, tapi aku menganggap mereka sebagai Minibos. \\n\\nMereka muncul di Bastion bersama Piglin biasa, tapi mereka Agresif, bukan Netral. Secara pribadi aku benci itu, terutama karena jika kamu memukul mereka, semua Piglin akan berubah menjadi Agresif terhadapmu. \\n\\nMereka punya 50 HP dan Kapak Emas untuk memukulmu. Biasanya Kapak Emas hampir tidak memberikan damage, tapi entah kenapa saat mereka yang pakai, damagenya luar biasa! \\n\\nMereka tidak menjatuhkan apa pun dan lebih berperan sebagai penghalang di Bastion!"]
 	quest.3813F5C1760C3A79.title: "Kalahkan Piglin Brute"
 	quest.38451B61E3FC075B.quest_desc: [
@@ -4710,8 +4577,6 @@
 	quest.3AF2BC9A0E298882.title: "&6&lMesin"
 	quest.3AF30E1EC163E2E3.quest_subtitle: "Berikan Diamond Bee sebuah Sapphire"
 	quest.3AF30E1EC163E2E3.title: "Sapphire Bee"
-	quest.3AF7446592D19FA6.quest_desc: ["&eRegalium&r adalah padanan Emerald di dimensi &2&lUndergarden&r. \\n\\nIa tidak bisa dibuat menjadi armor atau peralatan, tapi bisa digunakan untuk barter dengan para &2Stoneborn&r untuk mendapatkan item lainnya."]
-	quest.3AF7446592D19FA6.title: "&eRegalium&r"
 	quest.3B062B9EC2CEF592.quest_desc: ["&4Mega Exporter&r memiliki 54 slot filter, bekerja 8x lebih cepat, dan sudah memiliki &eStack Upgrade&r terintegrasi."]
 	quest.3B062B9EC2CEF592.title: "&4Mega Exporter"
 	quest.3B1CDC2DD05CAE80.quest_desc: ["&#F36EF5PolyVinyl Chloride&r digabung dengan &#6EBAF5Platinum Plate, &#C4C362Cadmium Battery&r, &#F7BB57Annealed Copper Cable&r, dan &#57BFF7Digital Circuit Board&r akan menghasilkan &#EBE56EProcessing Unit Board&r."]
@@ -5272,8 +5137,6 @@
 	]
 	quest.411A463E98C3B102.title: "Ingredient Quantum"
 	quest.413F338DB07BA88C.quest_subtitle: "Sama seperti versi uap"
-	quest.4141EF8B8C316118.quest_desc: ["&7Cloggrum&r adalah padanan Besi di dimensi &2&lUndergarden&r. \\n\\nIa ditemukan di mana-mana dan digunakan dalam belasan resep berbeda. \\n\\nBahkan beberapa mob menjatuhkannya!"]
-	quest.4141EF8B8C316118.title: "&7Cloggrum&r"
 	quest.4147D247E4D754D0.quest_desc: [
 		"Gleech adalah mob kecil yang spawn di Crystallized Desert. \\n\\nMereka tanpa henti mau darah kamu dan itu artinya bahkan dengan cara kekerasan. Untungnya mereka cuma punya 4 Heart! \\n\\nKalau mati mereka mungkin drop Telur mereka yang bisa dilempar sebagai proyektil."
 		"{image:atm:textures/questpics/eternal/starlight_gleech.png width:100 height:100 align:center}"
@@ -5464,7 +5327,6 @@
 	quest.43922DB543DC05C0.title: "&lStage 1-3 &bNaga Es"
 	quest.439B5FDAC84271A2.quest_subtitle: "Diamond + Iron"
 	quest.439B5FDAC84271A2.title: "Titanium Bee"
-	quest.43A1BC20BB054A14.quest_desc: ["Glitterkelp tumbuh di Ancient Sea dan Icy Sea. \\n\\nMereka tidak punya banyak fungsi selain bersinar dan bisa di-craft menjadi Pie!"]
 	quest.43A5B83862D9E94C.quest_desc: ["&bEye of Flame&r akan menuntunmu ke &bBurning Arena&r untuk melawan &b&lIgnis&r."]
 	quest.43A5B83862D9E94C.title: "&bEye of Flame&r"
 	quest.43C2B07AB25C708E.quest_desc: ["Versi upgrade dari Wyvern Bow."]
@@ -5485,11 +5347,6 @@
 	quest.43F08B510FC1C06F.quest_desc: ["Item IO memberikan kemampuan untuk mentransfer item masuk dan keluar dari Tank. Bisa diatur untuk mode Output maupun Input."]
 	quest.43F08B510FC1C06F.quest_subtitle: "Tempat Item Datang dan Pergi"
 	quest.43F08B510FC1C06F.title: "Item IO"
-	quest.43FD4AEBB9548E57.quest_desc: [
-		"Smogstem Forest adalah biome tetangga dari Indigo Mushroom Bog. \\n\\nTentu saja tempat ini juga berwarna biru dan ada Jamur Indigo di dalamnya! Bedanya hanya ia memiliki Pohon Smogstem yang lebih besar!"
-		"{image:atm:textures/questpics/undergarden/undergarden_smogstem.png width:200 height:100 align:center}"
-	]
-	quest.43FD4AEBB9548E57.title: "Smogstem Forest"
 	quest.4407BD7B5F033765.quest_desc: ["&eSpell Book&r yang bisa di-Craft lainnya dan mengikuti pola yang satu ini bahkan lebih mahal. Membutuhkan Arcane Cloth, Gold, dan Enchanted Book. Tidak pilih-pilih Book mana saja yang penting Enchanted! \\n\\nIni punya 10 &3Spell&r Slot dan memberikan boost Mana yang besar!"]
 	quest.4407BD7B5F033765.title: "Enchanted Spell Book"
 	quest.440B1E1D4951F808.quest_desc: [
@@ -5589,7 +5446,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_echo.png width:125 height:100 align:center}"
 	]
 	quest.4567A27C53A01903.title: "&c&lEcho of Tyrus, First Flamebearer"
-	quest.4568C2F465EDB960.quest_desc: ["Droopfruit bisa muncul di biome mana pun, coba lihat ke atas! \\n\\nMereka tumbuh di atap sebagian besar biome dan tumbuh mirip dengan Glowberry."]
 	quest.456B9DD108CF340F.quest_desc: ["Membuat segalanya lebih cepat."]
 	quest.456B9DD108CF340F.quest_subtitle: "Ngebut!"
 	quest.457CAE66B0FA4CCF.quest_desc: ["Semua bijih &2Vanilla&r bisa ditemukan menggunakan Diamond Divination Rod. Bisa mencari semuanya sampai ke Netherite!"]
@@ -5678,8 +5534,6 @@
 	quest.46CC8E7ED59F51D2.quest_desc: ["&5Tidal Claw&r adalah drop yang dijamin dari &5&lThe Leviathan&r. \\n\\nSenjata ini punya dua mode: serang dan tarik (grapple). Serang dengan Klik Kiri, Tarik dengan Klik Kanan. \\n\\nSaat menyerang, ia akan meluncurkan capitnya menembus maksimal 5 mob, memberikan damage dan efek &5Abyssal Curse&r yang akan terus melukai mereka. \\n\\nMode tarik akan menempel pada apa pun di jangkauannya dan menarikmu ke arah tersebut. \\n\\nTanpa durabilitas, jadi nikmatilah selamanya!"]
 	quest.46CC8E7ED59F51D2.title: "&5Tidal Claws"
 	quest.46D756F4DC6CC894.title: "&dNetherite Backpack"
-	quest.46DCB235D3FEDA61.quest_desc: ["Mirip dengan peralatan Besi, hanya saja semua alat ini memberikan efek lambat (slow) kepada siapa pun yang terkena. \\n\\nKecuali cangkulnya (Hoe), tapi siapa sih yang peduli dengan cangkul biasa?"]
-	quest.46DCB235D3FEDA61.title: "Peralatan &bFroststeel&r"
 	quest.46E6B1600AA8A61E.quest_desc: [
 		"Upgrade yang Tersedia:"
 		"- Pemindai Monster"
@@ -5882,8 +5736,6 @@
 	quest.497AE687B7E95DE8.title: "&aRitual of the Forest"
 	quest.497D222F74A52DF5.quest_desc: ["Nah, ini baru mantap! Besi (Iron) sangat mudah ditemukan dan armornya luar biasa untuk awal permainan. \\n\\nZombie dan Skeleton nggak bakal berkutik!"]
 	quest.497D222F74A52DF5.quest_subtitle: "15"
-	quest.498483750C18FCD6.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_regalium.png width:100 height:150 align:center}"]
-	quest.498483750C18FCD6.title: "&eRegalium&r"
 	quest.4987759CF379C1EB.quest_desc: [
 		"&lTipe Kemampuan:&r Pasif"
 		""
@@ -5904,8 +5756,6 @@
 	quest.49D1EA8E812A12F6.quest_desc: ["Ini cuma tanaman yang keren. \\n\\nKamu butuh Swamp Silver Sickle buat ngumpulin! \\n\\nGak tau kenapa aku gak pernah peduli sama tanaman tapi Reed keren buat aku. Mungkin karena deket Air, atau Cattail keliatan kayak Corndog. Gak tau tapi aku suka."]
 	quest.49DC0BD7DC1B893C.quest_desc: ["Abyss adalah parit dalam di Starlit Sea. Ini turun sampai sejauh -50! \\n\\nMereka punya beberapa lapisan berwarna Stone dan punya banyak Blok, Moss, dan Ikan berbeda!"]
 	quest.49DC0BD7DC1B893C.title: "The Abyss"
-	quest.49EB9FB2133E3219.quest_desc: ["Ancient Armor adalah armor yang dikenakan oleh para &7Forgotten&r, dan di sanalah kamu bisa mendapatkannya. \\n\\nTapi tidak ada Ancient Boots, sepertinya para &7Forgotten&r memang tidak punya kaki."]
-	quest.49EB9FB2133E3219.title: "Ancient Armor"
 	quest.49EDAA2F57D3BF1D.quest_desc: ["Quest ini ditulis oleh &6Staf AllTheMods&r, atau &2Kontributor Komunitas&r untuk digunakan dalam Modpack AllTheMods. \\n\\nKarena semua pack &6AllTheMods&r dilisensikan di bawah &eAll Rights Reserved&r, quest ini tidak diperbolehkan untuk digunakan dalam pack publik mana pun yang tidak dirilis oleh &6Tim AllTheMods&r tanpa izin eksplisit. \\n\\nQuest ini sengaja disembunyikan; jika kamu melihat ini, kamu sedang dalam mode pengeditan."]
 	quest.49EE6D2A3684A510.quest_desc: ["&bIce Bow&r dapat ditemukan secara acak di peti loot, ia akan memberikan efek Slowness III selama 10 detik saat mengenai musuh."]
 	quest.49EE6D2A3684A510.title: "Busur Es (&bIce Bow&r)"
@@ -6153,12 +6003,10 @@
 		"- Blazegold"
 		"- Bara Blaze"
 	]
-	quest.4C5CFA45D9B4F6D3.quest_desc: ["Jamur Indigo sepertinya sahabat karib dari Smogstem dan akan muncul terutama bersama mereka! "]
 	quest.4C647369D976E67E.quest_desc: ["&c&lStaff&r ini punya 3 Mode: Beam, AOE, atau Big Explosion, masing-masing diganti lewat Shift Right Click! (Tenang semua menyebabkan Ledakan!) \\n\\nBeam bekerja seperti yang diceritakan, akan menembakkan Beam raksasa ke arah yang ditunjuk, memusnahkan setiap Block dan Mob di jalannya! \\n\\nAOE memanggil belasan circle di depan, masing-masing menembakkan Explosive blast ke arah yang dibidik. \\n\\nBig Explosion adalah Mode paling seru, cukup Tahan Right Click pada target... terus tahan. Butuh sedikit waktu, setelah semua garis selesai tumbuh. Lalu, lepaskan! \\n\\nBOOM! ledakan nuklir masif akan terjadi! Menghancurkan area raksasa, jadi jangan gunakan dekat base. Sebenarnya jangan gunakan Mode apapun dekat base..."]
 	quest.4C647369D976E67E.title: "&c&lExplosive Mana Condensation"
 	quest.4C77ABCD41383F32.quest_desc: ["&cKue Blaze&r bisa digunakan untuk membuat &cPembakar Blaze&r menjadi &bSuper Panas&r! Suhu yang belum pernah ada sebelumnya! \\n\\nTapi bagaimana cara memasaknya? \\n\\nPertama, kita perlu membuat &4Alas Kue Blaze&r. Untuk mendapatkannya, proses Telur, Gula, dan &4Tepung Bara&r dalam Pres Mekanik dan Wadah. \\n\\n&4Tepung Bara&r dibuat dengan Menghancurkan &4Netherrack&r melalui dua Roda Penghancur. \\n\\nKemudian, setelah punya &4Alas Kue Blaze&r, isi dengan &cLava&r dari &bCerat&r untuk membuat &cKue Blaze&r!"]
 	quest.4C77ABCD41383F32.title: "&cKue Blaze"
-	quest.4C7E006502E30C20.quest_desc: ["Quest ini ditulis oleh &6Staf AllTheMods&r, atau &2Kontributor Komunitas&r untuk digunakan dalam Modpack AllTheMods.\\n\\nKarena semua pack &6AllTheMods&r dilisensikan di bawah &eAll Rights Reserved&r, quest ini tidak diperbolehkan untuk digunakan dalam pack publik mana pun yang tidak dirilis oleh &6Tim AllTheMods&r tanpa izin eksplisit.\\n\\nQuest ini sengaja disembunyikan; jika kamu melihat ini, berarti kamu sedang dalam mode pengeditan."]
 	quest.4C873491F6F0FFAF.quest_desc: [
 		"Menggunakan &dSpiritfire&r, kita bisa mengubah beberapa material Overworld menjadi varian Otherworld. Kamu juga bisa menemukan beberapa material Otherworld dengan menggunakan efek &bThird Eye&r dan berpetualang. Kamu mungkin akan terkejut dengan apa yang kamu temukan. Untuk mempermudah, ada resep crafting material dasar dengan melemparkannya ke &dSpiritfire&r."
 		""
@@ -6240,11 +6088,6 @@
 	quest.4D8190E94851C546.quest_desc: ["&cKabel&r Aktif (&cKabel&r yang mentransportasi &cEnergi&r adalah &cKabel&r Aktif) akan melukai saat menggunakan &6&lSkyhook&r pada mereka. \\n\\nKecuali jika Mengisolasi Pegangan!"]
 	quest.4D822D92492E1F53.quest_desc: ["&3Aptrgangr&r adalah mini-bos di dalam &3Frosted Prison&r. \\n\\nMereka punya 800 &4HP&r dan menyerangmu dengan Kapak raksasanya. \\n\\nMereka bisa mengayunkan kapak, atau menghantamkannya ke tanah di dekatmu. Saat melakukan itu, laser akan muncul melukai semua di jalurnya. Mereka juga punya serangan serudukan mirip dengan &eKobolediator&r! \\n\\nSaat mati mereka menjatuhkan Ingot dan Nugget Black Steel, serta Rotten Flesh dan Bone."]
 	quest.4D822D92492E1F53.title: "&3Aptrgangr"
-	quest.4D836B9D9E3B898F.quest_desc: [
-		"&2Stoneborn&r adalah perpaduan sempurna antara Villager dan Iron Golem. \\n\\nKamu bisa barter dengan mereka dengan cara Klik Rikan. \\n\\nDan mereka akan melawan Mob Agresif (atau pemain yang memukul mereka)."
-		"{image:atm:textures/questpics/undergarden/undergarden_stoneborn.png width:100 height:150 align:center}"
-	]
-	quest.4D836B9D9E3B898F.title: "&2Stoneborn&r"
 	quest.4D8B82FBA0FFD49E.quest_subtitle: "Tingkat: &63"
 	quest.4D8C9960BB675221.quest_desc: ["Namanya lucu!"]
 	quest.4D98D2123BD5BFB3.quest_desc: [
@@ -6304,11 +6147,6 @@
 	quest.4E2C589C7638390F.title: "&3Cursed Bow"
 	quest.4E3355FDCB65BB63.quest_desc: ["&aEvoker&r dikenal sebagai Miniboss Minecraft yang kuat dan mematikan. Jadi tentu saja &lIron&r menambahkan versi yang lebih kuat dan mematikan! Dan ya &eBook&r ini adalah drop langka dari keduanya! \\n\\nIni punya 10 Spell Slot tapi 3 terisi. &aFang Strike&r, &aFang Ward&r, dan &aVex Swarm&r semua datang dengan &eBook&r dan tidak bisa dipindahkan. \\n\\nJuga memberikan boost untuk &a&lEvocation&r!"]
 	quest.4E3355FDCB65BB63.title: "&aGrimoire of Evokation"
-	quest.4E3D548E5D8D7D26.quest_desc: [
-		"Forgotten Fields adalah 'Plains' versi &2&lUndergarden&r. \\n\\nMereka tidak punya pohon, tapi punya banyak batu, bunga, dan mob! \\n\\nTapi mereka tidak memunculkan &7Forgotten&r, ya, maaf kalau mengecewakan."
-		"{image:atm:textures/questpics/undergarden/undergarden_field.png width:200 height:100 align:center}"
-	]
-	quest.4E3D548E5D8D7D26.title: "Forgotten Fields"
 	quest.4E4C8BCD45766F03.quest_desc: ["Drawer ini akan otomatis mengubah item di dalamnya ke bentuk yang dipadatkan (contoh: Ingot ke Blok)."]
 	quest.4E4C8BCD45766F03.quest_subtitle: "Otomatis Memadatkan/Menguraikan"
 	quest.4E5238F00CEED8B2.quest_desc: ["Smelt raw ore di awal memang perlu, tapi kehilangan extra resource!\\n\\nAda beberapa cara untuk menggandakan output per raw ore, tapi salah satu cara termudah adalah dengan membuat dan menggunakan &eOre Hammer&r.\\n\\nIni akan memecah 1 raw ore menjadi 2 ore dust, yang bisa di-smelt jadi ingot, efektif menggandakan output ingot!\\n\\nMau lebih banyak per raw ore? Lihat mod &5Occultism&r!"]
@@ -6392,11 +6230,6 @@
 	]
 	quest.4F35D04721DFC9FF.quest_subtitle: "Aviar's Circle"
 	quest.4F35D04721DFC9FF.title: "&bRitual Pertama &dKita"
-	quest.4F3B4990BE6C2A4A.quest_desc: [
-		"&7Scintling&r adalah siput kecil tak berdosa yang ditemukan di mana-mana di &2&lUndergarden&r. \\n\\nMereka bertindak seperti Snow Golem karena meninggalkan jejak di mana pun mereka berjalan. Hanya saja jejak yang satu ini lebih lengket... \\n\\nSaat mati mereka menjatuhkan Scintling Goo, tapi kamu bisa mengambilnya dari jejak mereka, jadi kenapa harus membunuhnya!"
-		"{image:atm:textures/questpics/undergarden/undergarden_scintling.png width:150 height:100 align:center}"
-	]
-	quest.4F3B4990BE6C2A4A.title: "&7Scintling&r"
 	quest.4F4C1A349F953013.quest_subtitle: "Ditemukan di dimensi Undergarden"
 	quest.4F4C1A349F953013.title: "Forgotten Bee"
 	quest.4F5348D0C83C3B0D.quest_desc: ["&3Solar Cell&r digunakan untuk membuat Solar Compressor."]
@@ -6419,8 +6252,6 @@
 		"{image:atm:textures/questpics/immersive/immersive_arc.png width:100 height:100 align:center}"
 	]
 	quest.4F56BFE6E4716F6D.title: "&8&lArc Furnace"
-	quest.4F5A2E2A5C7F4837.quest_desc: ["&aForgotten Ingot&r harus didapatkan melalui Catacomb; baik dengan menjarah peti atau membunuh &aForgotten Guardian&r. \\n\\nKamu juga butuh Smithing Template yang ditemukan di dalam peti-peti di Catacomb."]
-	quest.4F5A2E2A5C7F4837.title: "&aForgotten&r"
 	quest.4F66DF6B494BEFF3.quest_desc: ["Menggabungkan &8Raven Feather&r dengan &eTorchberries&r dan &6Glowstone&r akan memberimu &eMagic Map Focus&r."]
 	quest.4F66DF6B494BEFF3.title: "&eMagic Map Focus"
 	quest.4F6A9F1AEFD535F5.title: "Draconic Large Shield Capacity Module"
@@ -6532,11 +6363,6 @@
 	quest.50F97171D25CD2EE.quest_desc: ["&#6EDDFFTurbo Upgrade&r menambah kapasitas sebesar &#FFEB6E512 EU/t&r per upgrade."]
 	quest.5103C817381181DE.quest_desc: ["Memungkinkanmu memakai Elytra meski sedang mengenakan Pneumatic Chestplate."]
 	quest.5103C817381181DE.quest_subtitle: "Maks: 1"
-	quest.511144EF336BFAF5.quest_desc: [
-		"Smog Spire adalah... ya, kamu menebaknya! Dari sinilah semua kabut asap (smog) berasal! Yah tidak semua, kita tidak bisa melupakan peran &2Mog&r dan &3S'mog&r. \\n\\nDi sini kamu akan menemukan Blisterberry, Coarse Deepsoil, dan Smog Vent. Aku tidak menyarankan untuk mendekati mereka..."
-		"{image:atm:textures/questpics/undergarden/undergarden_smogspires.png width:200 height:100 align:center}"
-	]
-	quest.511144EF336BFAF5.title: "Smog Spires"
 	quest.511562EA5811306B.title: "Pancing Diamond"
 	quest.51162B9185A45BB1.quest_desc: ["Busur ini bisa dipasangi mantra menggunakan Scribe's Table. \\n\\nDengan biaya mana, anak panah akan menjadi Spell Arrow dan akan memberikan efek mantra pada targetnya. \\n\\nJika kamu tidak punya anak panah, Spell Arrow yang dihasilkan akan memberikan 0 damage. Jika mana tidak cukup, anak panah biasa akan ditembakkan. \\n\\n&9Enchanter's Bow&r juga bisa menggunakan Augment Arrow khusus yang memperkuat mantra yang terpasang."]
 	quest.51236544BFEF487B.quest_desc: ["Saatnya mencari &eMeteorit&f yang mengandung &bSky Stone&f. Meteorit ini bisa berada di permukaan atau di bawah tanah, dan memiliki &bMysterious Cube&f di tengahnya.\\n\\nKubus ini berisi berbagai &ePress&r yang digunakan di Inscriber untuk membuat komponen crafting spesial AE2.\\n\\nCara termudah menemukannya adalah dengan membuat &eMeteorite Compass&r dengan menaruh kompas di dalam Charger."]
@@ -6587,7 +6413,6 @@
 	quest.51B24CC5E9332C1E.title: "Balas Dendam &dSpirit"
 	quest.51BC981AB4CFAD95.quest_desc: ["Mazebreaker adalah beliung spesial yang jarang ditemukan di dalam Labirin.\\n\\nBeliung ini hanya akan menerima 1 damage saat menghancurkan Tembok Labirin (Maze Wall), bukannya 16 damage seperti beliung lainnya!"]
 	quest.51BC981AB4CFAD95.quest_subtitle: "Ruang Terjebak, jangan masuk?"
-	quest.51C59FDF0BD11FDF.quest_desc: ["Aku cukup yakin satu-satunya definisi dari Pohon Wigglewood adalah ia punya batang dan daun Wigglewood. Mereka tumbuh ke arah, ukuran, dan bentuk apa pun. \\n\\nKamu bisa menemukannya di Wigglewood Forest dan Dense Forest. \\n\\nPohon ini punya daun pink yang cantik dan batang cokelat mirip Spruce!"]
 	quest.51CF09EC333DB1A3.quest_desc: ["Untuk Tier up di Fusion Crafting Draconic Evolution, Injector yang diperlukan untuk resep harus setidaknya Tier atau lebih tinggi. Seperti kalau kamu mau buat Wyvern Axe kamu butuh setidaknya 6 Wyvern Injector, dengan 3 di setiap sisi. Jangan khawatir Crafting Core tetap sama!"]
 	quest.51CF09EC333DB1A3.title: "Tier Wyvern"
 	quest.51DE3157DE3E57B8.quest_desc: [
@@ -6599,8 +6424,6 @@
 	]
 	quest.51DE3157DE3E57B8.quest_subtitle: "Sesuai Pesanan"
 	quest.51DE3157DE3E57B8.title: "Otomatisasi Crafting"
-	quest.51E2728C5E35A152.quest_desc: ["Froststeel muncul di biome beku: Frostfields, Frosty Smogstem Forest, dan kemungkinan di Icy Sea. \\n\\nIa muncul di dalam Shiverstone yang menggantikan Depthrock di biome-biome ini. Shiverstone bersifat seperti es, licin dan membuatmu sedikit lambat. \\n\\nKamu mungkin juga menemukan beberapa Nugget di perut para Muncher!"]
-	quest.51E2728C5E35A152.title: "&bFroststeel&r"
 	quest.51E554305FFEBA1D.quest_desc: ["&4Blazing Hellshelf&r memberikan sedikit &cQuanta&r dan &aEterna&r, tapi ini bukan pilihan murah yang kita cari untuk &d&lInfusion&r kita!"]
 	quest.51E554305FFEBA1D.title: "&4Blazing Hellshelf"
 	quest.51E77B9CD3FB6DEA.quest_desc: ["Ini tidak wajib tetapi aku merasa ini sangat membantu. \\n\\nDigging Claws meningkatkan tingkatan (Tier) beliung pada tanganmu. Jadi kamu bisa menambang sampai Bijih Besi hanya dengan tinjumu! \\n\\nItu juga termasuk menambang hal-hal seperti Batu, Terracotta, dan Beton. Dan kamu bahkan bisa menambang itu dengan blok di tanganmu. \\n\\nSejujurnya, ini hampir seperti kebutuhan."]
@@ -6789,8 +6612,6 @@
 	quest.53F861876B991C36.quest_desc: ["Menambahkan fungsi Jukebox ke dalam Tas."]
 	quest.53F861876B991C36.quest_subtitle: "Ayo Berjoget"
 	quest.53F9E5CE7EE6F852.quest_desc: ["Penangkap Makhluk memungkinkan transport monster. Monster bisa dilarang melalui tag entitas."]
-	quest.53FDC6C536E50A1A.quest_desc: ["&bGwibling&r adalah ikan ramah yang ada di lautan. \\n\\nMereka lebih kecil dari &bGwib&r dan bertindak seperti ikan Vanilla!"]
-	quest.53FDC6C536E50A1A.title: "&bGwibling&r"
 	quest.540B857F043C24D5.quest_desc: ["Bioreactor menggunakan Biofuel yang dibuat dari Biofuel Generator untuk menghasilkan FE."]
 	quest.540B857F043C24D5.title: "Bio Power"
 	quest.541446863A72B96C.title: "&7Common&r Ink"
@@ -7320,11 +7141,6 @@
 	quest.5B45AB96953FA61C.title: "Zaman Digital"
 	quest.5B46B5BF4ADB2BE9.quest_desc: ["Tenang, alat ini juga bisa membuat jalan setapak (pathways)!"]
 	quest.5B46B5BF4ADB2BE9.title: "&6Allthemodium &5Alloy &3Shovel"
-	quest.5B4B5C148D63ACA1.quest_desc: [
-		"&aForgotten Minion&r tidak muncul secara alami, mereka harus dibuat. Caranya dengan menaruh Carved Gloomgourd di atas sebuah &aBlock of Forgotten Ingot&r. \\n\\nMereka bertindak mirip Snow Golem, tidak akan pernah menyerangmu dan justru menembaki mob agresif. \\n\\nMereka punya 10 HP dan tidak menjatuhkan apa pun saat mati... tapi masa tega membunuhnya?"
-		"{image:atm:textures/questpics/undergarden/undergarden_minion.png width:125 height:100 align:center}"
-	]
-	quest.5B4B5C148D63ACA1.title: "&aForgotten Minion&r"
 	quest.5B50AC47957F0CD7.quest_desc: ["&7Oil Rig&r (Anjungan Minyak) akan mengebor &#7A7A7AShale Oil&r dan &#918686Crude Oil&r untukmu."]
 	quest.5B50AC47957F0CD7.quest_subtitle: "Suara elang berkumandang"
 	quest.5B52389583A70E66.quest_subtitle: "Tingkat: &c5"
@@ -7471,11 +7287,6 @@
 		""
 		"{image:atm:textures/questpics/ars/spellbook.png width:200 height:150 align:1}"
 	]
-	quest.5D229FA3A5F92954.quest_desc: [
-		"&4Muncher&r mirip dengan mob agresif lainnya di &2&lUndergarden&r, tapi hasil drop item-nya membuat mereka jauh lebih berguna! \\n\\nMuncher bisa menjatuhkan nugget &7Cloggrum&r dan &bFroststeel&r saat mati."
-		"{image:atm:textures/questpics/undergarden/undergarden_muncher.png width:100 height:100 align:center}"
-	]
-	quest.5D229FA3A5F92954.title: "&4Muncher&r"
 	quest.5D404ED40C6C2690.quest_subtitle: "Masukkan lebih banyak tenaga"
 	quest.5D46EEC88D662443.quest_subtitle: "&f9 &cAttack Damage"
 	quest.5D4E51471F3939E0.quest_desc: [
@@ -7584,14 +7395,10 @@
 	quest.5E5D5D28D82F6891.quest_desc: ["&l&9X&cy&aC&8r&aa&cf&9t&r menambahkan banyak jenis Kaca dengan &lWorld Core&r-nya! \\n\\nMulai dari yang bisa kamu tembus, yang bercahaya, hingga yang lebih kuat!"]
 	quest.5E5D5D28D82F6891.title: "Kaca &l&9X&cy&aC&8r&aa&cf&9t&r"
 	quest.5E610C059737628B.quest_subtitle: "Sampai +3 Tinggi Step"
-	quest.5E63C78CDC44FF95.quest_desc: ["Rotten Blisterberry tidak bisa dilempar, tapi kalau dibuat menjadi Blisterbomb baru bisa! \\n\\nKamu bahkan bisa melangkah lebih jauh dan membuat Boomgourd yang bertindak seperti TNT dan menyebarkan Blisterberry ke mana-mana."]
-	quest.5E63C78CDC44FF95.title: "Bahan Peledak!!!"
 	quest.5E6585F7627247E3.quest_desc: ["&bCrafting Card&f memungkinkan perangkat seperti Interface atau Export Bus untuk secara otomatis mengirim permintaan crafting-nya sendiri untuk item yang difilter. Crafting CPU dapat diatur untuk hanya merespons permintaan otomatis ini.\\n\\nSaat &eLevel Emitter&f ditingkatkan dengan kartu ini, ia bisa diatur untuk memancarkan redstone guna memfasilitasi pembuatan item secara langsung saat terdeteksi pekerjaan crafting sedang berjalan."]
 	quest.5E6585F7627247E3.quest_subtitle: "Otomatisasi Dalam Bentuk Upgrade"
 	quest.5E6585F7627247E3.title: "Crafting Card"
 	quest.5E671F1F370DDE43.title: "Draconic Auto Feed Module"
-	quest.5E6D7C1D7957DD4D.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_forgotten.png width:100 height:150 align:center}"]
-	quest.5E6D7C1D7957DD4D.title: "&aForgotten&r"
 	quest.5E71F8A046C60346.quest_desc: ["Siapa bilang PneumaticCraft bukan tentang menghasilkan listrik?\\n\\n&3Pneumatic Dynamo&r memungkinkanmu mengubah tekanan udara menjadi FE. Baca tooltip atau baca Manual PNC:R untuk belajar cara kerjanya."]
 	quest.5E71F8A046C60346.quest_subtitle: "Tekanan = Energi"
 	quest.5E71F8A046C60346.title: "Menghasilkan Energi"
@@ -7695,11 +7502,6 @@
 	quest.5FBA199E0B7F1585.quest_desc: ["&9Octohost&r sebenarnya adalah 2 mob yang bekerja sama untuk menghabisimu! \\n\\nTerdiri dari &9Symbiocto&r yang mengendalikan &9Drowned Host&r. \\n\\n&9Symbiocto&r punya 8 &4HP&r dan tanpa armor. Saat sendirian, ia hanya akan menembakkan tinta padamu. Saat mati menjatuhkan Ink Sac. \\n\\n&9Drowned Host&r bertindak seperti Drowned normal. Punya 10 &4HP&r serta 2 Poin Armor. Bisa muncul dengan armor dan senjata. \\n\\nSaat bersama, mereka akan menyerangmu sekaligus. &9Symbiocto&r menembak tinta sementara &9Drowned Host&r memukulmu."]
 	quest.5FBA199E0B7F1585.title: "&9Octohost"
 	quest.5FC92F3794004A98.quest_subtitle: "Rippling Willow + Soul Tree"
-	quest.5FCA6F5FE97780B7.quest_desc: [
-		"&eGronglet&r secara teknis adalah Blok, bukan Mob. Tapi aku sangat menyukai mereka jadi harus kumasukkan! \\n\\nMereka muncul di Pohon Grongle dan mengeluarkan suara serta cahaya! Sangat sempurna untuk dekorasi."
-		"{image:atm:textures/questpics/undergarden/undergarden_gronglet.png width:100 height:100 align:center}"
-	]
-	quest.5FCA6F5FE97780B7.title: "&eGronglet&r"
 	quest.5FD4FB9D24586B9B.quest_desc: ["Penasaran harus bagaimana untuk mendapat &9Lightning Staff&r? \\n\\nMungkinkah harus tersambar &9Lightning&r sambil memegang Strengthened Stick?\\n\\nSeperti itu! \\n\\nSetelah punya &9&lEmrys&r pegang di off hand dan tahan Right Click, hasilnya akan MENGEJUTKAN!"]
 	quest.5FD4FB9D24586B9B.title: "&9&lEmrys"
 	quest.5FD6A738754F6013.quest_desc: ["Quest ini ditulis oleh &6Staf AllTheMods&r, atau &2Kontributor Komunitas&r untuk digunakan dalam Modpack AllTheMods. \\n\\nKarena semua pack &6AllTheMods&r dilisensikan di bawah &eAll Rights Reserved&r, quest ini tidak diperbolehkan digunakan dalam pack publik mana pun yang tidak dirilis oleh &6Tim AllTheMods&r tanpa izin eksplisit. \\n\\nQuest ini sengaja disembunyikan; jika kamu melihat ini, kamu sedang dalam mode pengeditan."]
@@ -7794,8 +7596,6 @@
 	quest.61217D80BFF8A858.quest_desc: ["Tingkat ketiga dan terakhir dari &5Ender Lead&r sudah hadir! Yang ini tidak bisa hancur dan bahkan bisa mengikat mob ke Spawner. Ini membutuhkan setup &d&lInfusion&r yang jauh lebih rumit. Kita butuh setidaknya &a75 Eterna&r, &c85% Quanta&r, dan antara &560-85% Arcana&r.\\n\\nKamu bisa mendapatkan ini dengan 4 &9Soul-Touched Sculkshelves&r, 4 &9Echoing Sculkshelves&r, 2 &7Stoneshelves&r, dan satu Bookshelf vanilla. Oh, dan kamu juga butuh seorang Witch yang terikat di Ender Lead yang digunakan untuk &d&lInfusion&r ini."]
 	quest.61217D80BFF8A858.quest_subtitle: "Nggak ada hubungannya sama Occultism, sumpah"
 	quest.61217D80BFF8A858.title: "&5Occult Ender Lead"
-	quest.6124C0E9E419694B.quest_desc: ["Tingkatkan peralatan &7Cloggrum&r dengan &aForgotten Ingot&r dan sebuah Smithing Template. \\n\\nInilah peralatan terbaik yang bisa kamu dapatkan, sudah memiliki efek Efficiency khusus untuk blok-blok &2&lUndergarden&r. \\n\\nPedang dan kapaknya juga memberikan damage lebih besar ke semua mob &2&lUndergarden&r kecuali &cRotbeast&r dan &aForgotten Guardian&r!"]
-	quest.6124C0E9E419694B.title: "Peralatan &aForgotten&r"
 	quest.6140EAA6E042EF7C.quest_desc: ["&6&lSkyhook&r bekerja baik sebagai Alat maupun Senjata. \\n\\nBisa memukul Mob dengannya seolah-olah Pedang atau menggunakannya untuk bergerak di sekitar base! \\n\\nKetika mendekati &cKabel&r (&6LV&r, &eMV&r, &5HV&r, Terisolasi, Rami, &8Baja&r, &4Redstone&r) bisa Tahan Klik Kanan untuk menempel padanya. Kemudian, bisa bergerak untuk meluncur di &cKabel&r! \\n\\nJika ingin menggunakannya pada &cKabel&r aktif, perlu beberapa Upgrade! Upgrade seperti: Motor Torsi Tinggi, Pegangan Terisolasi, dan Kait Dampak Berat. \\n\\nBisa menampung 2 Upgrade."]
 	quest.6140EAA6E042EF7C.quest_subtitle: "Booker tangkap!"
 	quest.6140EAA6E042EF7C.title: "&6&lSkyhook Insinyur"
@@ -8004,11 +7804,6 @@
 	quest.6451D5022BCB5E7E.quest_desc: ["Daging sapi abadi, eh tunggu salah mod. &cInfinity Ham&r berfungsi sebagai sumber makanan tak terbatas. Makanlah semua daging dari tulangnya dan ia akan beregenerasi setelah beberapa waktu. Kamu bisa meng-upgrade-nya agar lebih mengenyangkan. \\n \\nKemampuan kedua dari &cInfinity Ham&r adalah merendamnya dalam ramuan (Potion). Saat kamu melakukannya, setiap kali kamu memakan &cHam&r tersebut, kamu akan mendapatkan efek ramuan itu. Jika kamu menghabiskan seluruh dagingnya, efeknya akan hilang."]
 	quest.6451D5022BCB5E7E.quest_subtitle: "Ditemukan di Desa atau Outpost"
 	quest.6451D5022BCB5E7E.title: "&cInfinity Ham"
-	quest.647A87E800C703C3.quest_desc: [
-		"Biome favoritku sejauh ini! \\n\\nHutan hijau raksasa dengan Pohon Gronglegrowth yang sangat besar. \\n\\nDi pohon-pohon itu kamu bisa menemukan &eGronglet&r!"
-		"{image:atm:textures/questpics/undergarden/undergarden_grongle.png width:200 height:100 align:center}"
-	]
-	quest.647A87E800C703C3.title: "Gronglegrowth"
 	quest.64860340A5BEBAB9.quest_desc: ["&eTaplak Meja&r bisa digunakan untuk memamerkan &eItem&r, atau menjualnya! \\n\\nUntuk membuka Toko, lakukan semua langkah dari Quest sebelumnya: pasang &eStock Link&f, &eStock Ticker&r, dan Mob di Kursi atau &cPembakar Blaze&r. \\n\\nSekarang gunakan &eTaplak Meja&r untuk Berinteraksi dengan Mob atau &cPembakar Blaze&r — ini akan menghubungkan &eTaplak Meja&r ke &eStock Ticker&r tersebut. \\n\\nLetakkan &eTaplak Meja&r dan kamu bisa menaruh &eItem&r yang ingin dijual di atasnya, beserta harganya di bawah. \\n\\nKetika seseorang membeli &eItem&r, pesanan akan dikirim ke &eStock Link&r, yang akan &eMengemas&f &eItem&r yang dibeli dan mengambil pembayarannya."]
 	quest.64860340A5BEBAB9.quest_subtitle: "Dengan Taplak Meja"
 	quest.64860340A5BEBAB9.title: "Toko"
@@ -8217,7 +8012,6 @@
 	quest.674E2690D66ECD6E.quest_desc: ["Kalau lagi badai petir, lempar &aWeather Container&r ke &aEnvironmental Accumulator&r bakal manfaatin kekuatan badai.\\n\\nPakai ini, kita bisa bikin item yang bikin kita bisa kontrol Petir sesuka hati.\\n\\nKamu butuh Lightning Bomb buat craft &6ATM Star&r."]
 	quest.674E2690D66ECD6E.title: "&aKamu Kena &9Petir"
 	quest.674F28BCA2E4A3C8.quest_desc: ["Saat memindahkan item, Router bisa jadi sangat rakus, mengambil setiap item yang bisa ia jangkau! \\n\\nDengan Regulator Augment, kamu bisa membatasi seberapa banyak item yang boleh dipindahkan."]
-	quest.6751F2651063B3A5.quest_desc: ["Blood Mushroom bisa ditemukan di rawanya. \\n\\nBentuknya seperti pohon Dark Oak dan sebagian besar berwarna putih dengan hanya beberapa blok yang punya noda darah!"]
 	quest.6754612E9AD4B9C0.title: "Reaktor (Blazing)"
 	quest.67704F7341EDCC49.title: "&bDiamond Backpack"
 	quest.677365A816994C8B.quest_desc: [
@@ -8261,11 +8055,6 @@
 	quest.67940C0774E73217.title: "&ePengarah Barang"
 	quest.679E80EBB9A2AE7E.quest_desc: ["&bPengarah Cairan&r menyortir dan memfilter &bCairan&r yang lewat. \\n\\nPerlu mengatur konfigurasi di UI-nya untuk mengatur Filter dan Sisi mana. Setelah melakukannya, akan mengambil semua &bCairan&r yang masuk dan mengirimkannya ke mana mereka diatur untuk pergi!"]
 	quest.679E80EBB9A2AE7E.title: "&bPengarah Cairan"
-	quest.67A2347534269528.quest_desc: [
-		"&9Sploogie&r jarang muncul, tapi kalau ada, mereka ditakdirkan untuk mengganggumu. \\n\\nMereka akan meludahimu (dan mengeluarkan suara sedotan yang menjijikkan), tapi kalau kamu pukul mereka akan lari; mirip seperti bayi Piglin. \\n\\nMereka hanya menjatuhkan Depthrock Pebble saat mati."
-		"{image:atm:textures/questpics/undergarden/undergarden_sploogie.png width:125 height:100 align:center}"
-	]
-	quest.67A2347534269528.title: "&9Sploogie&r"
 	quest.67A46ED73E488CEE.quest_desc: ["&dGearshift&r bekerja mirip &dKopling&r dengan menghubungkan ke Sistem kita dan ditenagai &4Redstone&r. \\n\\nBeda dari menghentikan &dTenaga Rotasi&r, &dGearshift&r akan mengubah Arahnya! \\n\\nKalau masuk &e&oSearah Jarum Jam&r ke &dGearshift&r yang aktif, keluar menjadi &9&oBerlawanan Jarum Jam&r, dan sebaliknya."]
 	quest.67A46ED73E488CEE.title: "&dGearshift"
 	quest.67A587F4BAD76C70.quest_desc: ["&eSpellbook&r paling dasar, yang juga membuatnya paling murah! \\n\\nIni hanya bisa menampung total 5 &3Spell&r."]
@@ -8396,8 +8185,6 @@
 	]
 	quest.690B89D23134B624.title: "Kapur &zPelangi&r (Rainbow)"
 	quest.690CFF61CE787D43.quest_desc: ["Plastic adalah resource utama &bIndustrial Foregoing&r, sekarang punya akses ke beberapa mesin yang sangat berguna!"]
-	quest.690DB8BEF80617E5.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_utherium.png width:100 height:150 align:center}"]
-	quest.690DB8BEF80617E5.title: "&cUtherium&r"
 	quest.69201157ECFBB426.quest_desc: ["Gue selalu benci kalau punya Farm &5Enderman&r buat XP atau Apotheosis Gems tapi berakhir dengan semua &3Ender Pearl&r ini (hehe end up, &3ender pearl&r). Sekarang kamu bisa pakai &3Ender Pearl&r itu buat Energi dengan &3Ender Generator&r. Kamu bahkan bisa bikin &aEye of Ender&r buat Energi lebih banyak lagi!"]
 	quest.69201157ECFBB426.title: "&3Ender Generator"
 	quest.69211D34F8182976.quest_desc: ["Cakar Hippogryth adalah Drop langka dari pas Hippogryth mati. \\n\\nKita bisa pake buat bikin Pedang! \\n\\nPedang ini sangat mirip Pedang Besi, tapi bakal selalu lakuin Sweeping Attack. \\n\\nIni bakal Hit setiap Mob deket di Range, bukan cuma satu! Kebanyakan Pedang cuma lakuin di full charge, tapi Pedang Cakar gak nunggu! \\n\\nIni bakal kasih Damage lebih banyak bikin lebih deket ke Pedang Diamond."]
@@ -8635,9 +8422,6 @@
 	quest.6C1F7A0B330B3F42.title: "&a&lMekaSuit Bodyarmor"
 	quest.6C2C135B9B7B9402.quest_desc: ["&d&lInfusion&r adalah versi spesial dari &5Enchanting&r yang ironisnya digunakan untuk mendapatkan &5Enchantment&r yang lebih baik. \\n\\nSaat level &aEterna&r, &cQuanta&r, dan &5Arcana&r yang tepat tercapai, pilihan &5Enchantment&r akan menawarkan &d&lInfusion&r. \\n\\n(Untuk mengetahui level yang dibutuhkan, kamu bisa cek EMI atau ikuti quest-quest ini)"]
 	quest.6C2C135B9B7B9402.title: "Sistem Infusing"
-	quest.6C4B93FE64BD418D.quest_desc: ["Pergi ke &2&lUndergarden&r mirip seperti pergi ke &c&lNether&r. Kamu perlu membuat sebuah Portal. \\n\\nBentuk dan ukurannya sama dengan Portal Nether, tapi alih-alih Obsidian, kamu butuh varian dari Stone Brick. Bisa Stone Brick biasa, Mossy Stone Brick, atau Deepslate Brick. \\n\\nSetelah terbentuk, kamu bisa mengaktifkannya menggunakan Catalyst."]
-	quest.6C4B93FE64BD418D.quest_subtitle: "Membuat Portal"
-	quest.6C4B93FE64BD418D.title: "The Undergarden"
 	quest.6C57D64518FF22C0.quest_desc: ["Sisa &5Enchantment&r lainnya berasal dari &8Tome&r ini. \\n\\n&5Unbreaking&r... aku juga nggak tahu apalagi isinya..."]
 	quest.6C57D64518FF22C0.title: "Tome Lain-lain"
 	quest.6C5F9D0D447EFB9C.quest_desc: ["Kamu pikir cuma &l&2Vanilla&r yang kita punya? \\n\\n&6Allthemodium Armor&r memiliki Poin Armor dan Toughness yang lebih tinggi, ditambah perlindungan ekstra terhadap Sihir dan buff lainnya yang bisa kamu baca di halaman quest &6&lAllthemodium&r! \\n\\nNgomong-ngomong, kamu butuh &cNetherite&r untuk men-craft-nya."]
@@ -8720,7 +8504,6 @@
 		"Tips: Material Brass punya sifat Silk Touch otomatis saat dijadikan alat Silent Gear."
 	]
 	quest.6D484150536536B9.quest_subtitle: "Memancing Crystalline Bee di dimensi Nether"
-	quest.6D4FB6291CA8D1A6.quest_desc: ["Pohon Smogstem jauh lebih tebal di bagian bawahnya, mirip pohon Baobab di dunia nyata! \\n\\nPunya daun biru dengan batang abu-abu. \\nKamu bisa menemukannya di banyak biome: Smogstem Forest, Dense Forest, dan bahkan di Indigo Mushroom Bog!"]
 	quest.6D54B45CDA70FEAB.quest_desc: ["&bEnergy Card&f dapat dipasang pada perangkat portabel seperti Wireless Terminal untuk meningkatkan kapasitas buffer energinya."]
 	quest.6D54B45CDA70FEAB.title: "Energy Card"
 	quest.6D6E07564D8FDD8D.quest_desc: ["&aExtreme Reactors&r menawarkan Reaktor multi-blok yang ukurannya, efisiensinya, dan lainnya dapat dikustomisasi sepenuhnya.\\n\\nUntuk belajar cara memulai Extreme Reactors, cek bab quest untuk mod tersebut!"]
@@ -8865,7 +8648,6 @@
 		"Saat dikodekan, cell ini dialokasikan ke &edimensi&f penyimpanan spasial dengan ID unik. Cell ini kemudian bisa digunakan di Spatial IO Port untuk mengambil atau menukar blok dan entitas antara dunia biasa dan dimensi spasial tersebut."
 	]
 	quest.6F3D0A248B5A9CA2.title: "Spatial Storage Cell"
-	quest.6F416275B6F6D8F0.quest_desc: ["Blisterberry muncul di Smog Spires. \\n\\nKarena mereka tumbuh di area yang menjijikkan, beberapa akan tumbuh busuk (Rotten). \\n\\nAku tidak menyarankan untuk memakannya, mungkin saja bisa berguna untuk hal lain!"]
 	quest.6F57BE412A7BE84E.quest_desc: ["&9Corrupt Soul&r dipakai untuk 2 hal! \\n\\n1. Resep Crafting dengan &l&dTier 4 &6Forge&r, yang gak perlu khawatir sekarang. \\n\\n2. Tumbuh Edelwood! \\n\\nMenumbuhkan Edelwood bertindak sebagai Sapling untuk Edelwood, ini satu-satunya cara dapet Edelwood sekarang."]
 	quest.6F57BE412A7BE84E.title: "&9Corrupt Soul"
 	quest.6F5F1C525CF08F96.quest_desc: ["Staff dan... Item seperti Staff, adalah Senjata yang akan memberikan boost Magic saat Dipegang! \\n\\nPlus mereka bergaya!"]
@@ -9018,11 +8800,6 @@
 	quest.70F7B018CD61E946.quest_subtitle: "Dark Oak + Jungle"
 	quest.70FB4088084018D3.quest_subtitle: "Dibuat di Reprocessor"
 	quest.70FB4088084018D3.title: "Ludicrite Bee"
-	quest.70FD8856BFCD9AEE.quest_desc: [
-		"&cRot Mob&r yang terbesar dan paling berbahaya. \\n\\nMereka punya 80 HP, yang kurasa sudah layak disebut Minibos. \\n\\nSeperti semua &cRot Mobs&r, mereka akan menyerang &2Stoneborn&r serta &7Forgotten&r dan menjatuhkan &cUtheric Shard&r."
-		"{image:atm:textures/questpics/undergarden/undergarden_rotbeast.png width:100 height:100 align:center}"
-	]
-	quest.70FD8856BFCD9AEE.title: "&cRotbeast&r"
 	quest.71055E7BBB337C4D.quest_desc: [
 		"&3&lMaledictus&r bisa dipanggil kembali dari Valhalla atau apa pun sebutan neraka versi Norse, dengan Klik Kanan pada &3Cursed Tombstone&r. \\n\\nIa punya 50.400 &4HP&r dan sayap yang masif. \\n\\nIa akan menyerangmu dengan 2 &3Annihilator&r-nya dan bisa melakukan hantaman tanah yang memicu Shockwave! \\n\\nSayapnya membuatnya lincah dalam bermanuver dan melakukan banyak serangan. Ia bisa menyerudukmu sambil menghancurkan blok di jalurnya atau bahkan menghindar! \\n\\nIa bisa terbang ke udara dan dari sana menembakmu dengan &3Cursed Bow&r atau menukik turun dengan &3Soul Render&r. &3Cursed Bow&r akan menembakkan 4 anak panah padamu, sementara &3Soul Render&r akan menjatuhkan hujan &3Phantom Halberd&r."
 		"{image:atm:textures/questpics/cataclysm/cataclysm_maledictus.png width:125 height:100 align:center}"
@@ -9120,11 +8897,6 @@
 	quest.71CF9E59F8F0B4A6.title: "Mesin yang jauh lebih baik!"
 	quest.71D133BA3EC6F4FD.quest_desc: ["Extractor akan \"menumbuhkan\" blok atau item di bawahnya dan memindahkannya ke inventaris di atasnya.\\n\\nIni bisa digunakan untuk generator Cobblestone yang mendukung banyak jenis batu, generator Amethyst, atau bahkan generator Telur Naga (Dragon Egg), dan banyak lagi!"]
 	quest.71D133BA3EC6F4FD.quest_subtitle: "Bertani Batu! (dan Lainnya)"
-	quest.71E1454990DEC451.quest_desc: [
-		"&bGwib&r adalah versi yang lebih besar dan pemarah dari &bGwibling&r. \\n\\nMereka tidak menjatuhkan apa pun dan tidak bisa dimasukkan ke dalam ember. Mereka cuma bawa penderitaan!"
-		"{image:atm:textures/questpics/undergarden/undergarden_gwib.png width:100 height:100 align:center}"
-	]
-	quest.71E1454990DEC451.title: "&bGwib&r"
 	quest.71E4FD61787DE299.quest_desc: [
 		"Barang lain yang cuma bisa kamu temukan di Ancient City adalah &6Allthemodium Smithing Template&r.\\n\\nUntuk mendapatkannya, kamu harus menyikat (brush) Suspicious Clay.\\n\\nKamu bisa menemukannya di lantai Ancient City.\\n"
 		"{image:atm:textures/questpics/allthemodium/all_clay.png width:200 height:100 align:center}"
@@ -9277,7 +9049,6 @@
 	quest.7395B41685F4BC1A.quest_desc: ["&3Flux Compressor&r dapat menghasilkan banyak tekanan udara menggunakan listrik. Cukup alirkan FE ke dalamnya dan ia akan mulai beroperasi. Jika kamu punya banyak cadangan FE, ini mungkin cara termudah untuk menghasilkan tekanan udara."]
 	quest.7395B41685F4BC1A.quest_subtitle: "Energi = Tekanan"
 	quest.7395B41685F4BC1A.title: "Tekanan dari Energi"
-	quest.739601B0C43B239B.quest_desc: ["Ya, mereka bisa dijadikan Pewarna Hitam (Black Dye)!"]
 	quest.73B73870B29DFAD9.quest_desc: ["Bagian dari kami! Bagian dari kami! \\n\\n&eVillager Hat&r bikin warga desa percaya kalau kamu orang asli sana, jadi mereka nggak bakal narik 'Pajak Orang Luar'. Harga dagangan Villager jadi lebih murah."]
 	quest.73B73870B29DFAD9.quest_subtitle: "Kepala"
 	quest.73B73870B29DFAD9.title: "&eVillager Hat"
@@ -9325,8 +9096,6 @@
 	quest.744842B2AED28344.quest_desc: ["Memungkinkanmu mengakses penyimpanan jaringan secara nirkabel lengkap dengan antarmuka crafting."]
 	quest.744842B2AED28344.title: "Wireless Crafting Grid"
 	quest.744AC6BD82FC2DEE.quest_subtitle: "&f36 &cAttack Damage"
-	quest.744DBE831C120B2F.quest_desc: ["Apakah batu itu bergerak? Tunggu, itu bukan batu, itu adalah seekor &2Mog&r! \\n\\n&2Mog&r bisa dikawinkan menggunakan Depthrock Pebble dan saat mati mungkin menjatuhkan lebih banyak Pebble atau Mogmoss! \\n\\nMogmoss bisa digunakan dalam banyak resep berbeda!"]
-	quest.744DBE831C120B2F.title: "&2Mog&r"
 	quest.744E620B7DEBB483.quest_desc: ["&#27CFF5Vacuum Freezer&r akan digunakan untuk mendinginkan &#E6AD1EHot Ingot&r atau cairan tertentu demi rasio item yang lebih baik dari yang sudah kamu produksi."]
 	quest.744E620B7DEBB483.quest_subtitle: "Adem bener"
 	quest.745E616E97838D2E.quest_desc: ["&lTunggu dulu!&r Berhenti membantai hewan-hewan itu, sepertinya PETA udah mau kompromi. Kalau kamu berhenti bunuh hewan yang nggak berdosa, mereka bakal kasih &5Creative &4Blood Drop&r! \\n\\nDengan ini, kamu bisa ngisi wadah apa pun yang butuh &4Blood&r (darah) secara tak terbatas! \\n\\nBuat bikinnya, kamu butuh 4 &bPromise of Tenacity&r, sebuah &6&lATM Star&r, dan 4 item lain yang harus penuh berisi &4Blood&r. "]
@@ -9453,8 +9222,6 @@
 		"{image:atm:textures/questpics/iceandfire/iaf_hippocampus.png width:150 height:100 align:center}"
 	]
 	quest.760864EE43FB33AC.title: "&bHippocampus"
-	quest.7617737FC179EA1A.quest_desc: ["Armor &bFroststeel&r sedikit di bawah Armor Diamond, tapi memberikan Knockback Resistance yang besar. \\n\\nTapi ia juga memberikan debuff kecepatan, sepertinya kita tidak akan bisa bergerak lincah!"]
-	quest.7617737FC179EA1A.title: "Armor &bFroststeel&r"
 	quest.761D21C6FBD13EE1.quest_subtitle: "Berikan Diamond Bee sebuah Peridot"
 	quest.761D21C6FBD13EE1.title: "Peridot Bee"
 	quest.762581CAE5F5DDC1.quest_desc: [
@@ -9628,8 +9395,6 @@
 		"- Teleporter Barang Jatuhan"
 		"- Hancur Seketika"
 	]
-	quest.788A7A2F1F438B64.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_cloggrum.png width:100 height:150 align:center}"]
-	quest.788A7A2F1F438B64.title: "&7Cloggrum&r"
 	quest.789AF6D0A6321945.quest_desc: [
 		"Satu-satunya yang paling penting! Paling kuat! Dan paling berbahaya dari semua &l&3Artifact&r!"
 		"{@pagebreak}"
@@ -9775,11 +9540,6 @@
 	quest.79C1105A84B8BF8F.title: "Variable Cards"
 	quest.79C4CF8D7312FC28.quest_desc: ["Yang terbaik dari Vanilla! &5Netherite&r! Tenang aja ga perlu Smithing Template buat ini, cuma butuh banyak &5Netherite&r. \\n \\nSmelt item tiap 5 Tick yang berarti 4 Item di-Smelt tiap Detik. Iya ini bukan lagi S.P.S. (Seconds per Smelt) tapi sekarang S.P.S. (Smelt per Second). \\n \\nDi-craft dari &dObsidian Furnace&r... tunggu ini bukan Furnace terakhir?"]
 	quest.79C4CF8D7312FC28.title: "&5Netherite Furnace&r"
-	quest.79C652E3FCB88550.quest_desc: [
-		"&5Gloomper&r secara teknis bersifat Pasif, tapi mereka punya mekanisme pertahanan melawanmu jadi aku menganggapnya Netral! \\n\\nSaat dipukul, mereka akan mengeluarkan efek mirip Lingering Potion. \\n\\nSaat mati mereka menjatuhkan kakinya (yang sangat lezat) dan kemungkinan menjatuhkan Leather. \\n\\nMereka juga bisa dikawinkan menggunakan Gloomgourd!"
-		"{image:atm:textures/questpics/undergarden/undergarden_gloomper.png width:100 height:100 align:center}"
-	]
-	quest.79C652E3FCB88550.title: "&5Gloomper&r"
 	quest.79CA2F401982C04F.quest_subtitle: "Berikan Arcanus Bee sebuah blok Rune"
 	quest.79CA2F401982C04F.title: "Rune Bee"
 	quest.79D2617E01481281.quest_desc: ["Kamu perlu menambang &bCertus Quartz&f dari Meteorit untuk mendapatkan Dust dan Crystal-nya sebagai bahan dasar mod ini."]
@@ -10012,7 +9772,6 @@
 	quest.7CF13A4941F608E5.quest_desc: ["Mulai dari kaca normal, kaca dengan bingkai, sampai ke mosaik!"]
 	quest.7CF13A4941F608E5.title: "Kaca &l&bChipped&r"
 	quest.7CFA92CC48D1E7E3.quest_subtitle: "Tingkat: &c5"
-	quest.7CFEE836C68B3903.quest_subtitle: "&f7.5 &cAttack Damage"
 	quest.7D086BC5AC152E27.quest_desc: ["&cSiren&r pas Mati bakal Drop &3Pecahan Prismarine&f, &3Kristal&f, dan... &bSisik Mengkilap&r!!! \\n\\n&bSisik Mengkilap&r bisa dipake buat Craft beberapa Item, termasuk: &9Armor Penjaga Pasang&f, &cSeruling Siren&f, dan &9Potion Water Breathing&r. \\n\\nGue seneng mereka banyak banget!"]
 	quest.7D086BC5AC152E27.title: "&bSisik Mengkilap"
 	quest.7D0AE6FCB0996218.quest_subtitle: "Teak + Ipe"
@@ -10103,11 +9862,6 @@
 	]
 	quest.7E3C84D7FCEC9D52.quest_subtitle: "Membelah 1 Elemen jadi 2"
 	quest.7E3C84D7FCEC9D52.title: "&2&lFission Reactor"
-	quest.7E3DA4168D352B42.quest_desc: [
-		"Aku janji ini rawa jamur terakhir! \\nJamur-jamur ini terlihat normal, tapi keunikannya adalah apa yang dihasilkan oleh mereka! \\n\\nMushroom Veil! Pastinya blok dekorasi yang berguna."
-		"{image:atm:textures/questpics/undergarden/undergarden_veil.png width:200 height:100 align:center}"
-	]
-	quest.7E3DA4168D352B42.title: "Veil Mushroom Bog"
 	quest.7E4367252A39BE6C.quest_desc: ["&c&lPowah&r itu tentang power! Generate Power kayak FE buat pake Mesin dari Mod lain kayak &5&lMekanism&r atau &lIndustrial Foregoing&r! \\n\\nAda Tier berbeda yang harus kamu craft sampe dan tentu aja kita butuh yang terakhir buat &6&lStar&r!"]
 	quest.7E4367252A39BE6C.title: "&c&lPowah"
 	quest.7E49C985A0433B20.quest_desc: ["&d&lArs Nouveau&r adalah mod sihir yang sangat seru dan ia membawakan set kayunya sendiri! \\n\\nArchwood hadir dalam 5 warna pohon berbeda yang muncul di sebagian besar biome, tapi paling sering di biome Archwood mereka sendiri!"]
@@ -10527,7 +10281,6 @@
 	task.38B6F45109CB033A.title: "Hak Cipta Dilindungi"
 	task.38E166AC8F55D42E.title: "Upgrade"
 	task.38E290AC5E011888.title: "Kabel ME Dense Smart"
-	task.39194D9CDF673768.title: "Hak Cipta Dilindungi"
 	task.391AB5CA0E5C35FD.title: "Memahami Latex dan Plastic"
 	task.395D321BFFDB098A.title: "Jalur Persimpangan"
 	task.39702880D9133E3E.title: "Wool"
@@ -10608,7 +10361,6 @@
 	task.49F387C7EAD579A2.title: "Koleksi Macaw Lengkap"
 	task.49F46466DB8EDD61.title: "Iron Chest"
 	task.4A6ADD52B113E3CA.title: "Leafcutter Bee"
-	task.4AA225E5056787B8.title: "Hak Cipta Dilindungi"
 	task.4AEB792F6A939B3A.title: "Hak Cipta Dilindungi"
 	task.4B13D48FF9D2530E.title: "Lampu XyCraft"
 	task.4B274207A9646FE9.title: "Farmer's Delight"

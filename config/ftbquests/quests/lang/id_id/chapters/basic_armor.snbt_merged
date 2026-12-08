@@ -2,9 +2,6 @@
 	quest.004D61425172324F.quest_desc: ["&8Chainmail Armor&r sedikit lebih buruk daripada Besi (Iron). Kegunaan utamanya di &l&2Minecraft&r dulunya adalah kelangkaannya, hanya bisa didapat melalui Trading atau drop dari Mob. \\n\\nTentu saja karena ini modded, kita bisa men-craft-nya sekarang! Yang sebenarnya malah menghilangkan nilai eksklusifnya..."]
 	quest.004D61425172324F.quest_subtitle: "12"
 	quest.004D61425172324F.title: "&8Chainmail Armor"
-	quest.041ED280691BB05D.quest_desc: ["&9Froststeel&r adalah bijih (Ore) yang umum ditemukan di biome dingin dalam dimensi &2&lUndergarden&r. "]
-	quest.041ED280691BB05D.quest_subtitle: "18"
-	quest.041ED280691BB05D.title: "&9Froststeel Armor"
 	quest.04B31A600004F7CB.quest_desc: ["Quest ini ditulis oleh &6Staf AllTheMods&r, atau &2Kontributor Komunitas&r untuk digunakan dalam Modpack AllTheMods. \\n\\nKarena semua pack &6AllTheMods&r dilisensikan di bawah &eAll Rights Reserved&r, quest ini tidak diperbolehkan untuk digunakan dalam pack publik mana pun yang tidak dirilis oleh &6Tim AllTheMods&r tanpa izin eksplisit. \\n\\nQuest ini sengaja disembunyikan; jika kamu melihat ini, berarti kamu sedang dalam mode pengeditan."]
 	quest.055CCAE237DF3EEF.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_ironwood.png width:100 height:150 align:center}"]
 	quest.055CCAE237DF3EEF.title: "&8Ironwood"
@@ -42,8 +39,6 @@
 	quest.15978093237448FE.quest_desc: ["Kenapa harus upgrade &cNetherite&r ke &6Allthemodium&r kalau kamu bisa meng-upgrade-nya menjadi &3Warden Armor&r! \\n\\nTapi kamu butuh beberapa drop dari Warden untuk membuatnya!"]
 	quest.15978093237448FE.quest_subtitle: "24"
 	quest.15978093237448FE.title: "&3Warden Armor"
-	quest.16359196D49A6223.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_froststeel.png width:100 height:150 align:center}"]
-	quest.16359196D49A6223.title: "&bFroststeel&r"
 	quest.17A68C4E9E9EA2B7.quest_desc: ["&eGolden Armor&r berada tepat di antara Besi dan &7Kulit (Leather)&r. Tapi durabilitasnya jauh lebih dekat ke &7Kulit&r. \\n\\nNggak banyak gunanya selain membuat Piglin bersikap Netral padamu saat kamu memakainya."]
 	quest.17A68C4E9E9EA2B7.quest_subtitle: "11"
 	quest.17A68C4E9E9EA2B7.title: "&eGolden Armor"
@@ -105,9 +100,6 @@
 	quest.2A4FE9644F3B9DC1.quest_desc: ["Versi peningkatan dari &2Prudentium&r."]
 	quest.2A4FE9644F3B9DC1.quest_subtitle: "26"
 	quest.2A4FE9644F3B9DC1.title: "&cTertium Armor"
-	quest.2C387BFA6EE6FDB7.quest_desc: ["&cUtherium Crystal&r dijatuhkan oleh &cRotbeast&r di dalam &2&lUndergarden&r!"]
-	quest.2C387BFA6EE6FDB7.quest_subtitle: "20"
-	quest.2C387BFA6EE6FDB7.title: "&cUtherium Armor"
 	quest.2D93888313B03029.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_blue.png width:100 height:150 align:center}"]
 	quest.2D93888313B03029.title: "&9Blue Starlight Crystal&r"
 	quest.2E0F82F7E1B74033.quest_desc: ["&2Earth Armor&r dari mod &d&lArs Elemental&r!"]
@@ -116,9 +108,6 @@
 	quest.2EAA6BE598C83F24.quest_desc: ["&3Water Armor&r dari mod &d&lArs Elemental&r!"]
 	quest.2EAA6BE598C83F24.quest_subtitle: "15"
 	quest.2EAA6BE598C83F24.title: "&3Aquamancer Outfit"
-	quest.2FA0F5B348322095.quest_desc: ["&7Cloggrum&r adalah 'Bijih Besi' versi &2&lUndergarden&r. Bijih ini muncul di mana-mana."]
-	quest.2FA0F5B348322095.quest_subtitle: "14"
-	quest.2FA0F5B348322095.title: "&7Cloggrum Armor"
 	quest.3061B67330367CE2.quest_desc: ["Jika kamu berhasil membunuh Hydra atau Ur-Ghast, kamu akan mendapatkan akses ke &4Fiery Tears/Blood&r! \\n\\nSekarang kamu bisa membuat &4Fiery Armor&r dengan meningkatkan Iron Armor-mu menggunakan salah satu dari &4Fiery Vial&r tersebut. \\n\\nKini armormu lebih kuat dari &cNetherite&r dan siapa pun yang berani memukulmu akan langsung terbakar!"]
 	quest.3061B67330367CE2.quest_subtitle: "24"
 	quest.3061B67330367CE2.title: "&4Fiery Armor"
@@ -194,8 +183,6 @@
 	quest.4664AFCFB5618CEB.title: "&bGlacite Armor"
 	quest.497D222F74A52DF5.quest_desc: ["Nah, ini baru mantap! Besi (Iron) sangat mudah ditemukan dan armornya luar biasa untuk awal permainan. \\n\\nZombie dan Skeleton nggak bakal berkutik!"]
 	quest.497D222F74A52DF5.quest_subtitle: "15"
-	quest.498483750C18FCD6.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_regalium.png width:100 height:150 align:center}"]
-	quest.498483750C18FCD6.title: "&eRegalium&r"
 	quest.4A9CB8778D37049F.quest_desc: ["Kamu butuh Awakening Ritual untuk mendapatkan item yang diperlukan untuk melakukan Awakening Ritual lainnya pada &4Supremium Armor&r. \\n\\nMenurutku ini sangat sepadan; ini armor terbaik yang bisa kamu dapatkan dari mod &2&lMystical Agriculture&r!"]
 	quest.4A9CB8778D37049F.quest_subtitle: "36"
 	quest.4A9CB8778D37049F.title: "&6Awakened Supremium Armor"
@@ -242,8 +229,6 @@
 	quest.5DDC15AAFD2CAF47.quest_desc: ["&bDiamond Armor&r adalah langkah selanjutnya dalam rantai &l&2Vanilla&r, di fase inilah biasanya kita mulai memberikan Enchantment! \\n\\nAku sarankan Protection dan berbagai variannya; kita nggak perlu pilih-pilih kalau pakai mod!"]
 	quest.5DDC15AAFD2CAF47.quest_subtitle: "20"
 	quest.5DDC15AAFD2CAF47.title: "&bDiamond Armor"
-	quest.5E6D7C1D7957DD4D.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_forgotten.png width:100 height:150 align:center}"]
-	quest.5E6D7C1D7957DD4D.title: "&aForgotten&r"
 	quest.5E7CCDE9229A646A.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_allthemodium.png width:100 height:150 align:center}"]
 	quest.5E7CCDE9229A646A.title: "&6Allthemodium&r"
 	quest.606775701551F3EE.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_carminite.png width:100 height:150 align:center}"]
@@ -271,8 +256,6 @@
 	quest.68DABFFB6B3E1A57.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_eye.png width:100 height:150 align:center}"]
 	quest.68DABFFB6B3E1A57.quest_subtitle: "Stronghold"
 	quest.68DABFFB6B3E1A57.title: "Eye Armor Trim"
-	quest.690DB8BEF80617E5.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_utherium.png width:100 height:150 align:center}"]
-	quest.690DB8BEF80617E5.title: "&cUtherium&r"
 	quest.6A21228B0511FF85.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_thermal.png width:100 height:150 align:center}"]
 	quest.6A21228B0511FF85.title: "&6Thermal Springstone&r"
 	quest.6B671CB07D046BEC.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_diamond.png width:100 height:150 align:center}"]
@@ -304,8 +287,6 @@
 	quest.76CDF08465700AA2.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_silent.png width:100 height:150 align:center}"]
 	quest.76CDF08465700AA2.quest_subtitle: "Ancient Cities"
 	quest.76CDF08465700AA2.title: "Silence Armor Trim"
-	quest.788A7A2F1F438B64.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_cloggrum.png width:100 height:150 align:center}"]
-	quest.788A7A2F1F438B64.title: "&7Cloggrum&r"
 	quest.79D3055DE0EEA6B0.quest_desc: ["&cFire Armor&r dari mod &d&lArs Elemental&r!"]
 	quest.79D3055DE0EEA6B0.quest_subtitle: "15"
 	quest.79D3055DE0EEA6B0.title: "&cPyromancer Outfit"
