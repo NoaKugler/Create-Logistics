@@ -6,10 +6,8 @@
 	chapter.0A52D0932DA3F809.title: "Hostile Neural Networks"
 	chapter.0B826D13BAD43EEB.title: "Draconic Evolution"
 	chapter.0D990A1D1E088701.title: "Zaman Uap: Awal Baru"
-	chapter.0E81CBCD6B1D1895.title: "Apothic Spawners"
 	chapter.0F96DC3563DA78EF.title: "Mystical Agriculture"
 	chapter.100C477F4E63F20A.title: "Create"
-	chapter.12AD9789D962B179.title: "Apothic Enchanting"
 	chapter.13B172FA69904D9F.title: "Deeper and Darker"
 	chapter.15AAF17B6665223D.title: "Refined Storage"
 	chapter.18A429E7F56AF5A9.title: "Papan Buronan"
@@ -456,8 +454,6 @@
 	quest.0465094C2D31B898.title: "Uraninite Bee"
 	quest.04665EFC3A37250E.quest_desc: ["Kalahkan 8 &7Silverfish&r."]
 	quest.04695DA1BD3BF1B2.title: "Chaotic Damage Module"
-	quest.046C417B2ADF3AA7.quest_desc: ["Kartu memiliki batasnya sendiri. Item Extraction hanya bisa mengambil 8 item per Operasi. Fluid Extract hanya 5 Bucket. Entahlah kalau Chemical dan Energy. \\n\\nIni adalah &2&lMinecraft&r Modded, batas ini tidak akan cukup sehingga kita perlu melakukan Overclock. \\n\\nMasukkan beberapa Overclocker di pojok kanan atas Kartu dan itu akan meningkatkan kapasitas transfernya!"]
-	quest.046C417B2ADF3AA7.quest_subtitle: "Maks: 4"
 	quest.0474C15D3AE3C2C9.quest_desc: ["&cDecrepit Scythe&r adalah senjata yang digunakan &c&lEcho of Tyrus&r untuk Membunuhmu. Versi kita jauh lebih kecil. \\n\\nStatnya sangat mirip dengan &5Decrepit Flamberge&r, cuma Attack Speed-nya sedikit, maksudku sedikit banget, lebih cepat. \\n\\nIni juga bisa di-upgrade dengan &6Pyrium&r, ini akan memberinya lebih banyak Damage plus &3Spell&r! \\n\\n&3Spell&r yang didapat &cHellrazer&r adalah &cRaise Hell&r. Ini akan mengirim Gelombang &cApi&r ke semua arah di sekitarmu. Ini tidak akan menyebar &cApi&r tapi akan memberikan Damage besar ke semua Mob di dekat!"]
 	quest.0474C15D3AE3C2C9.title: "&cDecrepit Scythe"
 	quest.047F3F99035CE623.quest_subtitle: "Jiwa penambangku meronta-ronta"
@@ -660,7 +656,6 @@
 	quest.066B8A75B299AED8.title: "&9&lPemeras"
 	quest.066F78936C8F943B.quest_desc: ["Quest ini dibuat oleh &6AllTheMods Staff&r, atau &2Kontributor Komunitas&r buat dipake di AllTheMods Modpack. \\n\\nKarena semua pack &6AllTheMods&r dilisensiin dengan &eAll Rights Reserved&r, Quest ini gak boleh dipake di public pack manapun yang gak dirilis sama &6AllTheMods Team&r tanpa izin. \\n\\nQuest ini sengaja disembunyiin, kalo lo liat ini berarti lo lagi di mode editing."]
 	quest.0672462DA3599484.quest_subtitle: "512,000mb"
-	quest.06767BA0AFE8C1EE.quest_desc: ["1... 2... ada angka 4 juga di suatu tempat. \\n\\nUntuk mengatur Angka, masukkan Item lalu kamu bisa Klik Kiri atau Kanan untuk mengubah jumlahnya. Tahan Shift dan lakukan hal yang sama untuk mengubah per 10 angka. Setelah angkanya pas, masukkan ke dalam Kartu! \\n\\nAlat ini akan menunggu sampai jumlah Item tersebut tercapai sebelum mulai mengambilnya. Ia juga akan menyisakan jumlah tersebut di Inventaris pertama."]
 	quest.067AB3E4C4492F0D.quest_desc: [
 		"Malas menambang tumpukan bijih (ore) yang kamu punya? Kenapa tidak biarkan Router melakukannya untukmu? \\n\\nKamu bisa menggunakan Placer untuk meletakkan bijih, lalu biarkan Breaker yang sudah diberi mantra (Enchanted) untuk menambangnya. Breaker membutuhkan Beliung (Pickaxe) yang sudah diberi mantra saat proses crafting-nya, karena Module itu sendiri tidak bisa diberi mantra. \\n\\nKamu mungkin butuh Router lain untuk mengambil item yang jatuh."
 		"{image:atm:textures/questpics/router/router_break.png width:150 height:80 align:center}"
@@ -1065,8 +1060,6 @@
 	quest.0BB42C5861B22D32.quest_desc: ["&bMycelial Reactor&r terdiri dari semua Mycelial Generator yang bekerja secara bersamaan di dekat blok reaktor, dan menghasilkan total daya sebesar &a25MFE/t&r.\\n\\nTerdengar hebat, tapi kamu harus mengotomatisasi banyak hal agar reaktor ini bekerja. Lihat apa yang dikonsumsi setiap Mycelial Generator; sebagian besar mudah, tapi ada juga yang sulit... &oseperti Disenchanting Mycelial Generator&r.\\n\\nSetelah kamu berhasil mengotomatisasi semuanya, kamu bisa membuat lebih dari satu reaktor."]
 	quest.0BB42C5861B22D32.quest_subtitle: "Bukan Yourcelial Reactor"
 	quest.0BB42C5861B22D32.title: "&9Industrial Foregoing: &bMycelial Reactor"
-	quest.0BB562FB44B0AAA7.quest_desc: ["Bukan cuma Kartu yang punya batas, jadi mereka juga bukan satu-satunya yang bisa dipasang Overclocker! \\n\\nOverclocker ini dimasukkan ke &cNode&r itu sendiri di bagian bawah kanan dan akan mempercepat seberapa sering operasi dilakukan."]
-	quest.0BB562FB44B0AAA7.quest_subtitle: "Maks: 8"
 	quest.0BB8D556305EB307.quest_desc: [
 		"Ether River itu sesuatu yang bakal kamu langsung tau kalau kamu lihat. \\n\\nTerang banget, sangat terang dan mungkin keliatan merah di Map kamu, itu bug abaikan aja. "
 		"{image:atm:textures/questpics/eternal/starlight_ether.png width:200 height:100 align:center}"
@@ -2481,8 +2474,6 @@
 		"{image:atm:textures/questpics/bumblezone/bumble_meadow.png width:200 height:100 align:center}"
 	]
 	quest.1C6B815C0F43312D.title: "&d&lFloral Meadow"
-	quest.1C70D739CE464E25.quest_desc: ["Bekerja persis seperti &2Item Card&r, kamu butuh Extract dan Insert Card. Hanya saja kali ini kamu mengambil dari Tangki berisi &9Cairan&r ke Tangki lainnya. Tidak, alat ini tidak memindahkan blok sumber (source) &9Cairan&r masuk atau keluar dari dunia."]
-	quest.1C70D739CE464E25.title: "&9Fluid Card"
 	quest.1C73E60FC70408D4.quest_desc: ["Akhirnya Generator yang unik! Culinary itu nama buat seni Makanan. Generator ini ga pakai Coal, Lava, atau bahkan kayu, mereka pakai Makanan. Apapun yang punya Food Points bisa dipake buat bikin Energi, jumlahnya tergantung dari berapa banyak Food Points yang ada di Makanan itu. Steak bakal kasih Energi lebih banyak daripada Wortel."]
 	quest.1C76E244AE3582E6.quest_desc: [
 		"&5&lPerakit&r, tidak seperti kebanyakan Mesin, bekerja sebagian besar di GUI-nya. \\n\\nKlik Kanan Mesin dan atur 3 Resep, dengan memasukkannya ke dalam Kisi di bagian atas layar. Urutan mereka, adalah urutan yang akan diikuti untuk prioritas. \\n\\nKamu bisa &9Memasukkan &eBarang&r dari &eSabuk&r dan akan &6Mengeluarkan&r dari &aSabuk&r belakang. Kamu juga bisa &6Memasukkan &bCairan&r yang akan digunakan untuk mengisi ulang &bEmber&r atau &bTangki&r yang digunakan dalam Crafting! \\n\\nKamu juga perlu mengisi dayanya dengan &cEnergi&r dari Atas."
@@ -3011,7 +3002,6 @@
 	quest.22F80D267321BFC5.title: "&3Mengelola Autocrafter"
 	quest.230463E830D6FFEB.quest_desc: ["Sekarang setelah kita punya plastik, langkah selanjutnya adalah membuat PCB jadi; pertama buatlah beberapa &3Empty PCB&r di dalam Pressure Chamber."]
 	quest.230463E830D6FFEB.quest_subtitle: "Jalan menuju PCB"
-	quest.230582AAFC0A1632.quest_desc: ["Quest ini ditulis oleh &6Staf AllTheMods&r, atau &2Kontributor Komunitas&r untuk digunakan dalam Modpack AllTheMods.\\n\\nKarena semua pack &6AllTheMods&r dilisensikan di bawah &eAll Rights Reserved&r, quest ini tidak diperbolehkan untuk digunakan dalam pack publik mana pun yang tidak dirilis oleh &6Tim AllTheMods&r tanpa izin eksplisit.\\n\\nQuest ini sengaja disembunyikan; jika kamu melihat ini, berarti kamu sedang dalam mode pengeditan."]
 	quest.230EEE4671B46D0C.quest_desc: ["&9Darkstone&r muncul deep underground di dekat Lava Lake, seperti di Y Level -54. \\n\\nIni Blok paling sering dipakai untuk &6&lForbidden \\& Arcanus&r, semua Multiblock akan pakai mereka untuk base. \\n\\nPastikan ambil banyak!"]
 	quest.230EEE4671B46D0C.title: "&9Darkstone"
 	quest.231E0C0A9B0C0509.quest_desc: ["Yang satu ini bisa dipasang ke &c&lRansel Akumulator&r. \\n\\nKetika &c&lRansel&r dikenakan, &eBarang&r di dekatnya akan tersedot ke Inventaris!"]
@@ -3556,7 +3546,6 @@
 	quest.2A5C5B44E9643A5D.title: "Chaotic Speed Module"
 	quest.2A6753C806D2AF8D.quest_desc: ["Menghasilkan damage yang lebih besar dari yang pernah kamu butuhkan! Tapi ada beberapa sisi negatifnya."]
 	quest.2A6753C806D2AF8D.quest_subtitle: "&f∞ &cAttack Damage"
-	quest.2A6900E87DE8BAE0.quest_desc: ["Mod Filter adalah filter dasar lainnya. Di sini kamu memasukkan Item dan ia akan melakukan hal yang sama dengan Whitelist atau Blacklist. Namun, alih-alih hanya item itu saja, ia akan menyaring semua Item dari Mod tersebut. \\n\\nApotheosis Gem hanya akan mengizinkan item dari Apotheosis. Mekanism Alloy hanya akan mengizinkan item Mekanism, dan seterusnya."]
 	quest.2A6FC21142E75DD5.quest_desc: [
 		"Danau, Samudra, Kolam, dan Sungai di &l&6Bumblezone&r. \\n\\nMungkin asalnya hanya &bAir&r biasa, tapi karena terlalu lama berada di dalam &eHive&r, airnya berubah menjadi &bSugar Water (Air Gula)&r. \\n\\nTempat ini sangat membantu untuk navigasi keluar dari &l&6Bumblezone&r karena lebih sedikit blok yang menghalangi di biome ini. \\n\\nJuga &6Honey Slime&r terkadang muncul di sini."
 		"{image:atm:textures/questpics/bumblezone/bumble_sugar.png width:200 height:100 align:center}"
@@ -4000,10 +3989,8 @@
 	quest.3061B67330367CE2.quest_desc: ["Jika kamu berhasil membunuh Hydra atau Ur-Ghast, kamu akan mendapatkan akses ke &4Fiery Tears/Blood&r! \\n\\nSekarang kamu bisa membuat &4Fiery Armor&r dengan meningkatkan Iron Armor-mu menggunakan salah satu dari &4Fiery Vial&r tersebut. \\n\\nKini armormu lebih kuat dari &cNetherite&r dan siapa pun yang berani memukulmu akan langsung terbakar!"]
 	quest.3061B67330367CE2.quest_subtitle: "24"
 	quest.3061B67330367CE2.title: "&4Fiery Armor"
-	quest.3065EA195D0A36BA.quest_desc: ["Tag adalah bagian penting untuk mengelompokkan Item di Minecraft. Jadi tentu saja kita bisa memanfaatkannya untuk Filter! \\n\\nKamu bisa memasukkan Item dan memilih Tag-nya, atau jika kamu tahu kodenya, ketik sendiri secara manual. \\n\\nSangat berguna misalnya untuk mengeluarkan perlengkapan (Gear) dari sistem dengan menggunakan Tag untuk Tools. \\n\\n(Kamu juga bisa menemukan Tag dengan mengetik /kubejs hand untuk melihat apa Tag dari item yang kamu pegang.)"]
 	quest.30700E99091B712A.quest_desc: ["&cRegulator Upgrade&r memungkinkanmu menjaga jumlah item tertentu di dalam blok atau mesin. Contoh bagusnya adalah memberitahu jaringanmu bahwa kamu ingin selalu ada 64 Batu Bara di dalam Furnace. Kamu cukup menaruh upgrade ini di Exporter yang menempel ke Furnace, lalu atur angkanya ke 64. Sistemmu akan berusaha menjaga Furnace tetap penuh bahan bakar!\\n\\nTapi bagaimana jika kamu butuh item hasil crafting? &6Crafting Upgrade&r melakukan hal tersebut. Jika kamu memiliki resepnya di dalam Autocrafter, menambahkan upgrade ini ke interface akan memberitahu sistem untuk men-craft item tersebut jika stok habis.\\n\\nMenggunakan contoh sebelumnya, katakanlah kita punya kebun &aMystical Agriculture&r dan punya Coal Essence. Kita bisa menaruh resep Batu Bara di Autocrafter, lalu pasang upgrade ini di Exporter yang sama. Jika Batu Bara habis, &6Crafting Upgrade&r membolehkan sistemmu men-craft lebih banyak!"]
 	quest.30700E99091B712A.title: "&cRegulator Upgrade"
-	quest.308935C85364B04D.quest_desc: ["Karena setiap Kartu menyimpan datanya sendiri, akan sangat menjengkelkan jika harus terus-menerus mengubah pengaturan tiap Kartu. Jadi, mari kita kloning saja! \\n\\nKlik Kiri pada Kartu dengan Cloner untuk menyalin Datanya, lalu Klik Kanan pada Kartu lain untuk memberikan Data tersebut!"]
 	quest.309059DEDEE7AECD.quest_desc: ["Mengambil item yang ada di tanah dan membawanya kembali ke sarang."]
 	quest.309059DEDEE7AECD.quest_subtitle: "Berikan Collector Bee sebuah Shulker Shell"
 	quest.309059DEDEE7AECD.title: "Hoarder Bee"
@@ -5972,15 +5959,12 @@
 	quest.47764EFC822E462A.quest_desc: ["Blok ini produksi susu seiring waktu, dan aktifkan resep susu untuk multi-block kitchen.\\n\\nUntuk dapetin sapi di jar, taruh jar di lubang. Pancing sapi untuk jatuh di lubang di atas jar, lalu jatuhkan anvil ke atasnya.\\n\\nGak tau kaca ini dibuat dari apa, tapi lebih kuat dari hubungan gue dengan Ayam."]
 	quest.47764EFC822E462A.quest_subtitle: "Kekuatan Perah Fenomenal....Ruang hidup super kecil"
 	quest.47764EFC822E462A.title: "Sapi di Jar"
-	quest.47768B1FFD57D56E.quest_desc: ["Sebel nggak sih kalau kabel &4Redstone&r harus ditarik ke mana-mana? Kalau kita bisa punya FE nirkabel, kenapa nggak bisa punya &4Redstone&r nirkabel? Akhirnya kita bisa melakukannya berkat &c&lLaserIO&r. Kamu bisa memasukkan &4Sinyal Redstone&r dengan &4Card&r ini, lalu gunakan &4Output Card&r untuk mengeluarkan &4Sinyal&r-nya di tempat lain!"]
-	quest.47768B1FFD57D56E.title: "&4Redstone Card"
 	quest.477B411F84342EEA.quest_desc: ["Mekanism adalah salah satu mod terbaik untuk penyimpanan energi, terutama di awal permainan.\\n\\nBasic Energy Cube mudah dikonfigurasi, mudah dibuat, dan menyimpan banyak daya. Alat ini juga bisa ditingkatkan, dan bisa mengisi daya item di dalam antarmukanya!\\n\\nUntuk mempelajari lebih lanjut tentang meng-upgrade Energy Cube serta mod ini, pergilah ke bab quest &aMekanism&r!"]
 	quest.477B411F84342EEA.title: "&9Mekanism: &aEnergy Cubes"
 	quest.47897D827C50629D.quest_desc: ["&aTiang Ekstensi Piston&r adalah cara kita membuat dan memperluas &aPiston Mekanik&r. \\n\\nBukan Piston biasa ya, maaf!"]
 	quest.47897D827C50629D.quest_subtitle: "Kenapa bergerak sedekat itu?"
 	quest.47897D827C50629D.title: "&aEkstensi Piston"
 	quest.478C1AF86610A8B7.quest_desc: ["&#EDD653&nCompressor&r digunakan untuk membuat &#53EDAAPlate&r, &#53EDAACurved Plate&r, dan &#53EDAARing&r."]
-	quest.47A2BEFB11F4D581.quest_desc: ["Basic Filter ini sangat... mudah digunakan! Cukup masukkan Item ke dalamnya dan mereka sekarang sudah tersaring. \\n\\nKamu bisa mengubahnya agar menjadi Whitelist (hanya mengizinkan item tersebut) atau Blacklist (menolak hanya item tersebut). \\n\\nKamu juga bisa mengaturnya agar mencocokkan data NBT atau tidak. Mencocokkan data NBT artinya harus memiliki Enchantment, Durability, atau bahkan Mob di dalam item yang sama persis. Jika diatur untuk tidak mencocokkan, ia akan menyaring item tersebut tanpa peduli NBT-nya."]
 	quest.47A57DF7964D71B9.quest_subtitle: "Cukup di-craft saja"
 	quest.47A57DF7964D71B9.title: "Bloody Bee"
 	quest.47A6769B6BF1A46D.quest_desc: ["&eCorong&r seperti perpaduan Hopper dan Dispenser. \\n\\nKetika dipasang ke Blok dengan Inventaris, seperti Peti, ia akan otomatis mengambil &eItem&r satu per satu. \\nKalau Shift + Klik Kanan, ia akan otomatis memasukkan &eItem&r ke dalam Inventaris. \\n\\nKeduanya bisa dinonaktifkan dengan &4Sinyal Redstone&r!"]
@@ -6376,8 +6360,6 @@
 	quest.4C366515E3CCB0B2.quest_desc: ["Meat melalui tube, enak."]
 	quest.4C3B7BAEA653587B.quest_desc: ["Bisa ditemukan di dalam peti di Piramida Gurun (Desert Pyramid)."]
 	quest.4C3B7BAEA653587B.quest_subtitle: "Peti Piramida Gurun"
-	quest.4C41FD926F31180B.quest_desc: ["Untuk memindahkan &2Item&r dengan &c&lLaserIO&r, kamu butuh beberapa &2Item Card&r. \\n\\nAtur satu kartu ke mode Extract dan pasang pada sisi &cLaser Node&r tempat kamu ingin mengambil item. Lalu atur kartu lainnya ke mode Insert dan pasang pada sisi tujuan item ingin dikeluarkan. \\n\\nAda berbagai pengaturan yang bisa kamu ubah pada mode Extract jika ada banyak tempat untuk mengambil item. Round Robin akan membuatnya mengambil item secara berurutan, alih-alih dari inventaris terdekat dulu."]
-	quest.4C41FD926F31180B.title: "&2Item Card"
 	quest.4C47EB9D2CE26BC6.quest_subtitle: "Muncul dari Quartz Nest di dimensi Nether"
 	quest.4C47EB9D2CE26BC6.title: "Crystalline Bee"
 	quest.4C4C9ADAC6107F89.quest_desc: ["&eBlok Teknik Ringan&r adalah resep yang cukup mudah. \\n\\nPerlu 1 &6Batang Tembaga&r, yang tidak perlu dijelaskan, itu benar-benar fitur &2&lVanilla&r. \\n\\n4 &7Lembar Besi&r, yang hanya 4 &7Pelat Besi&r digabungkan satu sama lain! \\n\\nJuga perlu 4 &7Komponen Mekanik Besi&r, yang merupakan 4 &7Pelat Besi&r dan &6Batang Tembaga&r di Meja Crafting, atau 2 &7Pelat Besi&r dan &6Batang Tembaga&r di &6Meja Kerja Insinyur&r."]
@@ -6953,8 +6935,6 @@
 		"- Panen Otomatis"
 		"- Pertumbuhan Tanaman Dipercepat II"
 	]
-	quest.52F85CED20C8B1E9.quest_desc: ["&eEnergi&r harus dialirkan ke suatu tempat, lebih baik ke tempat yang kita mau. Alirkan energi sama seperti kamu mengalirkan &2Item&r, &9Cairan&r, dan &5Kimia (Chemical)&r!"]
-	quest.52F85CED20C8B1E9.title: "&eEnergy Card"
 	quest.5303509A1C2B1CCD.quest_desc: ["&3Pneumatic Jackhammer&r menggunakan tekanan udara untuk menambang, ia bisa di-upgrade agar menjadi luar biasa!"]
 	quest.5303509A1C2B1CCD.quest_subtitle: "Maaf ya, Jack!"
 	quest.5311404799117060.quest_subtitle: "Tingkat: &b4"
@@ -7679,8 +7659,6 @@
 		"{image:atm:textures/questpics/bumblezone/bumble_queen.png width:200 height:100 align:center}"
 	]
 	quest.5C040191740A53C8.title: "&5Yang Mulia Ratu"
-	quest.5C0F6B1C93A52113.quest_desc: ["Nah, inilah jantung asli dari &c&lLaserIO&r! &cLaser Node&r adalah tempat di mana Kartu-kartu akan dimasukkan agar bisa bekerja. \\n\\nMereka akan memindahkan item dari inventaris mana pun yang menempel di 4 arah mata angin serta Atas dan Bawah. Untuk memindahkan ke inventaris yang lebih Jauh, kamu butuh &cNode&r kedua dan hubungkan keduanya dengan Wrench dengan cara Shift + Klik Rikan pada Node pertama dan Klik Kanan pada Node kedua. \\n\\nKamu masukkan Kartu ke dalam slot arah yang benar, dan kamu juga bisa memasukkan Node Overclocker di sana agar bekerja lebih cepat. "]
-	quest.5C0F6B1C93A52113.title: "&cLaser Node"
 	quest.5C22E3103544B120.quest_desc: ["&eME Glass Cable&f adalah jenis kabel yang paling dasar. Glass cable dan &ecovered&f cable dapat menampung hingga 8 channel. Varian &edense&f covered cable dapat menampung hingga 32 channel, tetapi perangkat seperti bus tidak bisa langsung dipasang padanya.\\n\\nSemua kabel dapat di-craft dengan pewarna. Kabel tanpa warna ('Fluix') bisa terhubung ke warna apa pun, namun kabel dengan warna berbeda tidak akan pernah saling terhubung."]
 	quest.5C22E3103544B120.title: "Kabel Dasar"
 	quest.5C26EBA2F58F28F1.quest_subtitle: "Red Delicious Apple + Cherry"
@@ -7963,14 +7941,6 @@
 	quest.5F078A574A783B02.title: "Memulai Jaringanmu"
 	quest.5F080CFA1DC7F435.quest_subtitle: "Muncul menggunakan Soul Sand Nest di dimensi Nether."
 	quest.5F080CFA1DC7F435.title: "Ghostly Bee"
-	quest.5F1218CF8EFC607B.quest_desc: [
-		"&c&lLaserIO&r adalah kelanjutan dari sistem &lLogistik&r mod &a&lEnderIO&r yang dibuat oleh DireWolf."
-		""
-		"Ini semua tentang memindahkan item melalui &cLaser&r! Siapa sih yang nggak suka &cLaser&r?!"
-		""
-		"Dan semuanya dimulai dengan Logic Chip."
-	]
-	quest.5F1218CF8EFC607B.title: "&c&lLaser IO"
 	quest.5F1784E562C29B66.quest_desc: ["Buatlah sebuah &5End Stone Nest&r dan pergilah ke dimensi End untuk menangkap lebah ini!"]
 	quest.5F1784E562C29B66.quest_subtitle: "&9Membutuhkan End Stone Nest"
 	quest.5F1784E562C29B66.title: "Ender Bee"
@@ -8155,8 +8125,6 @@
 	quest.61768CFEDA041E4D.quest_desc: ["Setelah masuk ke &6&lBumblezone&r kamu mungkin perlu kembali ke &2Overworld&r. Misalnya kalau kamu lupa mematikan kompor! \\n\\nUntuk keluar dari &6&lBumblezone&r kamu bisa menambang ke arah bawah atau atas melewati &eBeehive Beeswax&r untuk masuk ke Void. \\n\\nVoid ini tidak akan membunuhmu, melainkan akan menteleportasikanmu kembali ke tempat asalmu di &2Overworld&r!"]
 	quest.61768CFEDA041E4D.quest_subtitle: "Keluarkan aku dari sini!"
 	quest.61768CFEDA041E4D.title: "Melarikan Diri"
-	quest.617695A9CA45D88F.quest_desc: ["Saat menggunakan &c&lLaserIO&r untuk &lLogistik&r, kamu mungkin akan berakhir dengan BANYAK Kartu. Karena setiap kartu memakan satu slot di inventarismu, itu bisa jadi sangat sempit. Seandainya ada tempat penyimpanan kartu... oh tunggu, ada kok, namanya Card Holder! \\n\\nKamu bisa menyimpan banyak Kartu di dalamnya dan saat kamu membuka Laser Node, Card Holder juga akan terbuka seperti inventaris kedua. Sangat membantu!"]
-	quest.617695A9CA45D88F.title: "Card Holder"
 	quest.617C6D6C35B4917D.quest_desc: [
 		"&dPixie&r adalah wanita kecil Bersayap, Bercahaya yang tinggal di dalam dan sekitar &dDesa Pixie&r mereka! \\n\\nMereka keliatan kayak Player cuma lebih deket ke ukuran Vex. Mereka juga dateng dalam beberapa Warna berbeda: Biru, Hijau, Kuning, Pink, dan Ungu. Ini bakal penting nanti. \\n\\nMereka cuma punya 5 Hearts dan sepenuhnya Pasif! Akhirnya Mob yang baik! \\n\\nDaripada bantai mereka (mereka kayaknya gak suka, mereka suka ngeluh) kita bisa Tame mereka atau perbudak mereka! \\n\\nJangan khawatir kalian monster yang gak bermoral, perbudakan kasih Hadiah lebih banyak daripada pembunuhan!"
 		"{image:atm:textures/questpics/iceandfire/iaf_pixie.png width:100 height:125 align:center}"
@@ -8533,8 +8501,6 @@
 	quest.66ECC26BC81D0093.title: "Tingkat: &bBasic"
 	quest.66FE4552E09B5EFF.quest_desc: ["Prism penting untuk banyak resep &6&lForbidden \\& Arcanus&r dan Mod lain nanti! \\n\\nUntuk craft mereka kita butuh &3Elementarium&r, yang ditemukan di Jungle Temple, Desert Pyramid, dan Underwater Ruin. \\n\\nGue pikir lebih gampang kasih tau dimana kamu gak bisa nemuin!"]
 	quest.66FE4552E09B5EFF.title: "&3Elementarium"
-	quest.6718043D0F2D1830.quest_desc: ["DireWolf diminta untuk membuat tambahan pada Kartu miliknya agar bisa bekerja dengan &5&lMekanism&r dan... wujud zat lainnya. Apa pun yang bisa dipindahkan oleh Pressurized Tube, kartu ini juga bisa. Gas, Infuse Type, dan Pigmen."]
-	quest.6718043D0F2D1830.title: "&5Chemical Card"
 	quest.6720F863B907A5F1.quest_desc: [
 		"&lTipe Kemampuan:&r Pasif"
 		""
@@ -9054,9 +9020,6 @@
 	quest.6CCE920735187234.title: "&9&lTurbine"
 	quest.6CD1720B76F47806.quest_desc: ["&2&lBio-Generator&r kerjanya dengan cara ambil &2Bio Fuel&r, dijadiin &2Bioethanol&r, terus dipakai buat &aEnergi&r! \\n\\n&2&lGenerator&r yang ini sudah di-nerf parah, jadi disaranin nggak usah dipakai! \\n\\nItu karena kalian bandel bikin &aKebun Melon&r raksasa yang bikin TPS Server hancur!"]
 	quest.6CD1720B76F47806.title: "&2&lBio-Generator"
-	quest.6CD60A9D88227005.quest_desc: ["Pernah ingin memasang pipa di celah antar blok? Izinkan aku memperkenalkan &3Transfer Label&r. &3Transfer Label&r bisa digunakan untuk item dan cairan.\\n\\n&lCara penggunaan&r\\n\\nKamu bisa memasang &3Label&r pada blok dengan cara Shift + Klik Kanan pada blok.\\nKamu bisa berinteraksi dengan &3Label&r dengan memegang &3Label&r lain atau &#FFAC3BLabel Accessor&r dan Klik Kanan pada &3Label&r yang sudah terpasang.\\nKamu bisa melepas &3Label&r dengan Klik Kiri sambil memegang &3Label&r lain atau &#FFAC3BLabel Accessor&r.\\nKamu bisa mengakses &3Label&r menembus blok menggunakan &#FFAC3BLabel Accessor&r.\\n\\\\n&lAkselerasi&r\\n\\nKamu bisa mempercepat (accelerate) &3Label&r dengan menambahkan tipe &3Label&r yang sama ke dalam slot jumlah atau kecepatan."]
-	quest.6CD60A9D88227005.quest_subtitle: "Saat kamu harus memasang pipa di sela-sela blok"
-	quest.6CD60A9D88227005.title: "&3&lTransfer Label"
 	quest.6CD7D99AA102A5C3.quest_desc: ["&n&f&lLogistik&r: \\nSebuah sistem untuk memindahkan, mengelola, dan menyimpan item atau sumber daya. \\n\\nDi Minecraft Modded, konsepnya sama: memindahkan item! Di dunia modded kamu akan butuh item dalam jumlah ribuan, bahkan jika kamu ingin &6&lATM Star&r jumlahnya bisa jutaan! Jadi kamu perlu memindahkan item dari pabrik, mesin, kebun, dan terutama peti. Itulah gunanya &l&fLogistik&r."]
 	quest.6CD7D99AA102A5C3.title: "&lLogistik"
 	quest.6CE7115DA2B23776.quest_desc: ["Tidak jauh lebih baik dari yang Flimsy... \\n\\nIni bisa menampung satu &3Spell&r lebih dari Flimsy Journal! Itu satu &3Spell&r yang sangat kuat lagi yang siap!"]
@@ -10342,8 +10305,6 @@
 	quest.7BC289DEF023FEAA.quest_subtitle: "Tingkat: &63"
 	quest.7BC616DDB5933479.quest_desc: ["Yang ini bisa dibuat dengan &5Blood Vial&r dan bahan normal buat Scroll. \\nKamu harus pastiin ini Level 10 dan &6Legendary&r yang bisa kamu upgrade."]
 	quest.7BC616DDB5933479.title: "&4Wither Skull Scroll"
-	quest.7BC8F50A89A3BE1A.quest_desc: ["Ini hanya digunakan untuk Menghubungkan &cLaser Node&r satu sama lain dan ke Connector. Tidak terlalu penting, aku hanya ingin tetap memakai tema Kunci Inggris (Wrench). \\n\\nIni juga berfungsi sebagai Wrench untuk konfigurasi lainnya!"]
-	quest.7BC8F50A89A3BE1A.title: "Laser Wrench"
 	quest.7BCD4A425CF6199B.quest_desc: ["Setelah membantai Goat of Mercy yang dipanggil dari &9Xeovrenth Adjure&r, kamu akan mendapatkan Cruelty Essence. Gabungkan ini dengan Biji Kakao (Cocoa Beans) untuk menciptakan Brown Chalk."]
 	quest.7BCD4A425CF6199B.title: "&#4E2C00Brown Chalk (Kapur Cokelat)"
 	quest.7BCE96070C36D547.quest_subtitle: "&f7.5 &cAttack Damage"
@@ -10568,8 +10529,6 @@
 	]
 	quest.7EDBE88A2CFAB353.quest_subtitle: "Kamu bakal butuh banyak"
 	quest.7EDF2CC08FC774F9.quest_subtitle: "&f10 &cAttack Damage"
-	quest.7EE27C3908008E20.quest_desc: ["Jika kamu perlu merentangkan &cLaser Node&r dalam jarak jauh, cobalah gunakan Connector! Gunakan saja Wrench seperti biasa."]
-	quest.7EE27C3908008E20.title: "Laser Connector"
 	quest.7EEEEDD5FF31ACD3.quest_desc: ["&eSelokan Cerdas&r adalah &eSelokan&r dengan opsi Filter."]
 	quest.7EEEEDD5FF31ACD3.title: "&eSelokan Cerdas"
 	quest.7EF57BBEAA4B6B08.quest_desc: ["Ingin membuat penyimpanan virtual menggunakan mod seperti &9Applied Energistics 2&r?\\n\\nItu cara yang bagus, tapi penting untuk membahas soal &eItem NBT&r dan cara terbaik menyimpannya.\\n\\nItem NBT adalah item dengan data tambahan, seperti item yang memiliki mantra (enchant), durabilitas, atau data kustom lainnya. Karena data ini, biasanya mereka tidak bisa ditumpuk (stack).\\n\\nJika kamu menyimpan terlalu banyak item NBT ke dalam sistem penyimpanan digital seperti AE2, ada risiko membuat save file atau server menjadi bermasalah.\\n\\nKarena itu, cara terbaik adalah menyimpan item-item tersebut di dalam Peti atau Tas!"]

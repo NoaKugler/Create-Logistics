@@ -4,10 +4,8 @@
 	chapter.07210DDF872160BA.title: "Applied Energistics 2"
 	chapter.0A093D8C4429B627.title: "Mekanism: &dアドバンス&r"
 	chapter.0A52D0932DA3F809.title: "Hostile Neural Networks"
-	chapter.0E81CBCD6B1D1895.title: "Apotheosis"
 	chapter.0F96DC3563DA78EF.title: "Mystical Agriculture"
 	chapter.100C477F4E63F20A.title: "Create"
-	chapter.12AD9789D962B179.title: "Apothic Enchanting"
 	chapter.18A429E7F56AF5A9.title: "賞金首ボード"
 	chapter.193F91842D2ED7D9.title: "Industrial Foregoing"
 	chapter.1BE666F01EFFC00D.title: "ヒントとコツ"
@@ -475,8 +473,6 @@
 	quest.0460DDEEFDEB0AAF.title: "占いの杖"
 	quest.0465094C2D31B898.quest_subtitle: "鉄 + クリービー"
 	quest.04665EFC3A37250E.quest_desc: ["&7シルバーフィッシュ&r を8匹倒してください"]
-	quest.046C417B2ADF3AA7.quest_desc: ["カードには制限があります。アイテム抽出は1回の操作で8個のアイテムしか抽出できません。液体抽出は5バケツのみです。Chemical と Energy については神のみぞ知ります。\n\nこれは MOD化された&2&lMinecraft&r です。これらの制限では不十分で、オーバークロックする必要があります。\n\nカードの右上にオーバークロッカーを入れると、転送できる上限がアップグレードされます！"]
-	quest.046C417B2ADF3AA7.quest_subtitle: "最大: 4"
 	quest.047F3F99035CE623.quest_subtitle: "鉱山への憧れ"
 	quest.0480DF316ACF12DA.quest_subtitle: "Western Hemlock + Jungle"
 	quest.0481E975F317F64D.quest_desc: ["&bアイスドラゴン&fには&bアイス&rが必要、&cファイアドラゴン&fには&cファイア&rが必要、では&5ライトニングドラゴンの卵&rには何が必要でしょうか？雨の中に置くことです！\\n\\nああ、実際にそうなのですか？\\n\\n&5ライトニングドラゴンの卵&rを地面に置き、&b空&rにさらして、雨が降ったら孵化が始まります。\\n\\n6分間の持続的な雨の後、&5雷&rが&5卵&fに落ちて&5&lライトニングドラゴン&rが孵化します。\\n\\n&5雷&rは&c火事&rを起こす可能性があり、&5&l赤ちゃん&rを傷つけることがあるので注意が必要です！"]
@@ -673,7 +669,6 @@
 	quest.066B8A75B299AED8.title: "&9&lSqueezer"
 	quest.066F78936C8F943B.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
 	quest.0672462DA3599484.quest_subtitle: "512,000mb"
-	quest.06767BA0AFE8C1EE.quest_desc: ["1... 2... 4もどこかにあります。\n\nアイテムを入れて数値を設定し、左クリックまたは右クリックで数量を変更できます。Shiftを押しながらクリックすると10単位で変更できます。設定した数値をカードに入れましょう！\n\nその後、設定した数量のアイテムが存在するまで待ってからアイテムを取り出し始めます。また、最初のインベントリにはその数量を残します"]
 	quest.067AB3E4C4492F0D.quest_desc: [
 		"たくさんの鉱石を採掘するのが面倒ですか？ Routerにやらせてみましょう！\n\n Placerを使用して鉱石を設置し、エンチャントされた Breakerに鉱石を採掘させることができます。Breakerには、クラフトに使用したツルハシが事前にエンチャントされている必要があります。モジュール自体はエンチャントできません。\n\nドロップした鉱石を回収するために、別の Routerが必要かもしれません"
 		"{image:atm:textures/questpics/router/router_break.png width:150 height:80 align:center}"
@@ -1058,8 +1053,6 @@
 	quest.0BB42C5861B22D32.quest_desc: ["&b菌糸 リアクター&r はすべての 菌糸 ジェネレーターが同時に、リアクターブロックの近くで稼働し、合計 &a25MFE/t&r を生成します。\n\nすべて良さそうに聞こえますが、これを動作させるにはいくつかのものを自動化する必要があります。各 菌糸 ジェネレーターが何を消費するかを確認し、それを自動化してください。ほとんどのものは簡単ですが、他のものはそれほど簡単ではありません... &oDisenchanting Mycelial Generator を見てください&r。\n\nしかし、すべてを自動化した後は、1つだけで止める必要はありません。より多くのリアクターを作ることができます。"]
 	quest.0BB42C5861B22D32.quest_subtitle: "あなたの 菌糸 リアクターではありません"
 	quest.0BB42C5861B22D32.title: "&9Industrial Foregoing: &b菌糸 リアクター"
-	quest.0BB562FB44B0AAA7.quest_desc: ["カードだけが制限を持っているわけではありません。そのため、Overclocker も同様です！\n\nこれらは &cNode&r 自体の右下に入れ、Operation の実行速度を上げます"]
-	quest.0BB562FB44B0AAA7.quest_subtitle: "最大: 8"
 	quest.0BB8D556305EB307.quest_desc: [
 		"Ether River は見ればすぐにわかります。\n\nとても明るく、マップでは赤く表示されるかもしれませんが、それはバグなので無視してください"
 		"{image:atm:textures/questpics/eternal/starlight_ether.png width:200 height:100 align:center}"
@@ -2498,8 +2491,6 @@
 		"{image:atm:textures/questpics/bumblezone/bumble_meadow.png width:200 height:100 align:center}"
 	]
 	quest.1C6B815C0F43312D.title: "&d&lFloral Meadow"
-	quest.1C70D739CE464E25.quest_desc: ["&2Item Cards&rと全く同じように機能し、Extract カードと Insert カードが必要です。今回は&9液体&rを保持するタンクから別のタンクに移動します。ワールド内の&9液体&rソースを出し入れすることはできません"]
-	quest.1C70D739CE464E25.title: "&9液体カード"
 	quest.1C73E60FC70408D4.quest_desc: ["ついにユニークな発電機の登場です！Culinary は料理の芸術を指します。これらの発電機は石炭、溶岩、丸太ではなく、食べ物を使用します。食料ポイントを持つものはすべてエネルギーを生成でき、生成量は食料ポイントの量に基づきます。ステーキはニンジンよりも多くのエネルギーを生成します"]
 	quest.1C76E244AE3582E6.quest_desc: [
 		"&5&lAssembler&rは、ほとんどのマシンとは異なり、主にGUI内で動作します。\n\nマシンを右クリックし、画面上部のグリッドにレシピを配置して3つのレシピを設定します。配置された順序が優先順位となります。\n\n&eベルト&rから&eアイテム&rを&9入力&rすると、背面の&aベルト&rから&6出力&rされます。クラフトに使用される&bバケツ&rや&bタンク&rを補充するために&b液体&rを&6入力&rすることもできます！\n\n上部から&cエネルギー&rを供給する必要もあります"
@@ -3012,7 +3003,6 @@
 	quest.22F5F931D38E5187.title: "&cCrimson Stone"
 	quest.230463E830D6FFEB.quest_desc: ["プラスチックができたので、次のステップは完成した PCB を入手することです。まず Pressure Chamber で &3Empty PCBs&r を作りましょう"]
 	quest.230463E830D6FFEB.quest_subtitle: "PCB への道"
-	quest.230582AAFC0A1632.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
 	quest.230EEE4671B46D0C.quest_desc: ["&9Darkstone&r は Y レベル -54 のような深い地下の溶岩湖の近くに出現します。\n\nこれは &6&lForbidden \\& Arcanus&r で最も使用されるブロックで、すべてのマルチブロックの基礎として使用されます。\nたくさん集めておくことをお勧めします！"]
 	quest.230EEE4671B46D0C.title: "&9Darkstone"
 	quest.231E0C0A9B0C0509.quest_desc: ["これは &c&lAccumulator Backpack&r に装着できます。\n\n&c&lBackpack&r を装備している時、近くの &eアイテム&r がインベントリに吸い込まれます！"]
@@ -3599,7 +3589,6 @@
 	quest.2A559D527BC88DEC.title: "スカイスチールハニカム"
 	quest.2A6753C806D2AF8D.quest_desc: ["必要以上のダメージを与えます！ただし、いくつかのデメリットもあります"]
 	quest.2A6753C806D2AF8D.quest_subtitle: "&f∞ &c攻撃力"
-	quest.2A6900E87DE8BAE0.quest_desc: ["Mod フィルターは別の基本的なフィルターです。これにアイテムを入れると、ホワイトリストまたはブラックリストで同じように機能します。ただし、特定のアイテムだけでなく、そのModのすべてのアイテムが対象となります。\n\nApotheosis Gemは Apotheosis アイテムのみを許可します。Mekanism Alloyは Mekanism アイテムのみを許可します。以下同様です"]
 	quest.2A6FC21142E75DD5.quest_desc: [
 		"&l&6Bumblezone&r の湖、海、池、川。\n\nもともとは単なる&b水&rだったのかもしれませんが、&e巣&rの中で長い時間を過ごすうちに&b砂糖水&rになりました。\n\nこのバイオームはブロックが少ないため、&l&6Bumblezone&rから出るのに非常に役立ちます。\n\nまた、ここでは時々&6Honey Slime&rがスポーンします"
 		"{image:atm:textures/questpics/bumblezone/bumble_sugar.png width:200 height:100 align:center}"
@@ -4043,8 +4032,6 @@
 	quest.3061B67330367CE2.quest_desc: ["もしあなたが Hydra や Ur-Ghast を倒したのなら、&4Fiery Tears/Blood&r のどちらかを手に入れることができます！\n\nこれで &4Fiery Armor&r を作ることができます。鉄の防具を &4Fiery Vials&r のどちらかでアップグレードすることで作れます。\n\nこの防具は &cネザライト&r よりも強力で、あなたを攻撃した不運な相手は炎上してしまいます！"]
 	quest.3061B67330367CE2.quest_subtitle: "24"
 	quest.3061B67330367CE2.title: "&4Fiery Armor"
-	quest.3065EA195D0A36BA.quest_desc: ["タグは Minecraft でアイテムをグループ化する上で非常に重要な要素です。もちろん、フィルターにもこれを活用できます！\n\nアイテムを入れてタグを選択するか、タグを知っている場合は自分で入力することができます。\n\n道具のタグを使用してシステムから装備を取り出すなど、とても便利です。\n\n（/kubejs hand コマンドを使用して、手に持っているアイテムのタグを確認することもできます。）"]
-	quest.308935C85364B04D.quest_desc: ["各カードが独自のデータを保持しているため、カードの設定を常に変更するのは面倒かもしれません。そこで、クローンを作りましょう！\n\nクローナーで左クリックしてカードのデータをコピーし、右クリックで別のカードにそのデータを転送できます！"]
 	quest.309059DEDEE7AECD.quest_desc: ["地面のアイテムを集めて巣に持ち帰ります"]
 	quest.309059DEDEE7AECD.quest_subtitle: "コレクターミツバチにシュルカーシェルを与える！"
 	quest.309059DEDEE7AECD.title: "ホーダーミツバチ"
@@ -6012,8 +5999,6 @@
 	]
 	quest.47764EFC822E462A.quest_subtitle: "すごいミルク生産力....とても小さな生活空間"
 	quest.47764EFC822E462A.title: "瓶の中の牛"
-	quest.47768B1FFD57D56E.quest_desc: ["&4レッドストーン&r を至る所に配線しなければならないのが嫌ではありませんか？ワイヤレス FE があるのなら、なぜワイヤレス &4レッドストーン&r がないのでしょうか？ついに &c&lLaserIO&r のおかげで可能になりました。&4Card&r で &4レッドストーン信号&r を入力し、&4Output Card&r を使用して別の場所で &4信号&r を出力することができます！"]
-	quest.47768B1FFD57D56E.title: "&4Redstone Card"
 	quest.477B411F84342EEA.quest_desc: [
 		"Mekanismは特に序盤において、エネルギー貯蔵に最適なモッドの一つです。"
 		""
@@ -6025,7 +6010,6 @@
 	quest.47897D827C50629D.quest_desc: ["&a延長ピストンポール&rは&aメカニカルピストン&rを作成および拡張する方法です。\\n\\n通常のピストンではありません、すみません！"]
 	quest.47897D827C50629D.quest_subtitle: "なぜそれほど遠くまで動かせないの？"
 	quest.47897D827C50629D.title: "&aピストン延長"
-	quest.47A2BEFB11F4D581.quest_desc: ["Basic Filter はとても...使いやすいです！アイテムを入れるだけでフィルタリングされます。\n\nホワイトリスト（これらのアイテムのみを許可）またはブラックリスト（これらのアイテムのみを拒否）に変更することができます。\n\nまた、NBTデータを照合するかしないかを設定することもできます。NBTデータの照合とは、エンチャント、耐久値、またはアイテム内のモブなどが同じであることを意味します。照合しない設定の場合、NBTに関係なくそのアイテムすべてが対象となります"]
 	quest.47A57DF7964D71B9.quest_subtitle: "クラフトするだけです"
 	quest.47A6769B6BF1A46D.quest_desc: ["&n&5ファンネル&rは、接続されたインベントリからアイテムをインポートまたはエクスポートできます"]
 	quest.47A6769B6BF1A46D.title: "&e安山岩ファンネル"
@@ -6418,8 +6402,6 @@
 	quest.4C366515E3CCB0B2.quest_desc: ["チューブを通した肉、美味しいです"]
 	quest.4C3B7BAEA653587B.quest_desc: ["砂漠の神殿のチェストの中で見つけることができます"]
 	quest.4C3B7BAEA653587B.quest_subtitle: "砂漠の神殿のチェスト"
-	quest.4C41FD926F31180B.quest_desc: ["&2アイテム&rを &c&lLaserIO&r で移動させるには、&2Item Card&r が必要です。\n\nExtract に設定して、インポートしたい側の &cLaser Node&r に設置します。次に、もう1つを Insert に設定し、アイテムをエクスポートしたい側に設置します。\n\nExtract には複数の設定があり、インポート元が複数ある場合にアイテムをどこに送るかを指定できます。Round Robin を使用すると、最も近いインベントリから順番にアイテムを抽出する代わりに、順番に抽出します"]
-	quest.4C41FD926F31180B.title: "&2Item Card"
 	quest.4C47EB9D2CE26BC6.quest_subtitle: "ネザーのクォーツネストからスポーン"
 	quest.4C47EB9D2CE26BC6.title: "クリスタリンミツバチ"
 	quest.4C4C9ADAC6107F89.quest_desc: ["&eLight Engineering Block&r は比較的簡単なレシピです。\n\n1つの &6銅インゴット&r が必要です。これは &2&lバニラ&r の機能なので説明は不要でしょう。\n\n4つの &7Iron Sheetmetal&r が必要です。これは単に4つの &7鉄の板&r を組み合わせたものです！\n\nまた、4つの &7Iron Mechanical Component&r も必要です。これは作業台で4つの &7鉄の板&r と &6銅インゴット&r を組み合わせるか、&6Engineer's Workbench&r で2つの &7鉄の板&r と &6銅インゴット&r を組み合わせて作ります"]
@@ -7056,8 +7038,6 @@
 		"- 自動収穫"
 		"- 作物成長促進 II"
 	]
-	quest.52F85CED20C8B1E9.quest_desc: ["&eエネルギー&r は何らかの方法で移動する必要があります。できれば私たちが望む場所へ。&2アイテム&r、&9液体&r、&5化学物質&r と同じように移動させましょう！"]
-	quest.52F85CED20C8B1E9.title: "&eエネルギーカード"
 	quest.5303509A1C2B1CCD.quest_desc: ["&3空圧式ジャックハンマー&r は圧力を使って採掘を行います。アップグレードすることで素晴らしいものになります！"]
 	quest.5303509A1C2B1CCD.quest_subtitle: "ごめんね、ジャック！"
 	quest.5311404799117060.quest_subtitle: "ティア: &b4"
@@ -7760,7 +7740,6 @@
 		"{image:atm:textures/questpics/bumblezone/bumble_queen.png width:200 height:100 align:center}"
 	]
 	quest.5C040191740A53C8.title: "&5陛下"
-	quest.5C0F6B1C93A52113.quest_desc: ["これこそが &c&lLaserIO&r の真髄です！&cLaser Nodes&r は実際に Card を挿入して動作させる場所です。\n\n上下と4方向に隣接するインベントリからアイテムを移動させます。より遠くのインベントリに移動させるには、2つ目の &cNode&r が必要で、レンチを使って1つ目を Shift 右クリックし、2つ目を右クリックして接続します。\n\n正しい方向のスロットに Card を入れ、Node Overclocker も設置することで動作が速くなります"]
 	quest.5C22E3103544B120.quest_desc: [
 		"MEネットワークの大部分を接続するためには、いくつかのケーブルが必要です。&eMEガラスケーブル&fは最も基本的なケーブルの一つで、他の種類のケーブルを作る最初のステップとして、これを作り続けることになります"
 		""
@@ -8072,14 +8051,6 @@
 	]
 	quest.5F0C9D4344046F5E.quest_subtitle: "もう少し幸せになりましょう"
 	quest.5F0C9D4344046F5E.title: "あなたがそれを嫌うことは分かっています"
-	quest.5F1218CF8EFC607B.quest_desc: [
-		"&c&lLaserIO&r は DireWolf による &a&lEnderIO&r の &lLogistics&r の後継です"
-		""
-		"&cレーザー&r でアイテムを移動させるのが全てです！誰が &cレーザー&r を好きにならないでしょうか？！"
-		""
-		"そしてそれは全て Logic Chip から始まります"
-	]
-	quest.5F1218CF8EFC607B.title: "&c&lLaser IO"
 	quest.5F1784E562C29B66.quest_desc: ["自分でエンドストーンネストを作り、エンドに行ってこれらのミツバチを捕まえてください！"]
 	quest.5F1784E562C29B66.quest_subtitle: "&9エンドストーンネストが必要"
 	quest.5F1784E562C29B66.title: "エンダーミツバチ"
@@ -8274,7 +8245,6 @@
 	quest.61768CFEDA041E4D.quest_desc: ["&6&lBumblezone&r に入ったら、&2オーバーワールド&r に戻る必要があるかもしれません。たとえば、ストーブの電源を切り忘れた場合など！\n\n&6&lBumblezone&r から出るには、&eBeehive Beeswax&r を超えて上か下に掘って奈落に入ります。\n\nこの奈落はあなたを殺しませんが、代わりに &2オーバーワールド&r にいた場所に戻してくれます！"]
 	quest.61768CFEDA041E4D.quest_subtitle: "ここから出してくれ！"
 	quest.61768CFEDA041E4D.title: "脱出"
-	quest.617695A9CA45D88F.quest_desc: ["&c&lLaserIO&r を &lLogistics&r に使用する場合、多くの Card を持つことになるかもしれません。それぞれがインベントリのスロットを占めるため、かなり窮屈になる可能性があります。Card の保管場所があればいいのに...待てよ、あります。それが Card Holder です！\n\n複数の Card を保管でき、Laser Node を開くと Card Holder も第二のインベントリのように開きます。とても便利です！"]
 	quest.617C6D6C35B4917D.quest_desc: [
 		"&dピクシー&rは翼があり、光り、小さな女性で、&dピクシー村&r内や周辺に住んでいる！\\n\\n彼女たちはプレイヤーのようだが、ヴェックスのサイズに近い。また、青、緑、黄、ピンク、紫など、いくつかの異なる色がある。これは後で重要になる。\\n\\n彼女たちは5ハートしか持たず、完全に平和的だ！ついに良いモブだ！\\n\\n彼女たちを虐殺する代わりに（彼女たちはそれを好まないようで、文句を言う傾向がある）、テイムしたり奴隷にしたりできる！\\n\\nひどい不道徳なモンスターよ、心配するな、奴隷制度は殺人よりも多くの報酬をもたらす！"
 		"{image:atm:textures/questpics/iceandfire/iaf_pixie.png width:100 height:125 align:center}"
@@ -8644,8 +8614,6 @@
 	quest.66ECC26BC81D0093.title: "ティア: ベーシック"
 	quest.66FE4552E09B5EFF.quest_desc: ["Prism は &6&lForbidden \\& Arcanus&r のレシピや後の他のModで重要です！\n\nこれを作るには &3Elementarium&r が必要で、ジャングルの寺院、砂漠の神殿、水中遺跡で見つけることができます。\n\nどこで見つからないかを説明する方が簡単かもしれません！"]
 	quest.66FE4552E09B5EFF.title: "&3Elementarium"
-	quest.6718043D0F2D1830.quest_desc: ["DireWolf は彼のカードを &5&lMekanism&r とその...他の物質の状態で動作するように追加するよう依頼されました。Pressurized Tubes が移動できるものはすべて、これらのカードで移動できます。ガス、注入タイプ、顔料など"]
-	quest.6718043D0F2D1830.title: "&5Chemical Card"
 	quest.672134A1A620EEAB.quest_desc: [
 		"パワーを蓄える方法はたくさんあります！"
 		""
@@ -10486,7 +10454,6 @@
 	quest.7BC289DEF023FEAA.quest_subtitle: "ティア: &63"
 	quest.7BC616DDB5933479.quest_desc: ["これは &5Blood Vial&r と通常の巻物の材料で作ることができます。\nレベル10と &6Legendary&r にアップグレードする必要があります"]
 	quest.7BC616DDB5933479.title: "&4Wither Skull 巻物"
-	quest.7BC8F50A89A3BE1A.quest_desc: ["これらは &cLaser Nodes&r を互いに、そしてコネクターに接続するためだけに使用されます。あまり重要ではありませんが、レンチのテーマを保ちたかっただけです。\n\n他の設定にもレンチとして機能します！"]
 	quest.7BCD4A425CF6199B.quest_desc: ["&9Xeovrenth Adjure&r から召喚された Mercy の Goat を倒した後、あなたは Cruelty Essence を一つ手に入れることができます。これをカカオ豆と組み合わせて Brown Chalk を作りましょう。"]
 	quest.7BCD4A425CF6199B.title: "&#4E2C00Brown Chalk"
 	quest.7BCE96070C36D547.quest_subtitle: "&f7.5&r &4ダメージ&r"
@@ -10729,7 +10696,6 @@
 	quest.7ECE00D12CFC50A4.quest_subtitle: "メカツール"
 	quest.7ECE00D12CFC50A4.title: "&bシルクタッチ&7ユニット"
 	quest.7EDF2CC08FC774F9.quest_subtitle: "&f10&r &4ダメージ&r"
-	quest.7EE27C3908008E20.quest_desc: ["&cLaser Nodes&rを遠くまで繋げる必要がある場合は、Connectorsを使ってみてください！通常通りレンチを使用するだけです"]
 	quest.7EEEEDD5FF31ACD3.quest_desc: ["&eスマートシュート&rは、フィルター機能を持つ&eシュート&rです。"]
 	quest.7EEEEDD5FF31ACD3.title: "&eスマートシュート"
 	quest.7EF57BBEAA4B6B08.quest_desc: [

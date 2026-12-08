@@ -769,13 +769,11 @@
 			dependencies: ["6EDAB29FBD3C60A3"]
 			hide_until_deps_visible: false
 			id: "6D09511D64DDC282"
-			rewards: [
-				{
-					id: "7949A3E032C67EB5"
-					type: "xp"
-					xp: 250
-				}
-			]
+			rewards: [{
+				id: "7949A3E032C67EB5"
+				type: "xp"
+				xp: 250
+			}]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{

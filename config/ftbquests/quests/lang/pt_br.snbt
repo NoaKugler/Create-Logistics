@@ -6,11 +6,8 @@
 	chapter.0A52D0932DA3F809.title: "Hostile Neural Networks"
 	chapter.0B826D13BAD43EEB.title: "Draconic Evolution"
 	chapter.0D990A1D1E088701.title: "A Era do Vapor: Novo Começo"
-	chapter.0E81CBCD6B1D1895.chapter_subtitle: ["e outros Geradores"]
-	chapter.0E81CBCD6B1D1895.title: "Geradores Apóticos"
 	chapter.0F96DC3563DA78EF.title: "Mystical Agriculture"
 	chapter.100C477F4E63F20A.title: "Create"
-	chapter.12AD9789D962B179.title: "Encantamentos do Apotheosis"
 	chapter.13B172FA69904D9F.title: "Deep and Dark"
 	chapter.15AAF17B6665223D.title: "Refined Storage"
 	chapter.18A429E7F56AF5A9.title: "Quadro de Recompensas"
@@ -479,8 +476,6 @@
 	quest.0465094C2D31B898.title: "&fAbelha de Uraninita"
 	quest.04665EFC3A37250E.quest_desc: ["Mate 8 &7Traça&r."]
 	quest.04695DA1BD3BF1B2.title: "Módulo de Dano Caótico"
-	quest.046C417B2ADF3AA7.quest_desc: ["Os cartões têm seus limites. A Extração de Itens só pode extrair 8 itens por Operação. A Extração de Fluidos apenas 5 Baldes. Deus sabe com Químicos e Energia.\\n\\nIsso é &2&lMinecraft&r Moddado, esses limites não serão suficientes, precisamos fazer Overclock neles.\\n\\nJogue alguns Overclockers no canto superior direito do Cartão e ele aumentará o limite que eles podem transferir!"]
-	quest.046C417B2ADF3AA7.quest_subtitle: "Máx: 4"
 	quest.0474C15D3AE3C2C9.quest_desc: ["&cCeifador Decrépito&r é o que o &c&lEco de Tyros&r usa para te Matar. Só que a nossa versão é muito menor. \\n\\nEle tem estatísticas muito semelhantes ao &5Flamberge Decrépito&r, apenas com uma Velocidade de Ataque ligeiramente mais rápida. \\n\\nEle também pode ser melhorado com &6Pyrium&r, o que dará mais Dano além de um &3Feitiço&r! \\n\\nO &3Feitiço &cHellrazer&r que ele recebe é &cLevante o Inferno&r. Isso enviará uma Onda de &cFogo&r em todas as direções ao seu redor. Isso não espalhará &cFogo&r, mas causará muito Dano a todos os Mobs próximos!"]
 	quest.0474C15D3AE3C2C9.title: "&cCeifador Decrépito"
 	quest.047F3F99035CE623.quest_subtitle: "Eu anseio pelas Minas"
@@ -686,7 +681,6 @@
 	quest.066B8A75B299AED8.title: "&9&lEspremedor"
 	quest.066F78936C8F943B.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods.\\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita.\\n\\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição."]
 	quest.0672462DA3599484.quest_subtitle: "512.000mb"
-	quest.06767BA0AFE8C1EE.quest_desc: ["1... 2... há um 4 em algum lugar também.\\n\\nPara definir um Número, coloque o Item e então você pode Clicar com o Esquerdo ou Direito para mudar a quantidade. Shift e faça o mesmo para ir de 10 em 10. Quando tiver um Número definido, jogue-o em um Cartão!\\n\\nEle então esperará até que o Número definido de Itens esteja lá para começar a pegar Itens. Ele também deixará essa quantidade no primeiro Inventário."]
 	quest.067AB3E4C4492F0D.quest_desc: [
 		"Não quer mais minerar um monte de Minérios que você pegou? Por que não deixar os Roteadores fazerem isso por você?\\n\\nVocê pode usar um Colocador para colocar os Minérios, e então deixar um Quebrador Encantado minerar os Minérios. O Quebrador precisa que a Picareta usada para criá-lo seja Encantada primeiro, o Módulo em si não pode ser Encantado.\\n\\nVocê pode precisar de outro Roteador para pegar os Minérios dropados."
 		"{image:atm:textures/questpics/router/router_break.png width:150 height:80 align:center}"
@@ -1110,8 +1104,6 @@
 	quest.0BB42C5861B22D32.quest_desc: ["O &bReator Micelial&r consiste em todos os Geradores Miceliais funcionando ao mesmo tempo, perto do bloco do reator, e produz um total de &a25MFE/t&r.\\n\\nTudo parece bom, mas você precisa automatizar algumas coisas para fazê-lo funcionar, veja o que cada Gerador Micelial consome para funcionar e automatize, a maioria das coisas é simples, mas outras, nem tanto... &oolhando para o Gerador Micelial de Desencantamento&r.\\n\\nMas depois que você automatizar tudo, não precisa parar em um, pode fazer mais reatores."]
 	quest.0BB42C5861B22D32.quest_subtitle: "Não é o Seu Reator Micelial"
 	quest.0BB42C5861B22D32.title: "&9Industrial Foregoing: &bReator Micelial"
-	quest.0BB562FB44B0AAA7.quest_desc: ["Os cartões não são os únicos com limites, então eles também não são os únicos com Overclockers!\\n\\nEstes vão para o próprio &cNó&r no canto inferior direito e aumentam a velocidade com que ele realiza Operações."]
-	quest.0BB562FB44B0AAA7.quest_subtitle: "Máx: 8"
 	quest.0BB8D556305EB307.quest_desc: [
 		"O Rio de Éter é algo que você saberá quando vir.\\n\\nÉ luminoso, muito luminoso e pode aparecer vermelho no seu Mapa, isso é um bug, ignore."
 		"{image:atm:textures/questpics/eternal/starlight_ether.png width:200 height:100 align:center}"
@@ -2601,8 +2593,6 @@
 		"{image:atm:textures/questpics/bumblezone/bumble_meadow.png width:200 height:100 align:center}"
 	]
 	quest.1C6B815C0F43312D.title: "&d&lPrado Floral"
-	quest.1C70D739CE464E25.quest_desc: ["Funciona exatamente como os &2Cartões de Item&r, você precisa de Cartões de Extração e Inserção. Só que desta vez você pega de Tanques contendo &9Fluidos&r para outro Tanque. Não, ele não move Fontes de &9Fluido&r para dentro ou fora do Mundo."]
-	quest.1C70D739CE464E25.title: "Cartão de &9Fluido"
 	quest.1C73E60FC70408D4.quest_desc: ["Finalmente um Gerador único! Culinária é o nome da arte da Comida. Estes Geradores não usam Carvão, Lava ou mesmo Troncos, eles usam Comida. Qualquer coisa com Pontos de Fome pode ser usada para gerar Energia, a quantidade que gera é baseada na quantidade de Pontos de Fome que a Comida consiste. Bife dará mais Energia do que uma Cenoura."]
 	quest.1C76E244AE3582E6.quest_desc: [
 		"O &5&lMontador&r, ao contrário da maioria das Máquinas, funciona principalmente em sua GUI. \\n\\nClique com o Botão Direito na Máquina и configure 3 Receitas, colocando-as nas Grades no topo da tela. A ordem em que estão é a ordem que seguirá para prioridade. \\n\\nVocê pode &9Inserir &eItens&r pelas &eEsteiras&r e eles &6Sairão&r pelas &aEsteiras&r de trás. Você também pode &6Inserir &bFluidos&r que serão usados para reabastecer &bBaldes&r ou &bTanques&r usados na Criação! \\n\\nVocê também precisará energizá-lo com &cEnergia&r pelo Topo."
@@ -3161,7 +3151,6 @@
 	quest.22F80D267321BFC5.title: "&3Gerenciando Auto-fabricadores"
 	quest.230463E830D6FFEB.quest_desc: ["Agora que temos plástico, o próximo passo é obter alguns PCBs finalizados, primeiro faça alguns &3PCBs Vazios&r na Pressure Chamber."]
 	quest.230463E830D6FFEB.quest_subtitle: "O caminho para os PCBs"
-	quest.230582AAFC0A1632.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods.\\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita.\\n\\nEsta missão está intencionalmente oculta, se você está vendo isso, você está no modo de edição."]
 	quest.230EEE4671B46D0C.quest_desc: ["A &9Pedra Sombria&r aparece nas profundezas subterrâneas perto de &cLagos de Lava&r, como no Nível Y -54. \\n\\nÉ o Bloco mais usado para o &6&lForbidden \\& Arcanus&r, todos os Multiblocos o usarão como base. \\nCertifique-se de pegar uma tonelada deles!"]
 	quest.230EEE4671B46D0C.title: "&9Pedra Sombria"
 	quest.231E0C0A9B0C0509.quest_desc: ["Este pode ser anexado à sua &c&lMochila Acumuladora&r. \\n\\nQuando a &c&lMochila&r é usada, &eItens&r próximos serão sugados para o seu Inventário!"]
@@ -3744,7 +3733,6 @@
 	quest.2A5C5B44E9643A5D.title: "Módulo de Velocidade Caótico"
 	quest.2A6753C806D2AF8D.quest_desc: ["Causa mais dano do que você jamais precisaria! Tem algumas desvantagens, no entanto."]
 	quest.2A6753C806D2AF8D.quest_subtitle: "&f∞ &cDano de Ataque"
-	quest.2A6900E87DE8BAE0.quest_desc: ["O Filtro de Mod é outro Filtro bem básico. Neste você coloca Itens e ele fará o mesmo com Lista Branca ou Lista Negra. Mas em vez de ser apenas aquele Item, será qualquer Item daquele Mod. \\n\\nUma Gema do Apotheosis só permitirá Itens do Apotheosis. Uma Liga do Mekanism só permitirá Itens do Mekanism. E assim por diante."]
 	quest.2A69272FD3C57924.quest_subtitle: "Um pouco melhor"
 	quest.2A6FC21142E75DD5.quest_desc: [
 		"Os Lagos, Oceanos, Lagoas e Rios da &l&6Bumblezone&r. \\n\\nProvavelmente era originalmente apenas &bÁgua&r, mas todo o tempo que passou dentro da &eColmeia&r a tornou &bÁgua com Açúcar&r. \\n\\nEstes são muito úteis para sair da &l&6Bumblezone&r, pois há muito menos Blocos neste Bioma. \\n\\nTambém, &6Slimes de Mel&r aparecem às vezes aqui."
@@ -4194,10 +4182,8 @@
 	quest.3061B67330367CE2.quest_desc: ["Se você de alguma forma matou a Hidra ou o Ur-Ghast, então terá acesso a &4Lágrimas/Sangue Ardentes&r, qualquer um serve! \\n\\nAgora você pode fazer &4Armadura Ardente&r, melhorando sua Armadura de Ferro com qualquer um dos &4Frascos Ardentes&r. \\n\\nAgora sua Armadura é mais forte que a de &cNetherite&r e qualquer um azarado o suficiente para te acertar será incendiado!"]
 	quest.3061B67330367CE2.quest_subtitle: "24"
 	quest.3061B67330367CE2.title: "&4Armadura Ardente"
-	quest.3065EA195D0A36BA.quest_desc: ["Tags são uma parte muito importante para agrupar Itens no Minecraft. Então, é claro que podemos tirar vantagem disso para Filtros! \\n\\nVocê pode colocar um Item e selecionar uma Tag ou, se souber, digitá-la você mesmo. \\n\\nRealmente útil para tarefas como remover Equipamentos de um sistema usando a Tag de Ferramentas. \\n\\n(Você também pode encontrar Tags usando /kubejs hand para descobrir quais são as Tags do Item em sua mão.)"]
 	quest.30700E99091B712A.quest_desc: ["A &cMelhoria Reguladora&r permite que você mantenha uma certa quantidade de itens dentro de um bloco ou máquina. Um ótimo exemplo disso é dizer à sua rede que você quer manter 64 Carvões dentro de uma Fornalha. Você colocaria a melhoria em um Exportador conectado a uma Fornalha e o configuraria para 64. Seu sistema então tentará manter a Fornalha cheia de combustível!\\n\\nMas e se você precisar de um item que é criado? A &6Melhoria de Criação&r faz exatamente isso. Se você tiver a receita dentro de um Auto-fabricador, adicionar esta melhoria a uma interface permitirá que ela saiba que deve criá-lo se você ficar sem.\\n\\nUsando nosso exemplo anterior, digamos que temos uma fazenda de &aMystical Agriculture&r funcionando e temos Essência de Carvão. Podemos então colocar a receita de Carvão em um Auto-fabricador conectado ao nosso sistema e, em seguida, colocar esta melhoria no mesmo Exportador que está mantendo a Fornalha abastecida. Se você ficar sem Carvão em seu sistema, a &6Melhoria de Criação&r permitirá que seu sistema crie mais alguns!"]
 	quest.30700E99091B712A.title: "&cMelhoria Reguladora"
-	quest.308935C85364B04D.quest_desc: ["Com cada Cartão contendo seus próprios dados, pode ser bem chato ficar mudando as configurações de cada Cartão constantemente. Então, vamos apenas cloná-los! \\n\\nClique com o botão esquerdo em um Cartão com o Clonador para copiar seus Dados, depois clique com o botão direito em um Cartão para dar a ele esses Dados!"]
 	quest.309059DEDEE7AECD.quest_desc: ["Coleta itens no chão e os traz de volta para seu ninho."]
 	quest.309059DEDEE7AECD.quest_subtitle: "Alimente uma Abelha Coletora com um Casco de Shulker"
 	quest.309059DEDEE7AECD.title: "&fAbelha Acumuladora"
@@ -6275,8 +6261,6 @@
 	quest.47764EFC822E462A.quest_desc: ["Este bloco produz leite ao longo do tempo e habilita receitas de leite para a multiblock da cozinha.\\n\\nPara colocar uma vaca no frasco, coloque o frasco em um buraco. Atraia a vaca para cair no referido buraco acima do frasco, depois jogue uma bigorna nela.\\n\\nNão faço ideia do que este vidro é feito, mas é mais forte que meu relacionamento com a Galinha."]
 	quest.47764EFC822E462A.quest_subtitle: "Poderes de ordenha fenomenais....espacinho de vida minúsculo"
 	quest.47764EFC822E462A.title: "Uma Vaca em um Frasco"
-	quest.47768B1FFD57D56E.quest_desc: ["Você não odeia ter que ligar &4Redstone&r em todo lugar? Se podemos ter FE Sem Fio, por que não &4Redstone&r Sem Fio? Finalmente podemos, graças ao &c&lLaserIO&r. Você pode Inserir um &4Sinal de Redstone&r com o &4Cartão&r e depois usar um &4Cartão de Saída&r para Emitir o &4Sinal&r em outro lugar!"]
-	quest.47768B1FFD57D56E.title: "&4Cartão de Redstone"
 	quest.477B411F84342EEA.quest_desc: ["Mekanism é um dos melhores mods para armazenamento de energia, especialmente no início do jogo.\\n\\nO Cubo de Energia Básico é fácil de configurar, fácil de criar e armazena muita energia. Ele também pode ser atualizado e pode carregar itens dentro da interface!\\n\\nPara saber mais sobre como atualizar o Cubo de Energia, bem como o mod, vá para o capítulo de missões do &aMekanism&r!"]
 	quest.477B411F84342EEA.title: "&9Mekanism: &aCubo de Energia"
 	quest.47897D827C50629D.quest_desc: ["Os &aPólos de Extensão de Pistão&r são como podemos criar e expandir &aPistões Mecânicos&r. \\n\\nNão são os Pistões normais, desculpe!"]
@@ -6284,7 +6268,6 @@
 	quest.47897D827C50629D.title: "&aExtensão de Pistão"
 	quest.478C1AF86610A8B7.quest_desc: ["O &#EDD653&nCompressor&r é usado para fazer &#53EDAAChapas&r, &#53EDAACurvas&r e &#53EDAAAnéis&r."]
 	quest.478C1AF86610A8B7.title: "&fO &#ED9553Compressor de Bronze"
-	quest.47A2BEFB11F4D581.quest_desc: ["O Filtro Básico é bem... fácil de usar! Simplesmente coloque Itens nele e eles agora estão filtrados. \\n\\nVocê pode alterá-lo para que ele Coloque na Lista Branca/permita apenas esses Itens ou que ele Coloque na Lista Negra/negue apenas esses Itens. \\n\\nVocê também pode fazer com que ele corresponda aos dados NBT ou não. Corresponder aos Dados NBT significaria ter os mesmos Encantamentos, Durabilidade ou até mesmo Mobs dentro de qualquer Item. Se selecionado para não corresponder, ele fará qualquer um desse Item, independentemente do NBT."]
 	quest.47A57DF7964D71B9.quest_subtitle: "Você apenas o cria"
 	quest.47A57DF7964D71B9.title: "&fAbelha Sanguinária"
 	quest.47A6769B6BF1A46D.quest_desc: ["&eFunis&r são como se um Funil e um Ejetor tivessem um bebê. \\n\\nQuando colocados em um Bloco com um Inventário, como Baús, eles automaticamente retiram &eItens&r um de cada vez. \\nSe você segurar Shift e clicar com o botão direito, eles automaticamente colocarão &eItens&r no Inventário. \\n\\nAmbos podem ser desligados com um &4Sinal de Redstone&r!"]
@@ -6690,8 +6673,6 @@
 	quest.4C366515E3CCB0B2.quest_desc: ["Carne através de um tubo, delícia."]
 	quest.4C3B7BAEA653587B.quest_desc: ["Estes podem ser encontrados em baús dentro de Pirâmides do Deserto."]
 	quest.4C3B7BAEA653587B.quest_subtitle: "Baús de Pirâmides do Deserto"
-	quest.4C41FD926F31180B.quest_desc: ["Para mover &2Itens&r com &c&lLaserIO&r, você precisará de alguns &2Cartões de Item&r. \\n\\nDefina um para Extrair e coloque-o no lado do &cNó Laser&r de onde você deseja Importar. Em seguida, defina o outro para Inserir e coloque-o no lado para onde você deseja que os Itens sejam Exportados. \\n\\nExistem várias configurações que você pode alterar com a Extração, na ordem de para onde você deseja que os Itens vão, se houver vários lugares para Extrair. Round Robin fará com que ele Extraia itens em uma ordem, em vez de primeiro o Inventário mais próximo."]
-	quest.4C41FD926F31180B.title: "&2Cartão de Item"
 	quest.4C47EB9D2CE26BC6.quest_subtitle: "Surge de um Ninho de Quartzo no Nether"
 	quest.4C47EB9D2CE26BC6.title: "&fAbelha Cristalina"
 	quest.4C4C9ADAC6107F89.quest_desc: ["O &eConjunto Leve de Engenharia&r é uma receita bem fácil. \\n\\nVocê precisará de 1 &6Lingote de Cobre&r, que eu não deveria ter que explicar, é literalmente um recurso &2&lVanilla&r. \\n\\n4 &7Chapas de Ferro&r, que são apenas 4 &7Chapa de Ferro&r combinadas! \\n\\nVocê também precisará de 4 &7Componentes Mecânicos de Ferro&r, que são ou 4 &7Chapa de Ferro&r e um &6Lingote de Cobre&r em uma Bancada de Trabalho, ou 2 &7Chapa de Ferro&r e um &6Lingote de Cobre&r na &6Bancada de Trabalho do Engenheiro&r."]
@@ -7290,8 +7271,6 @@
 		"- Colheita Automática"
 		"- Crescimento Acelerado de Culturas II"
 	]
-	quest.52F85CED20C8B1E9.quest_desc: ["A &eEnergia&r tem que circular de alguma forma, de preferência para onde queremos que ela vá. Mova-a da mesma forma que com &2Itens&r, &9Fluidos&r e &5Químicos&r!"]
-	quest.52F85CED20C8B1E9.title: "Cartão de &eEnergia"
 	quest.52FAF122466FDDC9.quest_desc: ["Gerador Estabilizado é a versão do Gerador do Draconic Evolution. Quando você usa um dos Núcleos em um Gerador, ele se tornará um Gerador Estabilizado. Você pode trocar os Núcleos, mas não poderá alterar as estatísticas, pois agora elas são definidas pelos Núcleos. Quanto melhor o Núcleo, mais criaturas surgem e em um ritmo mais rápido."]
 	quest.52FAF122466FDDC9.quest_subtitle: "Gerador do Draconic Evolution"
 	quest.5303509A1C2B1CCD.quest_desc: ["A &3Marreta Pneumática&r usa pressão para minerar, pode ser aprimorada para ser incrível!"]
@@ -8063,7 +8042,6 @@
 		"{image:atm:textures/questpics/bumblezone/bumble_queen.png width:200 height:100 align:center}"
 	]
 	quest.5C040191740A53C8.title: "&5Vossa Alteza"
-	quest.5C0F6B1C93A52113.quest_desc: ["Agora, este é o verdadeiro Coração do &c&lLaserIO&r! Os &cNós de Laser&r são onde os Cartões realmente irão para funcionar. \\n\\nEles moverão Itens de qualquer Inventário adjacente nas 4 Direções Cardeais e para Cima e para Baixo. Para mover para Inventários mais distantes, você precisará de um segundo &cNó&r e conectá-los com a Chave Inglesa, segurando Shift e clicando com o botão direito no 1º e clicando com o botão direito no 2º. \\n\\nVocê colocará os Cartões nos Slots da Direção correta e também pode colocar Overclockers de Nó lá para fazê-lo funcionar mais rápido."]
 	quest.5C22E3103544B120.quest_desc: ["Para conectar a grande maioria da sua Rede ME, você precisará de alguns cabos. O &eCabos de Vidro de ME&f é o primeiro e mais básico tipo de cabo, e você o fabricará constantemente como o primeiro passo para criar os outros tipos de cabo.\\n\\nTanto os cabos de vidro quanto sua contraparte &eCoberta&f podem transportar até &e8 canais&r por uma única seção de cabeamento. Diferente dos cabos de vidro, os cabos cobertos podem ser posteriormente transformados em &eCabo ME Denso Coberto&f, capazes de transportar até 32 canais. No entanto, a maioria dos dispositivos 'multiparte', como Pontos e terminais, não pode ser conectada diretamente a Dense Cables, exigindo cabos de largura normal para formar uma conexão.\\n\\nTodos os cabos também podem ser fabricados com corante para colori-los. Cabos sem cor (de 'Fluix') podem se conectar a qualquer outra cor de cabo, mas, fora isso, cabos de cores diferentes nunca se conectarão uns aos outros."]
 	quest.5C22E3103544B120.title: "Cabeamento Básico"
 	quest.5C26EBA2F58F28F1.quest_subtitle: "Red Delicious Apple + Cherry"
@@ -8348,14 +8326,6 @@
 	quest.5F078A574A783B02.title: "Iniciando sua Rede"
 	quest.5F080CFA1DC7F435.quest_subtitle: "Invocada usando um Ninho de Areia das Almas no Nether."
 	quest.5F080CFA1DC7F435.title: "&fAbelha Fantasmagórica"
-	quest.5F1218CF8EFC607B.quest_desc: [
-		"&c&lLaserIO&r é a continuação do DireWolf da &lLogística&r do &a&lEnderIO&r."
-		""
-		"É tudo sobre mover itens via &cLasers&r! Quem não ama &cLasers&r?!"
-		""
-		"E tudo começa com o Chip Lógico."
-	]
-	quest.5F1218CF8EFC607B.title: "&c&lLaser IO"
 	quest.5F1784E562C29B66.quest_desc: ["Crie um &5Ninho de Pedra do End&r e vá para o End para capturar uma dessas abelhas!"]
 	quest.5F1784E562C29B66.quest_subtitle: "Ideal pra quem curte uma vibe... sem fim."
 	quest.5F1784E562C29B66.title: "&fAbelha do &eEnd"
@@ -8544,7 +8514,6 @@
 	quest.61768CFEDA041E4D.quest_desc: ["Depois de entrar na &6&lBumblezone&r, você pode precisar retornar ao &2Mundo Superior&r. Caso você tenha deixado seu fogão ligado! \\n\\nPara sair da &6&lBumblezone&r, você pode minerar para baixo ou para cima, passando pela &eCera de Abelha da Colmeia&r, para entrar no Vazio. \\n\\nEste Vazio não irá matá-lo, em vez disso, ele irá teleportá-lo de volta para onde você estava no &2Mundo Superior&r!"]
 	quest.61768CFEDA041E4D.quest_subtitle: "Deixe-me sair daqui!"
 	quest.61768CFEDA041E4D.title: "Escapando"
-	quest.617695A9CA45D88F.quest_desc: ["Ao usar o &c&lLaserIO&r para &lLogística&r, você pode acabar com MUITOS Cartões. Com cada um ocupando um espaço em seu Inventário, pode ficar bem apertado. Eu gostaria que eles tivessem um armazenamento para Cartões... ah, espere, eles têm, é o Porta-Cartões! \\n\\nVocê pode armazenar vários Cartões nele e quando abrir um Nó de Laser, o Porta-Cartões também se abrirá como um segundo Inventário. Muito útil!"]
 	quest.617C6D6C35B4917D.quest_desc: [
 		"&dFadas&r são pequenas mulheres Aladas e Brilhantes que vivem dentro e ao redor de suas &dVilas de Fadas&r! \\n\\nElas se parecem com Jogadores, só que mais próximas do tamanho de um Vex. Também existem em algumas Cores diferentes: Azul, Verde, Amarelo, Rosa e Roxo. Isso será importante mais tarde. \\n\\nElas têm apenas 5 Corações e são totalmente Passivas! Finalmente uma Criatura amigável! \\n\\nAo invés de massacrá-las (elas não parecem gostar muito disso, tendem a reclamar) podemos Domesticá-las ou escravizá-las! \\n\\nNão se preocupe, seus monstros terrivelmente imorais, a escravidão garante mais Recompensas do que o assassinato!"
 		"{image:atm:textures/questpics/iceandfire/iaf_pixie.png width:100 height:125 align:center}"
@@ -8925,8 +8894,6 @@
 	quest.66ECC26BC81D0093.title: "Tier: &bBásico"
 	quest.66FE4552E09B5EFF.quest_desc: ["Os Prismas são importantes para muitas das receitas do &6&lForbidden \\& Arcanus&r e outros Mods mais tarde! \\n\\nPara criá-los, precisaremos de &3Elementarium&r, que é encontrado em Templos da Selva, Pirâmides do Deserto e Ruínas Subaquáticas. \\n\\nAcho que seria mais fácil nos dizer onde você não pode encontrá-lo!"]
 	quest.66FE4552E09B5EFF.title: "&3Elementarium"
-	quest.6718043D0F2D1830.quest_desc: ["DireWolf foi solicitado a fazer uma adição de seus Cartões para funcionar com o &5&lMekanism&r e seus... outros estados da matéria. Tudo o que os Tubos Pressurizados podem mover, esses cartões também podem. Gás, Tipos de Infusão e Pigmentos."]
-	quest.6718043D0F2D1830.title: "&5Cartão Químico"
 	quest.6720F863B907A5F1.quest_desc: [
 		"&lTipo de Habilidade:&r Passiva"
 		""
@@ -9463,9 +9430,6 @@
 	quest.6CCE920735187234.title: "&9&lTurbina"
 	quest.6CD1720B76F47806.quest_desc: ["O &2&lBiogerador&r funciona pegando &2Bio Combustível&r, fazendo &2Bioetanol&r, e usando isso para &aEnergia&r! \\n\\nEste &2&lGerador&r foi fortemente nerfado, então é recomendado não usá-lo! \\n\\nIsso porque vocês, cabeças de vento, continuam fazendo enormes &aFazendas de Melão&r que consomem o TPS dos Servidores!"]
 	quest.6CD1720B76F47806.title: "&2&lBiogerador"
-	quest.6CD60A9D88227005.quest_desc: ["Já quis colocar um cano entre blocos? Permita-me apresentar a você os &3Rótulos de Transferência&r. Os &3Rótulos de Transferência&r podem ser usados para itens e líquidos.\\n\\n&lComo usar&r\\n\\nVocê pode colocar &3Rótulos&r em blocos segurando Shift e clicando com o botão direito nos blocos.\\nVocê pode interagir com o &3Rótulo&r segurando outro &3Rótulo&r ou um &#FFAC3BAccessor de Rótulo&r e clicando com o botão direito no &3Rótulo&r colocado.\\nVocê pode remover o &3Rótulo&r colocado clicando com o botão esquerdo no &3Rótulo&r enquanto segura outro &3Rótulo&r ou um &#FFAC3BAccessor de Rótulo&r.\\nVocê pode acessar os &3Rótulos&r através dos blocos usando o &#FFAC3BAccessor de Rótulo&r.\\n\\\\n&lAceleração&r\\n\\nVocê pode acelerar os &3Rótulos&r adicionando o mesmo tipo de &3Rótulo&r nas áreas de quantidade ou velocidade."]
-	quest.6CD60A9D88227005.quest_subtitle: "Quando você precisa colocar um cano entre seus blocos"
-	quest.6CD60A9D88227005.title: "&3&lRótulos de Transferência"
 	quest.6CD7D99AA102A5C3.quest_desc: ["&n&f&lLogística&r: \\nUm sistema de mover, gerenciar e armazenar itens ou recursos. \\n\\nNo Minecraft Modificado é bem parecido, mover itens! Com Mods você precisará de itens e aos milhares, caramba, se você quiser a &6&lEstrela&r, chega aos milhões! Então você precisará mover itens de fábricas, máquinas, fazendas e, especialmente, baús. É para isso que serve a &l&fLogística&r."]
 	quest.6CD7D99AA102A5C3.title: "&lLogística"
 	quest.6CE7115DA2B23776.quest_desc: ["Não muito melhor que o Frágil... \\n\\nEste pode conter um único &3Feitiço&r a mais que o Diário Frágil! Isso é mais um &3Feitiço&r muito poderoso à disposição!"]
@@ -10830,7 +10794,6 @@
 	quest.7BC289DEF023FEAA.quest_subtitle: "Nível: &63"
 	quest.7BC616DDB5933479.quest_desc: ["Este pode ser criado com um &5Frasco de Sangue&r e ingredientes normais para Pergaminhos. \\nVocê precisará garantir que ele seja Nível 10 e &6Lendário&r, para o qual você pode atualizá-lo."]
 	quest.7BC616DDB5933479.title: "&4Pergaminho de Caveira de Wither"
-	quest.7BC8F50A89A3BE1A.quest_desc: ["Estes são apenas usados para Conectar &cNós de Laser&r uns aos outros e a Conectores. Não são muito importantes, eu só queria manter o tema das Chaves Inglesas. \\n\\nFunciona como uma Chave Inglesa para outras Configurações!"]
 	quest.7BCD4A425CF6199B.quest_desc: ["Depois de matar a Cabra da Misericórdia invocada do &9Xeovrenth Invocada&r, você se encontrará um &#4E2C00Essência da Crueldade&r mais rico. Combine isso com alguns &#4E2C00Grãos de Cacau&r para criar Giz &#4E2C00Marrom&r."]
 	quest.7BCD4A425CF6199B.title: "&#4E2C00Giz Marrom"
 	quest.7BCE96070C36D547.quest_subtitle: "&f7.5 &cde Dano de Ataque"
@@ -11076,7 +11039,6 @@
 	quest.7EDBE88A2CFAB353.quest_subtitle: "Você vai precisar de muitos"
 	quest.7EDBE88A2CFAB353.title: "&5Montador"
 	quest.7EDF2CC08FC774F9.quest_subtitle: "&f10 &cde Dano de Ataque"
-	quest.7EE27C3908008E20.quest_desc: ["Se precisar estender seus &cNós de Laser&r por uma longa distância, tente usar Conectores! Basta usar a Chave Inglesa como de costume."]
 	quest.7EEEEDD5FF31ACD3.quest_desc: ["A &eCalha Inteligente&r é uma &eCalha&r com opções de Filtro."]
 	quest.7EEEEDD5FF31ACD3.title: "&eCalha Inteligente"
 	quest.7EF57BBEAA4B6B08.quest_desc: ["Pensando em criar armazenamento virtual usando um mod como o &9Applied Energistics 2&r?\\n\\nEssas são ótimas maneiras de atualizar seu armazenamento, mas é importante falar sobre &eItens NBT&r e a melhor maneira de armazená-los.\\n\\nItens NBT são itens com tags extras anexadas a eles. Itens encantados, itens com durabilidade e mais. Estes são itens com tags NBT anexadas a eles. Por causa disso, eles geralmente não se acumulam.\\n\\nQuando você armazena muitos deles em um sistema de armazenamento como o AE2, corre o risco de criar problemas para seu save ou servidor.\\n\\nPor causa disso, é melhor armazená-los em Baús ou Sacos!"]

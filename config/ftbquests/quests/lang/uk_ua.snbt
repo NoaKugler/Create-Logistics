@@ -4,10 +4,8 @@
 	chapter.07210DDF872160BA.title: "Applied Energistics 2"
 	chapter.0A093D8C4429B627.title: "Mekanism: Реактори"
 	chapter.0A52D0932DA3F809.title: "Hostile Neural Networks"
-	chapter.0E81CBCD6B1D1895.title: "Apothic Spawners"
 	chapter.0F96DC3563DA78EF.title: "Mystical Agriculture"
 	chapter.100C477F4E63F20A.title: "Create"
-	chapter.12AD9789D962B179.title: "Apothic Enchanting"
 	chapter.18A429E7F56AF5A9.title: "Дошка Винагород"
 	chapter.193F91842D2ED7D9.title: "Industrial Foregoing"
 	chapter.1BE666F01EFFC00D.title: "Поради та хитрощі"
@@ -353,8 +351,6 @@
 	quest.0460DDEEFDEB0AAF.quest_desc: ["Divination Rods are our Tools we use to contact the spirits to find certain Items. \\n\\nFirst, you'll need to select the Block or Item by either Shift Right Clicking it with the Rod, or crafting the Rod with its &eAlchemical Sulfur&r!\\n\\nBy holding them and holding Right Click the Rod will look for a selected Item. It will make a noise and the Rod will light up for how close the Block or Item is. \\n\\nIf close enough an orb might appear showing you the way to the Item."]
 	quest.0460DDEEFDEB0AAF.title: "Divination Rods"
 	quest.04665EFC3A37250E.quest_desc: ["Вбийте 8 &7сріблястих риб&r."]
-	quest.046C417B2ADF3AA7.quest_desc: ["Картки мають свої обмеження. Витяг предметів — лише 8 за операцію. Рідини — лише 5 відер. А з хімією та енергією — хто знає! \\n\\nАле це ж модований &2&lMinecraft&r — нам потрібна більша швидкість, тож треба їх прискорити. \\n\\nДодайте прискорювачі у верхній правий кут картки, і вона зможе переносити більше!"]
-	quest.046C417B2ADF3AA7.quest_subtitle: "Макс: 4"
 	quest.047F3F99035CE623.quest_subtitle: "I yearn for the Mines"
 	quest.0480DF316ACF12DA.quest_subtitle: "Western Hemlock + Jungle"
 	quest.0484051446480B54.quest_desc: ["Завдає купу шкоди та рубає дерева! Що ще потрібно?"]
@@ -523,7 +519,6 @@
 	quest.066B8A75B299AED8.title: "&9&lSqueezer"
 	quest.066F78936C8F943B.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
 	quest.0672462DA3599484.quest_subtitle: "512,000mb"
-	quest.06767BA0AFE8C1EE.quest_desc: ["1... 2... десь ще й 4. \\n\\nЩоб задати кількість, покладіть предмет і клікайте лівою чи правою кнопкою для зміни числа. Shift — для зміни по 10. Коли встановите потрібну кількість — вставте у картку! \\n\\nВона чекатиме, поки не збереться задана кількість предметів, і лише тоді почне їх забирати. Також залишить цю кількість у першому інвентарі."]
 	quest.067AB3E4C4492F0D.quest_desc: [
 		"Не хочеш сам копати всі ці руди? Чому б не доручити це роутерам? \\n\\nТи можеш використати Placer, щоб розмістити руди, а потім Зачарований Breaker добуде їх. Для роботи Breaker потрібно, щоб кайло, з якого він створений, було попередньо зачароване — сам модуль зачарувати не можна. \\n\\nМоже знадобитися ще один роутер, щоб підбирати здобуті руди."
 		"{image:atm:textures/questpics/router/router_break.png width:150 height:80 align:center}"
@@ -851,8 +846,6 @@
 	quest.0BB42C5861B22D32.quest_desc: ["&bМіцеліальний реактор&r складається з усіх міцеліальних генераторів, що працюють одночасно біля блоку реактора, і виробляє загалом &a25MFE/т&r.\\n\\nВсе звучить добре, але вам потрібно автоматизувати деякі речі, щоб він працював: дізнайтеся, що споживає кожен міцеліальний генератор, і автоматизуйте це. Більшість речей прості, але деякі — не дуже... &oдивимось на Disenchanting Mycelial Generator&r.\\n\\nАле після повної автоматизації ви не зобов'язані зупинятися на одному — можна створити ще більше реакторів."]
 	quest.0BB42C5861B22D32.quest_subtitle: "Це не Yourcelial Reactor"
 	quest.0BB42C5861B22D32.title: "&9Industrial Foregoing: &bМіцеліальний реактор"
-	quest.0BB562FB44B0AAA7.quest_desc: ["Обмеження мають не лише картки, тому й прискорювачі можна ставити не лише в них! \\n\\nВони вставляються безпосередньо в &cВузол&r у нижньому правому куті та пришвидшують виконання операцій."]
-	quest.0BB562FB44B0AAA7.quest_subtitle: "Макс: 8"
 	quest.0BB8D556305EB307.quest_desc: [
 		"Ether River is something you'll know when you see it. \\n\\nIt's bright, very bright and might appear red in your Map, that's a bug ignore that. "
 		"{image:atm:textures/questpics/eternal/starlight_ether.png width:200 height:100 align:center}"
@@ -1966,8 +1959,6 @@
 		"{image:atm:textures/questpics/bumblezone/bumble_meadow.png width:200 height:100 align:center}"
 	]
 	quest.1C6B815C0F43312D.title: "&d&lКвіткові Луки"
-	quest.1C70D739CE464E25.quest_desc: ["Працює так само, як і &2картки предметів&r: потрібні картки Витягу та Вставки. Тільки цього разу ви переносите з резервуарів із &9рідинами&r в інший резервуар. Ні, джерела &9рідини&r у світі так не переміщаються."]
-	quest.1C70D739CE464E25.title: "&9Картка рідини"
 	quest.1C73E60FC70408D4.quest_desc: ["Finally a unique Generator! Culinary is the name for the art of Food. These Generators don't take Coal, Lava, or even logs, they take Food. Anything with Food Points can be used to make Energy, the amount it makes is based off the amount of Food Points the Food consists of. Steak will give more Energy than a Carrot."]
 	quest.1C76E244AE3582E6.quest_desc: [
 		"The &5&lAssembler&r, unlike most Machines, work mostly in its GUI. \\n\\nRight Click the Machine and set up 3 Recipes, by putting them into the Grids at the top of the screen. The order they are in, is the order it will follow for priority. \\n\\nYou can &9Input &eItems&r from the &eBelts&r and they will &6Output&r out of the back &aBelts&r. You can also &6Input &bFluids&r which will be used to refill &bBuckets&r or &bTanks&r used in Crafting! \\n\\nYou'll also need to power it with &cEnergy&r from the Top."
@@ -2408,7 +2399,6 @@
 	quest.22F5F931D38E5187.title: "&cCrimson Stone"
 	quest.230463E830D6FFEB.quest_desc: ["Now that we have plastic, the next step is getting some finished PCBs, first make some &3Empty PCBs&r in the Pressure Chamber."]
 	quest.230463E830D6FFEB.quest_subtitle: "The path to PCBs"
-	quest.230582AAFC0A1632.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
 	quest.230EEE4671B46D0C.quest_desc: ["&9Темнокамінь&r трапляється глибоко під землею біля озер лави, наприклад, на рівні Y -54. \\n\\nЦе найпоширеніший блок для &6&lForbidden \\& Arcanus&r — усі мультиблоки використовують його як основу. \\nОбов'язково запасіться ним!"]
 	quest.230EEE4671B46D0C.title: "&9Темнокамінь"
 	quest.231E0C0A9B0C0509.quest_desc: ["This one can attach to your &c&lAccumulator Backpack&r. \\n\\nWhen the &c&lBackpack&r is worn, &eItems&r nearby will be sucked into your Inventory!"]
@@ -2875,7 +2865,6 @@
 	quest.2A50A687C40DB864.title: "&6&lСтіна Вулика"
 	quest.2A6753C806D2AF8D.quest_desc: ["Завдає більше шкоди, ніж вам коли-небудь знадобиться! Але має і свої недоліки."]
 	quest.2A6753C806D2AF8D.quest_subtitle: "&f∞ &cшкоди"
-	quest.2A6900E87DE8BAE0.quest_desc: ["Фільтр модів — ще один простий фільтр. Кладете предмети — і він працює або як білий, або як чорний список. Але замість конкретного предмета він пропускає будь-який предмет з цього мода. \\n\\nНаприклад, Самоцвіт з Apotheosis пропустить лише предмети Apotheosis. Сплав з Mekanism — лише предмети Mekanism. І так далі."]
 	quest.2A69272FD3C57924.quest_subtitle: "Трохи краще"
 	quest.2A6FC21142E75DD5.quest_desc: [
 		"Озера, океани, ставки та річки &l&6Bumblezone&r. \\n\\nЙмовірно, спочатку тут була звичайна &bВода&r, але з часом у &eВулику&r вона перетворилася на &bЦукрову воду&r. \\n\\nЦі водойми дуже корисні для втечі з &l&6Bumblezone&r, адже в цьому біомі значно менше блоків. \\n\\nТакож тут інколи з'являються &6Медові слимаки&r."
@@ -3246,8 +3235,6 @@
 	quest.3061B67330367CE2.quest_desc: ["If you've somehow slain the Hydra or Ur-Ghast, then you'll have access to &4Fiery Tears/Blood&r, either work! \\n\\nNow you can make &4Fiery Armor&r, by upgrading your Iron Armor with either of the &4Fiery Vials&r. \\n\\nNow your Armor is stronger than &cNetherite&r and anyone unfortunate to hit you will be set ablaze!"]
 	quest.3061B67330367CE2.quest_subtitle: "24"
 	quest.3061B67330367CE2.title: "&4Fiery Armor"
-	quest.3065EA195D0A36BA.quest_desc: ["Теги — дуже важлива частина групування предметів у Minecraft. Тож їх можна використовувати й для фільтрів! \\n\\nПокладіть предмет і виберіть тег, або, якщо знаєте, впишіть його вручну. \\n\\nДуже зручно, наприклад, для вилучення спорядження з системи за тегом «інструменти». \\n\\n(Теги можна дізнатися командою /kubejs hand — вона покаже теги предмета у руці.)"]
-	quest.308935C85364B04D.quest_desc: ["Кожна картка зберігає свої налаштування, і постійно змінювати їх вручну — доволі клопітно. Тож краще просто клонувати! \\n\\nЛівий клік по картці клонером — скопіювати дані, правий клік по іншій картці — вставити ці дані!"]
 	quest.309059DEDEE7AECD.quest_desc: ["Collects items on the ground and brings it back to it's nest."]
 	quest.309059DEDEE7AECD.quest_subtitle: "Feed a Collector Bee a Shulker Shell"
 	quest.309059DEDEE7AECD.title: "Hoarder Bee"
@@ -4779,14 +4766,11 @@
 	quest.47764EFC822E462A.quest_desc: ["This block produces milk over time, and enables milk recipes for the kitchen multi-block.\\n\\nTo get a cow in the jar, place the jar in a hole. Lure the cow to fall in said hole above the jar, then drop an anvil on it.\\n\\nI have no clue what this glass is made of, but it's stronger than my relationship with Chicken."]
 	quest.47764EFC822E462A.quest_subtitle: "Phenomenal Milking Powers....Itty bitty living space"
 	quest.47764EFC822E462A.title: "A Cow in a Jar"
-	quest.47768B1FFD57D56E.quest_desc: ["Дратує, що &4редстоун&r треба проводити всюди дротами? Якщо вже є бездротова енергія, чому б не зробити бездротовий &4редстоун&r? Нарешті це можливо завдяки &c&lLaserIO&r. Ви можете подати &4сигнал редстоуну&r через &4картку&r, а потім вивести цей &4сигнал&r в іншому місці за допомогою &4картки виходу&r!"]
-	quest.47768B1FFD57D56E.title: "&4Картка редстоуну"
 	quest.477B411F84342EEA.quest_desc: ["Mekanism — один із найкращих модів для зберігання енергії, особливо на початку гри.\\n\\nБазовий енергокуб легко налаштовується, просто майструється та зберігає багато енергії. Його можна покращувати, а також заряджати предмети всередині інтерфейсу!\\n\\nЩоб дізнатися більше про покращення енергокуба та сам мод, перейдіть до розділу квестів &aMekanism&r!"]
 	quest.477B411F84342EEA.title: "&9Mekanism: &aЕнергокуби"
 	quest.47897D827C50629D.quest_desc: ["&aПоршневі подовжувачі&r — це те, чим можна створювати і розширювати &aмеханічні поршні&r. \\n\\nНе звичайні поршні, вибач!"]
 	quest.47897D827C50629D.quest_subtitle: "Чому рухатись лише так мало?"
 	quest.47897D827C50629D.title: "&aПоршневе подовження"
-	quest.47A2BEFB11F4D581.quest_desc: ["Базовий фільтр дуже простий у використанні! Просто покладіть предмети — і вони вже фільтруються. \\n\\nМожна вибрати: або білий список (дозволяє лише ці предмети), або чорний (забороняє лише ці предмети). \\n\\nТакож можна обрати, чи враховувати NBT-дані. Якщо так — враховуються зачарування, міцність, навіть моби всередині предмета. Якщо ні — фільтр працює для будь-якого такого предмета, незалежно від NBT."]
 	quest.47A6769B6BF1A46D.quest_desc: ["&eАндезитові передавачі&r — це щось середнє між воронкою і роздавачем. \\n\\nЯкщо розмістити на блоці з інвентарем, наприклад, скрині, він автоматично забиратиме &eпредмети&r по одному. \\nЯкщо клацнути правою з Shift — автоматично кладе &eпредмети&r у інвентар. \\n\\nОбидва режими можна вимкнути &4редстоуном&r!"]
 	quest.47A6769B6BF1A46D.title: "&eАндезитовий передавач"
 	quest.47AED7219704EB3E.quest_subtitle: "&f18 &cшкоди"
@@ -5098,8 +5082,6 @@
 	quest.4C366515E3CCB0B2.quest_desc: ["Meat through a tube, yummy."]
 	quest.4C3B7BAEA653587B.quest_desc: ["These can be found in chests inside Desert Pyramids."]
 	quest.4C3B7BAEA653587B.quest_subtitle: "Desert Pyramid Chests"
-	quest.4C41FD926F31180B.quest_desc: ["Щоб переміщати &2предмети&r за допомогою &c&lLaserIO&r, потрібні &2картки предметів&r. \\n\\nОдну налаштуйте на Витяг і вставте з того боку &cЛазерного вузла&r, звідки потрібно імпортувати. Іншу — на Вставку, і вставте з боку, куди експортувати. \\n\\nУ налаштуваннях Витягу можна змінити порядок, якщо є кілька місць для витягу. Опція Round Robin дозволяє витягати предмети по черзі, а не лише з найближчого інвентарю."]
-	quest.4C41FD926F31180B.title: "&2Картка предметів"
 	quest.4C47EB9D2CE26BC6.quest_subtitle: "Spawns from a Quartz Nest in the Nether"
 	quest.4C47EB9D2CE26BC6.title: "Crystalline Bee"
 	quest.4C4C9ADAC6107F89.quest_desc: ["The &eLight Engineering Block&r is pretty easy recipe. \\n\\nYou'll need 1 &6Copper Ingot&r, which I shouldn't have to explain it's literally a &2&lVanilla&r feature. \\n\\n4 &7Ironsheetmetal&r, which are just 4 &7Iron Plates&r combined with each other! \\n\\nYou'll also need 4 &7Iron Mechanical Components&r, which are either 4 &7Iron Plates&r and a &6Copper Ingot&r in a Crafting Table, or 2 &7Iron Plates&r and a &6Copper Ingot&r in the &6Engineer's Workbench&r."]
@@ -5613,8 +5595,6 @@
 		"- Auto Harvesting"
 		"- Accelerated Crop Growth II"
 	]
-	quest.52F85CED20C8B1E9.quest_desc: ["&eЕнергія&r теж має якось передаватися, бажано туди, куди потрібно. Переміщуйте її так само, як &2предмети&r, &9рідини&r та &5хімікати&r!"]
-	quest.52F85CED20C8B1E9.title: "&eКартка енергії"
 	quest.5303509A1C2B1CCD.quest_desc: ["The &3Pneumatic Jackhammer&r uses pressure to mine, it can be upgraded to be amazing!"]
 	quest.5303509A1C2B1CCD.quest_subtitle: "Sorry Jack!"
 	quest.5311404799117060.quest_subtitle: "Рівень: &b4"
@@ -6156,7 +6136,6 @@
 		"{image:atm:textures/questpics/bumblezone/bumble_queen.png width:200 height:100 align:center}"
 	]
 	quest.5C040191740A53C8.title: "&5Ваша Величність"
-	quest.5C0F6B1C93A52113.quest_desc: ["Ось справжнє серце &c&lLaserIO&r! Саме у &cЛазерні вузли&r вставляються картки для роботи. \\n\\nВони переміщують предмети з будь-якого сусіднього інвентарю у 4 основних напрямках, а також вгору і вниз. Щоб дістатися до віддалених інвентарів, знадобиться другий &cВузол&r і з'єднати їх гайковим ключем: Shift+ПКМ по одному, потім ПКМ по другому. \\n\\nКартки вставляються у слоти відповідного напрямку, а також можна додати прискорювачі вузлів для пришвидшення роботи."]
 	quest.5C22E3103544B120.quest_desc: ["To connect the vast majority of your ME network together, you will need some cable. &eME Glass Cable&f is the first and most basic kind of cable, and you'll be making this all throughout as the first step towards crafting the other kinds of cable.\\n\\nBoth glass cables and their &ecovered&f counterpart can carry up to 8 channels along a single section of cabling. Unlike glass cables, covered cables can subsequently be crafted into &edense&f covered cables, capable of carrying up to 32 channels. However, most 'multipart' devices such as buses and terminals cannot be directly attached to dense cables, requiring normal-width cables to form a connection instead.\\n\\nAll cables can also be crafted with dye to colour them. Uncoloured ('Fluix') cables can connect to any other colour of cable, but otherwise differently-coloured cables will never connect to one another."]
 	quest.5C22E3103544B120.title: "Basic Cabling"
 	quest.5C26EBA2F58F28F1.quest_subtitle: "Red Delicious Apple + Cherry"
@@ -6398,14 +6377,6 @@
 	]
 	quest.5F0C9D4344046F5E.quest_subtitle: "Just Bee a little happier"
 	quest.5F0C9D4344046F5E.title: "We Know You Hate It"
-	quest.5F1218CF8EFC607B.quest_desc: [
-		"&c&lLaserIO&r — це продовження &a&lEnderIO&r від DireWolf, зосереджене на &lЛогістиці&r."
-		""
-		"Усе тут побудовано навколо переміщення предметів за допомогою &cЛазерів&r! Хто ж не любить &cЛазери&r?!"
-		""
-		"І все починається з Логічного чипа."
-	]
-	quest.5F1218CF8EFC607B.title: "&c&lLaser IO"
 	quest.5F1784E562C29B66.quest_desc: ["Create yourself an &5End Stone Nest&r and head to the End to capture one of these bees!"]
 	quest.5F1784E562C29B66.quest_subtitle: "&9Requires End Stone Nest"
 	quest.5F1784E562C29B66.title: "Ender Bee"
@@ -6558,7 +6529,6 @@
 	quest.61768CFEDA041E4D.quest_desc: ["Потрапивши у &6&lBumblezone&r, можливо, вам захочеться повернутися у &2Зовнішній світ&r. Наприклад, якщо забули вимкнути плиту! \\n\\nЩоб вибратися з &6&lBumblezone&r, копайте вниз або вгору крізь &eБджолиний Віск&r, щоб потрапити у Порожнечу. \\n\\nЦя Порожнеча не вб'є вас, а телепортує назад туди, де ви були у &2Зовнішньому світі&r!"]
 	quest.61768CFEDA041E4D.quest_subtitle: "Випустіть мене звідси!"
 	quest.61768CFEDA041E4D.title: "Втеча"
-	quest.617695A9CA45D88F.quest_desc: ["Використовуючи &c&lLaserIO&r для &lЛогістики&r, у вас може зібратися БАГАТО карток. Кожна займає слот в інвентарі — стає тісно. Було б добре мати сховище для карток... а воно є — це Тримач карток! \\n\\nВ ньому можна зберігати кілька карток, і коли ви відкриваєте Лазерний вузол, Тримач карток відкривається як другий інвентар. Дуже зручно!"]
 	quest.61847F47CCA225D9.quest_desc: ["Following the same pattern, these ones smelt at 140 Ticks or 7 Seconds.\\n\\nThey can be crafted with &6Copper&r or Iron Furnaces and can be used to craft a &eGold Furnace&r."]
 	quest.61847F47CCA225D9.title: "Silver Furnace"
 	quest.618F1434757C8E69.quest_desc: ["&lGenerator's Galore&r adds very simple Generators. The most basic ones act like Furnaces with &3Augment&r: Generator. They'll take Fuel and make it into Energy! \\n \\nYes you have to start with &6Copper Generator&r."]
@@ -6853,8 +6823,6 @@
 	quest.66ECC26BC81D0093.title: "Рівень: &bБазовий"
 	quest.66FE4552E09B5EFF.quest_desc: ["Призми важливі для багатьох рецептів &6&lForbidden \\& Arcanus&r та інших модів у майбутньому! \\n\\nЩоб їх створити, потрібен &3Елементаріум&r, який можна знайти у храмі джунглів, пірамідах пустелі та підводних руїнах. \\n\\nМабуть, легше сказати, де його не знайти!"]
 	quest.66FE4552E09B5EFF.title: "&3Елементаріум"
-	quest.6718043D0F2D1830.quest_desc: ["DireWolf попросили додати свої картки для роботи з &5&lMekanism&r і його... іншими станами речовини. Все, що можуть переміщати Труби під тиском, можуть і ці картки: гази, типи наповнення та пігменти."]
-	quest.6718043D0F2D1830.title: "&5Хімічна картка"
 	quest.672134A1A620EEAB.quest_desc: [
 		"Існує багато способів зберігати енергію! "
 		""
@@ -8331,7 +8299,6 @@
 	quest.7BC289DEF023FEAA.quest_subtitle: "Рівень: &63"
 	quest.7BC616DDB5933479.quest_desc: ["This one can be created with a &5Blood Vial&r and normal ingrediants for Scrolls. \\nYou will need to make sure it is Level 10 and &6Legendary&r which you can upgrade it to."]
 	quest.7BC616DDB5933479.title: "&4Wither Skull Scroll"
-	quest.7BC8F50A89A3BE1A.quest_desc: ["Вони просто використовуються для з'єднання &cЛазерних вузлів&r між собою та з'єднувачами. Не надто важливо, просто хотів дотриматися теми гайкових ключів. \\n\\nТакож працює як гайковий ключ для інших налаштувань!"]
 	quest.7BCD4A425CF6199B.quest_desc: ["After slaying the Goat of Mercy summoned from &9Xeovrenth Adjure&r, you'll find yourself one Cruelty Essence richer. Combine this with some Cocao Beans to create Brown Chalk."]
 	quest.7BCD4A425CF6199B.title: "&#4E2C00Brown Chalk"
 	quest.7BCE96070C36D547.quest_subtitle: "&f7.5 &cшкоди"
@@ -8484,7 +8451,6 @@
 	quest.7ECA0633AF1AEC19.quest_desc: ["&e&lТочна пилорама&r дозволяє «переробляти» &6дерев'яні предмети&r. \\n\\nПросто подайте трохи &aенергії&r, покладіть всередину &6дерев'яний предмет&r і зачекайте! \\n\\nВона перетворює ліжка на 3 &6дерев'яні дошки&r та 3 вовни, &6двері&r — на &6дерев'яні дошки&r, а &2колоди&f — на 6 &6дощок&r замість 4! \\n\\nТакож &7палки&r перетворюються на &6тирсу&r, яка потрібна для створення &6картонної коробки&r!"]
 	quest.7ECA0633AF1AEC19.title: "&e&lТочна пилорама"
 	quest.7EDF2CC08FC774F9.quest_subtitle: "&f10 &cшкоди"
-	quest.7EE27C3908008E20.quest_desc: ["Якщо потрібно з'єднати &cЛазерні вузли&r на велику відстань — використовуйте з'єднувачі! Просто застосовуйте гайковий ключ, як завжди."]
 	quest.7EEEEDD5FF31ACD3.quest_desc: ["&eРозумний жолоб&r — це &eжолоб&r з можливістю фільтрації."]
 	quest.7EEEEDD5FF31ACD3.title: "&eРозумний жолоб"
 	quest.7EF57BBEAA4B6B08.quest_desc: ["Хочете створити віртуальне сховище за допомогою мода на кшталт &9Applied Energistics 2&r?\\n\\nЦе чудові способи покращити зберігання, але важливо поговорити про &eNBT-предмети&r і найкращий спосіб їх зберігання.\\n\\nNBT-предмети — це предмети з додатковими тегами. Зачаровані предмети, предмети з міцністю тощо. Через це вони зазвичай не складаються в стоси.\\n\\nЯкщо зберігати багато таких у системі на кшталт AE2, це може призвести до проблем із сейвом чи сервером.\\n\\nТому найкраще зберігати їх у скринях або мішках!"]
