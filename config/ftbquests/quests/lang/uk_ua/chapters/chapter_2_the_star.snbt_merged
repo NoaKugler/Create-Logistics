@@ -30,8 +30,6 @@
 	quest.11374A3B5BD644F5.title: "&lIndustrial Foregoing"
 	quest.14B7EEBE0F6C2776.quest_desc: ["&dInfused Dragon's Breath&r is obtained by... well Infusing &dDragon's Breath&r. \\n\\nYou can use 2 &9Soul-Touched Sculkshelves&r, 3 &bHeart-Forged Seashelves&r, 8 Normal Bookshelves, and 1 &6Geode-Encased Bookshelf of Stability&r. \\n\\nIt'll also be needed for other recipes but we don't talk about that!"]
 	quest.14B7EEBE0F6C2776.title: "&dInfused Dragon's Breath"
-	quest.1682CED78D9D4BA7.quest_desc: ["&9&lTwilight Forest&r is one of the most well known and recognized Mods, and for good reason. It has practically defined Adventure Mods! \\n\\nTo get there simply have a 2x2 pool of Water, surround it with Flowers, and drop a Diamond into it! \\n\\nThen, your Portal shall open up, and you can enter the &l&9Twilight Forest&r. \\n\\nHere you'll need to follow a strict order of Bosses to kill and progress!"]
-	quest.1682CED78D9D4BA7.title: "&9&lTwilight Forest"
 	quest.174D18D9D732EC10.quest_subtitle: "8 Wet Green Blocks"
 	quest.17542D7633FBF098.quest_desc: [""]
 	quest.17542D7633FBF098.quest_subtitle: "&oToo bad SpongeBob isn't a Star."
@@ -254,8 +252,6 @@
 	quest.7B140A034DF1291C.title: "&6Mechanical Arm&f or &6Large Advanced Motor"
 	quest.7BC616DDB5933479.quest_desc: ["This one can be created with a &5Blood Vial&r and normal ingrediants for Scrolls. \\nYou will need to make sure it is Level 10 and &6Legendary&r which you can upgrade it to."]
 	quest.7BC616DDB5933479.title: "&4Wither Skull Scroll"
-	quest.7D1A27CBF1508712.quest_desc: ["The &3Snow Queen&r lives in the &bAurora Palace&r within the Glacier Biome. \\n\\nYou'll need to kill the Alpha Yeti in order to enter the Glacier Biome. \\n\\nOnce usurped, she will drop a ton of loot, Trophy included!"]
-	quest.7D1A27CBF1508712.title: "&3Snow Queen &eTrophy"
 	quest.7D359283625C1869.quest_desc: ["&4&lCataclysm&r is an adventure Mod that is all about adding new Bosses! And everything from and around them! \\n\\nYou'll find the Structures all around the &2&lOverworld&r, &4&lThe Nether&r, and &5&lThe End&r. \\n\\nWithin will be new Mobs, Minibosses, and very difficult Bosses. You can kill them all to get new Weapons, Armor, and Items!"]
 	quest.7D359283625C1869.title: "&4&lCataclysm"
 	quest.7D972A3C4211EB26.quest_desc: ["&cR&6a&ei&2n&3b&9o&5w &cC&eo&3a&5l&r is obtained by blowing up a &cR&6a&ei&2n&3b&9o&5w &cF&6u&er&2n&3a&9c&5e&r."]

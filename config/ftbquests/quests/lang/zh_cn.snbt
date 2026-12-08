@@ -53,7 +53,6 @@
 	chapter.73180B829B960E63.title: "熔炉与发电机"
 	chapter.732824E03978A934.title: "&a第一章&r: &b开端"
 	chapter.76DF5FAA7961E5E7.title: "Iron的法术与魔法书"
-	chapter.7732CF7AAA63DB3A.title: "暮色森林"
 	chapter.792AD692F1468B1F.chapter_subtitle: ["及自动化工厂！"]
 	chapter.792AD692F1468B1F.title: "&a第四章&r: &d创造"
 	chapter.7A72E12C3839D165.title: "自然灵气"
@@ -197,8 +196,6 @@
 	quest.010607466D565B53.quest_desc: ["与大自然母亲亲密接触吧，兄弟。\\n\\n穿上&a生长之靴&r，大自然就是你最好的朋友！当你站在草地上时将再生生命值。此外，当你在草地上吃食物时，会像你对其使用了骨粉一样催熟周围的植物。"]
 	quest.010607466D565B53.quest_subtitle: "靴子"
 	quest.010607466D565B53.title: "&a生长之靴"
-	quest.0107D516E038E0DB.quest_desc: ["&e巫妖怪塔&r 是 &e巫妖&r 的家！这场战斗有 3 个阶段：\\n\\n阶段 1：&e巫妖&r 会用护盾保护自己，并用类似恶魂火球的 &5末影珍珠&r 攻击你。将这些末影珍珠反射回去，以击碎他的护盾！随着护盾的破碎，他会派出复制体来分散你的注意力。\\n\\n阶段 2：&e巫妖&r 会切换权杖来召唤僵尸来协助战斗。随着他的防御力下降，你可以近战攻击他！\\n\\n阶段 3：当权杖上的所有充能都耗尽后，他会切换为 &e金剑&r 并进入狂暴状态。快速击杀他！"]
-	quest.0107D516E038E0DB.title: "&e亡者归来"
 	quest.0108F3EFDFD6DFD0.quest_desc: ["存储链接允许你将多个未连接到存储控制器或任何连接到它的方块的存储器连接起来。\\n\\n因此，这是一种无需右键点击每一个存储器即可无线连接存储多方块的方法。\\n\\n14格的范围限制仍然适用。"]
 	quest.010A970FC91BD617.quest_subtitle: "在合金熔炉中制作"
 	quest.010A970FC91BD617.title: "魂金蜜蜂"
@@ -222,8 +219,6 @@
 	quest.0152938EE5651409.quest_desc: ["此任务由 &6AllTheMods 团队&r 或 &2社区贡献者&r 为 AllTheMods 模组包创作。\\n\\n由于所有 &6AllTheMods&r 模组包均受 &eAll Rights Reserved&r 许可证保护，因此此任务未经 &6AllTheMods 团队&r 明确许可，不得用于任何非 AllTheMods 团队发布的公共模组包。\\n\\n此任务默认隐藏，如果你看到此任务，说明你正在编辑模式。"]
 	quest.01612963DBBAC9A1.quest_desc: ["希望这能保护你。"]
 	quest.01612963DBBAC9A1.title: "混沌胸甲"
-	quest.01748C2CD9C97523.quest_desc: ["&c重现方块&r 就像很酷的门。一旦右键点击，它们会暂时消失。\\n\\n&c消失方块&r 在右键点击后会消失，但不会再次出现。"]
-	quest.01748C2CD9C97523.title: "&c重现与消失方块"
 	quest.019CA0E35F888222.quest_subtitle: "更多的过滤选项"
 	quest.019CA0E35F888222.title: "&e高级补货升级"
 	quest.019CC48531E7759B.quest_subtitle: "在龙钢锻炉中制作"
@@ -407,8 +402,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_king.png width:100 height:200 align:center}"
 	]
 	quest.0436DF3308681913.title: "&4&l死者之王"
-	quest.04440BB2EFFD6DD9.quest_desc: ["在荆棘沼泽的深处，有一只巨大的 &c米诺菇&r。\\n\\n一旦击败，它会掉落 &e牛头人沙拉酱肉&r。要解锁下一个区域，你必须吃掉它。"]
-	quest.04440BB2EFFD6DD9.title: "&c强力的牛头人沙拉酱肉"
 	quest.0447551EF7FB171B.quest_desc: ["不再需要处理，这不是&4血液&r测试，只是燃料！\\n\\n只需将&4基座&r连接到&c&l熔炉&r，看着&4血液&r流入！"]
 	quest.0447551EF7FB171B.title: "&4血液"
 	quest.0450060852F290CA.quest_desc: [
@@ -523,8 +516,6 @@
 	quest.0542FE108089A0A2.quest_desc: ["&l&6神通术&r是使用魔法进行炼金术的艺术！或者更确切地说，是使用机器和物品来制造更多或不同物品！\\n\\n我们用于&l&6神通术&r的许多机器都需要铜，所以从那里开始！"]
 	quest.0542FE108089A0A2.title: "&l&6神通术"
 	quest.054F3A0499F8A0D8.quest_subtitle: "甜栗木 + 卡波苏木"
-	quest.055CCAE237DF3EEF.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_ironwood.png width:100 height:150 align:center}"]
-	quest.055CCAE237DF3EEF.title: "&8铁木"
 	quest.056E1E3B1ED14917.quest_subtitle: "柚木 + 深色橡木"
 	quest.0573B6F1BE5110FD.quest_desc: ["&2&lMinecraft&r的蜜蜂很可爱，但蜂蜜提供的有限资源不足以证明获取它们的劳动是值得的。\\n\\n除非你可以从蜜蜂那里几乎得到任何东西，那情况就不同了！"]
 	quest.0573B6F1BE5110FD.title: "&e&l高产蜜蜂&r"
@@ -796,8 +787,6 @@
 	quest.097FDC136BC843A7.title: "&l世界层级：&6高峰"
 	quest.09830BB2A23E94B4.quest_desc: ["一些&5机器&r会使用&c化学品&r，特别是用来添加到&e物品&r中。想想看，&9&l冶金灌注机&r、&c&l化学压射室&r和&b&l净化器&r。\\n\\n这些机器基本上会用更少的&c化学品&r完成相同的任务！\\n\\n我不能保证它对每个&e物品&r和&5机器&r都有效。而且不，我不会用每台机器测试！"]
 	quest.09830BB2A23E94B4.title: "&c化学品&8升级"
-	quest.0990D6CEE042F44E.quest_desc: ["这张地图对 &9暮色森林&r 来说是必备的。\\n\\n使用 &e空白魔法地图&r 可以获得一张显示附近 Boss 和建筑图标的地图。"]
-	quest.0990D6CEE042F44E.title: "&e魔法地图"
 	quest.09936F8FCEA72C5C.quest_desc: [
 		"&a矿车装配站&r可以放置在铁轨上。如果你在其上方建造任何结构，当&a装配站&r收到&4红石信号&r时，这些结构会被&7矿车&r拾取。"
 		""
@@ -859,8 +848,6 @@
 	quest.0A1D4228271DECA3.title: "&5缩小护符&r"
 	quest.0A1FBDA0C1314DE1.quest_desc: ["同调&b钻石&r/&a绿宝石&r是&4魔法值&r的储存器，获取&4&l摩根&r需要大量&4魔法值&r。\\n\\n同调&b钻石&r可储存2000点&4魔法值&r，同调&a绿宝石&r可储存1000点。\\n\\n仪式需要5000点&4魔法值&r，你可能需要准备多个！"]
 	quest.0A1FBDA0C1314DE1.title: "&4魔法值&r够了吗？大概吧！"
-	quest.0A207A437AF153AA.quest_desc: ["&2幻影盔甲&r 有可能在 &2幻影骑士&r 的箱子中找到。"]
-	quest.0A207A437AF153AA.title: "&2幻影盔甲"
 	quest.0A21773B773F34F8.quest_desc: ["色彩是让建筑更具活力的最重要部分之一！\\n\\n它赋予建筑生命、个性和色彩！\\n\\n从染料开始吧！"]
 	quest.0A21773B773F34F8.title: "彩色方块"
 	quest.0A25276925EB0CBA.quest_desc: [
@@ -1200,7 +1187,6 @@
 	quest.0E8647B8EB4AAC41.title: "粉色史莱姆 \\& 肉汤"
 	quest.0E9CE6241CDBC420.quest_desc: ["&9远程泵&r 非常特别，它拥有自己的模组！\\n\\n&9泵&r 会收集其下方的 &9水源&r 并将其替换为石头。\\n它确实需要能量才能运行，但值得，它的范围非常大！\\n\\n&9水&r 被收集后需要通过管道排出。"]
 	quest.0E9CE6241CDBC420.title: "&l&9远程泵"
-	quest.0E9DE6293DF611E1.quest_desc: ["想要让 &a主世界&r 感觉更像 &9暮色森林&r 吗？\\n\\n你可以将这种粉末用于主世界中的动物，将它们转化为 &9暮色森林&r 的变种。\\n\\n你可以在 &9暮色森林&r 的地牢箱子中找到这种粉末。"]
 	quest.0EA327E405EDFF02.quest_desc: ["将 &#9C6C35乙炔&r 与 &#DEAB6D盐酸&r 混合，将得到 &#F783F3氯乙烯&r。"]
 	quest.0EA9E52B67B533DF.quest_desc: ["当橡胶被熔炼时会变成塑料，塑料是工业先锋的主要资源。"]
 	quest.0EADCEA9AB001FC7.quest_desc: [
@@ -1218,9 +1204,6 @@
 	quest.0ED11FCF6298CE85.quest_desc: ["&e&lIron's Spells&r的&4猩红盔甲&r！"]
 	quest.0ED11FCF6298CE85.quest_subtitle: "20"
 	quest.0ED11FCF6298CE85.title: "&4邪教徒套装"
-	quest.0ED7B25DC1AA767B.quest_desc: ["在 &9暮色森林&r 中，有一些箱子可以掉落稀有的树苗。\\n\\n收集它们！"]
-	quest.0ED7B25DC1AA767B.quest_subtitle: "树木生长"
-	quest.0ED7B25DC1AA767B.title: "&a真正的最终Boss"
 	quest.0EE0946240B41A00.quest_desc: ["&b腾炎&r是下界合金的升级版。你需要一个合成的&b腾炎升级&r和一个从&b&l焰魔&r掉落的&b腾炎锭&r。\\n\\n&b腾炎头盔&r让你能在熔岩下清晰视物。\\n\\n&b腾炎胸甲&r可以与鞘翅组合。\\n\\n&b腾炎护腿&r并不能让我们防火，而是让我们身上的火焰熄灭得更快！\\n&b腾炎靴子&r让我们能在熔岩上行走。就像皮革靴子在细雪上一样，你可以按住潜行键沉入熔岩。"]
 	quest.0EE0946240B41A00.title: "&b腾炎护甲"
 	quest.0EED5D755D2C866A.quest_desc: ["&d&l末影&r汲取了&d末影人&r和&d末影龙&r的力量，并为我们所用。&d传送&r、&d火球&r和&d龙息&r仅是其中一二！\\n\\n&d&l末影&r的核心材料是&d末影珍珠&r。\\n\\n其&d法术卷轴&r为&5紫色&r，带有&d粉红色&r文字。"]
@@ -1388,8 +1371,6 @@
 		"{image:atm:textures/questpics/allthemodium/all_city.png width:200 height:100 align:center}"
 	]
 	quest.111E4ACF7D570EE8.title: "古代城市"
-	quest.111F2EE85FB0A455.quest_desc: ["使用来自九头蛇的 &c炽热之血&r，你可以制作一些工具。\\n\\n炽热之剑附带火焰附加 II。\\n\\n炽热之镐附带自动熔炼。"]
-	quest.111F2EE85FB0A455.title: "&c炽热工具"
 	quest.11374A3B5BD644F5.quest_desc: ["&l工业先锋&r是一个科技模组，拥有大量机器和工具。所有都遵循相同的颜色代码！\\n\\n你需要从橡胶开始，是的，还有一个任务页面！"]
 	quest.11374A3B5BD644F5.title: "&l工业先锋"
 	quest.114D668C691A2BDF.quest_subtitle: "灰烬穴居 + 水晶"
@@ -1650,8 +1631,6 @@
 		"任何附加的附魔都会显著增加每次破坏方块时平面使用的能量。附魔效率&f将减少所有其他附魔造成的总能量使用，而&e耐久&f附魔则让平面有时才使用能量，类似于常规工具上的耐久附魔。"
 	]
 	quest.140DE53DC0FCD9F4.quest_subtitle: "进入"
-	quest.140DF670162C68DA.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_steeleaf.png width:100 height:150 align:center}"]
-	quest.140DF670162C68DA.title: "&a钢叶"
 	quest.141D68BAD039784B.quest_desc: ["我们的&6&l热力锅炉&r可用于获取&6过热钠&r和&9水&r，并将其回收为钠和蒸汽！\\n\\n但是我们如何将&6过热钠&r和&9水&r输入到&6&l锅炉&r中呢？\\n\\n使用&6锅炉端口&r！我们需要使用&3配置工具&r来更改&6端口&r的配置。\\n\\n我们的&6过热钠&r和&9水&r将通过输入&6端口&r添加（使用独立的输入&6端口&r）。\\n\\n冷却后的钠将通过输出&6端口&r取出。而蒸汽则有自己专用的蒸汽输出&6端口&r！"]
 	quest.141D68BAD039784B.title: "&6锅炉端口"
 	quest.1427B3AB09510D20.quest_desc: ["将你的未组装印刷电路板与2个电容器和2个晶体管合成，得到一个&3组装好的印刷电路板&r。"]
@@ -1666,9 +1645,6 @@
 	]
 	quest.144BB025516E0994.title: "&3振金合金锭"
 	quest.144ECED643031A9A.quest_desc: ["荧光蘑菇是您可以在猩红森林中找到的巨大蘑菇植物！\\n\\n它们的功能与棕色或红色蘑菇类似，只是这些蘑菇发出的光更亮！\\n\\n（如果您不知道，棕色和红色蘑菇实际上会发出亮度等级为1的光源）。"]
-	quest.1452D9CF827782B5.quest_desc: ["极地装备由极地毛皮制成。极地毛皮由寒冬狼和雪怪掉落！\\n\\n不，这两种生物都无法被剪毛。\\n\\n此装备可以像&7皮革甲&r一样进行染色！"]
-	quest.1452D9CF827782B5.quest_subtitle: "16"
-	quest.1452D9CF827782B5.title: "&f极地装备"
 	quest.145C8235BCCB9BA8.quest_desc: [
 		"如果我们想收集所有粉笔，我们需要召唤并击杀一个不那么友好的&c火灵&r。"
 		""
@@ -1681,7 +1657,6 @@
 	quest.145E7D1A88B83DDD.title: "&9隐身围巾&r"
 	quest.14623D25561BA61B.quest_desc: ["主要用于捕捉器。"]
 	quest.14623D25561BA61B.quest_subtitle: "增加机器的工作范围"
-	quest.1464D45C474464DB.quest_subtitle: "一个高级的叶吹器"
 	quest.146AF0937D9C63DE.quest_desc: ["将弓持于副手，主手持&7强化卷轴&r，按住右键。"]
 	quest.146AF0937D9C63DE.title: "强化弓"
 	quest.148A33CC36B2563A.quest_desc: ["&d巨龙书架&r是我们完美设置所需的最后一个书架。\\n\\n它可能只提供&a位阶&r，但它的最大&a位阶&r是&a100&r。\\n\\n要制作它，我们需要5个&3末影珍珠&r和一个&d龙首&r。这就是它被称为&d巨龙书架&r的原因！\\n\\n要获得它们，你可以使用&a&lMA&r或在&d末地船&r上找到它们。&d末地船&r是&d&l末地&r中的结构，船头是&d龙首&r。"]
@@ -1714,8 +1689,6 @@
 		"这台机器也是高级AE中量子相关配方所必需的。"
 	]
 	quest.14FC9E4A3C80C0AE.title: "反应效率：反应仓"
-	quest.15006CF73F8CAB7C.quest_desc: ["与 &c生命符咒 I&r 一样，&e生命符咒 II&r 在被消耗时可以防止你死亡。被消耗后，你会恢复全部生命，并获得再生 IV、抗性、防火抗性，持续 30 秒。\\n\\n这些符咒可以用 4 个 &c生命符咒 I&r 合成。"]
-	quest.15006CF73F8CAB7C.title: "&e生命符咒 II"
 	quest.15007DCAF701B361.quest_desc: ["从胸甲存储中为你物品栏中的其他可加压物品充气。"]
 	quest.15007DCAF701B361.quest_subtitle: "最大：6"
 	quest.150FB369BEFFCBBF.quest_subtitle: "在银/锡蜜蜂刷怪蛋上浇注熔融流明"
@@ -1822,8 +1795,6 @@
 	quest.166D2A191871F80E.title: "神龙镐"
 	quest.167E1474644C9908.quest_desc: ["石英会使其他物品的效果在刷怪笼上产生相反的效果。当你将石英放在副手，而其他刷怪笼修改物品放在主手时，它会执行相反的效果。使用石英和火把时，生成范围会减少。使用石英和鬼魂眼泪时，最大实体数量会减少。"]
 	quest.167E1474644C9908.title: "相反日"
-	quest.1682CED78D9D4BA7.quest_desc: ["&9&l暮色森林&r是世界上最知名和最被认可的模组之一，这是有充分理由的。它几乎定义了冒险模组！\\n\\n要进入那里，只需制作一个2x2的水池，用花围绕它，并将一个钻石放入其中！\\n\\n然后，你的传送门将打开，你可以进入&l&9暮色森林&r。\\n\\n在这里，你需要按照严格的Boss顺序来击杀和推进！"]
-	quest.1682CED78D9D4BA7.title: "&9&l暮色森林"
 	quest.1697CC05D08B388D.quest_subtitle: "美味的炸鸡！"
 	quest.1697CC05D08B388D.title: "鸡必须走"
 	quest.1698565EBB68DC85.quest_desc: [
@@ -2357,8 +2328,6 @@
 	quest.1D1ABA9BD978E8A1.quest_subtitle: "香柠檬 + 野生樱桃"
 	quest.1D1FAA2F86695781.quest_desc: ["对于&l&2边境&r，&e词缀&r的稀有度并不重要，但现在对于&l&e攀升&r，你需要所有物品都是&a卓越&r或更好。\\n\\n你还需要杀死一个&4入侵者&r，即一个&6&l神化&r Boss，来升级你的&l世界层级&r。&4Boss&r的稀有度无关紧要！\\n\\n&e词缀&r将最高保持到&5史诗&r，但现在&9稀有&r比其他的更常见。我们也能获得&6神话&r&a宝石&r……但这全靠幸运女神的眷顾！\\n\\n说到幸运，我们的幸运值将增加到30%，经验获取将跃升至55%。\\n\\n作为回报，&4敌对生物&r现在将拥有8点护甲值和5点护甲穿透。"]
 	quest.1D1FAA2F86695781.title: "&l世界层级：&e攀升"
-	quest.1D23F53C585185B7.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_naga.png width:100 height:150 align:center}"]
-	quest.1D23F53C585185B7.title: "&2娜迦鳞片"
 	quest.1D2700821045CCF2.title: "&565536k 存储元件"
 	quest.1D27EE427ECFD6CE.quest_desc: ["&c中级精华&r的升级版本。"]
 	quest.1D27EE427ECFD6CE.quest_subtitle: "27"
@@ -2551,8 +2520,6 @@
 		"- 震地"
 		"- 抵消摔落伤害"
 	]
-	quest.1FF5906DF721D091.quest_desc: ["&2九头蛇&r 会掉落 &c炽热之血&r，可以用来制作 &c炽热盔甲&r。\\n\\n当穿戴全套时，攻击你的敌人会被点燃 10 秒。"]
-	quest.1FF5906DF721D091.title: "&c炽热盔甲"
 	quest.1FF82E21F1C0C73B.quest_subtitle: "等级：&c5"
 	quest.1FFA1DA6A5EA4E70.quest_desc: [
 		"有效升级："
@@ -2588,8 +2555,6 @@
 	quest.202B1F54D3F06DAB.title: "&5究极精华"
 	quest.203C91B992BA8CF9.quest_desc: ["为了重制&6&lATM之星&r，我们需要一个灌注&d派大&a星&r，这也需要一个&d派大&a星&r。两者都是通过&6&l符文星辉祭坛&r制作的。\\n\\n制作灌注&d派大&a星&r所需的其他物品是4本&5经验修补书&r和&d灌注龙息&r，这些是通过&5&l符文附魔&r获得的。\\n\\n&6星之碎片&r是从我们的蜜蜂那里获得的！\\n\\n还有合金锭：&3振金&f-&6ATM&r、&5难得素&f-&6ATM&r和&5难得素&f-&3振金&r锭。\\n\\n所有三种都有其独特的制作方式，在&6&lATM&r章节中有描述！\\n\\n将所有这些东西扔进&6&l符文星辉祭坛&r，再加上85MFE，我们就能得到我们的灌注&d派大&a星&r！"]
 	quest.203C91B992BA8CF9.title: "灌注&d派大&a星"
-	quest.20436AFCC7E6855D.quest_desc: ["使用魔法豆和肥沃土壤，在高地生物群系中寻找一个巨大的云朵。\\n\\n将魔法豆种在土壤中，让豆茎一直长到顶部。在那里，你会发现巨人。\\n\\n你需要击杀矿工巨人并获得他们的镐才能继续。"]
-	quest.20436AFCC7E6855D.quest_subtitle: "巨人看起来像我，但完全不像我"
 	quest.204B969DA081056A.quest_desc: [
 		"它们几乎能在&2原版&r敌对生物生成的任何地方生成。它们不是Boss，只是更强的敌人！\\n\\n拥有25点&c生命值&r，并有多种攻击方式：如&a唤魔者&r般从地面召出&a獠牙&r，或向你发射&b雪球&r。\\n\\n它们还能召唤僵尸和骷髅助战。这些召唤物不掉落物品，且会拾取地面护甲。\\n\\n死亡时会掉落奥术源质，有时还会掉落&3法术卷轴&r！"
 		"{image:atm:textures/questpics/iron_spells/spells_necromancer.png width:100 height:200 align:center}"
@@ -2644,9 +2609,6 @@
 	]
 	quest.211FD55DEB635A98.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_copper.png width:100 height:150 align:center}"]
 	quest.211FD55DEB635A98.title: "&6铜&r"
-	quest.212EC1F41227184D.quest_desc: ["想要像 &e巫妖&r 一样发射末影冲击波吗？如果是，&9暮光权杖&r 就是你的权杖！\\n\\n要充能，将它与 &5末影珍珠&r 在合成格中组合。"]
-	quest.212EC1F41227184D.quest_subtitle: "发射末影冲击波"
-	quest.212EC1F41227184D.title: "&9暮光权杖"
 	quest.212EF8601746C500.quest_desc: ["增益效果：\\n\\n - 伤害吸收 II (3:00)\\n - 速度 II (3:00)\\n - 抗性提升 II (3:00)\\n - 生命恢复 II (3:00)"]
 	quest.212EF8601746C500.title: "&9高级精华苹果"
 	quest.21398F45428CD1D1.quest_desc: ["&6绽放浆果&r 从 &b发光藤&r 上生成于 &b盛开洞穴&r 的顶部。\\n\\n在 &b发光藤&r 内，&6绽放浆果&r 可能会生成，并等待你用右键点击 &b藤蔓&r 来摘取它们！\\n\\n这是 &3&l幽冥&r 中唯一的食物来源。"]
@@ -2972,8 +2934,6 @@
 	quest.2581B7D8E6C6E510.quest_subtitle: "等级：&63"
 	quest.258B4890CF13D199.quest_desc: ["&a狩魔人之剑&r的获取方式非常奇特。\\n\\n要获得它，需前往&a唤魔者要塞&r，二楼的&a卫道士&r持有此剑。击杀他即可获得。\\n\\n此&a剑&r性能优异，造成10&4颗心的伤害&r，拥有正常剑速。\\n\\n持有时获得少量&3法术抗性&r。此外，可能附带附魔，我的就有！"]
 	quest.258B4890CF13D199.title: "&a狩魔人之剑"
-	quest.25906B43A198B72F.quest_desc: ["骑士金属盔甲可以用骑士金属锭制作，并且有可能在 &2幻影骑士&r 的箱子中找到。"]
-	quest.25906B43A198B72F.title: "骑士金属盔甲"
 	quest.2598273041353196.quest_desc: ["建造&a再处理器&r时，你至少需要一个&e收集器&r和一个&9废料注入器&r。\\n\\n&e再处理器收集器&r必须放置在结构底面的中心。\\n\\n&9废料注入器&r必须放置在顶面的中心，你将在此处通过管道输入或插入废料，如&9蓝晶锭&r。"]
 	quest.2598273041353196.title: "输入废料"
 	quest.25A3E30F722B38B6.quest_desc: ["你为什么惊讶于&e金&r实际上在模组中有用？你在现实生活中见过它有很多用途！同时也为更多不只用熔炉燃料的独特发电机打开了大门！"]
@@ -3177,8 +3137,6 @@
 	quest.29448D08C8777425.quest_desc: ["到今晚，他就要去和鱼儿一起睡了。\\n\\n&c钓鱼佬帽&r能帮你吸引鱼儿，并提高你获得稀有物品的几率！"]
 	quest.29448D08C8777425.quest_subtitle: "头部"
 	quest.29448D08C8777425.title: "&c钓鱼佬帽"
-	quest.2951B1D7080C5EF9.quest_desc: ["使用 &6余烬之灯&r，你可以打破荆棘之地的荆棘。\\n\\n收集一些 &c荆棘玫瑰&r，继续前往 &2最终高原&r。"]
-	quest.2951B1D7080C5EF9.title: "每朵荆棘都有它的玫瑰"
 	quest.295C77EEC89000FC.quest_subtitle: "从生物死亡和动物繁殖中生成魔源"
 	quest.295EB6CFEC029AE2.quest_desc: ["在你得到这个之前，你需要一个需要OP的物品：双足飞龙弓、混沌电容、力量权杖等等。然后你需要在物品中放置一个能量模块，这决定了物品的OP存储量，这就是物品用来充能的。一旦你有了这个，制作并放置能量转换器，放入OP，然后将你的物品放入其中！你会知道它在工作，当OP在其中点亮并移动时。"]
 	quest.295EB6CFEC029AE2.title: "为物品添加OP"
@@ -3250,9 +3208,6 @@
 	quest.2A032EC573B5316C.quest_desc: ["要获得&l世界层级：&2边境&r，你显然需要完成&9&l居所&r，但也需要一些&e词缀物品&r！\\n\\n需要多少？你需要一整套&e词缀盔甲&r外加一件&e词缀工具&r或&e武器&r。\\n\\n现在&a卓越&r&4入侵者&r和&a宝石&r最为丰富，其余按顺序依次是：&8常见&r、&9稀有&r，以及&5史诗&r。\\n\\n拥有&l世界层级：&2边境&r的玩家将获得35%经验加成外加20%幸运值！\\n\\n嘿，不过并非一切都会轻松，现在&4敌对生物&r将额外获得4点护甲值。"]
 	quest.2A032EC573B5316C.title: "&l世界层级：&2边境"
 	quest.2A049419C78E96F4.quest_subtitle: "等级：&a2"
-	quest.2A0B3C91D72E8B75.quest_desc: ["小型雪怪和冬狼会掉落北极毛皮，可用于制作 &6北极盔甲&r。"]
-	quest.2A0B3C91D72E8B75.quest_subtitle: "可染色！"
-	quest.2A0B3C91D72E8B75.title: "&6北极盔甲"
 	quest.2A196974431FCC42.quest_desc: ["&c炼狱锻锤&r是从&c&l下界合金巨兽&r处掉落的，严格来说不是武器，而是镐！\\n它可以挖掘到下界合金级别，所以它能挖掘玄英矿石。\\n\\n右键点击时，它会以范围攻击模式攻击。重击地面，击中附近的所有目标。\\n\\n（它可以附魔剑和镐的附魔！）"]
 	quest.2A196974431FCC42.title: "&c炼狱锻锤"
 	quest.2A1BFB2E0F1F3312.quest_desc: ["&d末地烛&r也能造成10点伤害，并且能击中末影人。\\n&5末影珍珠&r不会击中生物，而是会在射击时将你传送得更远。\\n&3三叉戟&r的行为类似于普通的&3三叉戟&r投掷，造成8点伤害。\\n&c烈焰棒&r造成10点伤害并使生物着火！"]
@@ -3420,8 +3375,6 @@
 	quest.2BD077EFE77B8EBB.title: "僵尸变种"
 	quest.2BE538246C672689.quest_desc: ["使用冶炼厂，将 &#9332D9熔融难得素&r 浇注在 &#F2EB2E振金蜜蜂刷怪蛋&r 上。"]
 	quest.2BE538246C672689.title: "难得素蜜蜂"
-	quest.2BEBF66D7EA594FA.quest_desc: ["这比 &2娜迦&r 的盔甲稍强，并且完全附魔。\\n\\n你可以在 &9暮色森林&r 中找到 &2钢叶&r 来制作这些盔甲。"]
-	quest.2BEBF66D7EA594FA.title: "&2钢叶盔甲"
 	quest.2BF119DD5D977409.title: "2级星光充能仪催化剂"
 	quest.2C04B3BA507D5673.quest_desc: ["&b模式&f是存储编码配方的载体，由模式提供者执行。要将配方编码到模式上，必须使用&bME模式编码终端&f。\\n\\n模式可以设置为存储常规&e合成&f配方，这将需要在模式提供者的面上使用&e分子装配器&f，或者存储更通用的&e加工&f配方，其中任何输入物品都可以通过提供者发送到其他机器方块或专门的加工厂。"]
 	quest.2C04B3BA507D5673.title: "模式"
@@ -3693,9 +3646,6 @@
 	quest.302E9BC711779A4A.title: "制备&a铀&r"
 	quest.3054D016D2EF25FF.quest_subtitle: "将熔融琥珀金浇注在金/银蜜蜂刷怪蛋上"
 	quest.3054D016D2EF25FF.title: "琥珀金蜜蜂"
-	quest.3061B67330367CE2.quest_desc: ["如果你以某种方式杀死了九头蛇或暮初恶魂，那么你将获得&4炽热之泪/血液&r，两者都有效！\\n\\n现在你可以制作&4炽铁盔甲&r，通过使用任何一种&4炽热之泪&r升级你的铁甲。\\n\\n现在你的盔甲比&c下界合金&r更强，任何不幸击中你的人都会被点燃！"]
-	quest.3061B67330367CE2.quest_subtitle: "24"
-	quest.3061B67330367CE2.title: "&4炽铁盔甲"
 	quest.30700E99091B712A.quest_desc: ["&c调节器升级&r 允许你保持某个数量的物品在方块或机器中。一个很好的例子是告诉你的网络你希望在熔炉中保持 64 个煤炭。你可以在连接到熔炉的输出器中放置这个升级，然后设置为 64。你的系统会尝试让熔炉保持燃料充足！\\n\\n但如果你需要一个需要合成的物品呢？&6合成升级&r 正是为此而设计的。如果你在自动合成器中有配方，将这个升级添加到接口中，它会知道在你用完时进行合成。\\n\\n使用我们之前的例子，假设我们有一个 &a神秘农业&r 的农场，并且有煤炭精华。我们可以将煤炭的配方放入连接到我们系统的自动合成器中，然后在同一个输出器中放置这个升级，该输出器负责为熔炉提供燃料。如果你的系统中煤炭用完了，&6合成升级&r 会允许你的系统合成更多！"]
 	quest.30700E99091B712A.title: "&c调节器升级"
 	quest.309059DEDEE7AECD.quest_desc: ["收集地面上的物品并将其带回蜂巢。"]
@@ -3707,9 +3657,6 @@
 	quest.30A238E87F013CBB.quest_desc: ["蜜蜂具有各种特性，可以影响它们的工作方式、工作时间、攻击性以及攻击你时失去蜇刺的可能性。在这些任务中，我将介绍如何获得尽可能最好的特性，以及如何使用它们。\\n\\n要获取这些基因样本，请查看装瓶机任务，这是此任务的前置。要实际将这些基因样本应用到你的蜜蜂上，你需要将它们与蜜蜂小食在合成网格中组合。除类型外的所有特性，你都可以通过喂食蜜蜂小食来应用到你的蜜蜂上。类型的工作方式不同，必须与培育器一起使用来制作相应蜜蜂的刷怪蛋。"]
 	quest.30A238E87F013CBB.quest_subtitle: "制造终极蜜蜂"
 	quest.30A238E87F013CBB.title: "基因样本"
-	quest.30A61E1A1EFA81E6.quest_desc: ["&2钢叶&r在技术上是锭，可在&9&l暮色森林&r的箱子中找到。\\n盔甲的每个部件都提供不同的附魔效果！"]
-	quest.30A61E1A1EFA81E6.quest_subtitle: "20"
-	quest.30A61E1A1EFA81E6.title: "&2钢叶盔甲"
 	quest.30AC43222FF9B18A.quest_desc: ["&5列车信号机&r与不是玩家的&5列车长&r一起使用。\\n\\n它们像&5车站&r和&5观察器&r一样放置，但放置方式决定了箭头的位置。\\n\\n箭头将限制&5列车长&r可以通过其&5列车&r的地方，如果箭头指向相反方向，&5列车&r将无法通过。\\n\\n你可以添加两个指向相反方向的信号机，让&5列车长&r在你想要的任何地方通过。\\n\\n用一堆&5信号机&r，我们可以为&7轨道&r交叉口制作红绿灯。将&5信号机&r放置在交叉口两侧都有箭头的地方。\\n\\n这将使得如果另一辆&5列车&r在交叉口内，&5列车&r就会停止。这可以防止导致&5列车&r脱轨的碰撞。脱轨的&5列车&r需要扳手才能将它们放回&7轨道&r！"]
 	quest.30AC43222FF9B18A.title: "&5列车信号机"
 	quest.30AD7B15682E4D0E.quest_desc: ["一个智能告示牌，可以存储和显示任意数量的文本，缩放使文本始终适应。\\n\\n用任何染料右键单击可重新着色瓷砖，你可以独立地对边框和背景进行着色。"]
@@ -3800,9 +3747,6 @@
 	quest.31B73D16C0199785.quest_desc: ["将&5强化黑曜石粉&r扔进&7&l锇压缩机&r中，&7压缩&f一些&7锇&r进去！\\n\\n我想这就是&7&l锇压缩机&r的工作原理...\\n\\n现在我们将拥有&5强化黑曜石锭&r，这些可以用来制造其他&5机器&r甚至工具和护甲！"]
 	quest.31B73D16C0199785.title: "&5强化黑曜石"
 	quest.31BAC57972148E1F.quest_subtitle: "等级：&a2"
-	quest.31BB7EB95CE73C1A.quest_desc: ["击败 &c原始恶魂&r 后，你将解锁雪地森林生物群系。\\n\\n有许多生物可以战斗，但要继续前进，你需要击杀阿尔法雪怪。\\n\\n你可以在一个巨大的雪怪洞穴中找到阿尔法雪怪。击败它以继续前进。"]
-	quest.31BB7EB95CE73C1A.quest_subtitle: "你从未想过会有雪"
-	quest.31BB7EB95CE73C1A.title: "前往雪地生物群系！"
 	quest.31BCE63F5E016323.quest_desc: ["&3太阳能压缩机&r通过使用阳光产生压力，温度越高，产生的压力越多。\\n\\n但是，小心，如果它变得太热，它会故障，你需要修复它。"]
 	quest.31BCE63F5E016323.quest_subtitle: "在我掌心……"
 	quest.31BCE63F5E016323.title: "来自太阳的压力"
@@ -3818,9 +3762,6 @@
 	quest.31FD9EA513E0D010.title: "&a欢迎来到 &cEvilCraft&r！"
 	quest.320EE52EB022FAD3.quest_desc: ["这个很有趣！\\n\\n&b流体阀&r可以设置为&9输入&r&b流体&r，然后我们可以让它将这些&b流体&r作为源方块放置在&6输出&r侧旁边！\\n\\n这意味着我们可以自动化放置&9水&r、&c熔岩&r或几乎任何&b流体&r！"]
 	quest.320EE52EB022FAD3.title: "&b流体阀"
-	quest.3215A3D706CECCEF.quest_desc: ["通过结合一些活根、一个铁锭和一个&e金粒&r，你可以合成&7铁木&r！\\n\\n听起来你需要斧头和镐来获取一些。\\n\\n所有的&7铁木盔甲&r都自带一级保护附魔！"]
-	quest.3215A3D706CECCEF.quest_subtitle: "16"
-	quest.3215A3D706CECCEF.title: "&7铁木盔甲"
 	quest.321F16645640C462.quest_desc: ["末影珍珠是一种有趣的旅行方式！（对蜜蜂领域很有帮助，我在想我们会不会为那个模组出一个任务章节！）但你不讨厌末影珍珠使用一次就会被消耗，并且每次使用都会造成2颗心的伤害吗？\\n\\n有了&9传送腰带&r，这些问题都解决了，显然让末影珍珠成为了最棒的交通工具！消耗饥饿值而不是末影珍珠，并且不再因使用末影珍珠而受到伤害。当所有饥饿条耗尽时，它将恢复消耗末影珍珠。"]
 	quest.321F16645640C462.quest_subtitle: "腰带"
 	quest.321F16645640C462.title: "&9传送腰带&r"
@@ -3924,9 +3865,6 @@
 	quest.3347CB6478F486C6.quest_subtitle: "随身携带的元件工作台"
 	quest.33532408B21A5378.quest_desc: ["低端火力发电机使用可燃烧燃料（如煤炭）产生少量 FE。"]
 	quest.33682F4B44950123.quest_desc: ["为了进一步了解法术，我们需要一种特定类型的魔法木材！\\n\\n至高木树可以在主世界中找到。"]
-	quest.3371570F189DF994.quest_desc: ["&6护盾权杖&r 会召唤护盾来保护你。\\n\\n要充能，将它与 &6金苹果&r 在合成格中组合。"]
-	quest.3371570F189DF994.quest_subtitle: "召唤护盾"
-	quest.3371570F189DF994.title: "&6护盾权杖"
 	quest.3371F9248D403664.title: "&l&c下界悬赏：&r&e 凋灵骷髅"
 	quest.33732EE8110A0911.quest_desc: ["&8&l沉浸工程&r的开发者忘了&4&l采矿钻&r也可以用于采矿，所以在最后一刻加入了时运III。\\n\\n那就是岩石软化酸。"]
 	quest.33816AF0E699F19F.quest_desc: ["此方块会从任何充能物品中抽取 FE。"]
@@ -4032,8 +3970,6 @@
 	quest.3526D444F81AD6D9.quest_subtitle: "Meka工具"
 	quest.3526D444F81AD6D9.title: "&4攻击增强&7单元"
 	quest.352A226915809E1B.quest_desc: ["现在，&#A57DE3打包机&r 允许我们将 &#7DD2E3不锈钢&r、&#B37DE3钨&r 和 &#E37DDB钛锭&r 合并成一种新的 &#3946E3防爆混合锭&r。 "]
-	quest.3531B28F14CF72A2.quest_desc: ["在你的 &9暮色森林&r 冒险中，第一个需要击败的 Boss 可以在庭院中找到。\\n\\n&2娜迦&r 是一条由多个段组成的绿色蛇，当你对其造成伤害时，它的段会消失。\\n\\n击败 &2娜迦&r 会掉落一些不错的物品，并让你进入下一个 Boss——巫妖的家。"]
-	quest.3531B28F14CF72A2.title: "&2平衡的鳞片"
 	quest.354086C858E10154.quest_desc: [
 		"现在我们从小型反应堆中获得了一些蓝晶，我们需要一种方法将这些废料再处理成有用的东西。"
 		""
@@ -4378,8 +4314,6 @@
 	quest.38A1295878B68F83.title: "&6阿布拉的无羁召唤"
 	quest.38A77DBAD24C4B53.quest_subtitle: "等级：&63"
 	quest.38AD547C36BDF4C4.title: "龙族弹射物精度模块"
-	quest.38ADDF7FF4E4892D.quest_desc: ["&7玻璃剑&r 造成 40 心脏的伤害，但只有 1 点耐久。\\n\\n如果你想使用它，你可以将其变为不可破坏的。\\n\\n这些在 &b极光宫殿&r 的战利品箱子中很少见。"]
-	quest.38ADDF7FF4E4892D.title: "&7玻璃剑"
 	quest.38BFF6F845EA479E.quest_subtitle: "4/5"
 	quest.38BFF6F845EA479E.title: "左下&6&lATM之星&r部件"
 	quest.38C236042AB5DDB9.quest_subtitle: "牛松 + 银冷杉"
@@ -4396,9 +4330,6 @@
 	quest.38F9E9A830D3EA0C.quest_desc: ["如果你认为这个模组只是用来存储物品，那你就错了，还有流体抽屉！\\n\\n它们的工作方式与普通抽屉相同，但存储的是流体。"]
 	quest.3907E68572324333.quest_desc: ["要获得&4&l摩根&r，你需要&e&l石中剑&r。\\n\\n要获得&e&l石中剑&r，你需要&3魔法湖&r。\\n\\n要获得&3魔法湖&r，需进行力量固结仪式。\\n\\n仪式类似其他仪式，只需2份钻石粉和1份绿宝石粉。\\n\\n注意：勿在基地附近进行，仪式中心将成为&3湖&r！"]
 	quest.3907E68572324333.title: "力量固结仪式"
-	quest.3908F7C80154D9CA.quest_desc: ["&2僵尸权杖&r 存在，因为谁不想召唤自己的 &2僵尸&r 呢？\\n\\n要充能，将它与 &c腐肉&r 在合成格中组合。"]
-	quest.3908F7C80154D9CA.quest_subtitle: "召唤僵尸"
-	quest.3908F7C80154D9CA.title: "&2僵尸权杖"
 	quest.39100B3867E9C01E.quest_desc: ["&c幽暗涌泉&r 是可以在 &c阴云柱&r 中找到的方块。\\n\\n当你踩上去时，它们会把你高高抛向空中！但要小心，你仍然会受到坠落伤害。\\n\\n你可以用精准采集来收集它们。"]
 	quest.39100B3867E9C01E.title: "&c幽暗涌泉"
 	quest.39107884D6C80D41.quest_desc: ["&a灵锭&r（和&a魂质&r）仅由从&a坟土&r生成的&a幽灵&r掉落。\\n\\n我们可以将一个&a灵锭&r与一把&7龙骨剑&r结合来制作&a幻灵剑&r！\\n\\n目前，它像普通剑一样攻击，但修复后它会射向生物，甚至能穿透方块击中它们！"]
@@ -4501,8 +4432,6 @@
 	quest.3A2047CC0F59C6CC.quest_subtitle: "17"
 	quest.3A2047CC0F59C6CC.title: "&a荒野装备"
 	quest.3A2249D94C019F0E.quest_subtitle: "银青柠 + 樱桃"
-	quest.3A3ED88027331A6C.quest_desc: ["&e保管符咒 III&r 与其他保管符咒的工作方式相同，但可以防止你失去背包中的所有物品。"]
-	quest.3A3ED88027331A6C.title: "&e保管符咒 III"
 	quest.3A471716A29F5172.quest_desc: [
 		"&l能力类型：&r 被动"
 		""
@@ -4677,8 +4606,6 @@
 	quest.3C74DAE7EC844A98.quest_desc: ["月辉浆果是极好的食物来源，而且非常容易获得！\\n\\n它们生长在月辉树叶下方，您可以像采摘发光浆果一样从藤蔓上摘下浆果。\\n只是这些浆果提供的饱食度和饱和度要高得多！"]
 	quest.3C7C9EE57AD00A76.quest_desc: ["你可以制作这些？！？？？我以前总是靠刷怪获取它们。\\n\\n你可以更改它们是否锁定目标或直线飞行。当锁定目标时，你可以更改设置为&c速度&r、&6伤害&r和&a转向速度&r。"]
 	quest.3C7C9EE57AD00A76.title: "&c微型导弹"
-	quest.3C8724C3A9459507.quest_desc: ["雪怪盔甲可以用阿尔法雪怪毛皮制作。"]
-	quest.3C8724C3A9459507.title: "雪怪盔甲"
 	quest.3C892B33758B7BA6.quest_desc: ["&d齿轮&r和&d大齿轮&r可以相互作用来改变速度和应力！\\n\\n如果你将一个&d齿轮&r与一个&d大齿轮&r对角线连接，&d齿轮&r的速度会加倍！这是因为&d大齿轮&r比&d齿轮&r有更多的齿，完成一次完整的&d旋转&r需要更长的时间。\\n\\n反过来也适用，如果你将一个&d大齿轮&r与一个&d齿轮&r对角线连接，&d大齿轮&r将以一半的速度旋转。\\n\\n这些也会改变来自&d齿轮&r的应力单位。速度越快，应力越大。速度越慢，应力越小。"]
 	quest.3C892B33758B7BA6.title: "&d齿轮&r团队合作！"
 	quest.3C8C80345D3F5FE8.quest_desc: ["物品收集器收集物品并将其存入下方的物品栏。"]
@@ -4750,8 +4677,6 @@
 		"{image:atm:textures/questpics/eternal/starlight_fish1.png width:100 height:100 align:center}"
 	]
 	quest.3D26E7BFE0AA964A.title: "光鲀"
-	quest.3D29EF7F150F5334.quest_desc: ["&3末影弓&r 在 &b极光宫殿&r 中很少见。\\n\\n当敌人被这种弓的箭击中时，你会与他们交换位置。小心射击天空中的东西！"]
-	quest.3D29EF7F150F5334.title: "&3末影弓"
 	quest.3D2A03EB2B91E9C1.quest_desc: ["这些真的只是花哨的漏斗。\\n\\n它们连接两个库存，将&e物品&r从顶部的一个带到底部的一个。\\n\\n&e溜槽&r可以相互连接，甚至可以对角线连接。\\n\\n你还可以将它们与&6鼓风机&r一起使用，将&e物品&r向上吹过&e溜槽&r！"]
 	quest.3D2A03EB2B91E9C1.title: "&e溜槽"
 	quest.3D2B4D9FD2086B9B.quest_desc: ["&2裂变反应堆逻辑适配器&r（我将其简称为&2FRLA&r）用于通过&4红石&r监控和配置&2&l裂变反应堆&r。\\n\\n首先，像放置&2端口&r一样，将&2FRLA&r放置在&2&l裂变反应堆&r的任意一面墙上。\\n\\n然后，我们可以右键点击&2FRLA&r进行配置。\\n\\n禁用：不与&4红石&r交互。\\n\\n激活：当接收到&4红石信号&r时启动&2&l反应堆&r，信号消失时关闭。\\n\\n高温：当&6温度&r达到危险水平时发出&4红石信号&r。\\n\\n废料临界水平：当&8核废料&r过多时发出&4信号&r。\\n\\n损坏临界：与其他模式类似，当&2&l反应堆&r即将爆炸时发出&4信号&r！\\n\\n燃料不足：当&2裂变燃料&r即将耗尽时发出&4信号&r。"]
@@ -4807,9 +4732,6 @@
 	quest.3DB5874FA93FDA50.title: "铍蜜蜂"
 	quest.3DCD38634176BD92.quest_desc: ["在锻造台中，将&6ATM&r&e法术书&r与振金锭和模板组合。\\n\\n此模板可通过在堡垒中刷拭可疑灵魂沙获得。"]
 	quest.3DCD38634176BD92.title: "&3振金&r法术书"
-	quest.3DCF26B53AE1EBF6.quest_desc: ["在 &2黑暗森林&r 中，你会发现一个通往地下的建筑。\\n\\n要进入，你需要将你获得的 Boss 奖杯之一放在附近的底座上，不用担心放哪一个，你可以拿回来。\\n\\n在第三层，你会发现幻影骑士。击败他们以解锁下一个 Boss。"]
-	quest.3DCF26B53AE1EBF6.quest_subtitle: "最黑暗的森林"
-	quest.3DCF26B53AE1EBF6.title: "&2黑暗森林"
 	quest.3DD71B6C4B80FB44.quest_desc: ["&3诅咒之眼&r会引导你到&3苦寒监牢&r去对抗&3&l咒翼灵骸&r。"]
 	quest.3DD71B6C4B80FB44.title: "&3诅咒之眼"
 	quest.3DDB0DDA7571B2C1.quest_desc: ["当&bME等级发射器&f配置为响应特定物品和数量时，会根据网络中存储的该物品是否低于、高于或等于给定数量来发出红石信号。\\n\\n这可以用于自动切换某些机器，当物品低于给定最小值时自动合成资源。"]
@@ -5014,8 +4936,6 @@
 	quest.401A3FD6A3511870.title: "逻辑门"
 	quest.401B559649C54C5C.quest_desc: ["混合&#92CCF0氢&r和&#519BC9氯&r可以得到&#4FB373盐酸&r。这将用于处理&#F2A0E1铬粉&r。"]
 	quest.401BB95B740385B7.title: "&6神圣&r升级法球"
-	quest.40258842B0359A2D.quest_desc: ["&6铁木盔甲&r 可以用 &6铁木&r 制作，并且自动附魔。"]
-	quest.40258842B0359A2D.title: "&6铁木盔甲"
 	quest.403F76908A8A5661.quest_desc: ["驱逐塔会将玩家从区域中推出，但如果你希望 &l某些玩家&r 仍然留在附近！那么你需要一个玩家过滤卡。\\n\\n右键点击玩家以将其设置在过滤卡中，然后将过滤卡放入驱逐塔中以将其加入白名单！\\n\\n这样，当其他人都被推出时，你的朋友就不会被推出！\\n\\n此外，默认情况下，驱逐塔的拥有者不会被推出。"]
 	quest.404AA0F5557D7E35.quest_desc: ["难得素种子需要在其下方放置魔法土壤才能生长。"]
 	quest.404AA0F5557D7E35.quest_subtitle: "等级：&b魔法"
@@ -5120,12 +5040,6 @@
 	quest.418E57E34FFC19E1.quest_desc: ["建议：使用某种凋零防护玻璃。"]
 	quest.418E57E34FFC19E1.quest_subtitle: "虚空矿工"
 	quest.418E57E34FFC19E1.title: "镭射钻"
-	quest.4193303999597249.quest_desc: [
-		"&9暮色森林&r 是一个模组，为游戏添加了暮色森林维度。这个维度充满了全新的物品、生物群系、生物和 Boss！\\n\\n要创建通往 &9暮色森林&r 的传送门，在地面上挖一个 2x2 的洞并填入水。用花围绕洞的边缘，并将钻石扔进水中。\\n\\n假设你正确地做了，托尔会给你一个标志，并激活传送门。\\n"
-		"{image:atm:textures/questpics/gettingstarted/twilight_portal.png width:100 height:100 align:center fit:true}"
-	]
-	quest.4193303999597249.quest_subtitle: "进入暮色森林"
-	quest.4193303999597249.title: "欢迎来到 &9暮色森林&r！"
 	quest.4194397DFD0199C2.quest_desc: ["&6动力合成器&r可用于&6自动合成&r和比3x3合成网格更大的配方，比如&6粉碎轮&r。\\n\\n按需要的顺序放置&6动力合成器&r，然后你需要设置配方中&e物品&r的流动方向。\\n\\n方向由&6合成器&r边缘的箭头指示。这些可以通过用&6扳手&r右键点击它们来改变！\\n\\n然后，只需用手或使用&e漏斗&r自动化地将&e物品&r放入&6动力合成器&r中。\\n\\n之后，你可以向任何一个&6动力合成器&r提供&d旋转动力&r（它们共享&d齿轮&r）来启动配方。\\n\\n如果它不工作，检查确保每个&e物品&r都已放入，每个箭头都指向正确的方向，并且它有足够的&d旋转动力&r。"]
 	quest.4194397DFD0199C2.title: "&6动力合成器"
 	quest.4195800B4D7631E2.quest_desc: ["通过&6伊兹维斯的光谱强迫&r仪式，我们可以将一个&7虫洞框架&r、2个石英和一个&3末影珍珠&r组合起来，以获得我们的虫洞！"]
@@ -5173,8 +5087,6 @@
 	quest.41F9CC26C7D86AE9.title: "&b海马拍桨"
 	quest.41FD145B911BD625.quest_subtitle: "将银蜜蜂刷怪蛋放入灵火"
 	quest.41FD145B911BD625.title: "艾瑟金属蜜蜂"
-	quest.420158B1736A1354.quest_desc: ["...尚未实现。\\n\\n相反，前往最终高原上的巨大城堡并拿取一些门块！\\n\\n有一个哥布林会作为“占位符”生成，但击杀它不会获得任何东西。"]
-	quest.420158B1736A1354.title: "&c最终Boss"
 	quest.420CB9502DF8E1BC.quest_desc: ["&b&l冰霜蜘蛛&r。\\n\\n这是一种拥有50&4颗心&r和20点护甲值的敌人。\\n\\n靠近时会撕咬或用多肢拍击你！\\n远离时会发射某种&b冰茧&r？我认为？无论何物，它会伤害并&b冻结&r你。或从地面向你射出一线&b冰岩&r造成伤害。\\n\\n死亡时掉落线、&5奥术源质&r，有时掉落&b冰霜尖牙&r。"]
 	quest.420CB9502DF8E1BC.title: "&b&l冰霜蜘蛛"
 	quest.420FE84DEE12CCE0.quest_desc: ["&e金熔炉&r比铁熔炉更好，烹饪时间为120刻。\\n\\n它可以用&7银&r或铁熔炉制作，并且可以制作成&b钻石熔炉&r！"]
@@ -5500,8 +5412,6 @@
 	quest.4664AFCFB5618CEB.quest_desc: ["&b永冻石&r位于&5&l永恒星光&r的寒冷生物群系中！"]
 	quest.4664AFCFB5618CEB.quest_subtitle: "17"
 	quest.4664AFCFB5618CEB.title: "&b永冻石盔甲"
-	quest.4665E6FD0AAED164.quest_desc: ["&f保管符咒 II&r 与 &6保管符咒 I&r 的工作方式相同，但可以防止你在死亡时失去热键中的物品。"]
-	quest.4665E6FD0AAED164.title: "&f保管符咒 II"
 	quest.4676E9CD0F312C1A.quest_subtitle: "橘子 + 金橘"
 	quest.46932D87871BE12F.quest_desc: ["&5&l化学结晶器多方块结构&r能够大规模&5结晶&e物品&r。\\n\\n此&5多方块结构&r需要&a能量&r输入仓、&c化学品&r输入仓和&e物品&r输出仓。\\n\\n你可以投入6,400mB&7纯净矿石浆液&r获得32个&7矿石晶体&r，或使用32,000mB&d反物质&r制造32个&d反物质球&r。"]
 	quest.46932D87871BE12F.title: "&5&l化学结晶器多方块结构"
@@ -5737,8 +5647,6 @@
 	quest.49DC0BD7DC1B893C.quest_desc: ["深渊是星照之海中的深沟。这些沟壑深达-50层！\\n\\n它们有多层不同颜色的石头衬里，并容纳许多不同的方块、苔藓和鱼类！"]
 	quest.49DC0BD7DC1B893C.title: "深渊"
 	quest.49EDAA2F57D3BF1D.quest_desc: ["此任务由&6AllTheMods团队&r或&2社区贡献者&r创作，用于AllTheMods整合包。\\n\\n由于所有&6AllTheMods&r整合包均采用&e保留所有权利&r许可，未经明确许可，此任务不得用于任何非&6AllTheMods团队&r发布的公开整合包。\\n\\n此任务被有意隐藏，如果你能看到此信息，说明你正处于编辑模式。"]
-	quest.49EE6D2A3684A510.quest_desc: ["&b冰弓&r 可以在战利品箱子中随机找到，它会在命中时造成 III 级缓慢，持续 10 秒。"]
-	quest.49EE6D2A3684A510.title: "&b冰弓"
 	quest.49EF8A4346AEF582.quest_desc: ["将蚀空烬质丢入虚炎燃液中会产生未精炼的蚀空燃液。使用四级凝胶进行凝胶蔓延会将未精炼的蚀空燃液转化为蚀空燃液。"]
 	quest.49F08DE190AAD0D8.quest_desc: ["&3强化组件&r：工厂使你的熔炉更像Mekanism的熔炼工厂。它现在将使用能量而不是燃料！输入一些能量，它就会开始熔炼。"]
 	quest.49F08DE190AAD0D8.title: "&3强化组件&r：工厂"
@@ -5880,9 +5788,6 @@
 	quest.4B7D387CEFF9667E.quest_desc: ["终于！&6&l机械动力&r已经更新，它绝对值得等待！\\n\\n&6&l机械动力&r是关于旋转和使用旋转动力……嗯，几乎用于一切！制作、粉碎、混合、酿造，等等。\\n\\n如果已经很久了，你已经忘记了如何使用&6&l机械动力&r，你可以使用&7&l现代工业化&r来制作&6&lATM星&r。"]
 	quest.4B7D387CEFF9667E.title: "&6&l机械动力"
 	quest.4B81E84CAE814BA9.title: "&664B 流体存储元件"
-	quest.4B95D48D7525FFAD.quest_desc: ["是时候前往 &2沼泽&r 了！在 &2沼泽&r 中，你会发现一个奇怪的山丘，顶部有一个入口。这是 &c米诺菇迷宫&r！\\n\\n在里面，你会与几个新的敌人战斗，他们可能会掉落 &e迷宫地图核心&r。这是制作 &e迷宫地图&r 所需的。\\n\\n这是一种特殊的地图，可以为你在 &c米诺菇迷宫&r 中导航。迷你地图在这里没有用。\\n\\n你还可以在迷宫中找到几个装有特殊战利品的房间！"]
-	quest.4B95D48D7525FFAD.quest_subtitle: "史瑞克在哪？"
-	quest.4B95D48D7525FFAD.title: "&2前往沼泽！"
 	quest.4B9C54DA5CB6D5C9.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_host.png width:100 height:150 align:center}"]
 	quest.4B9C54DA5CB6D5C9.quest_subtitle: "遗迹"
 	quest.4B9C54DA5CB6D5C9.title: "雇主盔甲纹饰"
@@ -6043,8 +5948,6 @@
 	quest.4D3379D38237F830.quest_desc: ["在脚上穿着&b这双鞋&r时，你可以创造奇迹！在&9水&r上行走！\\n\\n确切地说是在&9水&r上奔跑，你必须处于疾跑状态才能跑过&9水&r面。一旦你停止疾跑，就会开始下沉。"]
 	quest.4D3379D38237F830.quest_subtitle: "靴子"
 	quest.4D3379D38237F830.title: "&b水上漂鞋&r"
-	quest.4D4AB60B3B1CD437.quest_desc: ["从 &2娜迦&r 的鳞片中，你可以制作一些盔甲。\\n\\n这些盔甲并不很强，但看起来不错。"]
-	quest.4D4AB60B3B1CD437.title: "&2娜迦鳞片盔甲"
 	quest.4D4DE266A2A325B0.quest_desc: ["红石、傀儡钢和氧化傀儡钢是用于寻找傀儡锻造厂的物品。\\n\\n在副手持有其中之一（最可能是红石，它在星光维度地下生成），然后使用寻觅之眼来寻找傀儡锻造厂，顺便说一下，它在地下！"]
 	quest.4D4DE266A2A325B0.title: "傀儡相关物品"
 	quest.4D53D9BBD8279282.quest_desc: ["月辉树的范围可以从高耸入云的巨树到小巧玲珑的小树。它们会适应并占据尽可能多的空间！（这可以解释茂密森林的存在）。\\n\\n它们像普通树苗一样种植，并且可以从它们的树叶上长出月辉浆果！"]
@@ -6070,9 +5973,6 @@
 		""
 		"一次性挖掘相邻的所有原木，注意挖掘多个原木时会增加所需时间。"
 	]
-	quest.4DA0725E089D7C91.quest_desc: ["找到 &cQ&6u&ee&2s&3t&9i&5n&cg &6R&ea&2m&r，因为它会赋予那些给予它 &cR&6a&ei&2n&3b&9o&5w &6W&eo&2o&3l&r（16 种颜色）的人财富。\\n\\n提示：在羊所在的遗迹上方有一个发射器，这可能很有用。"]
-	quest.4DA0725E089D7C91.quest_subtitle: "任务？"
-	quest.4DA0725E089D7C91.title: "&cR&6a&em&2i&3f&9i&5c&ca&6t&ei&2o&3n"
 	quest.4DB5DD6E20619B4D.quest_desc: ["用于提升机器性能。"]
 	quest.4DBC3B4D38CC6152.quest_desc: [
 		"晶化蛾生成于晶化沙漠深处。\\n\\n它们是中立生物，我建议不要攻击它们，因为它们会造成大量伤害！\\n\\n它们还有10颗心的生命值，死亡时可能掉落星光水晶或震颤胶质。"
@@ -6224,8 +6124,6 @@
 		"{image:atm:textures/questpics/immersive/immersive_arc.png width:100 height:100 align:center}"
 	]
 	quest.4F56BFE6E4716F6D.title: "&8&l电弧炉"
-	quest.4F66DF6B494BEFF3.quest_desc: ["将 &8渡鸦羽毛&r 与 &e火炬浆果&r 和 &6萤石&r 组合，可以得到 &e魔法地图核心&r。"]
-	quest.4F66DF6B494BEFF3.title: "&e魔法地图核心"
 	quest.4F6A9F1AEFD535F5.title: "龙族大型护盾容量模块"
 	quest.4F780343E3FFA43E.quest_subtitle: "这就是末地"
 	quest.4F7F0A5162D70082.quest_desc: ["不要混淆，有一个满的和一个空的&5创造模式&a能量立方&r。\\n\\n&a空立方&r作为一个能量垃圾桶，销毁任何进入的能量。\\n\\n&a满立方&r作为一个无限能量存储。不过你需要&a空能量立方&r来制作它……而且那些很贵！\\n\\n用&6&lATM之星&r为4个&a空能量立方&r充能，你可以得到满的。"]
@@ -6382,8 +6280,6 @@
 	quest.51A57E142C686C8F.title: "256M存储组件"
 	quest.51B24CC5E9332C1E.quest_desc: ["有时当你击杀一个生物时，会生成一个 &d复仇灵魂&r。\\n\\n它们的 &d精华&r 似乎在制作更高级的物品时很有用。\\n\\n找不到很多灵魂？制作一个 &9复仇指环&r 并开启它，以在战斗中吸引更多的灵魂。"]
 	quest.51B24CC5E9332C1E.title: "复仇的 &d灵魂"
-	quest.51BC981AB4CFAD95.quest_desc: ["迷宫破坏者是一种特殊的镐，很少在迷宫中找到。\\n\\n这种镐在破坏迷宫墙时会受到 1 点伤害，而其他所有镐则会受到 16 点伤害！"]
-	quest.51BC981AB4CFAD95.quest_subtitle: "密室，不要进入？"
 	quest.51CF09EC333DB1A3.quest_desc: ["为了在龙之进化融合合成中升级，配方所需的注入器必须至少是该等级或更高。例如，如果你想制作双足飞龙斧，你需要至少6个双足飞龙注入器，每侧3个。别担心，合成核心保持不变！"]
 	quest.51CF09EC333DB1A3.title: "双足飞龙等级"
 	quest.51DE3157DE3E57B8.quest_desc: [
@@ -6443,9 +6339,6 @@
 	quest.526A9655A62C93F4.quest_subtitle: "欧洲落叶松 + 牛松"
 	quest.526CED9509FAA79B.quest_subtitle: "蓝空 + 烟火四射"
 	quest.529123A789D790E3.title: "双足飞龙跳跃模块"
-	quest.52A29269A23F85B3.quest_desc: ["&9雪怪套装&r需要雪怪首领毛皮，你猜对了！只有雪怪首领才会掉落。\\n\\n至少这套装备可以通过寒冷效果减缓敌人的速度！"]
-	quest.52A29269A23F85B3.quest_subtitle: "20"
-	quest.52A29269A23F85B3.title: "&9雪怪套装"
 	quest.52ACADDFCB0E22AB.title: "&a4096k 存储元件"
 	quest.52AFABA08674B6A8.quest_desc: ["&3振金盔甲&r，但增强了&d&l新生魔艺&r法术！"]
 	quest.52AFABA08674B6A8.quest_subtitle: "32"
@@ -6548,9 +6441,6 @@
 		"{image:atm:textures/questpics/router/router_mob.png width:200 height:65 align:center}"
 	]
 	quest.53A5F5E49EA8D5AF.title: "路由器用于怪物农场"
-	quest.53A79338994088FD.quest_desc: ["&d三发弓&r 由 &3冰雪女王&r 掉落，它可以同时发射 3 支箭，但只消耗 1 支。"]
-	quest.53A79338994088FD.quest_subtitle: "来自林奈尔？"
-	quest.53A79338994088FD.title: "&d三发弓"
 	quest.53B58FC3958750E7.quest_desc: ["你玩放置器玩得太厉害了，需要破坏那些方块？\\n\\n它的等级和附魔由制作它时使用的镐决定。\\n\\n现在设置区域，最好放一个过滤器并让它运行！\\n\\n可以与放置器一起使用，将矿石转换为物品。"]
 	quest.53BA0C64804ADD24.quest_subtitle: "芒果 + 野生樱桃"
 	quest.53BDD0459F7B1D60.quest_subtitle: "咖啡 + 檀木"
@@ -6812,8 +6702,6 @@
 	quest.5758645223B4B5BA.quest_desc: ["使用 &3水行者&r，你可以使用它的技能在 &9水&r 上行走！按住 Shift 键可以下沉到 &9水&r 中并游泳。我好像以前读过一个类似的故事？"]
 	quest.5758645223B4B5BA.quest_subtitle: "可在沉船和海底废墟中找到"
 	quest.5758645223B4B5BA.title: "&3水行者"
-	quest.575E405B270BBCBC.quest_desc: ["在 &9暮色森林&r 中，有许多新的生物可以发现。\\n\\n其中最糟糕的生物之一是蝉。我建议为了这个任务击杀它，但击杀任何暮色森林生物都可以。"]
-	quest.575E405B270BBCBC.title: "森林的寂静"
 	quest.5766C8B9E850C186.quest_desc: [
 		"要制作 Ars 中的主要制作物品之一，&9魔源宝石&r，我们需要制作一个&6灌注室&r。\\n\\n灌注室需要魔源来灌注物品。它本身会产生少量魔源，但也可以使用魔源罐作为能源。\\n\\n一些配方还需要在周围放置奥术基座。\\n"
 		"{image:atm:textures/questpics/ars/imbuement.png width:200 height:150 align:1}"
@@ -6824,8 +6712,6 @@
 	quest.5791F3000D18E2C9.quest_desc: ["&8凋零&r有破坏和炸毁方块的倾向。\\n\\n大多数玩家不喜欢这样，所以&8防凋零砖&r正是你所需要的！\\n\\n它们就像&8防凋零方块&r，但设计更好！"]
 	quest.5791F3000D18E2C9.title: "&8防凋零砖"
 	quest.5792CC9E3AFAB229.quest_desc: ["我们还有一个名为&aGenerators Galore&r的模组！这个模组添加了使用煤炭或其他物品的独特发电机。"]
-	quest.57940981E8DE55D4.quest_desc: ["在 &9暮色森林&r 中很容易迷路。在你的旅途中，你会遇到 &5黑曜石柱&r。\\n\\n这些柱子周围会有 &8渡鸦&r。击杀它们并掉落它们的羽毛，你可以用这些羽毛为 &9暮色森林&r 制作地图！"]
-	quest.57940981E8DE55D4.title: "&8渡鸦羽毛"
 	quest.579DA82672BF632C.quest_subtitle: "&f6 &c攻击伤害"
 	quest.57A18F2E51952EB8.quest_desc: ["&5邮箱&r将使用地址和&5火车&r来递送&e包裹&r！\\n\\n首先，&e包裹&r可以通过&e置物台&r放在&5火车&r上！显然，&e置物台&r需要通过&a胶水&r连接到&5火车&r。\\n\\n接下来，我们可以通过手持&5邮箱&r右击&5列车站点&r来将&5邮箱&r分配给该站点。\\n\\n然后我们可以将&5邮箱&r放置在附近，当&5火车&f到达&5站点&r时，它们会与&5邮箱&r交互。\\n\\n在&5邮箱&r的GUI中，我们可以更改其地址，这将影响&e包裹&r是递送到它还是从它发送出去。如果&e包裹&r的地址与&5邮箱&r的地址匹配，它将被发送到&5邮箱&r。如果不匹配，它会从&5邮箱&r发送到你的&5火车&r！"]
 	quest.57A18F2E51952EB8.title: "&5邮箱"
@@ -6903,9 +6789,6 @@
 	quest.58B5EF8EB72934C2.quest_desc: ["&c喷气背包&r单元将如同你穿着&5&l通用机械&r的&c喷气背包&r和&a&lMeka套装护甲&r。\\n\\n&c喷气背包&r使用相同的控制方式，并需要&7氢气&r作为燃料。\\n\\n你可以通过两种方式为其补充&7氢气&r。你可以将其放入含有&7氢气&r的&5机器&r中。或者当你的&a&lMeka套装头盔&r具有&9&l电解呼吸&r功能时，身处&9水&r下。\\n\\n当你装备了&d重力调节&r单元时，将无法使用此&7单元&r。"]
 	quest.58B5EF8EB72934C2.quest_subtitle: "护甲"
 	quest.58B5EF8EB72934C2.title: "&c喷气背包&r单元"
-	quest.58BD1063A19777DC.quest_desc: ["一旦你解锁了 &2高地&r 生物群系，前往那里并找到一些巨人击杀。\\n\\n它们可能会掉落一些 &9魔法豆&r。你还会找到一些箱子，提供 Uberus 土壤，这是种植魔法豆所需的。"]
-	quest.58BD1063A19777DC.quest_subtitle: "杰克在哪？"
-	quest.58BD1063A19777DC.title: "拜访巨人"
 	quest.58C2ABED43B2EA61.quest_desc: ["&9模型框架&r 是创建数据模型的起点。\\n\\n要开始收集特定怪物的数据，你需要制作一个模型框架，然后 &9右键点击&r 你想要收集数据的怪物。操作正确后，模型框架将变成你点击的怪物的数据模型。\\n\\n要收集该怪物的数据，请将新创建的数据模型放入 &a深度学习器&r 中，然后在背包中携带深度学习器，开始击杀该怪物。"]
 	quest.58C2ABED43B2EA61.quest_subtitle: "收集数据"
 	quest.58C2ABED43B2EA61.title: "&9建模怪物"
@@ -7218,8 +7101,6 @@
 	quest.5CAC395680027354.quest_desc: ["&d跨维度无线发射器&r 是 &3无线发射器&r 的升级版，具有无限范围，甚至可以跨维度工作。"]
 	quest.5CAC395680027354.quest_subtitle: "TLDR：好信号"
 	quest.5CAC395680027354.title: "&d跨维度无线发射器"
-	quest.5CBA8C89FE717B9C.quest_desc: ["使用 &8巨人的镐&r，你将想回到巨魔洞穴中寻找 &5巨型黑曜石&r。\\n\\n使用 &8巨人的镐&r 打碎它，并会找到一些战利品。获取 &6余烬之灯&r 以继续。"]
-	quest.5CBA8C89FE717B9C.title: "&6余烬之灯"
 	quest.5CC9CB0911954215.quest_desc: ["芦苇蜂巢可在任何主世界生物群系中工作，并会吸引石匠蜜蜂或芦苇蜜蜂。"]
 	quest.5CC9CB0911954215.quest_subtitle: "在任何主世界生物群系中吸引蜜蜂"
 	quest.5CCF573B67317591.quest_desc: ["&b发光根&r 生成于 &b盛开洞穴&r。\\n\\n它们不能攀爬，也不会掉落食物... 我认为它们只是装饰用的。"]
@@ -7469,8 +7350,6 @@
 	quest.5FD6A738754F6013.quest_desc: ["本任务由&6AllTheMods团队&r或&2社区贡献者&r为AllTheMods整合包制作。\\n\\n由于所有&6AllTheMods&r整合包均采用&e保留所有权利&r许可，未经&6AllTheMods团队&r明确许可，不得在任何非官方发布的公共整合包中使用此任务。\\n\\n此任务被故意隐藏，如果你看到此信息，说明你正处于编辑模式。"]
 	quest.5FD88ED4937971D7.quest_subtitle: "塔斯卡拉橡木 + 运气"
 	quest.5FD88ED4937971D7.title: "月光魔力木棉树苗"
-	quest.5FE4DAE8F41B1437.quest_desc: ["&c矿石磁铁&r 可以拉起任何名称中带有矿石的物品，除了煤炭。\\n\\n这可以在 &2空心山&r 的箱子中找到。"]
-	quest.5FE4DAE8F41B1437.title: "&c矿石磁铁"
 	quest.5FE507DAEE770507.quest_desc: ["不想为了&b淡蓝色粉笔&r而获取&9魔王碎矿者&r？那你可以用&a巨灵碎矿者&r来代替。&a欧菲克斯的呼唤&r用于召唤&a巨灵&r。这包括恶魔妻子/丈夫。&a巨灵&r能比 Foliot 更高效地粉碎矿石，但不如&c烈炎魔&r或&9魔王&r高效。它们还能粉碎冰块而不会融化。"]
 	quest.5FE507DAEE770507.quest_subtitle: "淡蓝色的替代路径"
 	quest.5FE507DAEE770507.title: "&a欧菲克斯的呼唤"
@@ -7495,11 +7374,7 @@
 	quest.6046CA1F6AFE2AEA.quest_desc: ["&4猩红神杖&r是&4&l死者之王&r的掉落物。很可能因为它就是他本人的法杖！\\n\\n这根法杖造成8点&4伤害&r，比之前的都要高。\\n\\n它为所有&3法术&r提供5%的&3法术强度&r，为&4猩红法术&r额外提供15%，同时还提供10%的召唤强度。"]
 	quest.6046CA1F6AFE2AEA.title: "&4猩红神杖"
 	quest.604C003EE6B1CC6B.quest_subtitle: "与蒸汽合一无异"
-	quest.604F2B68B27885BF.quest_desc: ["在 &9暮色森林&r 中，你可以制作许多不同的食物。\\n\\n尝试它们全部！"]
-	quest.604F2B68B27885BF.title: "精致美食"
 	quest.6063F4B7BE4D394C.quest_desc: ["发送器模块会将路由器缓冲区中的物品移动到另一个物品栏中。\\n\\nMK1只会将物品移动到与路由器在同一XYZ轴上且有直接视线的物品栏中。如果有方块挡路，MK1发送器不会发送。"]
-	quest.606775701551F3EE.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_carminite.png width:100 height:150 align:center}"]
-	quest.606775701551F3EE.title: "&4砷铅铁"
 	quest.60721C9B94B36C24.quest_desc: [
 		"&3幽匿蜈蚣&r 是在 &3&l幽冥&r 中生成的长中立生物。\\n\\n它们有 10 个 &4心&r，并且在被攻击时会像狼一样成群攻击。\\n\\n它们只会掉落 &a经验&r 和可能的线，所以最好让它们呆着！"
 		"{image:atm:textures/questpics/deepndark/dnd_centipede.png width:100 height:100 align:center}"
@@ -7509,7 +7384,6 @@
 	quest.607337D8AA20FA18.title: "双足飞龙伐木模块"
 	quest.6076D1DB438EB997.quest_desc: ["配方非常简单，只需要&7煤炭&r、&c烈焰粉&r和一个&b神秘水晶块&r。\\n\\n&7煤炭&r和&b神秘水晶&r可以通过采石场、&6&l蜜蜂&r或&2&lMA&r获得。\\n\\n&c烈焰粉&r可以通过最后两个提到的模组，或者农场和&b&lHNN&r获得。获取&c烈焰粉&r的方法太多了。"]
 	quest.6076D1DB438EB997.title: "&c炉火棱晶"
-	quest.607D592CE102C82E.title: "骑士金属工具"
 	quest.607D9B53C632DEDE.quest_desc: ["&b管道阀门&r有助于分类和停止&b流体&r流动！\\n\\n当与&b流体管道&r一起使用时，它们会使&b流体&r仅沿着&b管道阀门&r上箭头指示的方向流动。\\n\\n你还可以向其发送&4红石信号&r，它将完全停止&b流体&r流动！"]
 	quest.607D9B53C632DEDE.title: "&b管道阀门"
 	quest.60850E717C747A78.quest_desc: ["你有没有花三个月研究&o银河代码&r，终于理解了&5附魔台&r的语言，结果发现它是一堆胡言乱语？\\n\\n没有？\\n\\n我也没有，但&9附魔线索&r是你真正的翻译器！\\n\\n每个&9附魔线索&r会在你实际使用它之前告诉你1个&5附魔&r。"]
@@ -7535,15 +7409,11 @@
 	quest.60ECCCAB66AAC05D.quest_subtitle: "物品"
 	quest.60ECCCAB66AAC05D.title: "&e物流管道"
 	quest.60FAD8BF235E381B.title: "&b稀有&r墨水"
-	quest.60FC2DAEA954A849.quest_desc: ["&6月光蠕虫女王&r 像是一个火把发射器。它会向目标方块发射 &e月光蠕虫&r，这些蠕虫会像火把一样照亮方块。\\n\\n这些可以在一些 &2空心山&r 和 &e巫妖怪塔&r 的战利品箱子中找到。"]
-	quest.60FC2DAEA954A849.title: "&6月光蠕虫女王"
 	quest.60FDCA2FDFE74056.quest_desc: [
 		"它是粉红色的！\\n\\n在这里您会发现猩红树，它们的落叶堆积在树下。您还可以在这里找到荧光蘑菇！"
 		"{image:atm:textures/questpics/eternal/starlight_scarlet.png width:200 height:100 align:center}"
 	]
 	quest.60FDCA2FDFE74056.title: "猩红森林"
-	quest.610F9E9D0B5131C7.quest_desc: ["&6保管符咒 I&r 会防止你在死亡时失去主手和副手中的物品，以及你穿戴的任何盔甲。"]
-	quest.610F9E9D0B5131C7.title: "&6保管符咒 I"
 	quest.61213012615619C5.quest_desc: [
 		"&l能力类型：&r 被动"
 		""
@@ -8083,9 +7953,6 @@
 		""
 		"激活时击退附近的怪物，有冷却时间。"
 	]
-	quest.688C911ECFB2F134.quest_desc: ["在 &2黑暗森林&r 中，你会发现 &8黑暗高塔&r。\\n\\n要进入，寻找塔基处会重新出现的方块。穿过迷宫一直到达顶层，与 &c暮初恶魂&r 战斗。\\n\\n建议使用远程武器击杀 &c暮初恶魂&r。在Boss层有4个恶魂陷阱，可以用来对 &c暮初恶魂&r 造成伤害。\\n\\n这些陷阱需要通过击杀 &c小恶魂&r 来充能，然后用红石激活。你不必使用它们，但它们可能会很有用。"]
-	quest.688C911ECFB2F134.quest_subtitle: "黑暗砷铅铁高塔"
-	quest.688C911ECFB2F134.title: "&c炽厄之泪"
 	quest.6893D537716AA748.quest_desc: ["&d齿轮&r是使用&d旋转动力&r所需的下一类方块！它们可以连接到&8传动杆&r或其他&d齿轮&r来传递&d旋转动力&r。\\n\\n&d齿轮&r有两种版本：普通&d齿轮&f和&d大齿轮&r。在&d旋转动力&r的意义上，它们的行为相同，但也有一些变化！\\n\\n普通&d齿轮&r可以连接到它们相邻的其他&d齿轮&r。这将把&d旋转动力&r传递到一个完全不同的方向。当这种情况发生时，第二个&d齿轮&r的方向会反转。如果第一个&d齿轮&r是&e&o顺时针&r旋转，第二个将是&9&o逆时针&r旋转。\\n\\n&d大齿轮&r比&d齿轮&r使用起来稍微复杂一些。它们不能连接到相邻的其他&d大齿轮&r，而是只能连接到它们对角位置的&d齿轮&r！\\n\\n大多数&6机器&r需要通过连接的&d齿轮&r提供&d旋转动力&r。如果&6机器&r有一个内部的&d齿轮&r，那就是必须移动才能使用&6机器&r的部分。"]
 	quest.6893D537716AA748.quest_subtitle: "我就叫它们齿轮"
 	quest.6893D537716AA748.title: "&d齿轮&r！"
@@ -8384,9 +8251,6 @@
 	quest.6CAD67D21E1EA861.quest_desc: [""]
 	quest.6CAD67D21E1EA861.quest_subtitle: "&o通用远程访问。"
 	quest.6CAD67D21E1EA861.title: "&7&l奈克修姆发射器"
-	quest.6CB1BFBA10DF24E4.quest_desc: ["使用 &c吸血权杖&r，你可以汲取敌人的生命！\\n\\n要为权杖充能，将其与 &c发酵的蜘蛛眼&r 在合成格中组合。"]
-	quest.6CB1BFBA10DF24E4.quest_subtitle: "汲取生命"
-	quest.6CB1BFBA10DF24E4.title: "&c吸血权杖"
 	quest.6CB8D3919B16784B.quest_desc: ["&9霆浪锚戟&r是&9&l斯库拉&r本人使用的锚型武器！\\n\\n只需要2个&9风暴精华&r和3个&9泪珠结晶&r我们就可以合成它！只是顺序与合成&9神怒长槊&r时不同。\\n\\n你可以像链锤一样挥舞锚戟，但延迟很长。或者用它进行特殊攻击！\\n\\n按住右键将锚戟投掷到你面前。当它击中生物时，会造成伤害并将其击退。\\n\\n你也可以按住Shift+右键，不投掷锚戟，而是向前方扇形区域投掷&9波浪&r！"]
 	quest.6CB8D3919B16784B.title: "&9霆浪锚戟"
 	quest.6CC5FE34778F0DFA.quest_desc: [
@@ -8562,9 +8426,6 @@
 	quest.6EFFF0DC80C1C8A3.quest_desc: ["使用冶炼厂，将&#F2EB2E熔融ATM&r倒在&#944A12远古蜜蜂刷怪蛋&r上。"]
 	quest.6EFFF0DC80C1C8A3.title: "ATM蜜蜂"
 	quest.6F183B06683D1213.quest_desc: ["&#EBA844铁铬铝合金热锭&r 可以在 &#6DC0F7真空冷却机&r 中冷却。"]
-	quest.6F335B4F3FD660E7.quest_desc: ["获取这些可不是件轻松事。\\n\\n你需要&a骑士金属锭&r，通过熔炼&a装甲碎片堆&r获得。\\n\\n&a装甲碎片堆&r由9个&a装甲碎片&r合成得到。\\n\\n&a装甲碎片&r由&l&9暮色森林&r的哥布林掉落，头盔蟹偶尔也会掉落。"]
-	quest.6F335B4F3FD660E7.quest_subtitle: "20"
-	quest.6F335B4F3FD660E7.title: "&a骑士金属盔甲"
 	quest.6F3602F5600A6221.quest_desc: ["3 级符文需要 10 级经验才能制作。\\n\\n它们还需要一个&6大法师法术书&r。"]
 	quest.6F3974CAAA555FD0.quest_subtitle: "管理这些RAM"
 	quest.6F3C82072672FD17.quest_desc: ["此任务由&6AllTheMods 团队&r或&2社区贡献者&r创作，用于 AllTheMods 整合包。\\n\\n由于所有&6AllTheMods&r整合包均采用&e保留所有权利&r许可，未经&6AllTheMods 团队&r明确许可，此任务不允许在任何非 AllTheMods 团队发布的公开整合包中使用。\\n\\n此任务被故意隐藏，如果你看到此信息，说明你正处于编辑模式。"]
@@ -8585,8 +8446,6 @@
 	quest.6F62B5510FA881CD.title: "&7锇"
 	quest.6F65216B13E9FFA9.quest_desc: ["获取一个方块。真的，任何方块。\\n\\n每个玩家都应该知道方块是建筑的基石。要真正建造东西，你需要方块。"]
 	quest.6F65216B13E9FFA9.title: "方块！"
-	quest.6F67079A453DAABE.quest_desc: ["&c生命符咒 I&r 是一次性物品，可以防止死亡。死亡时，符咒会被消耗，并在短时间内给予你生命恢复效果。\\n\\n这些可以在战利品箱中找到。"]
-	quest.6F67079A453DAABE.title: "&c生命符咒 I"
 	quest.6F709652A2B88C78.quest_desc: ["能量发射器为其工作范围内的方块提供能量，它只能从底部接受能量。"]
 	quest.6F71FD826C29C31A.quest_desc: ["对于从早期版本回归的玩家来说，这可能是新的。通过在刷怪笼上使用海龟蛋，它将只生成生物的幼年版本。这仅适用于原版的幼年生物，不适用于模组中的生物。"]
 	quest.6F71FD826C29C31A.title: "幼年"
@@ -8612,8 +8471,6 @@
 	quest.6FC7DC1F856A748D.quest_desc: ["好吧，这个有点长，坚持一下。第一个技能允许两种模式，&6圣城&r 和 &7不洁&r。&6圣城&r 会将你的一部分治疗转化为对敌人的伤害。&7不洁&r 则相反，它会将敌人的治疗转化为帮助你造成更多伤害。&d末影龙&r 和 &5凋灵&r 都会恢复生命。\\n \\n第二个技能是悔改，激活时会对亡灵生物（僵尸、骷髅及其亲戚）造成燃烧效果。\\n \\n第三个技能会赋予你一小段时间的无敌状态。"]
 	quest.6FC7DC1F856A748D.quest_subtitle: "可在所有村庄中找到"
 	quest.6FC7DC1F856A748D.title: "&6神圣&r &7护符&r"
-	quest.6FD41DF7704466A4.quest_desc: ["击败阿尔法雪怪会解锁 &9冰川&r 生物群系。在这里，你会发现可爱的企鹅和 &3冰雪女王&r。\\n\\n在 &b极光宫殿&r 的顶部，&3冰雪女王&r 会召唤冰晶来保护自己。\\n\\n她还会将 &3冰&r 撞击到地面上，造成巨大伤害并破坏地板。\\n\\n你只能攻击她的上半身，因为下半身受到 &3冰&r 的保护。\\n\\n击败 &3冰雪女王&r 后，你将解锁通往 &2高地&r 的道路。"]
-	quest.6FD41DF7704466A4.title: "&b澄澈之空"
 	quest.6FD4C60B547F4131.quest_desc: [
 		"可用升级："
 		"- 矿石采掘"
@@ -8645,9 +8502,6 @@
 	]
 	quest.70099F9B69F9D055.title: "&b冰龙洞穴"
 	quest.700F3FF7C23D0C0F.quest_desc: ["&5末影单元&r 会为你的 &7末影网络&r 通道存储电力。要增加网络的电力容量，右键点击末影单元打开界面，然后添加 &a电池&r 或 &9能量单元&r 以增加整体容量。"]
-	quest.7026E46FD8B3A81D.quest_desc: ["&9九头蛇&r 是希腊神话中著名的多头怪兽。\\n\\n远程攻击效果不佳，意味着你需要近身战斗。\\n\\n击败后，你可以在 &2黑暗森林&r 中找到下一个Boss。"]
-	quest.7026E46FD8B3A81D.quest_subtitle: "火焰沼泽"
-	quest.7026E46FD8B3A81D.title: "&9铲除祸害"
 	quest.703790CCCE440946.quest_desc: ["&3异界&r，不同于&b&l异界&r。&3异界&r是生物群系，而&b&l异界&r是维度。\\n\\n看到颜色和粗体有多有用了吗？\\n\\n这个生物群系由&3远古树木&r和&3远古草&r组成。还有巨大的山脉帮助区分它们。\\n\\n我认为这个生物群系的颜色最适合&3远古石头&r！"]
 	quest.703790CCCE440946.quest_subtitle: "生物群系"
 	quest.703790CCCE440946.title: "&3异界"
@@ -8927,8 +8781,6 @@
 	quest.730130CCF1CF5119.quest_desc: ["这些遗物可以在 &2主世界&r 中找到！"]
 	quest.730130CCF1CF5119.title: "&2主世界"
 	quest.7305EE0F7D73C231.quest_desc: ["空白升级是所有能力的基础。能力分为两种类型：被动和主动。\\n\\n被动能力无需玩家主动输入即可工作，而主动能力只有在玩家在配置菜单中设置的按键触发时才工作，主动能力在使用时也会消耗耐久度/能量。当安装在更高级别的盔甲上时，主动能力的冷却时间会减少，被动能力的效果会增强。\\n\\n锻造台用于将升级应用到JDT工具和盔甲上。将鼠标悬停在JDT工具或盔甲上时按住Shift会显示哪些升级是有效的。"]
-	quest.730AF9210F00018E.quest_desc: ["&b钻石牛头人斧&r 由 &c米诺菇&r 掉落。当使用者冲刺时，它会造成更多伤害。"]
-	quest.730AF9210F00018E.title: "&b牛头人斧"
 	quest.730F2D3329C4FF88.quest_desc: ["&n发酵：\\n分子如葡萄糖在无氧条件下分解的化学过程。\\n\\n即&9水&r和时间改变事物！\\n\\n使用发酵釜将物品和流体放入釜中，然后Shift+右键点击以关闭它。\\n\\n一段时间后它应该会发酵！这是我们将&e炼金硫&r转换为&3炼金硝&r的方法，而&3炼金硝&r可以转换为更多物品！"]
 	quest.730F2D3329C4FF88.title: "发酵釜"
 	quest.7310BBC4A90EDA9D.quest_desc: ["&e便携式QIO仪表板&r允许我们从任何地方查看我们的&e&lQIO系统&r！\\n\\n右键单击&e物品&r使其成为你的！\\n\\n现在你可以右键单击它并设置一个网络频率到我们的&e&lQIO系统&r。\\n\\n砰，&eQIO仪表板&r能做的一切，我们都可以用这个小家伙做到！"]
@@ -9064,9 +8916,6 @@
 	quest.7503823ACDDB0491.quest_desc: ["这个和&a迷信之帽&r给你所有需要的幸运符！\\n&2幸运围巾&r给你的镐子增加额外时运等级。"]
 	quest.7503823ACDDB0491.quest_subtitle: "围巾（项链）"
 	quest.7503823ACDDB0491.title: "&2幸运围巾&r"
-	quest.7509E4093010EA4C.quest_desc: ["&a追踪弓&r 由 &3冰雪女王&r 掉落，可以发射追踪目标的箭。再也不用担心射偏了！"]
-	quest.7509E4093010EA4C.quest_subtitle: "瞄准不准？"
-	quest.7509E4093010EA4C.title: "&a追踪弓"
 	quest.750B6316267CF574.quest_desc: ["当你的蜂巢空着且在黑暗中时，你可能会发现一只小蜜蜂访客，即骷髅蜜蜂。\\n\\n然后你可以喂你的新访客一个 &8凋灵玫瑰&r 来让它变成 &8凋亡蜜蜂&r。"]
 	quest.750B6316267CF574.title: "&8凋亡蜜脾块"
 	quest.752DD0BF36B70D88.quest_desc: ["在正常的 &2&lMinecraft&r 中，熔炉的速度不够快，那么在模组中它们的表现如何？！\\n\\n幸运的是，&7&l铁熔炉&r 可以大大加快它们的速度！\\n\\n它还有一个任务页面，它与 &c&l发电机大全&r 共享。"]
@@ -9322,8 +9171,6 @@
 	quest.78BFDD3A9B996655.title: "&5末影拴绳"
 	quest.78CCD8075249E2B7.quest_subtitle: "岩浆 + 水"
 	quest.78CCD8075249E2B7.title: "旋风蜜蜂"
-	quest.78CE2ECEF0B651DA.quest_desc: ["在 &b极光宫殿&r 中找到的 &3冰剑&r，会对敌人造成伤害时施加 &b霜冻&r 效果，持续10秒。"]
-	quest.78CE2ECEF0B651DA.title: "&3冰剑"
 	quest.78D1C97A542133D8.quest_desc: [
 		"强化组件是铁熔炉的升级！"
 		""
@@ -9551,8 +9398,6 @@
 	quest.7B40A9DAA119DE59.title: "门瑞欧蜜蜂"
 	quest.7B447E986493AD6B.quest_desc: ["&7杂酚油&r是&l炼焦炉&r的副产品。\\n\\n它的主要用途是制造防腐木，这是&8&l沉浸工程&r的基本建筑材料。\\n\\n你之后也会需要它来制造另一种流体，我们到时候再操心。"]
 	quest.7B447E986493AD6B.title: "&7杂酚油"
-	quest.7B4A687EB505C2FF.quest_desc: ["&c砷铅铁建造器&r 在接收到红石信号时，会在信号来源方向生成临时方块。\\n\\n&c砷铅铁反应堆&r 会将附近的黑曜石和地狱岩转化为 &e假金&r 和 &3假钻石&r。经过短时间后，它会吸收周围的方块并爆炸，生成围绕它的 &c砷铅铁小恶魂&r。"]
-	quest.7B4A687EB505C2FF.title: "&c砷铅铁建造器 \\& 反应堆"
 	quest.7B4AAC741F0A6073.quest_desc: ["每个反应堆都需要&9反应堆控制棒&r和&9燃料棒&r。这些控制燃料如何插入反应堆。\\n\\n控制棒放置在反应堆的顶面。每个反应堆也可以有多个，但必须至少有一个。通常，你拥有的控制棒越多，反应堆可以使用的燃料就越多，燃烧的燃料也越多。这可能意味着整体能量输出更高，但代价是更高的燃烧速率，具体取决于反应堆的设置。\\n\\n对于每个控制棒，你需要足够的燃料棒延伸到反应堆的基部。例如，如果你的反应堆高5格，你需要从每个控制棒延伸3个燃料棒。\\n\\n如果你右键点击控制棒，你可以通过插入或收回燃料棒来控制反应堆中燃烧的燃料量。棒伸得越远，燃烧的燃料就越少。"]
 	quest.7B4AAC741F0A6073.title: "反应堆控制棒"
 	quest.7B4AF35313D7D779.quest_subtitle: "等级：&64"
@@ -9682,8 +9527,6 @@
 	]
 	quest.7D159D333B2AC57E.quest_subtitle: "现在我们祈祷并希望……"
 	quest.7D159D333B2AC57E.title: "激活反应堆"
-	quest.7D1A27CBF1508712.quest_desc: ["&3冰雪女王&r 住在 &b极光宫殿&r 内的冰川生物群系中。\\n\\n你需要击杀阿尔法雪人以进入冰川生物群系。\\n\\n一旦被击败，她将掉落大量战利品，包括奖杯！"]
-	quest.7D1A27CBF1508712.title: "&3冰雪女王 &e奖杯"
 	quest.7D1D2A4E07E98709.quest_desc: ["一个简单的方块破坏器，需要工具来破坏方块。"]
 	quest.7D220876E8FF7AED.quest_desc: [
 		"&a拆包机&r有很多用途，从将&a块拆解为锭&r到&a机器部件的回收&r。"
@@ -9858,8 +9701,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_priest.png width:100 height:200 align:center}"
 	]
 	quest.7F85669FEA41CD97.title: "&6&l祭司"
-	quest.7F8B6D5F360D985A.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_fiery.png width:100 height:150 align:center}"]
-	quest.7F8B6D5F360D985A.title: "&e炽铁"
 	quest.7F8DEDD0A54D1E11.quest_desc: ["我想知道投掷器做什么？\\n我想它们会投掷东西...\\n\\n缓冲区中的任何物品都会被掉落在地面上。\\n\\n这可能对Botania之类的东西有帮助！"]
 	quest.7F8E50FA436DB4E6.quest_desc: ["&d链式传动箱&r的行为类似于&e传送带&r，通过将&8传动杆&r连接成一排。\\n\\n不过也有不少区别，比如&d链式传动箱&r可以用&6扳手&r旋转。它们也需要直接放置在其他&d链式传动箱&r旁边以保持&d旋转&r。\\n\\n不过像&e传送带&r一样，它们保持与原始&8传动杆&r相同的速度和应力单位。而且它们保持相同的方向！"]
 	quest.7F8E50FA436DB4E6.title: "&d链式传动箱"
@@ -9874,8 +9715,6 @@
 	quest.7FB12EC3A5888123.quest_desc: ["&3管道跨接点&r通过允许你在更多方向上移动压力管道，让你对压力传输有更多控制。"]
 	quest.7FB12EC3A5888123.quest_subtitle: "不，走这边！"
 	quest.7FBB431AC055FE93.quest_desc: ["移魂之眼由受困灵魂和夜幕蛛眼合成。\\n\\n它的功能类似于《汤姆·克兰西：细胞分裂》中的粘性摄像头。你可以右键点击发射观察器，稍后你将能够通过它观察。你甚至可以用它看到自己！\\n\\n它无法提前结束，所以使用时请小心。它还具有耐久度和冷却时间。"]
-	quest.7FBC64E6408D8D7F.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_knightmetal.png width:100 height:150 align:center}"]
-	quest.7FBC64E6408D8D7F.title: "&7骑士金属"
 	quest.7FC54AF87CBDD222.quest_desc: [
 		"&5远古战场&r只是过去的一个片段。\\n\\n谁知道发生了什么。\\n\\n谁知道谁与谁战斗。我们现在所拥有的只是部分城墙和这些&5盔甲堆&r。不如直接用你的镐挖掉它们捡起来。"
 		"{image:atm:textures/questpics/iron_spells/spells_battleground.png width:200 height:100 align:center}"
@@ -9897,7 +9736,6 @@
 	reward_table.04285B94275AB879.title: "能量：棒与电缆"
 	reward_table.047C4C58EC06DBF3.title: "能量：硬化"
 	reward_table.06C4634E81851A6C.title: "奖励：常见"
-	reward_table.08F142CC52B97FF5.title: "暮色森林：奖励"
 	reward_table.0A18991D9745743A.title: "AE2：基础奖励"
 	reward_table.0A4D0C6441DBF319.title: "沉浸工程：资源"
 	reward_table.0C83C7A93ED80A36.title: "自然灵气：奖励"

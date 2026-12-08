@@ -120,7 +120,6 @@ RecipeViewerEvents.removeEntries('item', allthemods => {
         "naturesaura:multiblock_maker",
         "modern_industrialization:creative_barrel",
         "immersiveengineering:capacitor_creative",
-        "twilightforest:uncrafting_table",
         "mifa:efficiency_addon_5",
         "mifa:efficiency_addon_6",
         "mifa:efficiency_addon_7",

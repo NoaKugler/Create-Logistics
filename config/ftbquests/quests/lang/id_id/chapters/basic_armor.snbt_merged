@@ -3,8 +3,6 @@
 	quest.004D61425172324F.quest_subtitle: "12"
 	quest.004D61425172324F.title: "&8Chainmail Armor"
 	quest.04B31A600004F7CB.quest_desc: ["Quest ini ditulis oleh &6Staf AllTheMods&r, atau &2Kontributor Komunitas&r untuk digunakan dalam Modpack AllTheMods. \\n\\nKarena semua pack &6AllTheMods&r dilisensikan di bawah &eAll Rights Reserved&r, quest ini tidak diperbolehkan untuk digunakan dalam pack publik mana pun yang tidak dirilis oleh &6Tim AllTheMods&r tanpa izin eksplisit. \\n\\nQuest ini sengaja disembunyikan; jika kamu melihat ini, berarti kamu sedang dalam mode pengeditan."]
-	quest.055CCAE237DF3EEF.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_ironwood.png width:100 height:150 align:center}"]
-	quest.055CCAE237DF3EEF.title: "&8Ironwood"
 	quest.05B5E640F1B68A28.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_golem.png width:100 height:150 align:center}"]
 	quest.05B5E640F1B68A28.title: "&3Golem Steel&r"
 	quest.074EC1E636CD6605.quest_desc: ["&cNetherite Armor&r adalah set terbaik yang bisa kamu dapatkan di &l&2Vanilla&r. Poin Armor-nya sama dengan &bDiamond&r, tapi memiliki Armor Toughness yang lebih tinggi. \\n\\nMungkin karena kamu butuh &bDiamond&r untuk membuatnya!"]
@@ -31,11 +29,6 @@
 	quest.13517D17E6BF015F.quest_desc: ["Dengan &bDiamond Armor&r dan beberapa &aInferium Item&r, kita bisa membuat &aInferium Armor&r! \\n\\nArmor ini juga bisa ditingkatkan melalui Tinkering!"]
 	quest.13517D17E6BF015F.quest_subtitle: "21"
 	quest.13517D17E6BF015F.title: "&aInferium Armor"
-	quest.140DF670162C68DA.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_steeleaf.png width:100 height:150 align:center}"]
-	quest.140DF670162C68DA.title: "&aSteeleaf"
-	quest.1452D9CF827782B5.quest_desc: ["Arctic Gear dibuat menggunakan Arctic Fur. Arctic Fur dijatuhkan oleh Winter Wolf dan Yeti! \\n\\nNggak, kamu nggak bisa mencukur (shear) mereka berdua. \\n\\nGear ini bisa diwarnai seperti &7Leather Armor&r!"]
-	quest.1452D9CF827782B5.quest_subtitle: "16"
-	quest.1452D9CF827782B5.title: "&fArctic Gear"
 	quest.15978093237448FE.quest_desc: ["Kenapa harus upgrade &cNetherite&r ke &6Allthemodium&r kalau kamu bisa meng-upgrade-nya menjadi &3Warden Armor&r! \\n\\nTapi kamu butuh beberapa drop dari Warden untuk membuatnya!"]
 	quest.15978093237448FE.quest_subtitle: "24"
 	quest.15978093237448FE.title: "&3Warden Armor"
@@ -54,8 +47,6 @@
 	quest.1CC627D3FB348C89.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_shaper.png width:100 height:150 align:center}"]
 	quest.1CC627D3FB348C89.quest_subtitle: "Trail Ruins"
 	quest.1CC627D3FB348C89.title: "Shaper Armor Trim"
-	quest.1D23F53C585185B7.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_naga.png width:100 height:150 align:center}"]
-	quest.1D23F53C585185B7.title: "&2Naga Scales"
 	quest.1D27EE427ECFD6CE.quest_desc: ["Versi peningkatan dari &cTertium&r."]
 	quest.1D27EE427ECFD6CE.quest_subtitle: "27"
 	quest.1D27EE427ECFD6CE.title: "&9Imperium Armor"
@@ -108,15 +99,6 @@
 	quest.2EAA6BE598C83F24.quest_desc: ["&3Water Armor&r dari mod &d&lArs Elemental&r!"]
 	quest.2EAA6BE598C83F24.quest_subtitle: "15"
 	quest.2EAA6BE598C83F24.title: "&3Aquamancer Outfit"
-	quest.3061B67330367CE2.quest_desc: ["Jika kamu berhasil membunuh Hydra atau Ur-Ghast, kamu akan mendapatkan akses ke &4Fiery Tears/Blood&r! \\n\\nSekarang kamu bisa membuat &4Fiery Armor&r dengan meningkatkan Iron Armor-mu menggunakan salah satu dari &4Fiery Vial&r tersebut. \\n\\nKini armormu lebih kuat dari &cNetherite&r dan siapa pun yang berani memukulmu akan langsung terbakar!"]
-	quest.3061B67330367CE2.quest_subtitle: "24"
-	quest.3061B67330367CE2.title: "&4Fiery Armor"
-	quest.30A61E1A1EFA81E6.quest_desc: ["&2Steeleaf&r secara teknis adalah Ingot yang ditemukan di dalam peti di &9&lThe Twilight Forest&r. \\nSetiap bagian armor memberikan Enchantment yang berbeda secara otomatis!"]
-	quest.30A61E1A1EFA81E6.quest_subtitle: "20"
-	quest.30A61E1A1EFA81E6.title: "&2Steeleaf Armor"
-	quest.3215A3D706CECCEF.quest_desc: ["Dengan menggabungkan Liveroot, Ingot Besi, dan &eGold Nugget&r, kamu bisa men-craft &7Ironwood&r! \\n\\nSepertinya kamu butuh Kapak dan Pickaxe untuk mendapatkannya. \\n\\nSemua &7Ironwood Armor&r sudah dilengkapi dengan tingkat perlindungan (Protection) gratis!"]
-	quest.3215A3D706CECCEF.quest_subtitle: "16"
-	quest.3215A3D706CECCEF.title: "&7Ironwood Armor"
 	quest.3260EDAD3A619479.quest_desc: ["&5Aethersent Ore&r ditemukan saat hujan meteor di dimensi &5&lEternal Starlight&r. Yang kecil akan hancur saat jatuh, kamu harus menunggu Meteor yang besar! \\n\\nAtau apakah itu Meteorit? Apa bedanya?"]
 	quest.3260EDAD3A619479.quest_subtitle: "14"
 	quest.3260EDAD3A619479.title: "&5Aethersent Armor"
@@ -206,9 +188,6 @@
 	quest.50B127137AA9E660.quest_desc: ["Akhirnya &6Copper&r (Tembaga) punya kegunaan nyata!"]
 	quest.50B127137AA9E660.quest_subtitle: "13"
 	quest.50B127137AA9E660.title: "&6Copper Armor"
-	quest.52A29269A23F85B3.quest_desc: ["&9Yeti Outfit&r butuh Alpha Yeti Fur, yang seperti kamu tebak, cuma dijatuhkan oleh Alpha Yeti. \\n\\nSetidaknya outfit ini akan memperlambat musuhmu dengan efek mendinginkan (chilling)!"]
-	quest.52A29269A23F85B3.quest_subtitle: "20"
-	quest.52A29269A23F85B3.title: "&9Yeti Outfit"
 	quest.52AFABA08674B6A8.quest_desc: ["&3Vibranium Armor&r tapi dengan buff untuk mantra &d&lArs Nouveau&r!"]
 	quest.52AFABA08674B6A8.quest_subtitle: "32"
 	quest.52AFABA08674B6A8.title: "&3Vibranium Arcanist Gear"
@@ -231,8 +210,6 @@
 	quest.5DDC15AAFD2CAF47.title: "&bDiamond Armor"
 	quest.5E7CCDE9229A646A.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_allthemodium.png width:100 height:150 align:center}"]
 	quest.5E7CCDE9229A646A.title: "&6Allthemodium&r"
-	quest.606775701551F3EE.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_carminite.png width:100 height:150 align:center}"]
-	quest.606775701551F3EE.title: "&4Carminite"
 	quest.62161BDE9AAAA4BF.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_wayfinder.png width:100 height:150 align:center}"]
 	quest.62161BDE9AAAA4BF.quest_subtitle: "Trail Ruins"
 	quest.62161BDE9AAAA4BF.title: "Wayfinder Armor Trim"
@@ -266,9 +243,6 @@
 	quest.6ED2CDD01659FD10.quest_desc: ["Set armor ini memiliki Poin Armor yang sama dengan Besi, tapi lebih unggul dalam hal Toughness dan Knockback Resistance."]
 	quest.6ED2CDD01659FD10.quest_subtitle: "15"
 	quest.6ED2CDD01659FD10.title: "&7Compressed Iron Armor"
-	quest.6F335B4F3FD660E7.quest_desc: ["Mendapatkan ini nggak seru sama sekali. \\n\\nKamu butuh &aKnightmetal Ingot&r yang didapat dari membakar (smelting) &aArmor Shard Cluster&r. \\n\\nKamu mendapatkan &aArmor Shard Cluster&r dengan menggabungkan 9 &aArmor Shard&r. \\n\\n&aArmor Shard&r dijatuhkan oleh Goblin di &l&9Twilight Forest&r dan (sangat jarang) dari Helmet Crab."]
-	quest.6F335B4F3FD660E7.quest_subtitle: "20"
-	quest.6F335B4F3FD660E7.title: "&aKnightmetal Armor"
 	quest.6F76DA3BBAE8337B.quest_desc: ["Armor terhebat yang bisa kita dapatkan dari mod &6&lAllthemodium&r, &5Unobtainium&r! \\n\\nKini dengan 100% Knockback Resistance dan statistik yang lebih tinggi di segala aspek! \\n\\nKamu butuh &3Vibranium Armor&r untuk membuatnya."]
 	quest.6F76DA3BBAE8337B.quest_subtitle: "40"
 	quest.6F76DA3BBAE8337B.title: "&5Unobtainium Armor"
@@ -297,10 +271,6 @@
 	quest.7C1D407CF67786F6.title: "&fAethermancer Outfit"
 	quest.7F11ABFB2E21B7E4.quest_desc: ["Armor adalah bagian yang sangat penting di &l&2Minecraft&r, dialah yang melindungimu dari bahaya. \\n\\nBagian armor yang berbeda memberikan Poin Armor yang berbeda pula. Poin inilah yang menentukan efektivitas perlindunganmu, semakin besar semakin bagus!\\n\\nKebanyakan armor bisa dihias dengan Armor Trim. Gunakan bagian armor bersama dengan Armor Trim dan item pewarna untuk mengubah tampilannya!"]
 	quest.7F11ABFB2E21B7E4.title: "&l&bArmor Dasar&r"
-	quest.7F8B6D5F360D985A.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_fiery.png width:100 height:150 align:center}"]
-	quest.7F8B6D5F360D985A.title: "&eFiery"
-	quest.7FBC64E6408D8D7F.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_knightmetal.png width:100 height:150 align:center}"]
-	quest.7FBC64E6408D8D7F.title: "&7Knightmetal"
 	task.4BDF268861CA744F.title: "Hak Cipta Dilindungi"
 	task.57895147416291FE.title: "Hak Cipta Dilindungi"
 }

@@ -48,7 +48,6 @@
 	chapter.73180B829B960E63.title: "発電機とかまど"
 	chapter.732824E03978A934.title: "&aチャプター1&r: &b始まり&r"
 	chapter.76DF5FAA7961E5E7.title: "Iron's Spells 'n Spellbooks"
-	chapter.7732CF7AAA63DB3A.title: "黄昏の森"
 	chapter.792AD692F1468B1F.chapter_subtitle: ["スターの自動化も!"]
 	chapter.792AD692F1468B1F.title: "&aチャプター4&r: &dクリエイティブ"
 	chapter.7A72E12C3839D165.title: "Nature's Aura"
@@ -207,18 +206,6 @@
 	]
 	quest.010607466D565B53.quest_subtitle: "足"
 	quest.010607466D565B53.title: "&aRooted Boots"
-	quest.0107D516E038E0DB.quest_desc: [
-		"彼の塔の中に、大きな力を持つリッチが住んでいます"
-		""
-		"3フェーズの戦いですが、ユニークなのは1フェーズだけです"
-		""
-		"フェーズ1：リッチは自分をシールドで囲み、ガストの火球のように発射されるエンダーパールで攻撃します。これをリッチに反射してシールドを破壊しましょう！シールドが壊れると、彼は分身を送り出してあなたを惑わします"
-		""
-		"フェーズ2：リッチは杖を切り替えてゾンビを召喚し、戦いを助けます。防御が下がった彼には近接攻撃が可能です！"
-		""
-		"フェーズ3：彼の杖のチャージがすべて使い果たされると、彼はゴールデンソードに切り替えて狂暴化します。早く倒しましょう！"
-	]
-	quest.0107D516E038E0DB.title: "死者を連れ出せ"
 	quest.0108F3EFDFD6DFD0.quest_desc: [
 		"Storage Link を使用すると、Storage Controller や接続されたブロックに接続されていない複数のストレージを接続できます"
 		""
@@ -252,12 +239,6 @@
 	quest.01516BC726013B7C.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
 	quest.0152938EE5651409.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
 	quest.017194E29D6745E8.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
-	quest.01748C2CD9C97523.quest_desc: [
-		"&9リアピアリングブロック&rは本当にクールなドアのようなものです。右クリックすると短時間消えます"
-		""
-		"&6バニシングブロック&rは右クリックすると消えますが、戻ってきません"
-	]
-	quest.01748C2CD9C97523.title: "&cReappearing と Vanishing ブロック"
 	quest.019CA0E35F888222.quest_subtitle: "より多くのフィルタリングオプション"
 	quest.019CA0E35F888222.title: "&eアドバンスドリストックアップグレード&r"
 	quest.019CC48531E7759B.quest_subtitle: "ドラゴンスチール炉で作成"
@@ -425,12 +406,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_king.png width:100 height:200 align:center}"
 	]
 	quest.0436DF3308681913.title: "&4&l死せる王"
-	quest.04440BB2EFFD6DD9.quest_desc: [
-		"ラビリンススワンプの深さには巨大なミノシュルームがいます"
-		""
-		"倒されると、ミーフストロガノフを落とします。次のエリアのロックを解除するには、それを食べる必要があります"
-	]
-	quest.04440BB2EFFD6DD9.title: "強力なストロガノフ"
 	quest.0447551EF7FB171B.quest_desc: ["もう処理は必要ありません。これは &4血液&r テストではなく、単なる燃料です！\n\n&4儀式の台座&r から &c&l鍛冶炉&r にパイプを繋ぐだけで、&4血液&r が流れ込むのを見ることができます！"]
 	quest.0447551EF7FB171B.title: "&4血液"
 	quest.0460DDEEFDEB0AAF.quest_desc: ["占いの杖は特定のアイテムを見つけるために精霊と接触するために使用するツールです。\n\nまず、杖でブロックやアイテムを Shift 右クリックするか、杖を &e錬金硫黄&r とクラフトすることで、対象を選択する必要があります！\n\n杖を持って右クリックを押し続けると、選択したアイテムを探します。音が鳴り、ブロックやアイテムがどれだけ近いかによって杖が光ります。\n\n十分近くにいると、アイテムへの道を示すオーブが現れるかもしれません"]
@@ -529,8 +504,6 @@
 	quest.0542FE108089A0A2.quest_desc: ["&l&6Theurgy&r は錬金術のための魔法を使う技術です！私たちの場合、機械やアイテムを使ってより多くの、または異なるアイテムを作ることです！\n\n&l&6Theurgy&r に必要な機械の多くは銅を必要とするので、まずはそこから始めましょう！"]
 	quest.0542FE108089A0A2.title: "&l&6Theurgy"
 	quest.054F3A0499F8A0D8.quest_subtitle: "Sweet Chestnut + Capoazu"
-	quest.055CCAE237DF3EEF.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_ironwood.png width:100 height:150 align:center}"]
-	quest.055CCAE237DF3EEF.title: "&8Ironwood"
 	quest.056E1E3B1ED14917.quest_subtitle: "Teak + Dark Oak"
 	quest.0573B6F1BE5110FD.quest_desc: ["&2&lMinecraft&r のミツバチはかわいいですが、ハチミツから得られるものが限られているため、手に入れるための労力に見合いません。\n\nただし、ミツバチから何でも手に入れることができるなら、話は別です！"]
 	quest.0573B6F1BE5110FD.title: "&e&lProductive Bees&r"
@@ -792,12 +765,6 @@
 	quest.097DE7038A746847.quest_subtitle: "リードネストから出現"
 	quest.09830BB2A23E94B4.quest_desc: ["一部の&5マシン&rは特に&eアイテム&rに追加するために&c化学物質&rを使用します。&9&l冶金注入器&r、&c&l化学注入器&r、&b&l浄化器&rを考えてください。 \\n\\nこれらは基本的に同じタスクに対してより少ない&c化学物質&rを使用します！ \\n\\nすべての&eアイテム&rと&5マシン&rで機能することは約束できません。そして、いいえ、すべてのマシンでテストするつもりはありません！"]
 	quest.09830BB2A23E94B4.title: "&c化学&8アップグレード"
-	quest.0990D6CEE042F44E.quest_desc: [
-		"このマップは黄昏の森には必須です"
-		""
-		"ブランクマジックマップを使用すると、近くのボスや構造物のアイコンが表示されるマップが得られます"
-	]
-	quest.0990D6CEE042F44E.title: "&eマジックマップ"
 	quest.09936F8FCEA72C5C.quest_desc: [
 		"&aカート組立機&rはレール上に設置できます。&aカート組立機&rに&4レッドストーン信号&rが入力されていると、その上に建設したものはすべて&7トロッコ&rによって拾い上げられます。"
 		""
@@ -849,8 +816,6 @@
 	quest.0A1D4228271DECA3.title: "&5縮小のお守り&r"
 	quest.0A1FBDA0C1314DE1.quest_desc: ["調律されし&bダイヤモンド&r/&aエメラルド&rは&4Mahou&rの器なり。&4&lMorgan&rを手にせんとするならば、膨大なる&4Mahou&rが必要となろう。\\n\\n調律されし&bダイヤモンド&rには2000の&4Mahou&rが、調律されし&aエメラルド&rには1000の&4Mahou&rが宿る。\\n\\n儀式には5000もの&4Mahou&rを要するゆえ、数多の宝石を用意せねばならぬ！"]
 	quest.0A1FBDA0C1314DE1.title: "十分な &4Mahou&r？ たぶん！"
-	quest.0A207A437AF153AA.quest_desc: ["ファントムナイトのチェストで見つかる可能性があります"]
-	quest.0A207A437AF153AA.title: "&2Phantom Armor"
 	quest.0A21773B773F34F8.quest_desc: ["色は建築をより生き生きとさせる最も重要な要素の1つです！\n\n建築に生命と個性と色を与えます！\n\n染料から始めましょう！"]
 	quest.0A21773B773F34F8.title: "色付きブロック"
 	quest.0A25276925EB0CBA.quest_desc: [
@@ -1166,13 +1131,6 @@
 	quest.0E8647B8EB4AAC41.title: "ピンクスライム\\\\&リキッドミート"
 	quest.0E9CE6241CDBC420.quest_desc: ["&9Ranged Pump&r は特別なので独自のModがあります！\n\n&9Pump&r は下にある &9水源&r を収集し、それを石に置き換えます。\n動作にはエネルギーが必要ですが、その価値はあります。とても広い範囲をカバーできます！\n\n収集された &9水&r はパイプで排出する必要があります"]
 	quest.0E9CE6241CDBC420.title: "&l&9Ranged Pump"
-	quest.0E9DE6293DF611E1.quest_desc: [
-		"オーバーワールドを黄昏の森のように感じさせたいですか？"
-		""
-		"このパウダーをオーバーワールドの動物に使用して、それらを黄昏の森のバリアントに変換します"
-		""
-		"これは黄昏の森のダンジョンチェストで見つかります"
-	]
 	quest.0EA9E52B67B533DF.quest_desc: ["溶かすとプラスチックが得られます。これはインダストリアルフォーゴーイングの主要なリソースです"]
 	quest.0EADCEA9AB001FC7.quest_desc: [
 		"とてもシンプルな熱源です。機械の下に設置し、かまどの燃料を供給します：石炭、原木、乾燥昆布ブロック"
@@ -1193,13 +1151,6 @@
 	quest.0ED11FCF6298CE85.quest_desc: ["&e&lIron's Spells&r の &4Blood Armor&r！"]
 	quest.0ED11FCF6298CE85.quest_subtitle: "20"
 	quest.0ED11FCF6298CE85.title: "&4Cultist Outfit"
-	quest.0ED7B25DC1AA767B.quest_desc: [
-		"黄昏の森内には、珍しい苗木を手に入れることができる戦利品のチェストがあります"
-		""
-		"全部集めてください！"
-	]
-	quest.0ED7B25DC1AA767B.quest_subtitle: "木を育てる"
-	quest.0ED7B25DC1AA767B.title: "本当の最終ボス"
 	quest.0EE0946240B41A00.quest_desc: ["&bIgnitium&r は ネザライト のアップグレードです。クラフト で作られる &bIgnitium Upgrade&r と、&b&lIgnis&r からドロップする &bIgnitium Ingot&r が必要になります。\n\n&bIgnitium Helmet&r を装備すると、溶岩の中でもはっきりと見ることができます。\n\n&bIgnitium Chestplate&r は エリトラ と組み合わせることができます。\n\n&bIgnitium Leggings&r は炎に対して完全な耐性を与えるわけではありませんが、体を覆う炎がより早く消えるようになります！\n&bIgnitium Boots&r を装備すると溶岩の上を歩くことができます。粉雪の上を歩く革のブーツのように、Shift キーを押し続けることで溶岩の中に沈むことができます。"]
 	quest.0EE0946240B41A00.title: "&bIgnitium 防具"
 	quest.0EED5D755D2C866A.quest_desc: ["&d&lEnder&r はエンダーマンとエンダードラゴンのすべての力を取り込み、それを私たち自身のために使用します。テレポート、ファイアーボール、そしてドラゴンブレスはその一部に過ぎません！\n\n&d&lEnder&r のフォーカス素材は &dエンダーパール&r です。\n\nそのスクロールは &5紫色&r に &dピンク&r の文字が書かれています"]
@@ -1396,14 +1347,6 @@
 		"{image:atm:textures/questpics/allthemodium/all_city.png width:200 height:100 align:center}"
 	]
 	quest.111E4ACF7D570EE8.title: "古代都市"
-	quest.111F2EE85FB0A455.quest_desc: [
-		"ヒドラからのフィアリーブラッドを使用して、いくつかのツールを作ることができます"
-		""
-		"フィアリーソードは作成時にファイアアスペクトIIが付いています"
-		""
-		"フィアリーピッケルは自動溶解機能が付いています"
-	]
-	quest.111F2EE85FB0A455.title: "&cフィアリーツール"
 	quest.11374A3B5BD644F5.quest_desc: ["&lIndustrial Foregoing&r はたくさんの機械とツールを持つテックMODです。すべて同じカラーコードに従っています！\n\nゴムから始める必要があり、そのためのクエストページもあります！"]
 	quest.11374A3B5BD644F5.title: "&lIndustrial Foregoing"
 	quest.114D668C691A2BDF.quest_subtitle: "アッシュマイニング + クリスタリン"
@@ -1624,8 +1567,6 @@
 		"付加されたエンチャントは、ブロックが破壊されるたびに平面が使用するエネルギー量を大幅に増加させます。&e効率&fのエンチャントは、他のすべてのエンチャントによって発生する全体的なエネルギー使用量を減少させますが、&e耐久性&fのエンチャントは、平面がエネルギーを使用するのを時々のみにするチャンスを与えます"
 	]
 	quest.140DE53DC0FCD9F4.quest_subtitle: "乗って！"
-	quest.140DF670162C68DA.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_steeleaf.png width:100 height:150 align:center}"]
-	quest.140DF670162C68DA.title: "&a葉鋼"
 	quest.141D68BAD039784B.quest_desc: ["&6&l熱電ボイラー&rは&6過熱ナトリウム&rと&9水&rを取得し、ナトリウムと蒸気にリサイクルするために使用できます！ \\n\\nしかし、&6過熱ナトリウム&rと&9水&rを&6&lボイラー&rにどうやって入れるのでしょうか？ \\n\\n&6ボイラーポート&rで！ただし、&6ポート&rの設定を変更するために&3コンフィギュレーター&rを使用する必要があります。 \\n\\n&6過熱ナトリウム&rと&9水&rは入力&6ポート&r（別々の入力&6ポート&r）を通じて追加されます。 \\n\\n冷却されたナトリウムは出力&6ポート&rを通じて取り出されます。そして蒸気は独自の蒸気出力&6ポート&rを取得します！"]
 	quest.141D68BAD039784B.title: "&6ボイラーポート"
 	quest.1427B3AB09510D20.quest_desc: ["未組立PCBに2つのコンデンサと2つのトランジスタを組み合わせて、&3完成したPCB&rを作りましょう"]
@@ -1640,9 +1581,6 @@
 	]
 	quest.144BB025516E0994.title: "&3ヴィブラニウムインゴット&r"
 	quest.144ECED643031A9A.quest_desc: ["輝くキノコは Scarlet Forests で見つかる巨大なキノコ植物です！\n\n茶色や赤のキノコと同じように機能しますが、これらはより明るく光ります！\n\n（茶色や赤のキノコも実は光源レベル1を発しているのをご存知でしたか？）"]
-	quest.1452D9CF827782B5.quest_desc: ["Arctic Gear は Arctic Fur で作られます。Arctic Fur は Winter Wolves と Yetis からドロップします！\n\nいいえ、どちらも毛刈りはできません。\n\nこの防具は&7革の防具&rのように染色できます！"]
-	quest.1452D9CF827782B5.quest_subtitle: "16"
-	quest.1452D9CF827782B5.title: "&fArctic Gear"
 	quest.145C8235BCCB9BA8.quest_desc: [
 		"いいえ、その種類ではありません"
 		""
@@ -1659,7 +1597,6 @@
 	quest.145E7D1A88B83DDD.title: "&9透明化のスカーフ&r"
 	quest.14623D25561BA61B.quest_desc: ["主にキャッチャー用です"]
 	quest.14623D25561BA61B.quest_subtitle: "マシンの範囲を拡大する"
-	quest.1464D45C474464DB.quest_subtitle: "栄光のリーフブロワー"
 	quest.146AF0937D9C63DE.quest_desc: ["オフハンドに弓を、利き手に&7強化の巻物&rを持ち、右クリックを長押しするのだ。"]
 	quest.146AF0937D9C63DE.title: "強化された弓"
 	quest.148A33CC36B2563A.quest_desc: ["&dドラコニックシェルフ&rは、完璧なセットアップに必要な最後の本棚です。&aエテルナ&rしか与えませんが、最大&aエテルナ&r値が&a100&rです。"]
@@ -1703,8 +1640,6 @@
 	quest.14E5349DD740D026.title: "パッシブリアクターへの燃料供給"
 	quest.14F7F256DA863280.quest_subtitle: "様々な Twilight Forest の素材を作ります"
 	quest.14F856E0D32FBB5B.quest_subtitle: "チーク + バルサ"
-	quest.15006CF73F8CAB7C.quest_desc: ["チャームオブライフIと同様に、このアイテムはあなたの死を防ぐために消費されます。消費されると、あなたの全てのヘルスがリジェネされ、30秒間リジェネIV、レジスタンス、ファイアレジスタンスが与えられます"]
-	quest.15006CF73F8CAB7C.title: "&eCharm of Life II"
 	quest.15007DCAF701B361.quest_desc: ["チェストプレートの保存エネルギーからインベントリ内の他の加圧可能なアイテムを充電します"]
 	quest.15007DCAF701B361.quest_subtitle: "最大: 6"
 	quest.150FB369BEFFCBBF.quest_subtitle: "銀/スズのミツバチのスポーンエッグに溶融ルミウムをかける"
@@ -1810,8 +1745,6 @@
 	quest.166971866A9234C7.title: "&cInfused Alloy"
 	quest.167E1474644C9908.quest_desc: ["クォーツは、他のアイテムの効果と逆の効果をスポナーに与えます。オフハンドにクォーツ、メインハンドに他のスポナー改造アイテムを持つと、そのアイテムの逆の効果が発生します。クォーツとブレイズロッドを使うと、スポーン範囲を増やす代わりに減らします。クォーツとガストの涙を使うと、最大エンティティ数が減少します"]
 	quest.167E1474644C9908.title: "逆の日"
-	quest.1682CED78D9D4BA7.quest_desc: ["&9&lTwilight Forest&rは最もよく知られ、認識されているModの1つです。そして、それには理由があります。アドベンチャーModの定義を作り上げたと言えます！\n\n入り方は簡単で、2x2の水源を作り、周りに花を置き、ダイアモンドを投げ入れるだけです！\n\nすると、ポータルが開き、&l&9Twilight Forest&rに入ることができます。\n\nここでは、ボスを倒して進むための厳密な順序に従う必要があります！"]
-	quest.1682CED78D9D4BA7.title: "&9&lTwilight Forest"
 	quest.1697CC05D08B388D.quest_subtitle: "おいしいフライドチキン！"
 	quest.1697CC05D08B388D.title: "鶏は行かなければなりません"
 	quest.1698565EBB68DC85.quest_desc: [
@@ -2364,8 +2297,6 @@
 	quest.1CF8263756EE8F2A.quest_desc: ["この特別な &eDust&r は、&dEssence Weapon&r に &dMystical Enlightenment&r のエンチャントを付けて Wither や Ender Dragon を倒すとドロップします"]
 	quest.1CF8263756EE8F2A.title: "&5認識のダスト&r"
 	quest.1D1ABA9BD978E8A1.quest_subtitle: "Citron + Wild Cherry"
-	quest.1D23F53C585185B7.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_naga.png width:100 height:150 align:center}"]
-	quest.1D23F53C585185B7.title: "&2Naga Scales"
 	quest.1D27EE427ECFD6CE.quest_desc: ["&cTertium&r のアップグレードバージョンです"]
 	quest.1D27EE427ECFD6CE.quest_subtitle: "27"
 	quest.1D27EE427ECFD6CE.title: "&9Imperium Armor"
@@ -2552,12 +2483,6 @@
 		"- Ground Stomp"
 		"- Negate Fall Damage"
 	]
-	quest.1FF5906DF721D091.quest_desc: [
-		"ヒドラはフィアリーブラッドを落とし、それを使ってフィアリーアーマーを作ることができます"
-		""
-		"フルセットを着用すると、攻撃してきた敵を10秒間燃やします"
-	]
-	quest.1FF5906DF721D091.title: "フィアリーアーマー"
 	quest.1FF82E21F1C0C73B.quest_subtitle: "ティア: &c5"
 	quest.1FFA1DA6A5EA4E70.quest_desc: [
 		"有効なアップグレード:"
@@ -2587,14 +2512,6 @@
 	quest.202B1F54D3F06DAB.title: "&5インサニウム エッセンス&r"
 	quest.203C91B992BA8CF9.quest_desc: ["&6&lATMスター&rを再作成するには、注入された&dパトリック &aスター&rが必要で、それにはまた&dパトリック &aスター&rが必要です。どちらも&6&lルーンスターの祭壇&rで作られます。\\n\\n注入された&dパトリック &aスター&rを作るために必要な他のアイテムは、4つの&5修繕の本&rと&dドラゴンブレスの注入&rで、これらは&5&lルーンエンチャント&rを通じて入手します。\\n\\n&6スターの欠片&rはミツバチから入手します！\\n\\n合金インゴット：&3ヴィブラニウム&f-&6オールザモディウム&r、&5アンオブタニウム&f-&6オールザモディウム&r、そして&5アンオブタニウム&f-&3ヴィブラニウム&rインゴット。\\n\\nこれら3つはすべて&6&lオールザモディウム&rチャプターで説明されている独自の方法で作られます！\\n\\nこれらすべてを&6&lルーンスターの祭壇&rに85MFEと一緒に投入すると、注入された&dパトリック &aスター&rが手に入ります！"]
 	quest.203C91B992BA8CF9.title: "Infused Patrick Star"
-	quest.20436AFCC7E6855D.quest_desc: [
-		"マジックビーンズとウベラスソイルを手に入れたら、ハイランドバイオームで大きな雲を探します"
-		""
-		"マジックビーンズを土に植えて、ビーンスタークを育てます。ここで、ジャイアントを見つけることができます"
-		""
-		"マイナージャイアントを倒し、彼らのピッケルを手に入れて進む必要があります"
-	]
-	quest.20436AFCC7E6855D.quest_subtitle: "彼らは私に似ていますが、私とは全く異なります"
 	quest.204B969DA081056A.quest_desc: [
 		"これらは通常の敵対的モブがスポーンするほぼどこでもスポーンする可能性があります。ボスではなく、ただの敵です！\n\n25ポイントの体力を持ち、複数の攻撃があります：Evoker のような地面からの牙と、あなたに向かって発射できる雪玉です。\n\nまた、戦闘を助けるためにゾンビとスケルトンを召喚することもできます。これらは何もドロップせず、地面から装備を身につけてスポーンします。\n\n死亡時に Arcane Essence をドロップし、時には Scroll もドロップします！"
 		"{image:atm:textures/questpics/iron_spells/spells_necromancer.png width:100 height:200 align:center}"
@@ -2646,13 +2563,6 @@
 	]
 	quest.211FD55DEB635A98.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_copper.png width:100 height:150 align:center}"]
 	quest.211FD55DEB635A98.title: "&6銅&r"
-	quest.212EC1F41227184D.quest_desc: [
-		"リッチのようにエンダーブラストを撃ちたいですか？これがそのための Scepter です"
-		""
-		"再充電するには、作業台でエンダーパールと組み合わせます"
-	]
-	quest.212EC1F41227184D.quest_subtitle: "エンダーブラストを発射"
-	quest.212EC1F41227184D.title: "&9Scepter of Twilight"
 	quest.212EF8601746C500.quest_desc: ["効果:\n\n - 衝撃吸収 II (3:00)\n - 移動速度上昇 II (3:00)\n - 耐性 II (3:00)\n - 再生能力 II (3:00)"]
 	quest.212EF8601746C500.title: "&9Imperium アップル&r"
 	quest.2156C00E30424844.quest_desc: ["&4タンク&rは&c&l鋳造所&rに液体を追加するために作られています。 \\n\\n主に燃料。 \\n\\n主に&c溶岩&r！ \\n\\nそれが実際に&c&l鋳造所&rに燃料を供給する唯一の方法の1つのようです。"]
@@ -2961,8 +2871,6 @@
 	quest.257C80468B080B3C.quest_desc: ["電磁石は&8&lIE&rのAbsorption Hopperに対する解釈です。\n\nまあ、ある意味では！&eアイテム&rを保持するのではなく、電磁石の上面に最も近い位置に移動させます。\n\nこれを使って&eベルト&rやホッパーに乗せることができます！\n\nただし、使用するには&cエネルギー&rが必要です"]
 	quest.257D8912FC58DB59.quest_subtitle: "Brazilwood + Mahogany"
 	quest.2581B7D8E6C6E510.quest_subtitle: "ティア: &63"
-	quest.25906B43A198B72F.quest_desc: ["ファントムナイトのチェストで作成または見つかります"]
-	quest.25906B43A198B72F.title: "ナイトメタルアーマー"
 	quest.2598273041353196.quest_desc: [
 		"&aリプロセッサー&rを構築する際には、少なくとも一つの&eコレクター&rと&9ウェイストインジェクター&rが必要です"
 		""
@@ -3186,12 +3094,6 @@
 	quest.29448D08C8777425.quest_desc: ["今夜までに彼は魚と一緒に眠ることになるでしょう。\n\n&cAngler Hat&rは魚を誘き寄せ、レアドロップを得る確率を高めます！"]
 	quest.29448D08C8777425.quest_subtitle: "頭"
 	quest.29448D08C8777425.title: "&cAngler's Hat"
-	quest.2951B1D7080C5EF9.quest_desc: [
-		"シンダーズのランプを使用すると、ソーンランドバイオームの棘を破壊することができるようになります"
-		""
-		"ファイナルプラトーに進むためにいくつかのソーンローズを集めてください"
-	]
-	quest.2951B1D7080C5EF9.title: "すべてのトゲにはバラがあります"
 	quest.295C77EEC89000FC.quest_subtitle: "モブの死と動物の繁殖からソースを生成"
 	quest.2960FFE0C53DFEB1.quest_desc: [
 		"&cSevira's Permanent Confinement&r は &6Infusion Rituals&r の第3段階です。主に次のレベルの基礎となる Black Chalk を作成するために使用されます。"
@@ -3280,9 +3182,6 @@
 		"隣接する鉱石ブロックを一度に採掘できますが、採掘にやや時間がかかります"
 	]
 	quest.2A049419C78E96F4.quest_subtitle: "ティア: &a2"
-	quest.2A0B3C91D72E8B75.quest_desc: ["小さなイエティとウィンターウルフがこのアーマーを作るための毛皮を落とします"]
-	quest.2A0B3C91D72E8B75.quest_subtitle: "染色可能！"
-	quest.2A0B3C91D72E8B75.title: "アークティックアーマー"
 	quest.2A196974431FCC42.quest_desc: ["インフェルナルフォージは&cネザライトモンストロシティ&rからのドロップで、技術的には武器ではなくツルハシです！ネザライトティアまでの採掘に使用でき、オールザモディウム鉱石も採掘できます。右クリックするとAOEモードで攻撃し、地面を叩いて近くのすべてを攻撃します。（剣とツルハシのエンチャントで強化可能）"]
 	quest.2A196974431FCC42.title: "インフェルナルフォージ"
 	quest.2A1BFB2E0F1F3312.quest_desc: ["&dエンドロッド&rは10ダメージを与え、エンダーマンにも命中します。\n&5エンダーパール&rはモブに命中せず、代わりに射出時にさらに遠くにテレポートします。\n&3トライデント&rは通常の&3トライデント&r投擲のように機能し、8ダメージを与えます。\n&cブレイズロッド&rは10ダメージを与え、モブを炎上させます！"]
@@ -3454,12 +3353,6 @@
 	quest.2BE538246C672689.quest_desc: ["&9ヴィブラニウム&rミツバチを手に入れたら、&5溶融アンオブタニウム&rを注いで&5アンオブタニウムミツバチ&rを入手します。"]
 	quest.2BE538246C672689.quest_subtitle: "オールザモディウム + ヴィブラニウム"
 	quest.2BE538246C672689.title: "アンオブタニウムミツバチ"
-	quest.2BEBF66D7EA594FA.quest_desc: [
-		"この装備はナガアーマーよりもわずかに強く、完全にエンチャントされています"
-		""
-		"黄昏の森内で見つかる&6葉鋼&rを使ってこれを作ることができます"
-	]
-	quest.2BEBF66D7EA594FA.title: "葉鋼 アーマー"
 	quest.2BF119DD5D977409.title: "スターライトチャージャーカタリスト ティア2"
 	quest.2C04B3BA507D5673.quest_desc: [
 		"&bパターン&fは、パターンプロバイダーによって実行されるエンコードされたレシピを保持します。レシピをパターンにエンコードするには、&bME パターンエンコーディング端末&fを使用する必要があります"
@@ -3735,18 +3628,12 @@
 	quest.302E9BC711779A4A.title: "&aウラン&rの準備"
 	quest.3054D016D2EF25FF.quest_subtitle: "金/銀のミツバチのスポーンエッグに溶融エレクトラムをかける"
 	quest.3054D016D2EF25FF.title: "エレクトラムミツバチ"
-	quest.3061B67330367CE2.quest_desc: ["もしあなたが Hydra や Ur-Ghast を倒したのなら、&4Fiery Tears/Blood&r のどちらかを手に入れることができます！\n\nこれで &4Fiery Armor&r を作ることができます。鉄の防具を &4Fiery Vials&r のどちらかでアップグレードすることで作れます。\n\nこの防具は &cネザライト&r よりも強力で、あなたを攻撃した不運な相手は炎上してしまいます！"]
-	quest.3061B67330367CE2.quest_subtitle: "24"
-	quest.3061B67330367CE2.title: "&4Fiery Armor"
 	quest.309059DEDEE7AECD.quest_desc: ["地面のアイテムを集めて巣に持ち帰ります"]
 	quest.309059DEDEE7AECD.quest_subtitle: "コレクターミツバチにシュルカーシェルを与える！"
 	quest.309059DEDEE7AECD.title: "ホーダーミツバチ"
 	quest.309B0B2898893B4E.quest_desc: ["&b&lSteve's Carts&r はトロッコのアップグレードに関するModです！\n\nどんなアップグレードがあるのでしょうか？キッチンシンク以外なら何でもあります！\n\nドリルから銃、アーケードマシンまで！トロッコに他に何を求めることができるでしょうか？"]
 	quest.309B0B2898893B4E.title: "&l&bSteve's Carts"
 	quest.309B6B8368E535A0.quest_desc: ["ルーターは tick ごとにアクションを実行します。\n\nデフォルトでは20 tick、つまり1秒です。\n\nSpeed Upgrade を使用することで、より少ない tick に設定できます！"]
-	quest.30A61E1A1EFA81E6.quest_desc: ["&2葉鋼&r は技術的にはインゴットで、&9&lトワイライトフォレスト&r のチェストの中で見つかります。\n防具の各部位には異なるエンチャントが付与されています！"]
-	quest.30A61E1A1EFA81E6.quest_subtitle: "20"
-	quest.30A61E1A1EFA81E6.title: "&2葉鋼 防具"
 	quest.30AC43222FF9B18A.quest_desc: ["&5列車信号&rはプレイヤーではない&5車掌&rと一緒に使用されます。\n\nこれらは&5列車駅&fや&5オブザーバー&rと同じように配置されますが、配置方法によって矢印の位置が決まります。\n\n矢印は&5車掌&rが&5列車&rを通過させることができる場所を制限します。矢印が反対方向を向いている場合、&5列車&rは通過できません。\n\n反対方向を向いた2つの信号を追加すれば、&5車掌&rが好きな方向に通過できるようになります。\n\n多くの&5信号&rを使って&7線路&rの交差点に信号機を作ることができます。交差点の両側に矢印がある場所に&5信号&rを配置します。\n\nこれにより、別の&5列車&rが交差点にいる場合、&5列車&rは停止します。これにより&5列車&rの脱線を防ぎます。脱線した&5列車&rはレンチで&7線路&rに戻す必要があります！"]
 	quest.30AC43222FF9B18A.title: "&5列車信号"
 	quest.30AD7B15682E4D0E.quest_desc: ["任意の量のテキストを保存して表示できるスマートな看板です。テキストは常にフィットするようにスケーリングされます。\n\n任意の染料で右クリックすることで色を変更でき、枠と背景を個別に色付けできます"]
@@ -3849,16 +3736,6 @@
 	quest.31B73D16C0199785.quest_desc: ["&5精製黒曜石ダスト&rを&7&lオスミウム圧縮機&rに投入し、&7オスミウム&rを&7圧縮&fしてそれに入れます！ \\n\\n&7&lオスミウム圧縮機&rがどのように機能するかだと思います... \\n\\n今度は&5精製黒曜石インゴット&rができ、これらは他の&5マシン&rやツールや鎧にも作ることができます！"]
 	quest.31B73D16C0199785.title: "&5精製黒曜石"
 	quest.31BAC57972148E1F.quest_subtitle: "ティア: &a2"
-	quest.31BB7EB95CE73C1A.quest_desc: [
-		"ウルガストを倒すと、雪の森のバイオームが解放されます"
-		""
-		"戦うべき多くの生物がいますが、進行を続けるにはアルファイエティを倒す必要があります"
-		""
-		"アルファイエティは巨大なイエティ洞窟で見つけることができます。倒して進みましょう"
-		""
-	]
-	quest.31BB7EB95CE73C1A.quest_subtitle: "雪のアイデアがあった"
-	quest.31BB7EB95CE73C1A.title: "雪のバイオームへ！"
 	quest.31BCE63F5E016323.quest_desc: ["&3Solar Compressor&r は太陽光を使用して圧力を生成します。温度が高くなるほど、より多くの圧力を生成します。\n\n ただし、気を付けてください。温度が高すぎると故障し、修理が必要になります"]
 	quest.31BCE63F5E016323.quest_subtitle: "私の手のひらの中で..."
 	quest.31BCE63F5E016323.title: "太陽からの圧力"
@@ -3870,9 +3747,6 @@
 	quest.31FD9EA513E0D010.title: "&cEvilCraft&rの世界へようこそ..."
 	quest.320EE52EB022FAD3.quest_desc: ["これは面白いものです！\n\n&b液体アウトレット&rは&9入力 &b液体&rに設定でき、&6出力&r側の隣に&b液体&rをソースブロックとして設置することができます！\n\nこれは&9水&r、&c溶岩&r、またはほぼすべての&b液体&rの設置を自動化できることを意味します！"]
 	quest.320EE52EB022FAD3.title: "&b液体アウトレット"
-	quest.3215A3D706CECCEF.quest_desc: ["Liveroot、鉄インゴット、&e金の欠片&rを組み合わせることで&7Ironwood&rを作ることができます！\n\nいくつか入手するには斧とツルハシが必要になりそうです。\n\nすべての&7Ironwood 防具&rには無料で Protection エンチャントが付いています！"]
-	quest.3215A3D706CECCEF.quest_subtitle: "16"
-	quest.3215A3D706CECCEF.title: "&7Ironwood 防具"
 	quest.321F16645640C462.quest_desc: ["エンダーパールは楽しい移動手段です！（Bumblezone に便利ですね。そのModのクエストチャプターができるかな？）でも、エンダーパールが使用時に消費されて、使うたびに2ハートのダメージを受けるのは嫌じゃないですか？\n\n&9Warp Drive&rを使えばそれらすべてが解決します。明らかにエンダーパールを最高の移動手段にします！空腹ゲージがエンダーパールの代わりに消費され、エンダーパールの使用によるダメージも受けなくなります。空腹ゲージが完全に空になると、再びエンダーパールを消費するようになります"]
 	quest.321F16645640C462.quest_subtitle: "Belt"
 	quest.321F16645640C462.title: "&9Warp Drive&r"
@@ -3978,13 +3852,6 @@
 		""
 		"アーチウッドの木はオーバーワールドで見つけることができます"
 	]
-	quest.3371570F189DF994.quest_desc: [
-		"このセプターは保護のためにあなたの周りにシールドを召喚します"
-		""
-		"再充電するには、作業台で金のリンゴと組み合わせます"
-	]
-	quest.3371570F189DF994.quest_subtitle: "シールドを召喚"
-	quest.3371570F189DF994.title: "&6Scepter of Fortification"
 	quest.3371F9248D403664.title: "&l&cネザーの賞金首:&r&e ウィザースケルトン"
 	quest.33732EE8110A0911.quest_desc: ["&8&lIE&rの開発者は&4&l採掘ドリル&rが採掘にも使用できることを忘れていたので、最後の最後に幸運IIIを追加しました。\n\nそれが岩石軟化酸です"]
 	quest.33816AF0E699F19F.quest_desc: ["このブロックは、充電されたアイテムから FE を排出します"]
@@ -4084,12 +3951,6 @@
 	quest.3526D444F81AD6D9.quest_desc: ["&dメカツール&rは既に&6オールザモディウムソード&rよりも多くのダメージを与えますが、もう少し多くしてみませんか！ \\n\\n各&7ユニット&rがどれだけ多くを与えるかは分かりませんが、追加すればするほど確実に増加します。 \\n\\nシャープネスのように！"]
 	quest.3526D444F81AD6D9.quest_subtitle: "メカツール"
 	quest.3526D444F81AD6D9.title: "&4攻撃増幅&7ユニット"
-	quest.3531B28F14CF72A2.quest_desc: [
-		"トワイライトの冒険で最初のボスは中庭で見つけることができます"
-		""
-		"ナーガを倒すと、次のボス、リッチへの入場が許可されます"
-	]
-	quest.3531B28F14CF72A2.title: "スケールを均等にする時間"
 	quest.354086C858E10154.quest_desc: [
 		"これで私たちの小さなリアクターからシアナイトが得られたので、この廃棄物を何か役立つものに再処理する方法が欲しいところです"
 		""
@@ -4372,14 +4233,6 @@
 	quest.38A1295878B68F83.quest_subtitle: "ホットな悪魔！"
 	quest.38A1295878B68F83.title: "&6Abras' Open Conjure"
 	quest.38A77DBAD24C4B53.quest_subtitle: "ティア: &63"
-	quest.38ADDF7FF4E4892D.quest_desc: [
-		"40ハートのダメージを与える剣ですが、耐久性は1しかありません"
-		""
-		"これを不滅にしたい場合は作ることができます"
-		""
-		"これはオーロラパレスの戦利品のチェストで稀に見つかります"
-	]
-	quest.38ADDF7FF4E4892D.title: "&7Glass Sword"
 	quest.38BFF6F845EA479E.quest_subtitle: "4/5"
 	quest.38BFF6F845EA479E.title: "左下の &6&lATM Star&r パーツ"
 	quest.38C236042AB5DDB9.quest_subtitle: "Bull Pine + Silver Fir"
@@ -4395,13 +4248,6 @@
 	quest.38F9E9A830D3EA0C.quest_desc: ["このmodがアイテムを保管するだけのものだと思っていたなら、それは間違いです。液体用の引き出しもあります！\n\n通常の引き出しと同じように機能しますが、液体を保管します"]
 	quest.3907E68572324333.quest_desc: ["伝説の剣&4&lMorgan&rを手にせんとするならば、まずは聖剣&e&lCaliburn&rを得る必要がある。\\n\\n&e&lCaliburn&rを手に入れるには、神秘なる&3Mahou Lake&rが必要となろう。\\n\\n&3Mahou Lake&rを創造するには、力の統合の儀式を執り行わねばならぬ。\\n\\nこの儀式は他の儀式と同様に行えるが、粉末ダイヤモンド2つと粉末エメラルド1つを要する。\\n\\n警告しておこう。この儀式を汝の拠点の近くで行ってはならぬ。儀式の中心が&3湖&rの中央となるのだから！\\n(拠点が穴が空きます)"]
 	quest.3907E68572324333.title: "Power Consolidation Ritual"
-	quest.3908F7C80154D9CA.quest_desc: [
-		"自分のゾンビを召喚したくないですか？"
-		""
-		"再充電するには、作業台で腐った肉と組み合わせます"
-	]
-	quest.3908F7C80154D9CA.quest_subtitle: "Summons Zombies"
-	quest.3908F7C80154D9CA.title: "&2Zombie Scepter"
 	quest.39107884D6C80D41.quest_desc: ["&a幻想のインゴット&r（と&aエクトプラズム&r）は&a墓場の土&rからスポーンする&a幽霊&rからのみドロップします。\\n\\n&a幻想のインゴット&rを&7ドラゴンボーンソード&rと組み合わせて&a幻想の刃&rをクラフトできます！\\n\\n現在は通常の剣のように攻撃しますが、修正されると、モブに向かって撃ち出してブロックを通してもヒットします！"]
 	quest.39107884D6C80D41.title: "&a幻想の刃"
 	quest.3917DECAEF56A06A.quest_desc: ["&fティア 2&r は石のツルハシレベルです。ほとんど鉄のアイテムを採掘するためだけに使われます"]
@@ -4491,8 +4337,6 @@
 	quest.3A2047CC0F59C6CC.quest_subtitle: "17"
 	quest.3A2047CC0F59C6CC.title: "&aWildwood 装備"
 	quest.3A2249D94C019F0E.quest_subtitle: "Silver Lime + Cherry"
-	quest.3A3ED88027331A6C.quest_desc: ["このアイテムはあなたが死んだときにあなたのインベントリの全てのアイテムを保持することを可能にします"]
-	quest.3A3ED88027331A6C.title: "&eCharm of Keeping III"
 	quest.3A471716A29F5172.quest_desc: [
 		"&lアビリティタイプ:&r パッシブ"
 		""
@@ -4655,8 +4499,6 @@
 	quest.3C74DAE7EC844A98.quest_desc: ["Lunar Berries は優れた食料源で、入手も非常に簡単です！\n\nLunar Tree の葉から下向きに生えており、Glow Berries のようにツタから Berry を摘み取ることができます。\nこれらは食料ポイントと満腹度がはるかに高いです！"]
 	quest.3C7C9EE57AD00A76.quest_desc: ["これらをクラフトできるの？！？！？！ 今まで戦利品として手に入れていました。\n\n目標に向かって飛ぶか、まっすぐ飛ぶかを変更できます。ホーミング時には、&c速度&r、&6ダメージ&r、&a旋回速度&rの設定を変更できます"]
 	quest.3C7C9EE57AD00A76.title: "&cマイクロミサイル"
-	quest.3C8724C3A9459507.quest_desc: ["アルファイエティの毛皮から作られます"]
-	quest.3C8724C3A9459507.title: "イエティアーマー"
 	quest.3C892B33758B7BA6.quest_desc: ["&d歯車&fと&d大型歯車&rは互いに作用して速度とストレスを変化させることができます！\\n\\n&d歯車&rを&d大型歯車&rから斜めに接続すると、&d歯車&rの速度が2倍になります！これは&d大型歯車&rの歯が&d歯車&rより多いため、完全な&d回転&rに時間がかかるからです。\\n\\nこれは逆の場合も同様で、&d大型歯車&rを&d歯車&rの斜めに配置すると、&d大型歯車&rは半分の速度で回転します。\\n\\nこれらは&d歯車&rのストレスユニットも変化させます。速度が上がればストレスも増加し、速度が下がればストレスも減少します。"]
 	quest.3C892B33758B7BA6.title: "&d歯車&rのチームワーク！"
 	quest.3C8C80345D3F5FE8.quest_desc: ["アイテムコレクターは、アイテムを収集して下のインベントリに格納します"]
@@ -4712,12 +4554,6 @@
 		"{image:atm:textures/questpics/eternal/starlight_fish1.png width:100 height:100 align:center}"
 	]
 	quest.3D26E7BFE0AA964A.title: "ルミノフィッシュ"
-	quest.3D29EF7F150F5334.quest_desc: [
-		"オーロラパレスで稀に見つかるこの弓"
-		""
-		"この弓で敵が撃たれると、あなたとその場所を交換します。空から物を撃つときは注意してください！"
-	]
-	quest.3D29EF7F150F5334.title: "&3エンダーボウ"
 	quest.3D2A03EB2B91E9C1.quest_desc: ["これらは文字通り、おしゃれなホッパーです。\\n\\n2つのインベントリを接続し、上のインベントリから下のインベントリへ&eアイテム&rを運びます。\\n\\n&eシュート&rは互いに接続でき、斜めにも接続できます。\\n\\nまた、&6扇風機&rと一緒に使用して&eアイテム&rを&eシュート&rの上に射出することもできます！"]
 	quest.3D2A03EB2B91E9C1.title: "&eシュート"
 	quest.3D2B4D9FD2086B9B.quest_desc: ["&2核分裂炉論理アダプター&r（&2FRLA&rと呼びます）は&4レッドストーン&rで&2&l核分裂炉&rを監視・設定するために使用されます。 \\n\\nまず、&2FRLA&rを&2ポート&rと同じように&2&l核分裂炉&rの壁の1つに配置します。 \\n\\nそして、&2FRLA&rを右クリックして設定できます。 \\n\\n無効：&4レッドストーン&rと相互作用しません。 \\n\\n活性化：&4レッドストーン信号&rが与えられると&2&l原子炉&rをオンにし、&4信号&rがなくなるとオフにします。 \\n\\n高温：&6温度&rが危険なレベルに達すると&4レッドストーン信号&rを送出します。 \\n\\n臨界廃棄物レベル：&8核廃棄物&rが多すぎるときに&4信号&rを出します。 \\n\\n損傷臨界：他と同様に、&2&l原子炉&rが爆発寸前のときに&4信号&rを出します！ \\n\\n燃料不足：&2核分裂燃料&rが不足しているときに&4信号&rを出します。"]
@@ -4780,15 +4616,6 @@
 	quest.3DB5874FA93FDA50.quest_subtitle: "エメラルドミツバチのスポーンエッグ3個を電気分解してベリリウムミツバチのスポーンエッグを作製"
 	quest.3DCD38634176BD92.quest_desc: ["&6オールザモディウム&r &eスペルブック&rをヴィブラニウムインゴットとテンプレートと共に作業台で組み合わせます。\n\nこの鍛冶型は、バスティオンで怪しい魂の砂をブラシで掃くことで入手できます"]
 	quest.3DCD38634176BD92.title: "&3ヴィブラニウム&r スペルブック"
-	quest.3DCF26B53AE1EBF6.quest_desc: [
-		"ダークフォレストの中には地下に続く構造物があります"
-		""
-		"入るには、獲得したトロフィーの一つを近くの台座に置く必要があります"
-		""
-		"3階層目で、ナイトファントムを見つけます。これを倒すと次のボスのロックが解除されます"
-	]
-	quest.3DCF26B53AE1EBF6.quest_subtitle: "最も暗い森"
-	quest.3DCF26B53AE1EBF6.title: "ダークフォレストへの入場"
 	quest.3DD71B6C4B80FB44.quest_desc: ["&3Eye of Curse&r は &3Frosted Prison&r へ導き、&3&lMaledictus&r と戦うことができます。"]
 	quest.3DD71B6C4B80FB44.title: "&3Eye of Curse"
 	quest.3DDB0DDA7571B2C1.quest_desc: [
@@ -5010,12 +4837,6 @@
 	quest.40096ED0B04C3EC5.quest_desc: ["すべてのスポナーに必要なものです。すべての条件を無視すると言うとき、ほとんどの条件を無視します。光レベル、スポーンに必要なブロック、バイオームを無視します。ただし、スライムが3x3のエリアを必要とするなどの空間条件は必要ですし、プレイヤーが近くにいる必要があるのも同様です"]
 	quest.40096ED0B04C3EC5.title: "すべての条件を無視"
 	quest.401BB95B740385B7.title: "&6Holy&r Upgrade Orb"
-	quest.40258842B0359A2D.quest_desc: [
-		"このアーマーは&9アイアンウッド&rを使用して作られます"
-		""
-		"このアーマーは自動的にエンチャントされています"
-	]
-	quest.40258842B0359A2D.title: "アイアンウッドアーマー"
 	quest.403F76908A8A5661.quest_desc: [
 		"Expulsion Pylon はプレイヤーをエリアから押し出しますが、特定のプレイヤーを近くに置いておきたい場合はどうすればよいでしょうか！その場合は Player Filter が必要です"
 		""
@@ -5129,15 +4950,6 @@
 	quest.418E57E34FFC19E1.quest_desc: ["提案: Wither-Proof Glass のようなものを使用してください"]
 	quest.418E57E34FFC19E1.quest_subtitle: "Void Miner"
 	quest.418E57E34FFC19E1.title: "レーザードリル（ヴォイドマイナー）"
-	quest.4193303999597249.quest_desc: [
-		"&9黄昏の森&rへようこそ！"
-		""
-		"黄昏の森へのポータルを作成するには、2x2の穴を掘り、水で満たします。穴の端を花で囲み、ダイアモンドを投げ入れます"
-		""
-		"正しく行えば、サインが与えられます"
-	]
-	quest.4193303999597249.quest_subtitle: "ポータルの作成"
-	quest.4193303999597249.title: "黄昏の森"
 	quest.4194397DFD0199C2.quest_desc: ["&6メカニカルクラフター&rは&6自動クラフト&rや、&6粉砕ホイール&rのような3x3の作業台より大きなレシピに使用できます。\\n\\n&6メカニカルクラフター&rを必要な順序で配置し、レシピ内の&eアイテム&rがどの方向に進むかを設定する必要があります。\\n\\n方向は&6クラフター&rの端にある矢印で示されます。これらは&6レンチ&rで右クリックすることで変更できます！\\n\\nその後、手動で、または&eファネル&rを使って自動化して&eアイテム&rを&6メカニカルクラフター&rに配置するだけです。\\n\\nそして、いずれかの&6メカニカルクラフター&rに&d回転力&rを供給すると（彼らは&d歯車&rを共有します）レシピが開始されます。\\n\\nもし動作しない場合は、すべての&eアイテム&rが入っているか、すべての矢印が正しい方向を向いているか、そして十分な&d回転力&rがあるかを確認してください。"]
 	quest.4194397DFD0199C2.title: "&6メカニカルクラフター"
 	quest.4195800B4D7631E2.quest_desc: ["&6Eziveus の Spectral Compulsion&r の儀式を通じて、&7Wormhole Frame&r と 2つの水晶、そして&3エンダーパール&r を組み合わせることで、Wormhole を手に入れることができます！"]
@@ -5188,14 +5000,6 @@
 	quest.41F9CC26C7D86AE9.quest_desc: ["&bヒッポカンパスのヒレ&rと棒で、全てのModded &2&lMinecraft&rで最高の武器をクラフトできます！\\n\\n&bヒッポカンパススラッパー&r！\\n\\nいえ、最大ダメージは与えません...しかしそれで命中したモブに鈍化IIIと吐き気IIIを与えます！\\n\\nそう、そう、最高ではありません、どちらかというとジョーク武器です...でもそれでも！"]
 	quest.41F9CC26C7D86AE9.title: "&bヒッポカンパススラッパー"
 	quest.41FD145B911BD625.quest_subtitle: "銀ミツバチのスポーンエッグをスピリットファイアに"
-	quest.420158B1736A1354.quest_desc: [
-		".... はまだ実装されていません"
-		""
-		"代わりに、ファイナルプラトーの巨大な城に向かい、ドアブロックを手に入れてください！"
-		""
-		"「プレースホルダー」としてコボルドがスポーンしますが、殺しても何も得られません"
-	]
-	quest.420158B1736A1354.title: "最終ボス"
 	quest.420FE84DEE12CCE0.quest_desc: ["&e金のかまど&r は 120 Tick の調理時間で鉄のかまどより優れています。\n\n&7Silver&r または鉄のかまどから作ることができ、&bダイアモンドのかまど&r にアップグレードできます！"]
 	quest.420FE84DEE12CCE0.title: "&e金のかまど"
 	quest.4211F29561F21643.quest_desc: ["&9&lタービン&rの動作方法は、&9ポート&r経由で蒸気を取り入れ、その蒸気が&9ローター&r上の&9ブレード&rを動かすことです。 \\n\\nああ、待って、&9&lタービン&rの内部の作り方を教えるべきでしょう！ \\n\\n&9ローター&rは&9&lタービン&rの正確な中央の床から上に配置されます。各&9ローター&rは2つの&9ブレード&rを保持できます。 \\n\\nより多くの&9ブレード&fと&9ローター&rがあるほど、より広くなります。より大きな内部では5x5ベースを使用できません。 \\n\\n最も高い&9ローター&rの上に&9回転複合体&rを配置します。信じてください、これは重要です！"]
@@ -5503,8 +5307,6 @@
 	quest.4664AFCFB5618CEB.quest_desc: ["&bGlacite&rは&5&lEternal Starlight&rの寒冷バイオームで見つかります！"]
 	quest.4664AFCFB5618CEB.quest_subtitle: "17"
 	quest.4664AFCFB5618CEB.title: "&bGlacite 防具"
-	quest.4665E6FD0AAED164.quest_desc: ["このアイテムはあなたが死んだときにあなたの防具とホットバーを保持することを可能にします"]
-	quest.4665E6FD0AAED164.title: "&fCharm of Keeping II"
 	quest.4676E9CD0F312C1A.quest_subtitle: "マンダリン + カボス"
 	quest.46932D87871BE12F.title: "&5&l化学結晶化装置マルチブロック"
 	quest.46AADB01BBD156D2.quest_desc: ["&0コカトリス&rは2つの異なる方法でテイムできます。1. &0腐った卵&r 2. 大変な作業。\\n\\n&0腐った卵&rを投げてテイムされた&0子コカトリス&rを手に入れるか、&0コカトリス&rを十分な時間見つめ続けて生き残ってください。\\n\\n&0テイムされたコカトリス&rは彼らの&0目&rを見ても傷つけず、実際にあなたを守ってくれます！\\n\\n犬のように、モンスターを攻撃し、あなたを攻撃するものを殺し、&0目のビーム&rを使ってそれらを攻撃します！"]
@@ -5748,8 +5550,6 @@
 	quest.49DC0BD7DC1B893C.quest_desc: ["深淵は Starlit Seas 内の深い溝です。これらは -50まで下がっています！\n\n複数の色の石の層で縁取られており、多くの異なるブロック、苔、そして魚が生息しています！"]
 	quest.49DC0BD7DC1B893C.title: "深淵"
 	quest.49EDAA2F57D3BF1D.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
-	quest.49EE6D2A3684A510.quest_desc: ["ランダムに戦利品のチェストで見つかるこの弓は、命中時に10秒間スロウネスIIIを与えます"]
-	quest.49EE6D2A3684A510.title: "&bIce Bow"
 	quest.49EF8A4346AEF582.quest_desc: ["Eclipse Ember を Voidflame Fuel に落とすと、Unrefined Eclipse Ember Fuel が作成されます。Tier Four goo で Goo Spread を実行すると、Unrefined Eclipse Ember Fuel が Eclipse Ember Fuel に変換されます"]
 	quest.49F08DE190AAD0D8.quest_desc: ["&3Augment&r: Factory はかまどを Mekanism の Smelting Factory のようにします。燃料の代わりにエネルギーを使用するようになります！エネルギーを供給すると製錬を開始します"]
 	quest.49F08DE190AAD0D8.title: "&3Augment&r: Factory"
@@ -5882,17 +5682,6 @@
 	quest.4B90B3B38E08A218.quest_desc: ["鋼インゴット。この小さなものは人類の歴史を完全に変えました。多くの異なる方法で作ることができます。伝説によると、これを生産できる特別なミツバチがいるとも言われています..."]
 	quest.4B90B3B38E08A218.quest_subtitle: "最も重要なインゴット"
 	quest.4B90B3B38E08A218.title: "最も重要なインゴット"
-	quest.4B95D48D7525FFAD.quest_desc: [
-		"沼地へ行く時間です！沼地では、上部に入口がある奇妙な見た目の丘を見つけることができます。これがミノシュルームラビリンスです！"
-		""
-		"中には、メイズマップフォーカスをドロップするいくつかの新しい敵と戦います。これはメイズマップを作るために必要です"
-		""
-		"これはミノシュルームラビリンスをマッピングする特別なマップです。あなたのミニマップMODはここでは力を発揮しません"
-		""
-		"また、メイズのための特別な戦利品が見つかるいくつかの戦利品部屋も見つけることができます"
-	]
-	quest.4B95D48D7525FFAD.quest_subtitle: "シュレックを見つけるかもしれませんね"
-	quest.4B95D48D7525FFAD.title: "沼地へ！"
 	quest.4B9C54DA5CB6D5C9.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_host.png width:100 height:150 align:center}"]
 	quest.4B9C54DA5CB6D5C9.quest_subtitle: "Trail Ruins"
 	quest.4B9C54DA5CB6D5C9.title: "Host Armor Trim"
@@ -6057,8 +5846,6 @@
 	quest.4D3379D38237F830.quest_desc: ["&bこれら&r を足に装備すると奇跡を起こすことができます！&9水&r の上を歩けるのです！\n\n実際には &9水&r の上を走れます。&9水&r の上を走るにはダッシュする必要があります。ダッシュを止めると沈み始めます"]
 	quest.4D3379D38237F830.quest_subtitle: "足"
 	quest.4D3379D38237F830.title: "&bアクアダッシャー&r"
-	quest.4D4AB60B3B1CD437.quest_desc: ["ナーガの鱗から、いくらかのアーマーを作ることができます。非常に強力ではありませんが、見た目は良いです"]
-	quest.4D4AB60B3B1CD437.title: "ナーガスケールアーマー"
 	quest.4D4DE266A2A325B0.quest_desc: ["Redstone、Golem Steel、Oxidized Golem Steel は Golem Forge を見つけるために使用されるアイテムです。\n\nこれらのいずれか（おそらく Starlight の地下で生成される Redstone）をオフハンドに持ち、Seeking Eye を使用して地下にある Golem Forge を見つけてください！"]
 	quest.4D4DE266A2A325B0.title: "Golem アイテム"
 	quest.4D53D9BBD8279282.quest_desc: ["Lunar Tree は巨大な樹から小さな樹まで様々なサイズがあります。利用可能なスペースに合わせて成長します！（密集した森の説明になります）。\n\n通常の苗木のように植えることができ、葉から Lunar Berry が生成されることがあります！"]
@@ -6079,13 +5866,6 @@
 		""
 		"隣接する原木を一度に採掘できます。複数の原木を採掘する際は採掘時間が増加することに注意してください"
 	]
-	quest.4DA0725E089D7C91.quest_desc: [
-		"クエスティングラムを見つけてください。それはレインボーウール（16色）を与える者に富を授けます"
-		""
-		"ヒント：ラムがいる遺跡のあなたの頭上にディスペンサーがあります。それが役立つかもしれません"
-	]
-	quest.4DA0725E089D7C91.quest_subtitle: "クエスト？"
-	quest.4DA0725E089D7C91.title: "ラム化"
 	quest.4DB5DD6E20619B4D.quest_desc: ["マシンを改良するために使用されます"]
 	quest.4DBC3B4D38CC6152.quest_desc: [
 		"Crystallized Moth は Crystallized Desert の深くでスポーンします"
@@ -6256,8 +6036,6 @@
 		"{image:atm:textures/questpics/immersive/immersive_arc.png width:100 height:100 align:center}"
 	]
 	quest.4F56BFE6E4716F6D.title: "&8&lArc Furnace"
-	quest.4F66DF6B494BEFF3.quest_desc: ["レイブンフェザーをトーチベリーとグロウストーンと組み合わせると、マジックマップフォーカスが得られます"]
-	quest.4F66DF6B494BEFF3.title: "&eMagic Map Focus"
 	quest.4F7F0A5162D70082.quest_desc: ["&5Creative &aEnergy Cube&r には空と満タンの2種類があるので混乱しないでください。\n\n&a空の Cube&r はエネルギーゴミ箱として機能し、入力されたエネルギーを消去します。\n\n&a満タンの Cube&r は無限のエネルギー貯蔵として機能します。ただし作るには &a空の Energy Cube&r が必要で、それらはとても高価です！\n\n4つの &a空の Energy Cube&r を &6&lATM Star&r でエネルギャイズすることで満タンのものが手に入ります"]
 	quest.4F7F0A5162D70082.title: "&5&lCreative &aEnergy Cube"
 	quest.4F7F8F4ED1CA0550.quest_desc: ["スポナーに焚き火を使用すると、モブが炎上した状態でスポーンします。ステーキを作るのに最適です"]
@@ -6434,12 +6212,6 @@
 		"多くのスピリットを見つけられない場合は、&9Vengeance Ring&rを作成し、戦闘中により多くのスピリットを引き寄せるためにオンにしてください"
 	]
 	quest.51B24CC5E9332C1E.title: "&dスピリット&rの復讐"
-	quest.51BC981AB4CFAD95.quest_desc: [
-		"ラビリンスで稀に見つかる特別なピッケル"
-		""
-		"このピッケルは迷宮の壁を壊すときに1のダメージを受けるだけで、他のピッケルでは16のダメージを受けます！"
-	]
-	quest.51BC981AB4CFAD95.quest_subtitle: "罠の部屋、入らないでください？"
 	quest.51DE3157DE3E57B8.quest_desc: [
 		"ストレージは素晴らしいですが、原材料が溜まっていて手動で加工やクラフトをしなければならない場合、ストレージシステムがどれほど良いものか？"
 		""
@@ -6523,9 +6295,6 @@
 	quest.52672B7FFFD51D16.quest_desc: ["バックパックに石切台のGUIを追加します"]
 	quest.526A9655A62C93F4.quest_subtitle: "ヨーロッパカラマツ + ブルパイン"
 	quest.526CED9509FAA79B.quest_subtitle: "ブルーヨンダー + ファイアクラッカー"
-	quest.52A29269A23F85B3.quest_desc: ["&9イエティの装備&rにはアルファイエティの毛皮が必要です。予想通り、アルファイエティからのみドロップします！\n\nこの装備は敵を冷やして動きを遅くすることができます！"]
-	quest.52A29269A23F85B3.quest_subtitle: "20"
-	quest.52A29269A23F85B3.title: "&9イエティの装備"
 	quest.52AFABA08674B6A8.quest_desc: ["&3ヴィブラニウムアーマー&rに&d&lアルス・ヌーヴォー&rの呪文強化が付いたもの！"]
 	quest.52AFABA08674B6A8.quest_subtitle: "32"
 	quest.52AFABA08674B6A8.title: "&3ヴィブラニウム アルカニストギア"
@@ -6592,9 +6361,6 @@
 		"{image:atm:textures/questpics/router/router_mob.png width:200 height:65 align:center}"
 	]
 	quest.53A5F5E49EA8D5AF.title: "モブファーム用 Routers"
-	quest.53A79338994088FD.quest_desc: ["雪の女王からドロップされ、この弓は1つを使用しながら同時に3つの矢を撃ちます"]
-	quest.53A79338994088FD.quest_subtitle: "From a Lynel?"
-	quest.53A79338994088FD.title: "&dTri-Bow"
 	quest.53B58FC3958750E7.quest_desc: ["Placer で遊びすぎてブロックを壊す必要がありますか？\n\nそのティアとエンチャントは、クラフトに使用したツルハシによって決定されます。\n\nエリアを設定し、できればフィルターを設置して実行させましょう！\n\n鉱石をアイテムに変換するなど、Placer と組み合わせて使用できます"]
 	quest.53BA0C64804ADD24.quest_subtitle: "Pomelo + Wild Cherry"
 	quest.53BDD0459F7B1D60.quest_subtitle: "Coffea + Teak"
@@ -6843,12 +6609,6 @@
 	quest.5758645223B4B5BA.quest_desc: ["&3アクアウォーカー&r を使うと、&9水&r の上を歩く能力が使えます！Shift キーを押すと&9水&r の中に沈んで泳げます。このような話をどこかで読んだことがあるような...？"]
 	quest.5758645223B4B5BA.quest_subtitle: "難破船と海底遺跡で見つかる"
 	quest.5758645223B4B5BA.title: "&3アクアウォーカー"
-	quest.575E405B270BBCBC.quest_desc: [
-		"黄昏の森には、発見する新しいエンティティがたくさんあります"
-		""
-		"最悪のものの一つはセミです。成就のためにこれを殺すことをお勧めしますが、黄昏の森のモブを殺しても構いません"
-	]
-	quest.575E405B270BBCBC.title: "森の静寂"
 	quest.5766C8B9E850C186.quest_desc: [
 		"アルスの主要なクラフティングアイテムの1つである&9ソースジェム&rを作成するためには、&6インビューメントチャンバー&rを作る必要があります"
 		""
@@ -6865,12 +6625,6 @@
 	quest.5791F3000D18E2C9.quest_desc: ["&8ウィザー&r はブロックを破壊し爆発させる傾向があります。\n\nほとんどのプレイヤーはこれを好みませんので、&8ウィザープルーフレンガ&r がまさにあなたが探しているものです！\n\nこれは&8ウィザープルーフブロック&r と同じですが、デザインが良くなっています！"]
 	quest.5791F3000D18E2C9.title: "&8ウィザープルーフレンガ"
 	quest.5792CC9E3AFAB229.quest_desc: ["&aGenerators Galore&r というMODもあります！このMODは石炭や他のアイテムを使用するユニークな発電機を追加します"]
-	quest.57940981E8DE55D4.quest_desc: [
-		"フォレストで迷うのは簡単です。旅の中で、あなたは黒曜石の柱に遭遇します"
-		""
-		"これらの柱の周りにはレイブンがいます。彼らを倒して羽を手に入れ、黄昏の森のマップを作成できます！"
-	]
-	quest.57940981E8DE55D4.title: "レイブンの羽"
 	quest.579DA82672BF632C.quest_subtitle: "&f6 &c攻撃力"
 	quest.57A18F2E51952EB8.quest_desc: ["&5郵便ポスト&rはアドレスと&5列車&rを使って&eパッケージ&rを配達します！\n\nまず、&eパッケージ&rは&eデポ&rを使って&5列車&rに保持できます！もちろん&eデポ&rは&aグルー&rを介して&5列車&fに接続する必要があります。\n\n次に、&5郵便ポスト&rを手に持って&5列車駅&rを右クリックすることで、&5郵便ポスト&rを&5列車駅&rに割り当てることができます。\n\nその後、&5郵便ポスト&rを近くに設置すると、&5列車&fが&5駅&rに到着したときに&5郵便ポスト&rと相互作用します。\n\n&5郵便ポスト&rのGUIでアドレスを変更でき、これにより&eパッケージ&rが配達されるか送信されるかが決まります。&eパッケージ&rのアドレスが&5郵便ポスト&rのアドレスと一致する場合、&eパッケージ&rは&5郵便ポスト&rに送られます。一致しない場合、&eパッケージ&rは&5郵便ポスト&rから&5列車&rに送られます！"]
 	quest.57A18F2E51952EB8.title: "&5郵便ポスト"
@@ -6936,13 +6690,6 @@
 	quest.58B5EF8EB72934C2.quest_desc: ["&cジェットパック&7ユニット&rは&5&lメカニズム&rの&cジェットパック&rと&a&lメカスーツボディアーマー&rを着用しているかのように動作します。 \\n\\n&cジェットパック&rは同じ操作を使用し、燃料として&7水素&rが必要になります。 \\n\\n&7水素&rで燃料を補給する方法は2つあります。&7水素&rが入っている&5マシン&rに配置するか、&a&lメカスーツヘルメット&rに&9&l電解呼吸&rがある状態で&9水&rの下にいることです。 \\n\\n&d重力調整&7ユニット&rを装着している間は、この&7ユニット&rを使用することはできません。"]
 	quest.58B5EF8EB72934C2.quest_subtitle: "ボディアーマー"
 	quest.58B5EF8EB72934C2.title: "&cジェットパック&7ユニット"
-	quest.58BD1063A19777DC.quest_desc: [
-		"ハイランドバイオームを解除したら、いくつかのトロールを倒しに行ってください"
-		""
-		"彼らは&9マジックビーンズ&rを落とすことがあります。また、ビーンズを育てるために必要なウベルス土も見つかるチェストがあります"
-	]
-	quest.58BD1063A19777DC.quest_subtitle: "ジャックはどこ？"
-	quest.58BD1063A19777DC.title: "巨人訪問"
 	quest.58C2ABED43B2EA61.quest_desc: [
 		"モデル・フレームワークはデータモデルを作成する出発点です。 "
 		""
@@ -7265,14 +7012,6 @@
 		"{image:atm:textures/questpics/natures_aura/offering.png width:295 height:150 align:center}"
 	]
 	quest.5C990F7E5D345A6F.quest_subtitle: "花の森の中で神々に鳥の水浴び場を捧げる"
-	quest.5CBA8C89FE717B9C.quest_desc: [
-		"ジャイアントピッケルを手に入れたら、トロールケイブに戻ってジャイアントオブシディアンを探します"
-		""
-		"ジャイアントピッケルでそれを破壊し、戦利品を手に入れます。進むためには、シンダーズのランプを手に入れる必要があります"
-		""
-		""
-	]
-	quest.5CBA8C89FE717B9C.title: "&6Lamp of Cinders"
 	quest.5CC9CB0911954215.quest_desc: ["リードネストは、どのオーバーワールドバイオームにも設置でき、メイソンミツバチまたはリードミツバチを引き寄せます"]
 	quest.5CC9CB0911954215.quest_subtitle: "どのオーバーワールドバイオームでもミツバチを引き寄せる"
 	quest.5CD0E6F349F2F32D.quest_desc: ["心配いりません。これは不気味なものではなく、完全に成長した Edelwood です！\n\nこの木の上部には Carved Edelwood Log があり、そこから Edelwood Branches が伸びています。これらを壊すと Edelwood Sticks が手に入ります。\n\nこの原木は内部が空洞になっており、大釜と同じくらいのスペースがあります。面白いことに、大釜のように水を保持することもできます！"]
@@ -7551,12 +7290,6 @@
 	quest.5FD6A738754F6013.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
 	quest.5FD88ED4937971D7.quest_subtitle: "Tuscarora Crepe Myrtle + Luck"
 	quest.5FD88ED4937971D7.title: "Moonlight Magic Crepe Myrtle Sapling"
-	quest.5FE4DAE8F41B1437.quest_desc: [
-		"鉱石という名前のあるものを引き寄せるマグネット、ただし石炭を除く"
-		""
-		"これは Hollow Hill のチェストで見つかります"
-	]
-	quest.5FE4DAE8F41B1437.title: "&cOre Magnet"
 	quest.5FE631066CAB7397.quest_desc: ["モブを簡単に捕まえて運ぶために使用します"]
 	quest.6009E239E2E15236.quest_desc: [
 		"ヒッポグリフは馬と鷲の混合体。後半分は馬で、前半分は鷲のよう。\\n\\n翼があるためとても速い飛行者で、20の&4ハート&rも持つ。\\n\\nヒッポグリフは戦いを仕掛けることはないが、近づきすぎると自分を守る。爪を使って少しのダメージを与えるか、空中高くキックして落下ダメージを与える。\\n\\n彼らをテイムしようとする方が良いかもしれない...ヒッポグリフタロンソードが本当に欲しいのでなければ。"
@@ -7586,18 +7319,9 @@
 	quest.603BEDD49070ECAD.quest_desc: ["&b凝縮&rは&b液体&fから&cガス&rにすることです。&c脱凝縮&rは&cガス&fから&b液体&rにすることです。 \\n\\n&c&lロータリー&b凝縮器&rは両方を行います！ \\n\\n&cガス&rは左のバーに入ります。左のスロットに配置した&cチューブ&fや&cケミカルタンク&rから追加できます。 \\n\\n&b液体&rは右のバーに入ります。右のスロットに配置した&bパイプ&fや&b液体タンク&rからも追加できます。 \\n\\n電力が供給されると、&cガス&rは&b液体&rになり、&b液体&rは&cガス&rになります。それらはバーを切り替え、&cチューブ&f/&bパイプ&rや&cケミカル&f/&b液体タンク&rで取り出すことができます。"]
 	quest.603BEDD49070ECAD.title: "&c&lロータリー&b凝縮器"
 	quest.60406190B0DCB348.quest_desc: ["ブロンズ圧縮機と同様ですが、さらに多くのレシピが使えます！"]
-	quest.604F2B68B27885BF.quest_desc: [
-		"黄昏の森から作れる様々な食べ物があります！"
-		""
-		"全部試してみてください！"
-	]
-	quest.604F2B68B27885BF.title: "ファンシーな食事"
 	quest.6063F4B7BE4D394C.quest_desc: ["送信モジュールは Router のバッファースロットにあるアイテムを別のインベントリに移動させます。\n\nMK1 は Router と同じ XYZ 軸上にある直線上のインベントリにのみアイテムを移動させます。途中にブロックがある場合、MK1 送信機は送信しません"]
-	quest.606775701551F3EE.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_carminite.png width:100 height:150 align:center}"]
-	quest.606775701551F3EE.title: "&4カーマイナイト"
 	quest.6076D1DB438EB997.quest_desc: ["とてもシンプルなレシピで、&7石炭&rと&cブレイズパウダー&r、そして&bアーケインクリスタルブロック&rだけが必要です。\n\n&7石炭&rと&bアーケインクリスタル&rは採掘機、&6&lミツバチ&r、または &2&lMA&r から入手できます。\n\n&cブレイズパウダー&rは前述の2つのMODから入手できるほか、農場や&b&lHNN&rからも入手できます。&cブレイズパウダー&rの入手方法は数え切れないほどあります"]
 	quest.6076D1DB438EB997.title: "&cスメルタープリズム"
-	quest.607D592CE102C82E.title: "ナイトメタルツール"
 	quest.607D9B53C632DEDE.quest_desc: ["&bパイプバルブ&rは&b液体&rの流れを制御し停止させるのに役立ちます！\n\n&b液体パイプ&rと一緒に使用すると、&b液体&rは&bパイプバルブ&rの矢印の方向にのみ流れるようになります。\n\n&4レッドストーン信号&rを送ることで、&b液体&rの流れを完全に停止させることもできます！"]
 	quest.607D9B53C632DEDE.title: "&bパイプバルブ"
 	quest.60850E717C747A78.quest_desc: ["&o銀河コード&rを3ヶ月間勉強して、ようやく&5エンチャントテーブル&rの言語を理解したのに、それが意味不明だったことはありますか？\\n\\nないですか？\\n\\n私もないですが、&9エンチャントヒント&rはその実際の翻訳者です！\\n\\n各&9エンチャントヒント&rは、実際に使用する前に1つの&5エンチャント&rを教えてくれます。"]
@@ -7618,19 +7342,11 @@
 	quest.60ECCCAB66AAC05D.quest_subtitle: "アイテム"
 	quest.60ECCCAB66AAC05D.title: "&eロジスティカルトランスポーター"
 	quest.60FAD8BF235E381B.title: "&bレア&rインク"
-	quest.60FC2DAEA954A849.quest_desc: [
-		"このアイテムはトーチランチャーのようなものです。ターゲットされたブロックに&6ムーンワーム&rを発射し、トーチのようにブロックを照らします"
-		""
-		"これはいくつかのホロウヒルとリッチタワーの宝物チェストで見つかります"
-	]
-	quest.60FC2DAEA954A849.title: "&6ムーンワームクイーン"
 	quest.60FDCA2FDFE74056.quest_desc: [
 		"ピンク色です！\n\nここでは Scarlet Trees とその下に積もった葉を見つけることができます。また、発光するキノコもここで見つけることができます！"
 		"{image:atm:textures/questpics/eternal/starlight_scarlet.png width:200 height:100 align:center}"
 	]
 	quest.60FDCA2FDFE74056.title: "スカーレットの森"
-	quest.610F9E9D0B5131C7.quest_desc: ["このアイテムは、あなたが死んだときにメインハンドとオフハンドのアイテム、およびあなたの防具を失うのを防ぎます"]
-	quest.610F9E9D0B5131C7.title: "&6キーピングの魔除け I"
 	quest.61213012615619C5.quest_desc: [
 		"&l能力タイプ:&r パッシブ"
 		""
@@ -8156,17 +7872,6 @@
 		""
 		"発動時に近くのMobを押し返します。クールダウンがあります"
 	]
-	quest.688C911ECFB2F134.quest_desc: [
-		"ダークフォレストにはダークタワーがあります"
-		""
-		"入るには、基部に再現されるブロックを探し、迷路を最後の階まで進んでウルガストと戦います"
-		""
-		"ウルガストは遠距離武器で倒すことをお勧めします。ボス階には4つのガストトラップがあり、ウルガストにダメージを与えることができます"
-		""
-		"これらはガストリングのキルでチャージされ、レッドストーンで活性化します。使用しなくても構いませんが、役立つことがあります"
-	]
-	quest.688C911ECFB2F134.quest_subtitle: "ダークカーモナイトタワー"
-	quest.688C911ECFB2F134.title: "火の涙"
 	quest.6893D537716AA748.quest_desc: ["&d歯車&r（&dコグ&r）は&d回転力&rを使用するために必要な次のブロックです！これらは&8シャフト&rや他の&dコグ&rに接続して&d回転力&rを移動させることができます。\\n\\n&dコグ&rには2つのバージョンがあります：通常の&dコグ&fと&d大型コグ&rです。どちらも&d回転力&rの観点では同じように機能しますが、いくつかの違いもあります！\\n通常の&dコグ&rは隣接する他の&dコグ&rに接続できます。これにより&d回転力&rを全く異なる方向に移動させます。これが起こると、2番目の&dコグ&rの方向が逆になります。最初の&dコグ&rが&e&o時計回り&rに回転している場合、2番目は&9&o反時計回り&rに回転します。\\n\\n&d大型コグ&rは&dコグ&rよりも少し使いにくいです。隣接する他の&d大型コグ&rには接続できず、対角線上にある&dコグ&rにのみ接続できます！\\n\\nほとんどの&6機械&rは接続された&dコグ&rからの&d回転力&rが必要になります。&6機械&rに内部の&dコグ&rがあることを認識すれば、&6機械&rを使用するためにはそれを動かす必要があります。"]
 	quest.6893D537716AA748.quest_subtitle: "私はそれらをコグと呼んでいます"
 	quest.6893D537716AA748.title: "&d歯車&r！"
@@ -8474,13 +8179,6 @@
 	quest.6CAD67D21E1EA861.quest_desc: [""]
 	quest.6CAD67D21E1EA861.quest_subtitle: "&oユニバーサルリモートアクセス"
 	quest.6CAD67D21E1EA861.title: "&7&lNexium Emitter"
-	quest.6CB1BFBA10DF24E4.quest_desc: [
-		"このセプターを使用して、敵の命を吸い取ることができます！"
-		""
-		"セプターを再充電するには、作業台で発酵した蜘蛛の目と組み合わせます"
-	]
-	quest.6CB1BFBA10DF24E4.quest_subtitle: "生命力を吸収"
-	quest.6CB1BFBA10DF24E4.title: "&c生命力吸収のセプター"
 	quest.6CC5FE34778F0DFA.quest_desc: [
 		"このmodpackをプレイしていると、多くのアイテムを持つことになります。それがどのように機能するかですが、もしまだストレージの状況を把握していない場合、&dディメンショナルストレージ&rがあなたにとって正しいかもしれません！"
 		""
@@ -8680,9 +8378,6 @@
 	quest.6EFFF0DC80C1C8A3.quest_desc: ["オールザモディウムミツバチを得るには、ウィザードミツバチと古代ミツバチを交配させます。"]
 	quest.6EFFF0DC80C1C8A3.quest_subtitle: "エンシェント + ウィザード"
 	quest.6EFFF0DC80C1C8A3.title: "オールザモディウムミツバチ"
-	quest.6F335B4F3FD660E7.quest_desc: ["これらを入手するのは楽しくありません。\n\n&aKnightmetal Ingot&r が必要で、これは &aArmor Shard Cluster&r を製錬して入手できます。\n\n&aArmor Shard Cluster&r は9つの &aArmor Shard&r を組み合わせて作ります。\n\n&aArmor Shard&r は &l&9Twilight Forest&r のゴブリンやまれにヘルメットクラブからドロップします"]
-	quest.6F335B4F3FD660E7.quest_subtitle: "20"
-	quest.6F335B4F3FD660E7.title: "&aKnightmetal 防具"
 	quest.6F3602F5600A6221.quest_desc: [
 		"ティア3グリフは作成するために10レベルの経験が必要です"
 		""
@@ -8704,12 +8399,6 @@
 	quest.6F62B5510FA881CD.title: "&7オスミウム"
 	quest.6F65216B13E9FFA9.quest_desc: ["ブロックを入手してください。文字通り、どんなブロックでも構いません。\n\nすべてのプレイヤーは、ブロックが建築の基本要素であることを知っているはずです。実際に何かを建てるにはブロックが必要です"]
 	quest.6F65216B13E9FFA9.title: "ブロック！"
-	quest.6F67079A453DAABE.quest_desc: [
-		"これは一度きりのアイテムで、死を防ぎます。死ぬ代わりに、チャームが消費され、短時間の間、ヘルスリジェネが与えられます"
-		""
-		"これは戦利品のチェストで見つかります"
-	]
-	quest.6F67079A453DAABE.title: "&cCharm of Life I"
 	quest.6F709652A2B88C78.quest_desc: ["エネルギートランスミッターは作動範囲内のブロックに電力を供給します。底面からのみ電力を受け取ることができます"]
 	quest.6F71FD826C29C31A.quest_desc: ["以前のバージョンから戻ってきた方には新しいかもしれません。スポナーにタートルエッグを使用すると、その中のモブは赤ちゃんバージョンのみをスポーンします。これはバニラの赤ちゃんバージョンのモブにのみ機能し、MODで追加されたものには効果がありません"]
 	quest.6F71FD826C29C31A.title: "若返り"
@@ -8741,18 +8430,6 @@
 	quest.6FC7DC1F856A748D.quest_desc: ["これは長い説明ですが、最後まで読んでください。第一の能力は2つのモードを持っています、&6Sancity&r と &7Unholiness&r です。&6Sancity&r はあなたの回復の一部を取り、敵へのダメージとして使用します。&7Unholiness&r はその逆で、敵の回復を利用してあなたがより多くのダメージを与えるのを助けます。&dエンダードラゴン&r や &5ウィザー&r のようなモブは両方とも体力を回復します。\\n \\n第二の能力は Repentance で、有効時にアンデッド モブ（ゾンビ、スケルトン、およびその仲間たち）を燃やします。\\n \\n第三の能力は短時間の無敵状態を付与します。"]
 	quest.6FC7DC1F856A748D.quest_subtitle: "全ての村で見つかる"
 	quest.6FC7DC1F856A748D.title: "&6聖なる&r &7ロケット&r"
-	quest.6FD41DF7704466A4.quest_desc: [
-		"アルファイエティを倒すと、グレイシャーバイオームが解放されます。ここでは、かわいいペンギンと雪の女王が見つかります"
-		""
-		"オーロラパレスの頂上で、雪の女王は自身を守るためにアイスクリスタルを召喚します"
-		""
-		"彼女はまた、床を破壊し大ダメージを与えるアイスブロックを叩きつけます"
-		""
-		"彼女はアイスブロックに守られているため、上半身だけを攻撃することができます"
-		""
-		"雪の女王を倒すと、ハイランドへのアクセスが解放されます"
-	]
-	quest.6FD41DF7704466A4.title: "晴れた空"
 	quest.6FD4C60B547F4131.quest_desc: [
 		"有効なアップグレード:"
 		"- 鉱石採掘機"
@@ -8783,15 +8460,6 @@
 	]
 	quest.70099F9B69F9D055.title: "&b氷ドラゴンの洞窟"
 	quest.700F3FF7C23D0C0F.quest_desc: ["エンダーセルはエンダーネットワークのチャンネルに電力を蓄えます。ネットワークの電力容量を増やすには、エンダーセルを右クリックしてインターフェースを開き、バッテリーまたはエナジーセルを追加して全体の容量を増やしてください"]
-	quest.7026E46FD8B3A81D.quest_desc: [
-		"ギリシャ神話からの悪名高い多頭の獣"
-		""
-		"遠距離攻撃はあまり効果的ではないため、近づいて戦う必要があります"
-		""
-		"倒されると、次のボスを見つけることができるダークフォレストに進むことができます"
-	]
-	quest.7026E46FD8B3A81D.quest_subtitle: "炎の沼地"
-	quest.7026E46FD8B3A81D.title: "ヒドラスレイヤー"
 	quest.703790CCCE440946.quest_desc: ["&3ジ・アザー&r（バイオーム）は、&b&lジ・アザー&r（ディメンション）とは異なります。&3ジ・アザー&rはバイオームで、&b&lジ・アザー&rはディメンションです。\\n\\n色と太字がどれほど役立つかがわかりますね？\\n\\nこのバイオームは&3古代の木&rと&3古代の草&rで構成されています。また、それらを区別するのに役立つ巨大な山もあります。\\n\\nこのバイオームの色は&3古代の石&rに最も適していると思います！"]
 	quest.703790CCCE440946.quest_subtitle: "バイオーム"
 	quest.703790CCCE440946.title: "&3ジ・アザー"
@@ -9032,8 +8700,6 @@
 	quest.730130CCF1CF5119.quest_desc: ["これらの Relics は &2オーバーワールド&r で見つけることができます！"]
 	quest.730130CCF1CF5119.title: "&2オーバーワールド"
 	quest.7305EE0F7D73C231.quest_desc: ["Blank Upgrades はすべての能力の基礎となります。能力はパッシブとアクティブの2種類に分かれています。\n\nパッシブ能力はプレイヤーの入力なしで機能しますが、アクティブ能力は設定メニューでプレイヤーが設定したキーバインドでトリガーされた場合にのみ機能し、使用時に耐久値/パワーを消費します。より高いティアの防具に装着すると、アクティブ能力のクールダウンが短縮され、パッシブ能力の効果が増大します。\n\n金床は JDT ツールと防具にアップグレードを適用するために使用されます。JDT ツールや防具にカーソルを合わせて Shift キーを押すと、有効なアップグレードが表示されます"]
-	quest.730AF9210F00018E.quest_desc: ["これはミノシュルームからのドロップです。スプリント中により多くのダメージを与えます"]
-	quest.730AF9210F00018E.title: "&bMinotaur Axe"
 	quest.730F2D3329C4FF88.quest_desc: ["&n発酵&r: \nグルコースなどの分子が嫌気的に分解される化学プロセスです。\n\n別名 &9水&r と時間で物を変化させる！\n\n発酵槽を使用するには、アイテムと液体を槽に入れ、Shift + 右クリックで閉じます。\n\nしばらくすると発酵するはずです！これが &eAlchemical Sulfur&r を &3Alchemical Niter&r に変える方法で、さらに多くのアイテムに変換できます！"]
 	quest.730F2D3329C4FF88.title: "発酵槽"
 	quest.7310BBC4A90EDA9D.quest_desc: ["&eポータブルQIOダッシュボード&rを使用すると、どこからでも&e&lQIOシステム&rを表示できます！ \\n\\n&eアイテム&rを右クリックしてあなたのものにします！ \\n\\n今度はそれを右クリックして、&e&lQIOシステム&rにネットワーク周波数を設定できます。 \\n\\nブーム、&eQIOダッシュボード&rができることすべてを、この小さな友達でできます！"]
@@ -9161,9 +8827,6 @@
 	quest.7503823ACDDB0491.quest_desc: ["これと&a迷信の帽子&rで必要なラッキーチャームがすべて手に入ります！\n&2ラッキースカーフ&rはツルハシに幸運レベルを1追加してくれます"]
 	quest.7503823ACDDB0491.quest_subtitle: "スカーフ（ネックレス）"
 	quest.7503823ACDDB0491.title: "&2ラッキースカーフ&r"
-	quest.7509E4093010EA4C.quest_desc: ["雪の女王からドロップされ、この弓はターゲットにホーミングする矢を撃ちます。もう外れません！"]
-	quest.7509E4093010EA4C.quest_subtitle: "狙いが下手？"
-	quest.7509E4093010EA4C.title: "&aSeeker Bow"
 	quest.750B6316267CF574.quest_desc: ["巣箱が空で暗闇にある時、小さなミツバチの訪問者、スケルトンミツバチが現れるかもしれません。\n\nその新しい訪問者に&8ウィザーローズ&rを与えると、&8ウィザードミツバチ&rになります"]
 	quest.750B6316267CF574.title: "&8Withered Comb Block"
 	quest.752DD0BF36B70D88.quest_desc: ["通常の &2&lMinecraft&r では、かまどの処理速度が十分ではありません。MOD入りではどうなると思いますか！？\n\nありがたいことに &7&lIron Furnaces&r が大幅な速度アップを実現してくれます！\n\nまた、&c&lGenerator Galore&r と一緒にクエストページもあります"]
@@ -9436,8 +9099,6 @@
 		"これにて cupronickel EBF を使用してこれを溶かし、ステンレス鋼の熱いインゴットにすることができます。"
 	]
 	quest.78CCD8075249E2B7.quest_subtitle: "マグマティック + 水"
-	quest.78CE2ECEF0B651DA.quest_desc: ["オーロラパレスで見つかり、この剣で攻撃された敵は10秒間凍結されます"]
-	quest.78CE2ECEF0B651DA.title: "&3氷の剣"
 	quest.78D1C97A542133D8.quest_desc: [
 		"Augment は Iron Furnace のアップグレードです！"
 		""
@@ -9660,12 +9321,6 @@
 	quest.7B40A9DAA119DE59.title: "メンリルミツバチ"
 	quest.7B447E986493AD6B.quest_desc: ["&7クレオソート オイル&rは&lコークス炉&rの副産物です。\n\nその主な用途は、&8&lIE&rの重要な建材である Treated Wood の作成です。\n\n後で別の液体にも必要になりますが、その時が来たら考えましょう"]
 	quest.7B447E986493AD6B.title: "&7クレオソート オイル"
-	quest.7B4A687EB505C2FF.quest_desc: [
-		"&9カーミナイトビルダー&rは、レッドストーン信号で動力を供給されると、信号が来た方向に一時的なブロックを生成します"
-		""
-		"&6カーミナイトリアクター&rは、近くの黒曜石とネザーラックを偽の金と偽のダイアモンドに変換します。短時間後、近くのブロックを吸い込んで爆発し、その周囲にカーミナイトガストリングを生成します"
-	]
-	quest.7B4A687EB505C2FF.title: "&cカーミナイトビルダーとリアクター"
 	quest.7B4AAC741F0A6073.quest_desc: [
 		"すべてのリアクターには &9リアクターコントロールロッド&r と &9燃料棒&r が必要です。これらはリアクターに燃料が挿入される方法を制御します"
 		""
@@ -9819,8 +9474,6 @@
 	quest.7D086BC5AC152E27.quest_desc: ["&cサイレン&rは死亡時に&3プリズマリンシャード&f、&3プリズマリンクリスタル&f、そして...&b光る鱗&r！！！をドロップします。\\n\\n&b光る鱗&rは以下のようなアイテムのクラフトに使用できます：&9タイドガーディアンアーマー&f、&cサイレンフルート&f、&9水中呼吸のポーション&r。\\n\\nこれらが豊富に入手できるのは嬉しいですね！"]
 	quest.7D086BC5AC152E27.title: "&b光る鱗"
 	quest.7D0AE6FCB0996218.quest_subtitle: "Teak + Ipe"
-	quest.7D1A27CBF1508712.quest_desc: ["&3雪の女王&rは Glacier バイオーム内の&bオーロラパレス&rに住んでいます。\n\nGlacier バイオームに入るには Alpha Yeti を倒す必要があります。\n\n倒すと、トロフィーを含む大量の戦利品をドロップします！"]
-	quest.7D1A27CBF1508712.title: "&3雪の女王&eトロフィー"
 	quest.7D1D2A4E07E98709.quest_desc: ["ブロックを破壊するためにツールを必要とするシンプルなブロックブレイカーです"]
 	quest.7D279FC39DA5C630.quest_desc: ["&c三酸化硫黄&rはまだ終わっていません！さらに処理するには水蒸気が必要です。 \\n\\n水蒸気を得るには&c&lロータリー&b凝縮器&rを使用して&9水&rを水蒸気に変換できます！ \\nさらに&c注入&r！水蒸気と&c三酸化硫黄&rを組み合わせて&a硫酸&rを作ります。 \\n\\nまあ、今は酸になりましたが...正しいものではありません... \\n\\nそうそう、鉱石の採掘から得られる&dフッ化物&rが必要です。そして、&3&l化学溶解チャンバー&rを使用して&a硫酸&rを&dフッ化物&rで希釈し、ついに&7フッ化水素酸&rを得ます！"]
 	quest.7D279FC39DA5C630.title: "&c三酸化硫黄&rから&7フッ化水素酸&rへ"
@@ -10011,8 +9664,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_priest.png width:100 height:200 align:center}"
 	]
 	quest.7F85669FEA41CD97.title: "&6&l司祭"
-	quest.7F8B6D5F360D985A.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_fiery.png width:100 height:150 align:center}"]
-	quest.7F8B6D5F360D985A.title: "&e炎の"
 	quest.7F8DEDD0A54D1E11.quest_desc: ["ドロッパーは何をするのでしょう？\n多分、アイテムを落とすのでしょう...\n\nバッファー内のアイテムは地面に落とされます。\n\nBotaniaのようなものと組み合わせると便利かもしれません！"]
 	quest.7F8E50FA436DB4E6.quest_desc: ["&n&5チェーンドライブ&rは、触れている限りどの方向にでも他のチェーンドライブとリンクできます。回転を横方向に伝達します"]
 	quest.7F8E50FA436DB4E6.title: "&dケース入りチェーンドライブ"
@@ -10026,8 +9677,6 @@
 	quest.7FB12EC3A5888123.quest_desc: ["&3チューブジャンクション&rを使用すると、圧力チューブをより多くの方向に移動させることができ、圧力の輸送をより細かく制御できます"]
 	quest.7FB12EC3A5888123.quest_subtitle: "いいえ、こっちです！"
 	quest.7FBB431AC055FE93.quest_desc: ["Soulit Spectator は Trapped Soul と Nightfal Spider Eye で作成されます。\n\nTom Clancy's Splinter Cell の Sticky Camera のように動作します。右クリックで Spectator を送り出し、しばらくするとその視点から見ることができます。自分自身も見ることができます！\n\n途中で終了することはできないので、使用する際は注意が必要です。また、耐久値とクールダウンがあります"]
-	quest.7FBC64E6408D8D7F.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_knightmetal.png width:100 height:150 align:center}"]
-	quest.7FBC64E6408D8D7F.title: "&7Knightmetal"
 	quest.7FC54AF87CBDD222.quest_desc: [
 		"&5Ancient Battlegrounds&r は過去の一部に過ぎません。\n\n何が起こったのか誰にもわかりません。\n\n誰が誰と戦ったのかもわかりません。今残っているのは壁の一部と、これらの &5Piles of Armor&r だけです。ツルハシで採掘して拾い集めましょう"
 		"{image:atm:textures/questpics/iron_spells/spells_battleground.png width:200 height:100 align:center}"
@@ -10046,7 +9695,6 @@
 	reward_table.04285B94275AB879.title: "Powah: Rods と Cables"
 	reward_table.047C4C58EC06DBF3.title: "Powah: Hardened"
 	reward_table.06C4634E81851A6C.title: "報酬: 一般"
-	reward_table.08F142CC52B97FF5.title: "Twilight Forest: 報酬"
 	reward_table.0A18991D9745743A.title: "AE2: 基本報酬"
 	reward_table.0A4D0C6441DBF319.title: "Immersive: 資源"
 	reward_table.0C83C7A93ED80A36.title: "Nature's Aura: 報酬"

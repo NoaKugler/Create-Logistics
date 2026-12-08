@@ -3,8 +3,6 @@
 	quest.004D61425172324F.quest_subtitle: "12"
 	quest.004D61425172324F.title: "&8锁链盔甲"
 	quest.04B31A600004F7CB.quest_desc: ["该任务由&6AllTheMods团队&r或&2社区贡献者&r编写，用于AllTheMods整合包。\\n\\n由于所有&6AllTheMods&r整合包均采用&e保留所有权利&r许可，未经明确许可，此任务不得在任何非&6AllTheMods团队&r发布的公开整合包中使用。\\n\\n此任务已被 intentionally 隐藏，如果你能看到它，说明你正处于编辑模式。"]
-	quest.055CCAE237DF3EEF.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_ironwood.png width:100 height:150 align:center}"]
-	quest.055CCAE237DF3EEF.title: "&8铁木"
 	quest.05B5E640F1B68A28.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_golem.png width:100 height:150 align:center}"]
 	quest.05B5E640F1B68A28.title: "&3傀儡钢&r"
 	quest.074EC1E636CD6605.quest_desc: ["&c下界合金盔甲&r是&l&2原版&r中最顶级的护甲。它拥有与&b钻石甲&r相同的护甲值，但具有更高的盔甲韧性。\\n\\n这可能是因为你需要&b钻石甲&r才能合成它！"]
@@ -31,11 +29,6 @@
 	quest.13517D17E6BF015F.quest_desc: ["使用&b钻石盔甲&r和一些&a下级精华物品&r，我们可以合成&a下级精华盔甲&r！\\n\\n它们还可以通过匠魂改造进行升级！"]
 	quest.13517D17E6BF015F.quest_subtitle: "21"
 	quest.13517D17E6BF015F.title: "&a下级精华盔甲"
-	quest.140DF670162C68DA.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_steeleaf.png width:100 height:150 align:center}"]
-	quest.140DF670162C68DA.title: "&a钢叶"
-	quest.1452D9CF827782B5.quest_desc: ["极地装备由极地毛皮制成。极地毛皮由寒冬狼和雪怪掉落！\\n\\n不，这两种生物都无法被剪毛。\\n\\n此装备可以像&7皮革甲&r一样进行染色！"]
-	quest.1452D9CF827782B5.quest_subtitle: "16"
-	quest.1452D9CF827782B5.title: "&f极地装备"
 	quest.15978093237448FE.quest_desc: ["当我们可以将&c下界合金&r升级为&3监守者盔甲&r时，为什么还要升级到&6Allthemodium&r或其他任何东西呢！\\n\\n不过，你需要一些监守者的掉落物才能制作它！"]
 	quest.15978093237448FE.quest_subtitle: "24"
 	quest.15978093237448FE.title: "&3监守者盔甲"
@@ -54,8 +47,6 @@
 	quest.1CC627D3FB348C89.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_shaper.png width:100 height:150 align:center}"]
 	quest.1CC627D3FB348C89.quest_subtitle: "古迹废墟"
 	quest.1CC627D3FB348C89.title: "塑造盔甲纹饰"
-	quest.1D23F53C585185B7.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_naga.png width:100 height:150 align:center}"]
-	quest.1D23F53C585185B7.title: "&2娜迦鳞片"
 	quest.1D27EE427ECFD6CE.quest_desc: ["&c中级精华&r的升级版本。"]
 	quest.1D27EE427ECFD6CE.quest_subtitle: "27"
 	quest.1D27EE427ECFD6CE.title: "&9高级精华盔甲"
@@ -108,15 +99,6 @@
 	quest.2EAA6BE598C83F24.quest_desc: ["&d&l元素魔艺&r &3水之盔甲&r！"]
 	quest.2EAA6BE598C83F24.quest_subtitle: "15"
 	quest.2EAA6BE598C83F24.title: "&3碧水法师套装"
-	quest.3061B67330367CE2.quest_desc: ["如果你以某种方式杀死了九头蛇或暮初恶魂，那么你将获得&4炽热之泪/血液&r，两者都有效！\\n\\n现在你可以制作&4炽铁盔甲&r，通过使用任何一种&4炽热之泪&r升级你的铁甲。\\n\\n现在你的盔甲比&c下界合金&r更强，任何不幸击中你的人都会被点燃！"]
-	quest.3061B67330367CE2.quest_subtitle: "24"
-	quest.3061B67330367CE2.title: "&4炽铁盔甲"
-	quest.30A61E1A1EFA81E6.quest_desc: ["&2钢叶&r在技术上是锭，可在&9&l暮色森林&r的箱子中找到。\\n盔甲的每个部件都提供不同的附魔效果！"]
-	quest.30A61E1A1EFA81E6.quest_subtitle: "20"
-	quest.30A61E1A1EFA81E6.title: "&2钢叶盔甲"
-	quest.3215A3D706CECCEF.quest_desc: ["通过结合一些活根、一个铁锭和一个&e金粒&r，你可以合成&7铁木&r！\\n\\n听起来你需要斧头和镐来获取一些。\\n\\n所有的&7铁木盔甲&r都自带一级保护附魔！"]
-	quest.3215A3D706CECCEF.quest_subtitle: "16"
-	quest.3215A3D706CECCEF.title: "&7铁木盔甲"
 	quest.3260EDAD3A619479.quest_desc: ["&5天赐矿石&r可在&5&l永恒星光&r的流星雨期间找到。小的陨石在撞击时破碎，你需要等待大陨石！\\n\\n或者叫陨星？它们有什么区别？"]
 	quest.3260EDAD3A619479.quest_subtitle: "14"
 	quest.3260EDAD3A619479.title: "&5天赐盔甲"
@@ -206,9 +188,6 @@
 	quest.50B127137AA9E660.quest_desc: ["终于&6铜&r有了真正的用途！"]
 	quest.50B127137AA9E660.quest_subtitle: "13"
 	quest.50B127137AA9E660.title: "&6铜盔甲"
-	quest.52A29269A23F85B3.quest_desc: ["&9雪怪套装&r需要雪怪首领毛皮，你猜对了！只有雪怪首领才会掉落。\\n\\n至少这套装备可以通过寒冷效果减缓敌人的速度！"]
-	quest.52A29269A23F85B3.quest_subtitle: "20"
-	quest.52A29269A23F85B3.title: "&9雪怪套装"
 	quest.52AFABA08674B6A8.quest_desc: ["&3振金盔甲&r，但增强了&d&l新生魔艺&r法术！"]
 	quest.52AFABA08674B6A8.quest_subtitle: "32"
 	quest.52AFABA08674B6A8.title: "&3振金秘术师装备"
@@ -231,8 +210,6 @@
 	quest.5DDC15AAFD2CAF47.title: "&b钻石盔甲"
 	quest.5E7CCDE9229A646A.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_allthemodium.png width:100 height:150 align:center}"]
 	quest.5E7CCDE9229A646A.title: "&6Allthemodium&r"
-	quest.606775701551F3EE.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_carminite.png width:100 height:150 align:center}"]
-	quest.606775701551F3EE.title: "&4砷铅铁"
 	quest.62161BDE9AAAA4BF.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_wayfinder.png width:100 height:150 align:center}"]
 	quest.62161BDE9AAAA4BF.quest_subtitle: "遗迹"
 	quest.62161BDE9AAAA4BF.title: "向导盔甲纹饰"
@@ -266,9 +243,6 @@
 	quest.6ED2CDD01659FD10.quest_desc: ["这套盔甲的护甲值与铁相同，但在韧性和击退抗性方面更优。"]
 	quest.6ED2CDD01659FD10.quest_subtitle: "15"
 	quest.6ED2CDD01659FD10.title: "&7压缩铁盔甲"
-	quest.6F335B4F3FD660E7.quest_desc: ["获取这些可不是件轻松事。\\n\\n你需要&a骑士金属锭&r，通过熔炼&a装甲碎片堆&r获得。\\n\\n&a装甲碎片堆&r由9个&a装甲碎片&r合成得到。\\n\\n&a装甲碎片&r由&l&9暮色森林&r的哥布林掉落，头盔蟹偶尔也会掉落。"]
-	quest.6F335B4F3FD660E7.quest_subtitle: "20"
-	quest.6F335B4F3FD660E7.title: "&a骑士金属盔甲"
 	quest.6F76DA3BBAE8337B.quest_desc: ["我们能从&6&lAllthemodium&r获得的最好盔甲，&5难得素&r！\\n\\n现在拥有100%击退抗性和全方位的更高属性！\\n\\n并且需要&3振金盔甲&r来制作。"]
 	quest.6F76DA3BBAE8337B.quest_subtitle: "40"
 	quest.6F76DA3BBAE8337B.title: "&5难得素盔甲"
@@ -297,10 +271,6 @@
 	quest.7C1D407CF67786F6.title: "&f气岚法师套装"
 	quest.7F11ABFB2E21B7E4.quest_desc: ["盔甲是&l&2Minecraft&r中非常重要的一部分，它能保护你免受伤害。\\n\\n不同的盔甲部件提供不同的护甲值。这决定了盔甲的效果，越多越好！\\n\\n大多数盔甲都可以通过盔甲纹饰来改变外观进行装饰，使用一件带有盔甲纹饰的盔甲和一个用于染色的物品即可改变外观！"]
 	quest.7F11ABFB2E21B7E4.title: "&l&b基础盔甲&r"
-	quest.7F8B6D5F360D985A.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_fiery.png width:100 height:150 align:center}"]
-	quest.7F8B6D5F360D985A.title: "&e炽铁"
-	quest.7FBC64E6408D8D7F.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_knightmetal.png width:100 height:150 align:center}"]
-	quest.7FBC64E6408D8D7F.title: "&7骑士金属"
 	task.4BDF268861CA744F.title: "保留所有权利"
 	task.57895147416291FE.title: "保留所有权利"
 }

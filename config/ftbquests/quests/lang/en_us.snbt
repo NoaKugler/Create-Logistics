@@ -54,7 +54,6 @@
 	chapter.73180B829B960E63.title: "Generators N Furnaces"
 	chapter.732824E03978A934.title: "&aChapter 1&r: &bThe Beginning"
 	chapter.76DF5FAA7961E5E7.title: "Iron's Spells 'n Spellbooks"
-	chapter.7732CF7AAA63DB3A.title: "The Twilight Forest"
 	chapter.792AD692F1468B1F.chapter_subtitle: ["Plus Star Automation!"]
 	chapter.792AD692F1468B1F.title: "&aChapter 4&r: &dCreative"
 	chapter.7A72E12C3839D165.title: "Nature's Aura"
@@ -200,8 +199,6 @@
 	quest.010607466D565B53.quest_desc: ["Like get in touch with Mother Nature man. \\n\\nWith &aRooted Boots&r nature is your Bestfriend! When standing on Grass you will Regenerate Hearts. Also when you Eat Food when standing on Grass it will act as if you Bonemealed it."]
 	quest.010607466D565B53.quest_subtitle: "Feet"
 	quest.010607466D565B53.title: "&aRooted Boots"
-	quest.0107D516E038E0DB.quest_desc: ["The &eLich Tower&r is home to the &eLich&r! The fight has 3 phases:\\n\\nPhase 1: The &eLich&r surrounds himself in shields, and attacks you with &5Ender Pearls&r that shoot out like Ghast fireballs. Reflect them back to the &eLich&r to break his shields! As his shields break, he'll send out duplicates to distract you.\\n\\nPhase 2: The &eLich&r switches scepters to summon Zombies to help him in the fight. With his defenses down, you will be able to melee him!\\n\\nPhase 3: Once all of the charges are spent on his Scepter, he will switch to a &eGolden Sword&r and go berserk. Kill him fast!"]
-	quest.0107D516E038E0DB.title: "&eBring out your Dead"
 	quest.0108F3EFDFD6DFD0.quest_desc: ["The Storage Link allows you to connect multiple storages that are not attached to a Storage Controller or any blocks that are connected to it.\\n\\nSo its a way to wirelessly connect a \"multiblock\" of storages without needing to right-click each one of them.\\n\\n14 blocks of range still applies."]
 	quest.010A970FC91BD617.quest_subtitle: "Made in Alloy Smelter"
 	quest.010A970FC91BD617.title: "Soularium Bee"
@@ -225,8 +222,6 @@
 	quest.0152938EE5651409.quest_desc: ["This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks.\\n\\nAs all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission.\\n\\nThis quest is intentionally hidden, if you're seeing this, you're in editing mode."]
 	quest.01612963DBBAC9A1.quest_desc: ["Hopefully this should protect you."]
 	quest.01612963DBBAC9A1.title: "Chaotic Chestplate"
-	quest.01748C2CD9C97523.quest_desc: ["&cReappearing Blocks&r are like really cool doors. Once right-clicked, they'll disappear for a short time.\\n\\n&cVanishing Blocks&r will disappear when right-clicked, but they don't come back."]
-	quest.01748C2CD9C97523.title: "&cReappearing \\& Vanishing Blocks"
 	quest.019CA0E35F888222.quest_subtitle: "More Filtering Options"
 	quest.019CA0E35F888222.title: "&eAdvanced Restock Upgrade"
 	quest.019CC48531E7759B.quest_subtitle: "Made in Dragonsteel Forge"
@@ -420,8 +415,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_king.png width:100 height:200 align:center}"
 	]
 	quest.0436DF3308681913.title: "&4&lThe Dead King"
-	quest.04440BB2EFFD6DD9.quest_desc: ["In the depths of the Labyrinth Swamp is a giant &cMinoshroom&r.\\n\\nOnce defeated, it'll drop &eMeef Stroganoff&r. To unlock the next area, you must eat it."]
-	quest.04440BB2EFFD6DD9.title: "&cMighty Meef Stroganoff"
 	quest.0447551EF7FB171B.quest_desc: ["Don't need anymore processing, this isn't a &4Blood&r Test, it's just fuel! \\n\\nJust Pipe the &4Pedestal&r to the &c&lForge&r and watch the &4Blood&r flow in!"]
 	quest.0447551EF7FB171B.title: "&4Blood"
 	quest.0450060852F290CA.quest_desc: [
@@ -536,8 +529,6 @@
 	quest.0542FE108089A0A2.quest_desc: ["&l&6Theurgy&r is the art of using Magic for Alchemy! Or in our sense using Machines and Items to make more or different Items! \\n\\nLot's of the Machines that we need for &l&6Theurgy&r needs Copper so start there!"]
 	quest.0542FE108089A0A2.title: "&l&6Theurgy"
 	quest.054F3A0499F8A0D8.quest_subtitle: "Sweet Chestnut + Capoazu"
-	quest.055CCAE237DF3EEF.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_ironwood.png width:100 height:150 align:center}"]
-	quest.055CCAE237DF3EEF.title: "&8Ironwood"
 	quest.056E1E3B1ED14917.quest_subtitle: "Teak + Dark Oak"
 	quest.0573B6F1BE5110FD.quest_desc: ["&2&lMinecraft&r Bees are adorable but the limited things Honey gives us isn't enough to justify the work to get it. \\n\\nWell unless you can get just about anything from the Bees, then that'd be different!"]
 	quest.0573B6F1BE5110FD.title: "&e&lProductive Bees&r"
@@ -810,8 +801,6 @@
 	quest.097FDC136BC843A7.title: "&lWorld Tier: &6Summit"
 	quest.09830BB2A23E94B4.quest_desc: ["Some &5Machines&r will use &cChemicals&r especially to add to &eItems&r. Think, &9&lMetallurgic Infuser&r, &c&lChemical Injector&r, and &b&lPurifiers&r. \\n\\nThese will basically use less &cChemicals&r for the same Tasks! \\n\\nI can't promise it'll work with every &eItem&r and &5Machine&r. And no, I am not testing with every Machine!"]
 	quest.09830BB2A23E94B4.title: "&cChemical &8Upgrade"
-	quest.0990D6CEE042F44E.quest_desc: ["This map is a must have for the &9Twilight Forest&r.\\n\\nUsing a &eBlank Magic Map&r will give you a map that shows icons for nearby bosses and structures."]
-	quest.0990D6CEE042F44E.title: "&eMagic Map"
 	quest.09936F8FCEA72C5C.quest_desc: [
 		"The &aCart Assembler&r can be placed on tracks. Anything you build on top of it will be picked up by a &7Minecart&r if the &aAssembler&r has a &4Redstone signal&r."
 		""
@@ -873,8 +862,6 @@
 	quest.0A1D4228271DECA3.title: "&5Charm of Shrinking&r"
 	quest.0A1FBDA0C1314DE1.quest_desc: ["Attuned &bDiamond&r/&aEmeralds&r are &4Mahou&r batteries and you'll need lots of &4Mahou&r for getting &4&lMorgan&r. \\n\\nAttuned &bDiamonds&r hold 2000 &4Mahou&r and Attuned &aEmeralds&r hold 1000. \\n\\nYou'll need 5000 &4Mahou&r for the Ritual, so you might need a few!"]
 	quest.0A1FBDA0C1314DE1.title: "Enough &4Mahou&r? Probably!"
-	quest.0A207A437AF153AA.quest_desc: ["&2Phantom Armor&r has a chance of being found in &2Knight Phantom&r chests."]
-	quest.0A207A437AF153AA.title: "&2Phantom Armor"
 	quest.0A21773B773F34F8.quest_desc: ["Color is one of the most important parts of making a Build more lively! \\n\\nIt gives it life, personality, and color! \\n\\nStart with the Dyes!"]
 	quest.0A21773B773F34F8.title: "Colored Blocks"
 	quest.0A25276925EB0CBA.quest_desc: [
@@ -1219,7 +1206,6 @@
 	quest.0E8647B8EB4AAC41.title: "Pink Slime \\& Liquid Meat"
 	quest.0E9CE6241CDBC420.quest_desc: ["The &9Ranged Pump&r is so special it gets its own Mod! \\n\\nThe &9Pump&r will collect &9Water Sources&r beneath it and replace them with Stone. \\nIt does need Energy to work though, but it's worth it, it has a huge range! \\n\\nThe &9Water&r collected in it will need to be Piped out."]
 	quest.0E9CE6241CDBC420.title: "&l&9Ranged Pump"
-	quest.0E9DE6293DF611E1.quest_desc: ["Do you want to make the &aOverworld&r feel more like the &9Twilight Forest&r?\\n\\nYou can use this powder on animals in the Overworld to convert them into their &9Twilight Forest&r variants.\\n\\nYou can find this in dungeon chests in the &9Twilight Forest&r."]
 	quest.0EA327E405EDFF02.quest_desc: ["&#9C6C35Acetylene&r mixed with &#DEAB6DHydroChloric Acid&r will give you &#F783F3Vinyl Chloride&r."]
 	quest.0EA9E52B67B533DF.quest_desc: ["When Rubber is smelted it turns into Plastic, which is the main resource in Industrial Foregoing."]
 	quest.0EADCEA9AB001FC7.quest_desc: [
@@ -1239,9 +1225,6 @@
 	quest.0ED11FCF6298CE85.quest_desc: ["&e&lIron's Spells&r &4Blood Armor&r!"]
 	quest.0ED11FCF6298CE85.quest_subtitle: "20"
 	quest.0ED11FCF6298CE85.title: "&4Cultist Outfit"
-	quest.0ED7B25DC1AA767B.quest_desc: ["Within the &9Twilight Forest&r, there are loot chests that can give you rare saplings.\\n\\nCollect them all!"]
-	quest.0ED7B25DC1AA767B.quest_subtitle: "Growing Trees"
-	quest.0ED7B25DC1AA767B.title: "&aThe Real Final Boss"
 	quest.0EE0946240B41A00.quest_desc: ["&bIgnitium&r is an upgrade for Netherite. You'll need an &bIgnitium Upgrade&r which is Crafted, and an &bIgnitium Ingot&r which is dropped from the &b&lIgnis&r. \\n\\nThe &bIgnitium Helmet&r allows you to see clearly under Lava. \\n\\nThe &bIgnitium Chestplate&r can combined with an Elytra. \\n\\nThe &bIgnitium Leggings&r don't make us flame-proof, rather the Fires that are covering our bodies will go out quicker! \\nThe &bIgnitium Boots&r allow us to walk over Lava. Like Leather Boots over Powdered Snow, you can Hold Shift to lower into the Lava."]
 	quest.0EE0946240B41A00.title: "&bIgnitium Armor"
 	quest.0EED5D755D2C866A.quest_desc: ["&d&lEnder&r is used for taking all the powers of &dEndermen&r and the &dEnder Dragon&r, and of course using it for ourselves. &dTeleporting&r, &dFireballs&r, and &dDragon's Breath&r are only a few of these! \\n\\n&d&lEnder's&r Focus Material is the &dEnder Pearls&r. \\n\\nAnd its &dScrolls&r are &5Purple&r with &dPink&r text."]
@@ -1416,8 +1399,6 @@
 		"{image:atm:textures/questpics/allthemodium/all_city.png width:200 height:100 align:center}"
 	]
 	quest.111E4ACF7D570EE8.title: "Ancient City"
-	quest.111F2EE85FB0A455.quest_desc: ["Using the &cFiery Blood&r from the Hydra, you can make a couple of tools.\\n\\nThe Fiery Sword comes with Fire Aspect II.\\n\\nThe Fiery Pickaxe comes with auto-smelt."]
-	quest.111F2EE85FB0A455.title: "&cFiery Tools"
 	quest.11374A3B5BD644F5.quest_desc: ["&lIndustrial Foregoing&r is a Tech Mod with tons of Machines and Tools. All following the same Color Code! \\n\\nYou'll need to start with Rubber and yes there is a Quest page for it!"]
 	quest.11374A3B5BD644F5.title: "&lIndustrial Foregoing"
 	quest.114D668C691A2BDF.quest_subtitle: "Ashy Mining + Crystalline"
@@ -1682,8 +1663,6 @@
 		"Any added enchantments significantly increase the amount of energy used by the plane every time a block is broken. Enchanting the plane with &eEfficiency&f will decrease the overall energy use incurred by all other enchantments, while the &eUnbreaking&f enchantment gives the plane the chance to only use any energy sometimes, similarly to Unbreaking on regular tools."
 	]
 	quest.140DE53DC0FCD9F4.quest_subtitle: "GET IN"
-	quest.140DF670162C68DA.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_steeleaf.png width:100 height:150 align:center}"]
-	quest.140DF670162C68DA.title: "&aSteeleaf"
 	quest.141D68BAD039784B.quest_desc: ["Our &6&lThermoelectric Boiler&r can be used to get &6Superheated Sodium&r and &9Water&r and recycle it into Sodium and Steam! \\n\\nBut how do we get our &6Superheated Sodium&r and &9Water&r into the &6&lBoiler&r? \\n\\nWith &6Boiler Ports&r! We'll need to use a &3Configurator&r on them to change the &6Ports&r configs though. \\n\\nOur &6Superheated Sodium&r and &9Water&r will be added in through Input &6Ports&r (separate Input &6Ports&r). \\n\\nThe cooled down Sodium, will be taken out through an Output &6Port&r. And Steam gets its very own Steam Output &6Port&r!"]
 	quest.141D68BAD039784B.title: "&6Boiler Ports"
 	quest.1427B3AB09510D20.quest_desc: ["Craft together your Unassmbled PCB with 2 Capacitors and 2 Transistors to get yourself a &3Finished PCB&r."]
@@ -1698,9 +1677,6 @@
 	]
 	quest.144BB025516E0994.title: "&3Vibranium Ingot&r"
 	quest.144ECED643031A9A.quest_desc: ["Glowing Mushrooms are huge Mushroom plants you can find in the Scarlet Forests! \\n\\nThey function just like Brown or Red Mushrooms just these ones Glow much brighter! \\n\\n(If you didn't know Brown and Red Mushrooms actually emit a Light Source level of 1)."]
-	quest.1452D9CF827782B5.quest_desc: ["Arctic Gear is made with Arctic Fur. Arctic Fur is dropped from Winter Wolves and Yetis! \\n\\nNo, you can't shear either of them. \\n\\nThe Gear can be dyed like &7Leather Armor&r!"]
-	quest.1452D9CF827782B5.quest_subtitle: "16"
-	quest.1452D9CF827782B5.title: "&fArctic Gear"
 	quest.145C8235BCCB9BA8.quest_desc: [
 		"If we want to collect all of the Chalks, we'll need to summon and kill aa not-so friendly &cAfrit&r."
 		""
@@ -1713,7 +1689,6 @@
 	quest.145E7D1A88B83DDD.title: "&9Scarf of Invisibility&r"
 	quest.14623D25561BA61B.quest_desc: ["Mostly for the Catcher."]
 	quest.14623D25561BA61B.quest_subtitle: "Increases the Range of a Machine"
-	quest.1464D45C474464DB.quest_subtitle: "A Glorified Leafblower"
 	quest.146AF0937D9C63DE.quest_desc: ["Hold a Bow in your off hand and the &7Scroll of Strengthening&r in your main and hold Right Click."]
 	quest.146AF0937D9C63DE.title: "Strong Bow"
 	quest.148A33CC36B2563A.quest_desc: ["The &dDraconic Shelf&r is the last Shelf we'll need for perfect set up. \\n\\nIt might only give &aEterna&r but it has the max &aEterna&r of &a100&r. \\n\\nTo Craft it we'll need 5 &3Ender Pearls&r and a &dDragon Head&r. That is what makes it &dDraconic&r! \\n\\nTo get them you can either use &a&lMA&r or find them on &dEnd Ships&r. &dEnd Ships&r are Structures in &d&lThe End&r, on the bow (front) is the &dDragon Head&r. "]
@@ -1746,8 +1721,6 @@
 		"This machine is also required for Quantum related recipes in Advanced AE."
 	]
 	quest.14FC9E4A3C80C0AE.title: "Reaction Efficency: The Reaction Chamber"
-	quest.15006CF73F8CAB7C.quest_desc: ["Just like the &cCharm of Life I&r, the &eCharm of Life II&r is consumed to prevent your death. When consumed, you'll regen all of your health and be given Regen IV, Resistance, and Fire Resistance for 30 seconds.\\n\\nThese can be crafted with 4 &cCharms of Life I&r."]
-	quest.15006CF73F8CAB7C.title: "&eCharm of Life II"
 	quest.15007DCAF701B361.quest_desc: ["Charges other pressurizable items in your inventory from the chestplate's storage."]
 	quest.15007DCAF701B361.quest_subtitle: "Max: 6"
 	quest.150FB369BEFFCBBF.quest_subtitle: "Molten Lumium over Silver/Tin Bee Spawn Egg"
@@ -1857,8 +1830,6 @@
 	quest.166D2A191871F80E.title: "Draconic Pickaxe"
 	quest.167E1474644C9908.quest_desc: ["The Quartz makes whatever the other item does, it does the opposite for the Spawner. With Quartz in your offhand and the other Spawner Modification item in your main it will do the opposite of its role. With Quartz and Blaze Rods instead of increasing Spawn Range it will decrease it. With Quartz and Ghast Tears it'll decrease Max Entities."]
 	quest.167E1474644C9908.title: "Opposite Day"
-	quest.1682CED78D9D4BA7.quest_desc: ["&9&lTwilight Forest&r is one of the most well known and recognized Mods, and for good reason. It has practically defined Adventure Mods! \\n\\nTo get there simply have a 2x2 pool of Water, surround it with Flowers, and drop a Diamond into it! \\n\\nThen, your Portal shall open up, and you can enter the &l&9Twilight Forest&r. \\n\\nHere you'll need to follow a strict order of Bosses to kill and progress!"]
-	quest.1682CED78D9D4BA7.title: "&9&lTwilight Forest"
 	quest.1684D52FDAAC894B.quest_desc: ["Remember that Not-An-Ore-Doctor fella? The Washing Factory fills in for him, to handle the Raw Ore Meat from the Washing Factory, turning it into Fermented Ore Meat. This machine has 4 modes.\\n\\n1. 2x ore processing rate, 5 seconds to process.\\n2. 3x ore processing rate, 45 seconds to process.\\n3. 4x ore processing rate, 120 seconds to process. Uses &#FF69B4Pink Slime&r as a catalyst.\\n4. 5x ore processing rate, 300 seconds to process. Uses &bEther Gas&r as a catalyst."]
 	quest.1684D52FDAAC894B.quest_subtitle: "Ore Processing: Step 2"
 	quest.1697CC05D08B388D.quest_subtitle: "Yummy Fried Chicken!"
@@ -2396,8 +2367,6 @@
 	quest.1D1ABA9BD978E8A1.quest_subtitle: "Citron + Wild Cherry"
 	quest.1D1FAA2F86695781.quest_desc: ["For &l&2Frontier&r the Rarity of &eAffixes&r didn't matter, but now for &l&eAscent&r you'll need everything being &aUncommon&r or better. \\n\\nYou'll also need to kill an &4Invader&r aka an &6&lApothic&r Boss, to upgrade your &lWorld Tier&r. The Rarity of &4Boss&r doesn't matter! \\n\\n&eAffixes&r will only stay up to &5Epic&r but now &9Rare&r is more common than the rest. We can also get &6Mythic&r &aGems&r... just only with Lady Luck's Favor! \\n\\nSpeaking of Luck, our Luck will increase to 30% and Experience will jump to 55%. \\n\\n&4Monsters&r in return will now have 8 Armor Points and 5 Armor Pierce."]
 	quest.1D1FAA2F86695781.title: "&lWorld Tier: &eAscent"
-	quest.1D23F53C585185B7.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_naga.png width:100 height:150 align:center}"]
-	quest.1D23F53C585185B7.title: "&2Naga Scales"
 	quest.1D2700821045CCF2.title: "&565536k Storage Part"
 	quest.1D27EE427ECFD6CE.quest_desc: ["Upgraded version of &cTertium&r."]
 	quest.1D27EE427ECFD6CE.quest_subtitle: "27"
@@ -2595,8 +2564,6 @@
 		"- Ground Stomp"
 		"- Negate Fall Damage"
 	]
-	quest.1FF5906DF721D091.quest_desc: ["The &2Hyrda&r drops &cFiery Blood&r that can be used to craft &cFiery Armor&r.\\n\\nWhen wearing the full set, enemies that attack you will be set on fire for 10 seconds."]
-	quest.1FF5906DF721D091.title: "&cFiery Armor"
 	quest.1FF82E21F1C0C73B.quest_subtitle: "Tier: &c5"
 	quest.1FFA1DA6A5EA4E70.quest_desc: [
 		"Valid Upgrades:"
@@ -2632,8 +2599,6 @@
 	quest.202B1F54D3F06DAB.title: "&5Insanium"
 	quest.203C91B992BA8CF9.quest_desc: ["In order to remake the &6&lATM Star&r we'll need an Infused &dPatrick &aStar&r, which also needs a &dPatrick &aStar&r for it. Both are made via &6&lRunic Star Altar&r. \\n\\nThe other items needed to make Infused &dPatrick &aStar&r are the 4 &5Mending Books&r and &dInfused Dragon's Breath&r which are obtained through &5&lRunic Enchanting&r. \\n\\n&6Star Shards&r which we get from our Bees! \\n\\nAnd Alloy Ingots: &3Vibranium&f-&6Allthemodium&r, &5Unobtainium&f-&6Allthemodium&r, and &5Unobtainium&f-&3Vibranium&r Ingots. \\n\\nAll three are crafted in their own unique ways described in the &6&lAllthemodium&r chapter! \\n\\nThrow all of these into a &6&lRunic Star Altar&r, plus 85MFE, and we'll get our Infused &dPatrick &aStar&r!"]
 	quest.203C91B992BA8CF9.title: "Infused &dPatrick &aStar"
-	quest.20436AFCC7E6855D.quest_desc: ["With Magic Beans and Uberous Soil, you'll want to look for a large cloud in the highland biomes.\\n\\nPlant the magic beans in the soil to grow a beanstalk all the way up. Here, you'll find the Giants.\\n\\nYou'll need to kill the Miner Giant and get their pickaxe to continue on."]
-	quest.20436AFCC7E6855D.quest_subtitle: "The giants look like me, but are nothing LIKE me"
 	quest.204B969DA081056A.quest_desc: [
 		"These can spawn almost anywhere &2Vanilla&r Hostile Mobs spawn in. They aren't bosses, just more Enemies! \\n\\nThey have 25 Points of &cHealth&r and have mulitple attacks: &aFangs&r from the ground like what &aEvokers&r do and a &bSnowball&r they can shoot you with. \\n\\nThey can also summon Zombies and Skeletons to help fight you. These won't drop anything and spawn with Armor from the ground. \\n\\nThey will drop Arcane Essence on death along with sometimes a &3Scroll&r!"
 		"{image:atm:textures/questpics/iron_spells/spells_necromancer.png width:100 height:200 align:center}"
@@ -2696,9 +2661,6 @@
 	]
 	quest.211FD55DEB635A98.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_copper.png width:100 height:150 align:center}"]
 	quest.211FD55DEB635A98.title: "&6Copper&r"
-	quest.212EC1F41227184D.quest_desc: ["Do you want to be able to shoot Ender blasts like the &eLich&r? If so, the &9Scepter of Twilight&r is the scepter for you!.\\n\\nTo recharge, combine it with an &5Ender Pearl&r in a crafting grid."]
-	quest.212EC1F41227184D.quest_subtitle: "Shoots Ender Blasts"
-	quest.212EC1F41227184D.title: "&9Scepter of Twilight"
 	quest.212EF8601746C500.quest_desc: ["Buffs:\\n\\n - Absorption II (3:00)\\n - Speed II (3:00)\\n - Resistance II (3:00)\\n - Regeneration II (3:00)"]
 	quest.212EF8601746C500.title: "&9Imperium Apple"
 	quest.21398F45428CD1D1.quest_desc: ["&6Bloom Berries&r grow from &bGlowing Vines&r on the roof of the &bBlooming Caverns&r. \\n\\nWithin the &bGlowing Vines&r, &6Bloom Berries&r might spawn and will wait for you to pick them off the &bVine&r with Right Click! \\n\\nThis is the only Food Source in the &3&lOtherside&r."]
@@ -3043,8 +3005,6 @@
 	quest.2581B7D8E6C6E510.quest_subtitle: "Tier: &63"
 	quest.258B4890CF13D199.quest_desc: ["The &aMagehunter&r is a very weird Weapon to get. Weird as in the way to get it is very specific. \\n\\nTo get it, you'll need to go to the &aEvoker Fort&r and the &aVindicator&r on the 2nd Floor will have it. Kill him to get it. \\n\\nThe &aSword&r is a good Sword, doing 10 &4Hearts of Damage&r with normal Sword Speed. \\n\\nWhile Holding it you'll get a little &3Spell Resistance&r. Plus some might come with Enchants, mine did!"]
 	quest.258B4890CF13D199.title: "&aMagehunter"
-	quest.25906B43A198B72F.quest_desc: ["Knightmetal Armor&r can be crafted with Knightmetal Ingots and has a chance of being found in &2Knight Phantom&r chests."]
-	quest.25906B43A198B72F.title: "Knightmetal Armor"
 	quest.2598273041353196.quest_desc: ["When building the &aReprocessor&r, you will need at least one &eCollector&r and &9Waste Injector&r.\\n\\nThe &eReprocessor Collector&r must be placed in the center of the bottom face of the structure.\\n\\nThe &9Waste Injector&r must go in the center of the top face, which is where you'll pipe in or insert waste like &9Cyanite Ingots&r."]
 	quest.2598273041353196.title: "Importing Waste"
 	quest.25A3E30F722B38B6.quest_desc: ["Why are you surprised that &eGold&r is actually used in mods? You've seen it in real life it does plenty! Also opens up for more unique Generators that don't just take Furnace Fuel!"]
@@ -3258,8 +3218,6 @@
 	quest.29448D08C8777425.quest_desc: ["By tonight he'll be sleeping with the Fishes. \\n\\nThe &cAngler Hat&r helps you Lure Fish in and makes your chances at getting a Rare Drop higher!"]
 	quest.29448D08C8777425.quest_subtitle: "Head"
 	quest.29448D08C8777425.title: "&cAngler's Hat"
-	quest.2951B1D7080C5EF9.quest_desc: ["Using the &6Lamp of Cinders&r, you are able to break the Thorns in the Thornland Biome.\\n\\nGather some &cThorn Roses&r to continue on to the &2Final Plateau&r."]
-	quest.2951B1D7080C5EF9.title: "Every Thorn has its Rose"
 	quest.295C77EEC89000FC.quest_subtitle: "Generates Source from Mob Deaths and Animal Breeding"
 	quest.295EB6CFEC029AE2.quest_desc: ["Before you get here first you need an item that needs OP in it: Wyvern Bow, Chaotic Capacitor, Staff of Power whatever. Then you need an Energy Module in the item, that determines the OP storage in the item and that's what the item will use to power up. Once you have that, make and place the Energy Transfuser, get OP in it, then place your item into it! You'll know it's working when the OP in it lights up and moves."]
 	quest.295EB6CFEC029AE2.title: "Adding OP to items"
@@ -3332,9 +3290,6 @@
 	quest.2A032EC573B5316C.quest_desc: ["To get the &lWorld Tier: &2Frontier&r, you'll obviously need &9&lHaven&r done, but also need a few &eAffixed Items&r! \\n\\nHow many? You need a full set of &eAffixed Armor&r plus an &eAffixed Tool &for &eWeapon&r. \\n\\nNow &aUncommon&r &4Invaders &fand &aGems&r are most abundant, with the rest following in order: &8Common&r, &9Rare&r, and also &5Epic&r. \\n\\nThe Player with &lWorld Tier: &2Frontier&r will get a 35% Experience Boost plus 20% Luck! \\n\\nHey, not everything will be easy though, now &4Monsters&r will gain 4 Armor Points extra."]
 	quest.2A032EC573B5316C.title: "&lWorld Tier: &2Frontier"
 	quest.2A049419C78E96F4.quest_subtitle: "Tier: &a2"
-	quest.2A0B3C91D72E8B75.quest_desc: ["Small Yetis and Winter Wolves drop Arctic Fur, which can be used to make &6Arctic Armor&r."]
-	quest.2A0B3C91D72E8B75.quest_subtitle: "It's Dyable!"
-	quest.2A0B3C91D72E8B75.title: "&6Arctic Armor"
 	quest.2A196974431FCC42.quest_desc: ["The &cInfernal Forge&r is a drop from the &c&lNetherite Monstrosity&r and is technically not a weapon, it's a pickaxe! \\nIt can be used to mine up to Netherite Tier, so it can mine Allthemodium Ore. \\n\\nWhen right clicked it will attack in an AOE mode. Pounding the ground hitting everything close by. \\n\\n(It can be enchanted with Sword and Pickaxe enchantments!)"]
 	quest.2A196974431FCC42.title: "&cInfernal Forge"
 	quest.2A1BFB2E0F1F3312.quest_desc: ["&dEnd Rod&r does 10 Damage as well as hits Endermen. \\n&5Enderpearls&r won't hit Mobs, rather they will teleport you much farther when shot. \\n&3Trident&r acts like a normal &3Trident&r throw, dealing 8 Damage. \\n&cBlaze Rods&r deal 10 Damage and set the Mobs on Fire!"]
@@ -3503,8 +3458,6 @@
 	quest.2BD077EFE77B8EBB.title: "Zombie Variants"
 	quest.2BE538246C672689.quest_desc: ["Using a Foundry, pour &#9332D9Molten Unobtainium&r over an &#F2EB2EVibranium Bee Spawn Egg&r."]
 	quest.2BE538246C672689.title: "Unobtainium Bee"
-	quest.2BEBF66D7EA594FA.quest_desc: ["This is slightly stronger than &2Naga&r armor, and comes fully enchanted.\\n\\nYou can make these by finding &2Steeleaf&r within the &9Twilight Forest&r."]
-	quest.2BEBF66D7EA594FA.title: "&2Steeleaf Armor"
 	quest.2BF119DD5D977409.title: "Tier 2 Starlight Charger Catalyst"
 	quest.2C04B3BA507D5673.quest_desc: ["&bPatterns&f are what hold an encoded recipe to be fulfilled by a Pattern Provider. To encode a recipe onto a Pattern, the &bME Pattern Encoding Terminal&f must be used.\\n\\nPatterns can be set to hold either a regular &ecrafting&f recipe, which will require the use of a &eMolecular Assembler&f on the face of its Provider, or a more general '&eprocessing&f' recipe, wherein any input items can be sent out by the provider into some other machine block or specialised processing plant."]
 	quest.2C04B3BA507D5673.title: "Patterns"
@@ -3779,9 +3732,6 @@
 	quest.302E9BC711779A4A.title: "Preparing &aUranium"
 	quest.3054D016D2EF25FF.quest_subtitle: "Molten Electrum over Gold/Silver Bee Spawn Egg"
 	quest.3054D016D2EF25FF.title: "Electrum Bee"
-	quest.3061B67330367CE2.quest_desc: ["If you've somehow slain the Hydra or Ur-Ghast, then you'll have access to &4Fiery Tears/Blood&r, either work! \\n\\nNow you can make &4Fiery Armor&r, by upgrading your Iron Armor with either of the &4Fiery Vials&r. \\n\\nNow your Armor is stronger than &cNetherite&r and anyone unfortunate to hit you will be set ablaze!"]
-	quest.3061B67330367CE2.quest_subtitle: "24"
-	quest.3061B67330367CE2.title: "&4Fiery Armor"
 	quest.30700E99091B712A.quest_desc: ["The &cRegulator Upgrade&r allows you to maintain a certain amount of items within a block or machine. A great example of this is telling your network that you want to keep 64 Coal within a Furnace. You'd place the upgrade in an Exporter attached to a Furnace, then set it to 64. Your system will then try to keep the Furnace full of fuel!\\n\\nBut what if you need an item that is crafted? The &6Crafting Upgrade&r does exactly this. If you have the recipe inside of an Autocrafter, adding this upgrade to an interface will let it know to craft it if you run out.\\n\\nUsing our example from before, let's say we have a &aMystical Agriculture&r farm going and have Coal Essence. We can then put the Coal recipe in an Autocrafter connected to our system, then place this upgrade in the same Exporter that is keeping the Furnace fueled. If you run out of Coal in your system, the &6Crafting Upgrade&r allows your system to craft some more!"]
 	quest.30700E99091B712A.title: "&cRegulator Upgrade"
 	quest.309059DEDEE7AECD.quest_desc: ["Collects items on the ground and brings it back to it's nest."]
@@ -3793,9 +3743,6 @@
 	quest.30A238E87F013CBB.quest_desc: ["Bees have varying traits that can affect how they work, when they work, their aggression, and their likelihood to lose their stinger when they attack you. In these quests I will be going over the way to get the best traits possible, as well as how to use them.\\n\\nTo get these Gene Samples, check out the Bottler quest, which is a dependency of this one. To actually apply these Gene Samples to your bees, you will need to combine them with a Honey Treat in a crafting grid. All traits, except for Type, you can apply to your bees by feeding them the Honey Treat. Type works differently, and must instead be used with the Incubator to make a Spawn Egg of the respective bee."]
 	quest.30A238E87F013CBB.quest_subtitle: "To make the ultimate bee"
 	quest.30A238E87F013CBB.title: "Gene Samples"
-	quest.30A61E1A1EFA81E6.quest_desc: ["&2Steeleaf&r is, technically an Ingot, found within Chests in &9&lThe Twilight Forest&r. \\nEach part of the Armor gives a different Enchantment!"]
-	quest.30A61E1A1EFA81E6.quest_subtitle: "20"
-	quest.30A61E1A1EFA81E6.title: "&2Steeleaf Armor"
 	quest.30AC43222FF9B18A.quest_desc: ["&5Train Signals&r are used with &5Conductors&r who aren't Players. \\n\\nThey place just like &5Train Stations&f and &5Observers&r, but the way they are placed determines the Arrow placement. \\n\\nThe Arrows will restrict where &5Conductors&r can pass their &5Trains&r, if the Arrow is facing the opposite way, the &5Train&r won't pass. \\n\\nYou can add two Signals facing opposite directions to let &5Conductors&r pass wherever you want. \\n\\nWith a bunch of &5Signals&r we can make Stop Lights for &7Track&r intersections. Place the &5Signals&r to where there are Arrows on both sides of the intersection. \\n\\nThis will make it so &5Trains&r will stop if another &5Train&r is in the intersection. That prevents collisions which Derail &5Trains&r. Derailed &5Trains&r will need a Wrench to put them back on &7Track&r!"]
 	quest.30AC43222FF9B18A.title: "&5Train Signals"
 	quest.30AD7B15682E4D0E.quest_desc: ["A smart Sign which can store and display arbitrary amounts of text, scaled so the text always fits.\\n\\nRight-click with any Dye to recolor the tile, you can color the border and the background independentrly."]
@@ -3887,9 +3834,6 @@
 	quest.31B73D16C0199785.quest_desc: ["Throw the &5Refined Obsidian Dust&r into an &7&lOsmium Compressor&r and &7Compress &fsome &7Osmium&r into it! \\n\\nI think that's how the &7&lOsmium Compressor&r works... \\n\\nNow we'll have &5Refined Obsidian Ingots&r, these can be made into other &5Machines&r or even Tools and Armor!"]
 	quest.31B73D16C0199785.title: "&5Refined Obsidian"
 	quest.31BAC57972148E1F.quest_subtitle: "Tier: &a2"
-	quest.31BB7EB95CE73C1A.quest_desc: ["After defeating the &cUr-Ghast&r, you'll unlock the Snowy Forest biomes.\\n\\nThere are many creatures to fight, but to continue your progression, you'll need to kill the Alpha Yeti.\\n\\nYou can find the Alpha Yeti in a massive Yeti cave. Defeat it to move on."]
-	quest.31BB7EB95CE73C1A.quest_subtitle: "You had Snow idea"
-	quest.31BB7EB95CE73C1A.title: "To the Snow Biomes!"
 	quest.31BCE63F5E016323.quest_desc: ["The &3Solar Compressor&r generates Pressure by using sunlight, the warmer it gets, the more Pressure it will produce.\\n\\nHowever, be careful, if it gets too hot it will malfunction and you will need to repair it."]
 	quest.31BCE63F5E016323.quest_subtitle: "In the palm of my hand..."
 	quest.31BCE63F5E016323.title: "Pressure from the Sun"
@@ -3905,9 +3849,6 @@
 	quest.31FD9EA513E0D010.title: "&aWelcome to &cEvilCraft&r!"
 	quest.320EE52EB022FAD3.quest_desc: ["Now this is a fun one! \\n\\n&bFluid Outlets&r can be set to &9Input &bFluids&r, and then we can have it so it places those &bFluids&r as Source Blocks next to the &6Output&r Sides! \\n\\nThis means we can automate placing of &9Water&r, &cLava&r, or pretty much any &bFluids&r! "]
 	quest.320EE52EB022FAD3.title: "&bFluid Outlet"
-	quest.3215A3D706CECCEF.quest_desc: ["By combining some Liveroot, an Iron Ingot, and a &eGold Nugget&r you can craft &7Ironwood&r! \\n\\nSounds like you'll need an Axe and a Pickaxe to get some. \\n\\nAll of the &7Ironwood Armor&r come with a level of Protection for free!"]
-	quest.3215A3D706CECCEF.quest_subtitle: "16"
-	quest.3215A3D706CECCEF.title: "&7Ironwood Armor"
 	quest.321F16645640C462.quest_desc: ["Enderpearls are a fun way of travel! (Helpful for the Bumblezone, I wonder if we'll get a Quest chapter for that Mod!) But don't you hate that the Enderpearl gets consumed on use and takes 2 Hearts of damage with each use? \\n\\nWith &9Warp Drive&r that all goes away, clearly making Enderpearls the greatest transportation! Hunger gets consumed instead of the Enderpearl and no longer take damage from using an Enderpearl. When all Hunger Bars are depleted it will go back to consuming Enderpearls."]
 	quest.321F16645640C462.quest_subtitle: "Belt"
 	quest.321F16645640C462.title: "&9Warp Drive&r"
@@ -4013,9 +3954,6 @@
 	quest.334AB2ED426108C7.quest_subtitle: "Call it what you want, it grinds"
 	quest.33532408B21A5378.quest_desc: ["The Pitiful Generator generates a small amount of FE using burnable fuels like Coal."]
 	quest.33682F4B44950123.quest_desc: ["To gain further knowledge of spells, we'll need a specific type of magical wood! \\n\\nArchwood trees can be found in the overworld."]
-	quest.3371570F189DF994.quest_desc: ["The &6Scepter of Fortification&r summons shields around you for protection.\\n\\nTo recharge, combine with &6Golden Apples&r in a crafting grid."]
-	quest.3371570F189DF994.quest_subtitle: "Summons Shields"
-	quest.3371570F189DF994.title: "&6Scepter of Fortification"
 	quest.3371F9248D403664.title: "&l&cThe Nether Bounty:&r&e Wither Skeletons"
 	quest.33732EE8110A0911.quest_desc: ["The &8&lIE&r Dev forgot the &4&lMining Drill&r can also be used for Mining so last minute he put in Fortune III. \\n\\nThat being the Rock Softening Acid."]
 	quest.33816AF0E699F19F.quest_desc: ["This block will drain FE from any charged item."]
@@ -4124,8 +4062,6 @@
 	quest.3526D444F81AD6D9.quest_subtitle: "Meka-Tool"
 	quest.3526D444F81AD6D9.title: "&4Attack Amplification &7Unit"
 	quest.352A226915809E1B.quest_desc: ["The &#A57DE3Packer&r will now allow us to combine &#7DD2E3Stainless Steel&r, &#B37DE3Tungsten&r and &#E37DDBTitanium Ingot&r into a new &#3946E3Mixed Blastproof Ingot&r. "]
-	quest.3531B28F14CF72A2.quest_desc: ["The first boss you'll have to kill on your adventure in the &9Twilight Forest&r can be found within the Courtyard.\\n\\nThe &2Naga&r is a green serpent made up of multiple segments, as you deal damage to it, it's segments will disappear.\\n\\nKilling the &2Naga&r will drop some nice items and grant you entry to the home of the next boss, the Lich."]
-	quest.3531B28F14CF72A2.title: "&2Evening The Scales"
 	quest.354086C858E10154.quest_desc: [
 		"Now that we have some Cyanite from our baby reactor, we'll want a way to reprocess that waste into something useful."
 		""
@@ -4480,8 +4416,6 @@
 	quest.38A1295878B68F83.title: "&6Kandar's Opened Conjure"
 	quest.38A77DBAD24C4B53.quest_subtitle: "Tier: &63"
 	quest.38AD547C36BDF4C4.title: "Draconic Projectile Accuracy Module"
-	quest.38ADDF7FF4E4892D.quest_desc: ["The &7Glass Sword&r deals 40 hearts of damage, but only has 1 durability.\\n\\nYou can make it indestructible if you want to use it.\\n\\nThese are rarely found in loot chests in the &bAurora Palace&r."]
-	quest.38ADDF7FF4E4892D.title: "&7Glass Sword"
 	quest.38BFF6F845EA479E.quest_subtitle: "4/5"
 	quest.38BFF6F845EA479E.title: "Bottom Left &6&lATM Star&r part"
 	quest.38C236042AB5DDB9.quest_subtitle: "Bull Pine + Silver Fir"
@@ -4499,9 +4433,6 @@
 	quest.38F9E9A830D3EA0C.quest_desc: ["If you thought this mod was only for storing items, you would be wrong, there are also Fluid Drawers!\\n\\nThey work the same way as regular Drawers, but store fluids instead."]
 	quest.3907E68572324333.quest_desc: ["In order to get &4&lMorgan&r you need &e&lCaliburn&r. \\n\\nIn order to get &e&lCaliburn&r you need the &3Mahou Lake&r. \\n\\nIn order to get the &3Mahou Lake&r you'll need the Power Consolidation Ritual. \\n\\nWhich can be done like any other ritual just with 2 powdered diamonds and 1 powdered emerald. \\n\\nFYI don't do it near your base, the Ritual will be the middle of the &3Lake&r!"]
 	quest.3907E68572324333.title: "Power Consolidation Ritual"
-	quest.3908F7C80154D9CA.quest_desc: ["The &2Zombie Scepter&r exists because who doesn't want to summon their own &2Zombies&r?\\n\\nTo recharge, combine with &cRotten Flesh&r in a crafting grid."]
-	quest.3908F7C80154D9CA.quest_subtitle: "Summons Zombies"
-	quest.3908F7C80154D9CA.title: "&2Zombie Scepter"
 	quest.39100B3867E9C01E.quest_desc: ["&cGloomy Geysers&r are Blocks you can find within &cOvercast Columns&r. \\n\\nWhen you Walk over them they will shoot you high up into the Air! Be careful though, you'll still take Fall Damage. \\n\\nYou can pick them up with Silk Touch."]
 	quest.39100B3867E9C01E.title: "&cGloomy Geyser"
 	quest.39107884D6C80D41.quest_desc: ["&aPhantasmal Ingots&r (and &aEctoplasm&r) are Drops only from &aGhosts&r that spawn from &aGraveyard Soil&r. \\n\\nWe can combine a &aPhantasmal Ingot&r with a &7Dragon Bone Sword&r to Craft the &aPhantasmal Blade&r! \\n\\nCurrently, it Attacks like a normal Sword, but when fixed it will shoot out toward Mobs Hitting them even through Blocks!"]
@@ -4605,8 +4536,6 @@
 	quest.3A2047CC0F59C6CC.quest_subtitle: "17"
 	quest.3A2047CC0F59C6CC.title: "&aWildwood Gear"
 	quest.3A2249D94C019F0E.quest_subtitle: "Silver Lime + Cherry"
-	quest.3A3ED88027331A6C.quest_desc: ["The &eCharm of Keeping III&r works the same as the other Charms of Keeping, but stops you from losing all of the stuff in your inventory."]
-	quest.3A3ED88027331A6C.title: "&eCharm of Keeping III"
 	quest.3A471716A29F5172.quest_desc: [
 		"&lAbility Type:&r Passive"
 		""
@@ -4782,8 +4711,6 @@
 	quest.3C74DAE7EC844A98.quest_desc: ["The Lunar Berries are an excellent Food Source, plus very easy to get! \\n\\nThey spawn growing down from Lunar Tree Leaves, you can pluck the Berries off the Vines like Glow Berries. \\nJust these give much more Food Points and Saturation!"]
 	quest.3C7C9EE57AD00A76.quest_desc: ["You can craft these?!?!?! I've always just looted for them. \\n\\nYou can change if they home in on targets or fly straight. When homing you can change between the settings of &cSpeed&r, &6Damage&r, and &aTurn Speed&r."]
 	quest.3C7C9EE57AD00A76.title: "&cMicromissiles"
-	quest.3C8724C3A9459507.quest_desc: ["Yeti Armor can be crafted with Alpha Yeti Fur."]
-	quest.3C8724C3A9459507.title: "Yeti Armor"
 	quest.3C892B33758B7BA6.quest_desc: ["&dCogs &fand &dLarge Cogs&r can interact with each other to change Speed and Stress! \\n\\nIf you connect a &dCog&r, diagonally from a &dLarge Cog&r, the &dCog&r will double in Speed! This is because the &dLarge Cog&r has more Teeth than the &dCog&r, it takes longer to take a full &dRotation&r. \\n\\nThis also works in the reverse, if you put a &dLarge Cog&r diagonal to a &dCog&r, the &dLarge Cog&r will spin at half Speed. \\n\\nThese will also change the Stress Units from the &dCogs&r. More Speed, more Stress. Less Speed, less Stress."]
 	quest.3C892B33758B7BA6.title: "&dCog&r Teamwork!"
 	quest.3C8C80345D3F5FE8.quest_desc: ["The item collecter collects items and deposits them into the inventory below it."]
@@ -4849,8 +4776,6 @@
 		"{image:atm:textures/questpics/eternal/starlight_fish1.png width:100 height:100 align:center}"
 	]
 	quest.3D26E7BFE0AA964A.title: "Luminofish"
-	quest.3D29EF7F150F5334.quest_desc: ["The &3Ender Bow&r is found rarely in the &bAurora Palace&r.\\n\\nWhen an enemy is hit with an arrow from this bow, you will swap places with them. Be careful shooting things out of the sky!"]
-	quest.3D29EF7F150F5334.title: "&3Ender Bow"
 	quest.3D2A03EB2B91E9C1.quest_desc: ["These are literally just fancy Hoppers. \\n\\nThey connect two Inventories, bringing &eItems&r from the Top one to the Bottom one. \\n\\n&eChutes&r can connect to each other, even diagonally. \\n\\nYou can also use them with &6Fans&r to shoot &eItems&r up the &eChutes&r!"]
 	quest.3D2A03EB2B91E9C1.title: "&eChute"
 	quest.3D2B4D9FD2086B9B.quest_desc: ["The &2Fission Reactor Logic Adapter&r ,which I will be calling &2FRLA&r, is used to monitor and configure the &2&lFission Reactor&r with &4Redstone&r. \\n\\nFirst, place the &2FRLA&r in one of the walls of the &2&lFission Reactor&r like you would with the &2Ports&r. \\n\\nThen, we can Right Click the &2FRLA&r to configure it. \\n\\nDisabled: won't interact with &4Redstone&r. \\n\\nActivation: will turn the &2&lReactor&r on when given a &4Redstone Signal&r, and when there is no longer a &4Signal&r it will turn off. \\n\\nHigh Temperature: will send out a &4Redstone Signal&r when the &6Temperatures&r reach a dangerous Level. \\n\\nCritical Waste Level: will give a &4Signal&r when there is too much &8Nuclear Waste&r. \\n\\nDamage Critical: will, like the others, will give out a &4Signal&r when the &2&lReactor&r is just about to blow up! \\n\\nInsufficient Fuel: will give a &4Signal&r when it is running out of &2Fissile Fuel&r."]
@@ -4906,9 +4831,6 @@
 	quest.3DB5874FA93FDA50.title: "Beryllium Bee"
 	quest.3DCD38634176BD92.quest_desc: ["Combine the &6Allthemodium&r &eSpell Book&r with a Vibranium Ingot and Template in a Smithing Table.\\n\\nThis template can be obtained from Brushing Suspicious Soul Sand in a Bastion."]
 	quest.3DCD38634176BD92.title: "&3Vibranium&r Spell Book"
-	quest.3DCF26B53AE1EBF6.quest_desc: ["Inside the &2Dark Forest&r, you'll find a structure that leads underground.\\n\\nTo enter, you'll need to place one of the boss trophies you've acquired on the nearby pedestal, don't worry about which one you place, you can pick it back up.\\n\\nOn the 3rd layer, you'll find the Knight Phantoms. Defeat these to unlock the next boss."]
-	quest.3DCF26B53AE1EBF6.quest_subtitle: "The Darkest of Forests"
-	quest.3DCF26B53AE1EBF6.title: "&2The Dark Forest"
 	quest.3DD27DED791C6A0B.quest_desc: ["To process ores using &5Oritech&r, you need to use a &aCentrifuge&r with a &6Fluid Addon&r and a &aPulveriser&r or &6Fragment Forge&r."]
 	quest.3DD27DED791C6A0B.quest_subtitle: "Maximum output"
 	quest.3DD27DED791C6A0B.title: "Ore Processing"
@@ -5118,8 +5040,6 @@
 	quest.401A3FD6A3511870.title: "Gates"
 	quest.401B559649C54C5C.quest_desc: ["Mixing together &#92CCF0Hydrogen&r and &#519BC9Chlorine&r will give you &#4FB373Hydrochloric Acid&r. This will be used to process &#F2A0E1Chromium Dust&r."]
 	quest.401BB95B740385B7.title: "&6Holy&r Upgrade Orb"
-	quest.40258842B0359A2D.quest_desc: ["&6Ironwood Armor&r can be crafted using &6Ironwood&r and comes automatically enchanted."]
-	quest.40258842B0359A2D.title: "&6Ironwood Armor"
 	quest.403F76908A8A5661.quest_desc: ["The Explusion Pylon pushes players out of the area, but what if you want &lsome&r players nearby! Then you'll need a Player Filter. \\n\\nRight Click a Player with it to set them in it, and then put it into the Pylon to Whitelist them! \\n\\nSo when everyone else is pushed out, your friend won't be! \\n\\nAlso by default the Owner of the Pylon won't get expuled."]
 	quest.404AA0F5557D7E35.quest_desc: ["Unobtainium Seeds require Magical Soil placed below in order for them to grow."]
 	quest.404AA0F5557D7E35.quest_subtitle: "Tier: &bMagical"
@@ -5227,12 +5147,6 @@
 	quest.418E57E34FFC19E1.quest_desc: ["The Ore Laser Base is &bIndustrial Foregoing&r's Void Miner, being able to conjure ores out of thin air. Lens allow you to favor a specific color of ore, such as Blue for Lapis.\\n\\nThe Fluid Laser Base produces Fluids out of either thin air or from specific mobs. These require you to use specific Lens. Mobs that are used to produce Fluids will take damage, so using a Stasis Chamber for it is recommended.\\n\\nLaser Drills provide progress to the Laser Base in its working area."]
 	quest.418E57E34FFC19E1.quest_subtitle: "Void Miner"
 	quest.418E57E34FFC19E1.title: "Laser Drill"
-	quest.4193303999597249.quest_desc: [
-		"The &9Twilight Forest&r is a mod that adds the Twilight Forest dimension to the game. This dimension is filled with brand new items, biomes, mobs and bosses!\\n\\nTo create the portal to get to the &9Twilight Forest&r, make a 2x2 hole in the ground and fill it with water. Surround the edges of the hole with flowers, and throw a Diamond into the water.\\n\\nAssuming you did it correctly, Thor will give you a sign and the portal will activate.\\n"
-		"{image:atm:textures/questpics/gettingstarted/twilight_portal.png width:100 height:100 align:center fit:true}"
-	]
-	quest.4193303999597249.quest_subtitle: "Enter the Twilight Forest"
-	quest.4193303999597249.title: "Welcome to the &9Twilight Forest&r!"
 	quest.4194397DFD0199C2.quest_desc: ["&6Mechanical Crafters&r can be used for &6Auto-Crafting&r and Recipes that are bigger than 3x3 Crafting Grid like the &6Crushing Wheel&r. \\n\\nPlace the &6Mechanical Crafters&r in the order that is needed, then you'll need to set which direction the &eItems&r in the recipe go. \\n\\nThe direction is known by the arrows on the edge of the &6Crafters&r. These can be changed by Right Clicking them with a &6Wrench&r! \\n\\nThen, just place &eItems&r into the &6Mechanical Crafters&r either with your Hands or automated with &eFunnels&r. \\n\\nAfter that, you can supply &dRotational Power&r to any of the &6Mechanical Crafters&r (they share &dCogs&r) to start up the Recipes. \\n\\nIf it isn't working, check to make sure every &eItem&r is in, every arrow is facing the right way, and it has enough &dRotational Power&r."]
 	quest.4194397DFD0199C2.title: "&6Mechanical Crafter"
 	quest.4195800B4D7631E2.quest_desc: ["Through the ritual of &6Eziveus' Spectral Compulsion&r we can combine a &7Wormhole Frame&r, 2 Quartz, and an &3Enderpearl&r to get our Wormhole!"]
@@ -5281,8 +5195,6 @@
 	quest.41F9CC26C7D86AE9.title: "&bHippocampus Slapper"
 	quest.41FD145B911BD625.quest_subtitle: "Silver Bee Spawn Egg into Spiritfire"
 	quest.41FD145B911BD625.title: "Iesnium Bee"
-	quest.420158B1736A1354.quest_desc: ["...is not implemented.\\n\\nInstead, head to the giant castle in the Final Plateau and grab some door blocks!\\n\\nThere is a Kobold that spawns in as a \"placeholder\" but you will get nothing from killing it."]
-	quest.420158B1736A1354.title: "&cThe Final Boss"
 	quest.420CB9502DF8E1BC.quest_desc: ["The &b&lIce Spider&r. \\n\\nThis is an Enemy with 50 &4Hearts&r and 20 Armor Points. \\n\\nIf you get near they will Bite you or Smack you with one of their many Arms! \\nIf you get farther they will either Shoot some sort of &bIcy cocoon&r? I think? Whatever it is, it Damages you and &bFreezes&r you in place. Or they might send a line of &bIce Rocks&r toward you from the ground to Damage you. \\n\\nOn Death they'll Drop String, &5Arcane Essence&r, and sometimes an &bIcy Fang&r."]
 	quest.420CB9502DF8E1BC.title: "&b&lIce Spider"
 	quest.420FE84DEE12CCE0.quest_desc: ["The &eGold Furnace&r is better than the Iron ones with a Cooktime of 120 Ticks.\\n\\nIt can be crafted with &7Silver&r or Iron Furnace and is crafted into a &bDiamond one&r!"]
@@ -5602,8 +5514,6 @@
 	quest.4664AFCFB5618CEB.quest_desc: ["&bGlacite&r is found in the cold biomes of &5&lEternal Starlight&r!"]
 	quest.4664AFCFB5618CEB.quest_subtitle: "17"
 	quest.4664AFCFB5618CEB.title: "&bGlacite Armor"
-	quest.4665E6FD0AAED164.quest_desc: ["The &fCharm of Keeping II&r works the same as the &6Charm of Keeping I&r but stops you from losing the stuff in your hotbar when you die too."]
-	quest.4665E6FD0AAED164.title: "&fCharm of Keeping II"
 	quest.4676E9CD0F312C1A.quest_subtitle: "Mandarin + Kumquat"
 	quest.46932D87871BE12F.quest_desc: ["The &5&lChemical Crystallizer Multiblock&r will be able to Mass &5Crystallize &eItems&r. \\n\\nThis &5Multiblock&r will need &aEnergy&r Input Hatch, &cChemical&r Input Hatch, and &eItem&r Output Hatch. \\n\\nYou can throw in 6,400mB of &7Clean Ore Slurry&r to get 32 &7Ore Crystals&r and use 32,000mB of &dAntimatter&r to make 32 &dAntimatter Pellets&r."]
 	quest.46932D87871BE12F.title: "&5&lChemical Crystallizer Multiblock"
@@ -5850,8 +5760,6 @@
 	quest.49DC0BD7DC1B893C.quest_desc: ["The Abyss are deep trenches within Starlit Seas. These going as far down as -50! \\n\\nThey have multiple colored layers of Stone lining them and hold many different Blocks, Mosses, and Fish!"]
 	quest.49DC0BD7DC1B893C.title: "The Abyss"
 	quest.49EDAA2F57D3BF1D.quest_desc: ["This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks. \\n\\nAs all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission. \\n\\nThis quest is intentionally hidden, if you're seeing this, you're in editing mode."]
-	quest.49EE6D2A3684A510.quest_desc: ["The &bIce bow&r can be found randomly in loot chests, it will inflict Slowness III for 10 seconds on hit."]
-	quest.49EE6D2A3684A510.title: "&bIce Bow"
 	quest.49EF8A4346AEF582.quest_desc: ["Dropping Eclipse Ember into Voidflame Fuel will create Unrefined Eclipse Ember Fuel. Perfoming Goo Spread with Tier Four goo will convert Unrefined Eclipse Ember Fuel into Eclipse Ember Fuel."]
 	quest.49F08DE190AAD0D8.quest_desc: ["&3Augment&r: Factory makes your Furnace more like the Smelting Factory from Mekanism. Instead of using Fuel it will now use Energy! Pipe in some Energy and it will start Smelting."]
 	quest.49F08DE190AAD0D8.title: "&3Augment&r: Factory"
@@ -5993,9 +5901,6 @@
 	quest.4B7D387CEFF9667E.quest_desc: ["Finally! &6&lCreate&r has been updated and it is definitely worth the wait! \\n\\n&6&lCreate&r is all about rotating and using Rotational Power... well for practically everything! Crafting, crushing, mixing, brewing, ETC. \\n\\nIf it has been so long that you don't remember how to use &6&lCreate&r, you can use &7&lModern Industrialization&r to Craft the &6&lATM Star&r."]
 	quest.4B7D387CEFF9667E.title: "&6&lCreate"
 	quest.4B81E84CAE814BA9.title: "&664B Fluid Storage Part"
-	quest.4B95D48D7525FFAD.quest_desc: ["It's time to go to the &2Swamps&r! In the &2Swamps&r, you'll find an odd-looking hill with an entrance on top. This is the &cMinoshroom Labyrinth&r!\\n\\nInside, you'll fight several new enemies that can drop &eMaze Map Focus&r. This is needed to make a &eMaze Map&r.\\n\\nThis is a special map that will map your way around the &cMinoshroom Labyrinth&r. Minimaps have no power here.\\n\\nYou can also find several loot rooms with special loot for the Maze!"]
-	quest.4B95D48D7525FFAD.quest_subtitle: "Where's Shrek?"
-	quest.4B95D48D7525FFAD.title: "&2To the Swamps!"
 	quest.4B9C54DA5CB6D5C9.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_host.png width:100 height:150 align:center}"]
 	quest.4B9C54DA5CB6D5C9.quest_subtitle: "Trail Ruins"
 	quest.4B9C54DA5CB6D5C9.title: "Host Armor Trim"
@@ -6157,8 +6062,6 @@
 	quest.4D3379D38237F830.quest_desc: ["While wearing &bthese&r on your Feet you can preform a miracle! Walking on &9Water&r! \\n\\nWell actually running on &9Water&r, you have to be Sprinting to be able to run over &9Water&r. Once you stop Sprinting you will start Sinking."]
 	quest.4D3379D38237F830.quest_subtitle: "Feet"
 	quest.4D3379D38237F830.title: "&bAqua-Dashers&r"
-	quest.4D4AB60B3B1CD437.quest_desc: ["From the scales of the &2Naga&r, you can craft some armor.\\n\\nThe armor isn't very strong, but it looks nice."]
-	quest.4D4AB60B3B1CD437.title: "&2Naga Scale Armor"
 	quest.4D4DE266A2A325B0.quest_desc: ["Redstone, Golem Steel, and Oxidized Golem Steel are Items used for finding the Golem Forge. \\n\\nHold one of these (most likely Redstone which does spawn in the Starlight underground) in your Offhand and use the Seeking Eye to find the Golem Forge which btw is underground!"]
 	quest.4D4DE266A2A325B0.title: "Golem Items"
 	quest.4D53D9BBD8279282.quest_desc: ["Lunar Trees can range from massive towering Trees, to itty bitty ones. They adapt to take as much room as they can! (That would explain Dense Forests). \\n\\nThey plant like normal Saplings and can have Lunar Berries spawn from their leaves!"]
@@ -6184,9 +6087,6 @@
 		""
 		"Mines adjacent logs all at once, note will increase time taken to break when mining multipul logs."
 	]
-	quest.4DA0725E089D7C91.quest_desc: ["Find the &cQ&6u&ee&2s&3t&9i&5n&cg &6R&ea&2m&r, for it bestows wealth to those who give it &cR&6a&ei&2n&3b&9o&5w &6W&eo&2o&3l&r (16 colors).\\n\\nHint: There's a Dispenser above your head in the ruins where the Ram is. It might prove useful."]
-	quest.4DA0725E089D7C91.quest_subtitle: "Quests?"
-	quest.4DA0725E089D7C91.title: "&cR&6a&em&2i&3f&9i&5c&ca&6t&ei&2o&3n"
 	quest.4DB5DD6E20619B4D.quest_desc: ["Used to make machines better. There are 4 tiers of addons, and 8 more specifically for Range."]
 	quest.4DBC3B4D38CC6152.quest_desc: [
 		"Crystallized Moths spawn deep below the Crystallized Deserts. \\n\\nThey are neutral and I recommend not hitting them because they do a ton of damage! \\n\\nThey also have 10 Hearts and can drop Starlight Crystals or Shivering Gel on death."
@@ -6343,8 +6243,6 @@
 		"{image:atm:textures/questpics/immersive/immersive_arc.png width:100 height:100 align:center}"
 	]
 	quest.4F56BFE6E4716F6D.title: "&8&lArc Furnace"
-	quest.4F66DF6B494BEFF3.quest_desc: ["Combining a &8Raven Feather&r with &eTorchberries&r and &6Glowstone&r will give you a &eMagic Map Focus&r."]
-	quest.4F66DF6B494BEFF3.title: "&eMagic Map Focus"
 	quest.4F6A9F1AEFD535F5.title: "Draconic Large Shield Capacity Module"
 	quest.4F780343E3FFA43E.quest_subtitle: "This is the End"
 	quest.4F7F0A5162D70082.quest_desc: ["Don't be confused there is a full and empty &5Creative &aEnergy Cube&r. \\n\\n&aEmpty Cubes&r work as an Energy Trash Can, voiding any Energy coming into it. \\n\\n&aFull Cubes&r work as an infinite energy storage. You'll need &aempty Energy Cubes&r to make it though... and those are expensive! \\n\\nEnergizing 4 &aempty Energy Cubes&r with an &6&lATM Star&r you can get the full one."]
@@ -6511,8 +6409,6 @@
 	quest.51A57E142C686C8F.title: "256M Storage Component"
 	quest.51B24CC5E9332C1E.quest_desc: ["Sometimes when you kill a mob, a &dVengeance Spirit&r will spawn.\\n\\nTheir &dEssence&r seems to be useful in crafting more advanced items within EvilCraft.\\n\\nNot finding many Spirits? Make a &9Vengeance Ring&r and toggle it on to attract more Spirits during your battles."]
 	quest.51B24CC5E9332C1E.title: "Revenge of the &dSpirits"
-	quest.51BC981AB4CFAD95.quest_desc: ["The Mazebreaker is a special pickaxe that is rarely found in Labyrinths.\\n\\nThis pickaxe will take 1 damage when breaking Maze Walls, instead of the 16 damage for all other pickaxes!"]
-	quest.51BC981AB4CFAD95.quest_subtitle: "Trapped Chamber, do not enter?"
 	quest.51CF09EC333DB1A3.quest_desc: ["In order to Tier up in Draconic Evolution Fusion Crafting, the needed Injectors for a recipe must be atleast the Tier or higher. Like if you want to make the Wyvern Axe you need atleast 6 Wyvern Injectors, with 3 on each sides. Don't worry the Crafting Core stays the same!"]
 	quest.51CF09EC333DB1A3.title: "Wyvern Tier"
 	quest.51DE3157DE3E57B8.quest_desc: [
@@ -6572,9 +6468,6 @@
 	quest.526A9655A62C93F4.quest_subtitle: "European Larch + Bull Pine"
 	quest.526CED9509FAA79B.quest_subtitle: "Blue Yonder + Firecracker"
 	quest.529123A789D790E3.title: "Wyvern Jump Module"
-	quest.52A29269A23F85B3.quest_desc: ["The &9Yeti Outfit&r needs Alpha Yeti Fur, which you guessed it! Only drops from Alpha Yetis. \\n\\nAtleast the Outfit will slow down your Enemies by chilling them!"]
-	quest.52A29269A23F85B3.quest_subtitle: "20"
-	quest.52A29269A23F85B3.title: "&9Yeti Outfit"
 	quest.52ACADDFCB0E22AB.title: "&a4096k Storage Part"
 	quest.52AFABA08674B6A8.quest_desc: ["&3Vibranium Armor&r but with buffs to &d&lArs Nouveau&r Spells!"]
 	quest.52AFABA08674B6A8.quest_subtitle: "32"
@@ -6705,9 +6598,6 @@
 		"{image:atm:textures/questpics/router/router_mob.png width:200 height:65 align:center}"
 	]
 	quest.53A5F5E49EA8D5AF.title: "Routers for Mob Farms"
-	quest.53A79338994088FD.quest_desc: ["The &dTri-Bow&r is dropped from the &3Snow Queen&r, it can shoot 3 Arrows at the same time, while only using 1."]
-	quest.53A79338994088FD.quest_subtitle: "From a Lynel?"
-	quest.53A79338994088FD.title: "&dTri-Bow"
 	quest.53B58FC3958750E7.quest_desc: ["Did you play around with the Placer too much and need to Break those Blocks? \\n\\nIts Tier and Enchants are determined by the Pickaxe its Crafted with. \\n\\nNow set the area and hopefully put a Filter and let it run! \\n\\nCan be used with a Placer to do stuff like turning Ores into Items."]
 	quest.53BA0C64804ADD24.quest_subtitle: "Pomelo + Wild Cherry"
 	quest.53BDD0459F7B1D60.quest_subtitle: "Coffea + Teak"
@@ -6971,8 +6861,6 @@
 	quest.5758645223B4B5BA.quest_desc: ["With &3Aqua Walkers&r you can use it's Ability to walk on &9Water&r! You can hold Shift to sink into &9Water&r and Swim. I think I've read about a story like that once?"]
 	quest.5758645223B4B5BA.quest_subtitle: "Found in Shipwrecks and Ocean Ruins"
 	quest.5758645223B4B5BA.title: "&3Aqua Walkers"
-	quest.575E405B270BBCBC.quest_desc: ["In the &9Twilight Forest&r, there are a bunch of new creatures to discover.\\n\\nOne of the worst of these creatures is the Cicada. I suggest killing this for this, but killing any Twilight Forest mob will work."]
-	quest.575E405B270BBCBC.title: "The Silence of the Forest"
 	quest.5766C8B9E850C186.quest_desc: [
 		"To create one of the main crafting items in Ars, the &9Source Gem&r, we'll need to make an &6Imbuement Chamber&r. \\n\\nThe Imbuement Chamber requires Source to imbue items. It produces a small amount of Source by itself, but can also use Source Jars as a power source. \\n\\nSeveral recipes also require Arcane Pedestals to be placed around it as well.\\n"
 		"{image:atm:textures/questpics/ars/imbuement.png width:200 height:150 align:1}"
@@ -6983,8 +6871,6 @@
 	quest.5791F3000D18E2C9.quest_desc: ["The &8Wither&r has a tendency to break and blow up Blocks. \\n\\nMost players do not enjoy this, so the &8Witherproof Bricks&r are just what you are looking for! \\n\\nThey are just like &8Witherproof Blocks&r, just with a better design!"]
 	quest.5791F3000D18E2C9.title: "&8Witherproof Bricks"
 	quest.5792CC9E3AFAB229.quest_desc: ["We also have the mod called &aGenerators Galore&r! This mod adds unique generators that use coal or other items."]
-	quest.57940981E8DE55D4.quest_desc: ["It's easy to get lost in the &9Twilight Forest&r. In your travels, you'll run into &5Obsidian Pillars&r.\\n\\nThese pillars will have &8Ravens&r around them. Kill them and they'll drop their feathers, which you can use to create a map for the &9Twilight Forest&r!"]
-	quest.57940981E8DE55D4.title: "&8Raven Feathers"
 	quest.579DA82672BF632C.quest_subtitle: "&f6 &cAttack Damage"
 	quest.57A18F2E51952EB8.quest_desc: ["&5Postboxes&r will use Addresses and &5Trains&r to deliver &ePackages&r! \\n\\nFirst, &ePackages&r can be held on &5Trains&r with &eDepots&r! Obviously the &eDepot&r needs to be connected to the &5Train &fvia &aGlue&r. \\n\\nNext, we can assign the &5Postbox&r to a &5Train Station&r by Right Clicking the &5Train Station&r wtih the &5Postbox&r in Hand. \\n\\nWe can then place the &5Postbox&r nearby and when a &5Train &farrives at the &5Station&r they will interact with the &5Postbox&r. \\n\\nIn the &5Postbox's&r GUI we can change its Address, which will effect whether &ePackages&r are delivered or sent from it. If the Address of the &ePackage&r matches the Address of the &5Postbox&r, it will be sent to the &5Postbox&r. If it doesn't match, it will go from the &5Postbox&r to your &5Train&r!"]
 	quest.57A18F2E51952EB8.title: "&5Postboxes"
@@ -7061,9 +6947,6 @@
 	quest.58B5EF8EB72934C2.quest_desc: ["The &cJetpack &7Unit&r will act as if you are wearing the &5&lMekanism&r &cJetpack&r and your &a&lMekaSuit Bodyarmor&r. \\n\\nThe &cJetpack&r uses the same Controls, and will need &7Hydrogen&r as fuel. \\n\\nYou can fuel it with &7Hydrogen&r in 2 ways. You can place it in a &5Machine&r that has &7Hydrogen&r in it. Or be under &9Water&r while your &a&lMekaSuit Helmet&r has &9&lElectrolytic Breathing&r. \\n\\nYou won't be able to use this &7Unit&r while you have the &dGravitational Modulating &7Unit&r on."]
 	quest.58B5EF8EB72934C2.quest_subtitle: "Bodyarmor"
 	quest.58B5EF8EB72934C2.title: "&cJetpack &7Unit"
-	quest.58BD1063A19777DC.quest_desc: ["Once you've unlocked the &2Highland&r biome, head over and find some Trolls to kill.\\n\\nThey can drop some &9Magic Beans&r. You'll also find chests that give you Uberus Soil, which is needed to grow the Magi Beans."]
-	quest.58BD1063A19777DC.quest_subtitle: "Where's Jack?"
-	quest.58BD1063A19777DC.title: "Visiting the Giants"
 	quest.58C2ABED43B2EA61.quest_desc: ["&9Model Frameworks&r are the starting point for creating Data Models.\\n\\nTo start collecting data on a specific mob, you'll want to make one of these then &9right click&r the mob you'd like to gather data on. When done properly, the Model Framework will turn into the Data Model of the mob you clicked on.\\n\\nTo gather data for that mob, place the newly created Data Model inside of a &aDeep Learner&r, then start killing that specific mob with the Deep Learner in your inventory."]
 	quest.58C2ABED43B2EA61.quest_subtitle: "\"Gathering Data\""
 	quest.58C2ABED43B2EA61.title: "&9Modeling Mobs"
@@ -7378,8 +7261,6 @@
 	quest.5CAC395680027354.quest_desc: ["The &bInterdimensional Wireless Transmitter&r is an upgraded version of the &3Wireless Transmitter&r that has infinite range, even across dimensions."]
 	quest.5CAC395680027354.quest_subtitle: "TLDR: Good Wifi"
 	quest.5CAC395680027354.title: "&dInterdimensional Wireless Transmitter"
-	quest.5CBA8C89FE717B9C.quest_desc: ["With a &8Giant's Pickaxe&r, you'll want to head back to Troll Caves to find &5Giant Obsidian&r.\\n\\nUse the &8Giant's Pickaxe&r to break it, and you'll find some loot. Acquire the &6Lamp of Cinders&r to continue."]
-	quest.5CBA8C89FE717B9C.title: "&6Lamp of Cinders"
 	quest.5CC9CB0911954215.quest_desc: ["A Reed Nest will work in any overworld biome, and will lure in a Mason Bee or a Reed Bee."]
 	quest.5CC9CB0911954215.quest_subtitle: "Lures bees in any Overworld Biome"
 	quest.5CCF573B67317591.quest_desc: ["&bGlowing Roots&r spawn in &bBlooming Caverns&r. \\n\\nThey can't be Climbed and don't drop Food... I think they are just for decor."]
@@ -7632,8 +7513,6 @@
 	quest.5FD6A738754F6013.quest_desc: ["This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks. \\n\\nAs all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission. \\n\\nThis quest is intentionally hidden, if you're seeing this, you're in editing mode."]
 	quest.5FD88ED4937971D7.quest_subtitle: "Tuscarora Crepe Myrtle + Luck"
 	quest.5FD88ED4937971D7.title: "Moonlight Magic Crepe Myrtle Sapling"
-	quest.5FE4DAE8F41B1437.quest_desc: ["The &cOre Magnet&r that can pull up anything with Ore in name, except Coal.\\n\\nThis can be found in &2Hollow Hill&r chests."]
-	quest.5FE4DAE8F41B1437.title: "&cOre Magnet"
 	quest.5FE507DAEE770507.quest_desc: ["Don't want to get a &9Marid Crusher&r for &bLight Blue Chalk&r? Then you can settle for a &aDjinni Crusher&r instead. &aOphyx' Calling&r is used for summoning &aDjinnis&r. This includes a Demonic Wife/Husband. &aDjinnis&r are able to crush ores more efficiently than Foliots, but not as efficiently as &cAfrits&r or &9Marids&r. They're also capable of crushing ice without melting it."]
 	quest.5FE507DAEE770507.quest_subtitle: "An alternate path for light blue"
 	quest.5FE507DAEE770507.title: "&aOphyx' Calling"
@@ -7658,12 +7537,8 @@
 	quest.6046CA1F6AFE2AEA.quest_desc: ["&4The Blood Staff&r is a Drop from &4&lThe Dead King&r. Probably because it is quite literally his Staff! \\n\\nThis Staff does 8 &4Damage&r, more than the previous ones. \\n\\nIt gives 5% &3Spell Power&r to all &3Spells&r and 15% to just &4Blood Spells&r as well as 10% Summon Power."]
 	quest.6046CA1F6AFE2AEA.title: "&4The Blood Staff"
 	quest.604C003EE6B1CC6B.quest_subtitle: "Same as steam as one"
-	quest.604F2B68B27885BF.quest_desc: ["There are a lot of different foods you can make from the &9Twilight Forest&r!\\n\\nTry them all!"]
-	quest.604F2B68B27885BF.title: "Fancy Noms"
 	quest.605A5AC65BC7E864.quest_desc: ["The Marine Fisher can fish automatically. Can catch fish, treasures, enchanted books, and some other stuff. Can't catch bees, though, you'll have to fish manually for that one.\\n\\nMust be placed above a 3x3 &9Water&r pool (or bigger)."]
 	quest.6063F4B7BE4D394C.quest_desc: ["The Sender Modules will move Items in the Router's Buffer Slot into another Inventory. \\n\\nMK1 will only move items into Inventories on the same XYZ axis as the Router and with direct line of sight. If there is a block in the way, the MK1 Sender will not send."]
-	quest.606775701551F3EE.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_carminite.png width:100 height:150 align:center}"]
-	quest.606775701551F3EE.title: "&4Carminite"
 	quest.60721C9B94B36C24.quest_desc: [
 		"&3Sculk Centipedes&r are long neutral Mobs that spawn in the &3&lOtherside&r. \\n\\nThey have 10 &4Hearts&r and will attack in a group if Hit, like Wolves. \\n\\nThey only drop &aXP&r and maybe String, so best to leave them be!"
 		"{image:atm:textures/questpics/deepndark/dnd_centipede.png width:100 height:100 align:center}"
@@ -7673,7 +7548,6 @@
 	quest.607337D8AA20FA18.title: "Wyvern Tree Harvester"
 	quest.6076D1DB438EB997.quest_desc: ["Very simple recipe, only needing &7Coal&r, &cBlaze Powder&r, and an &bArcane Crystal Block&r. \\n\\n&7Coal&r and &bArcane Crystal&r can be obtained via Quarries, &6&lBees&r, or &2&lMA&r. \\n\\n&cBlaze Powder&r can be gotten from the last two Mods mentioned, or Farms and &b&lHNN&r. There's too many ways of getting &cBlaze Powder&r."]
 	quest.6076D1DB438EB997.title: "&cSmelter Prism"
-	quest.607D592CE102C82E.title: "Knightmetal Tools"
 	quest.607D9B53C632DEDE.quest_desc: ["&bPipe Valves&r work at helping sort and stop &bFluid&r flow! \\n\\nWhen used with &bFluid Pipes&r, they will make it so the &bFluid&r only goes in direction with the arrows on the &bPipe Valve&r. \\n\\nYou can also send it a &4Redstone Signal&r to which it will completely stop &bFluid&r flow!"]
 	quest.607D9B53C632DEDE.title: "&bPipe Valve"
 	quest.60850E717C747A78.quest_desc: ["You ever spend 3 months studying &oGalatic Code&r to finally understand &5Enchantment Table&r language just for it to be gibberish? \\n\\nNo? \\n\\nMe either, but &9Enchanting Clues&r are your actual translator for it! \\n\\nEach &9Enchanting Clue&r will tell you 1 &5Enchantment&r before you actually use it."]
@@ -7699,15 +7573,11 @@
 	quest.60ECCCAB66AAC05D.quest_subtitle: "Items"
 	quest.60ECCCAB66AAC05D.title: "&eLogistical Transporters"
 	quest.60FAD8BF235E381B.title: "&bRare&r Ink"
-	quest.60FC2DAEA954A849.quest_desc: ["The &6Moonworm Queen&r is like a torch launcher. It launches &eMoonworms&r at the targeted block, which light up the block similar to a torch.\\n\\nThese can be found in some &2Hollow Hill&r and &eLich Tower&r loot chests."]
-	quest.60FC2DAEA954A849.title: "&6Moonworm Queen"
 	quest.60FDCA2FDFE74056.quest_desc: [
 		"IT'S PINK! \\n\\nHere you will find Scarlet Trees with their dropped leaves piled below them. You can also find Glowing Mushrooms here!"
 		"{image:atm:textures/questpics/eternal/starlight_scarlet.png width:200 height:100 align:center}"
 	]
 	quest.60FDCA2FDFE74056.title: "Scarlet Forest"
-	quest.610F9E9D0B5131C7.quest_desc: ["The &6Charm of Keeping I&r will prevent you from losing the items in your main hand and off-hand, as well as any armor you're wearing when you die."]
-	quest.610F9E9D0B5131C7.title: "&6Charm of Keeping I"
 	quest.61213012615619C5.quest_desc: [
 		"&lAbility Type:&r Passive"
 		""
@@ -8253,9 +8123,6 @@
 		""
 		"Repells nearby mobs when activated, has a cooldown."
 	]
-	quest.688C911ECFB2F134.quest_desc: ["Within the &2Dark Forest&r, you'll find the &8Dark Tower&r.\\n\\nTo enter, look for the reappearing blocks at the base. Find your way through the maze all the way to the final floor to fight the &cUr-Ghast&r.\\n\\nThe &cUr-Ghast&r is recommended to kill with a ranged weapon. There are 4 Ghast traps found on the boss floor, which can be used to damage the &cUr-Ghast&r.\\n\\nThese are charged with &cGhastling&r kills, then activating with Redstone. You don't have to use them, but they can prove useful."]
-	quest.688C911ECFB2F134.quest_subtitle: "Dark Carmonite Tower"
-	quest.688C911ECFB2F134.title: "&cTears of Fire"
 	quest.6893D537716AA748.quest_desc: ["&dCogwheels&r (&dCogs&r) are the next Block needed to use &dRotational Power&r! They can connect to &8Shafts&r or other &dCogs&r to move the &dRotational Power&r. \\n\\nThere is two versions of &dCogs&r: regular &dCogs &fand &dLarge Cogs&r. They will both act the same in the sense of &dRotational Power&r but there is also a few changes! \\nRegular &dCogs&r can connect to other &dCogs&r adjacent to them. This will move the &dRotational Power&r into a whole different direction. When this happens the direction of the second &dCog&r will be reversed. If the first &dCog&r is rotating &e&oClockwise&r, the second one will rotate &9&oCounter-Clockwise&r. \\n\\n&dLarge Cogs&r are a little more difficult to use than &dCogs&r. They can't connect to other &dLarge Cogs&r adjacent, rather they can only connect to &dCogs&r that are diagonal to them! \\n\\nMost &6Machines&r will need &dRotational Power&r from connecting &dCogs&r. You'll recognize if the &6Machine&r has an internal &dCog&r, that is what must be moved in order to use the &6Machine&r. "]
 	quest.6893D537716AA748.quest_subtitle: "I just call them Cogs"
 	quest.6893D537716AA748.title: "&dCogwheels&r!"
@@ -8562,9 +8429,6 @@
 	quest.6CAD67D21E1EA861.quest_desc: [""]
 	quest.6CAD67D21E1EA861.quest_subtitle: "&oUniversal remote access."
 	quest.6CAD67D21E1EA861.title: "&7&lNexium Emitter"
-	quest.6CB1BFBA10DF24E4.quest_desc: ["Using the &cScepter of Life Draining&r, you can drain the life of your enemies!\\n\\nTo recharge the scepter, combine it with &cFermented Spider Eyes&r in a crafting grid."]
-	quest.6CB1BFBA10DF24E4.quest_subtitle: "Drains Life"
-	quest.6CB1BFBA10DF24E4.title: "&cScepter of Life Draining"
 	quest.6CB8D3919B16784B.quest_desc: ["&9Ceraunus&r is the Anchor Weapon &9&lScylla&r herself uses! \\n\\nWith just 2 &9Essence of the Storm&r and 3 &9Lacrima&r we can Craft it! Just in a different order than you would for &9Astrape&r. \\n\\nYou can swing the Anchor around like a Mace, with a very long delay. Or use it for special attacks! \\n\\nHold Right Click to toss the Anchor in front of you. When it hits a Mob, it will Damage them and hit them back. \\n\\nYou can also Hold Shift Right Click to instead of throwing the Anchor, you throw &9Waves&r in an array in front of you!"]
 	quest.6CB8D3919B16784B.title: "&9Ceraunus"
 	quest.6CC5FE34778F0DFA.quest_desc: [
@@ -8744,9 +8608,6 @@
 	quest.6EFFF0DC80C1C8A3.quest_desc: ["Using a Foundry, pour &#F2EB2EMolten Allthemodium&r over an &#944A12Ancient Bee Spawn Egg&r."]
 	quest.6EFFF0DC80C1C8A3.title: "Allthemodium Bee"
 	quest.6F183B06683D1213.quest_desc: ["The &#EBA844Kanthal Hot Ingot&r can be cooled down using the &#6DC0F7Vacuum Freezer&r."]
-	quest.6F335B4F3FD660E7.quest_desc: ["These are not a fun one to get. \\n\\nYou'll need &aKnightmetal Ingots&r which are obtained from Smelting &aArmor Shard Clusters&r. \\n\\nYou get &aArmor Shard Clusters&r from combining 9 &aArmor Shards&r. \\n\\n&aArmor Shards&r are dropped from the &l&9Twilight Forest&r Goblins and rarely from Helmet Crabs."]
-	quest.6F335B4F3FD660E7.quest_subtitle: "20"
-	quest.6F335B4F3FD660E7.title: "&aKnightmetal Armor"
 	quest.6F3602F5600A6221.quest_desc: ["Tier 3 Glyphs require 10 levels of experience to be made. \\n\\nThey also require an &6Archmage Spell Book&r."]
 	quest.6F3974CAAA555FD0.quest_subtitle: "Managing this RAM"
 	quest.6F3C82072672FD17.quest_desc: ["This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks. \\n\\nAs all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission. \\n\\nThis quest is intentionally hidden, if you're seeing this, you're in editing mode."]
@@ -8767,8 +8628,6 @@
 	quest.6F62B5510FA881CD.title: "&7Osmium"
 	quest.6F65216B13E9FFA9.quest_desc: ["Get a Block. Literally any Block. \\n\\nEvery Player should know Blocks are the building Blocks of building. To actually build something you will need Blocks."]
 	quest.6F65216B13E9FFA9.title: "Blocks!"
-	quest.6F67079A453DAABE.quest_desc: ["The &cCharm of Life I&r is a single-use item that will prevent death. Instead of dying, the charm will be consumed and you'll be given health regen for a short period of time.\\n\\nThese can be found in loot chests."]
-	quest.6F67079A453DAABE.title: "&cCharm of Life I"
 	quest.6F709652A2B88C78.quest_desc: ["The energy transmitter provides power to blocks within it's working range, it can only accept power from the bottom."]
 	quest.6F71FD826C29C31A.quest_desc: ["This one might be new to ones returning from earlier versions. By using a turtle egg on a spawner, it will only spawn in baby versions of the mobs in it. This only works with Vanilla baby versions of mobs, not modded."]
 	quest.6F71FD826C29C31A.title: "Youthful"
@@ -8794,8 +8653,6 @@
 	quest.6FC7DC1F856A748D.quest_desc: ["Okay this is a long one just stick with me. First Ability allows two modes,  &6Sancity&r and &7Unholiness&r. &6Sancity&r takes some of your Healing and uses it as Damage against enemies. &7Unholiness&r does the opposite, it takes the enemies Healing to help you deal more damage. Mobs like &dEnder Dragon&r and &5Wither&r both regenerate Health. \\n \\nThe Second Ability is Repentance, while active it will Burn Undead Mobs (Zombie, Skeleton, and their cousins). \\n \\nThe Third Ability grants a small time period of Invincibility."]
 	quest.6FC7DC1F856A748D.quest_subtitle: "Found in all Villages"
 	quest.6FC7DC1F856A748D.title: "&6Holy&r &7Locket&r"
-	quest.6FD41DF7704466A4.quest_desc: ["Defeating the Alpha Yeti unlocks the &9Glacier&r biome. Here, you'll find cute little Penguins and the &3Snow Queen&r.\\n\\nAt the top of the &bAurora Palace&r, the &3Snow Queen&r will summon Ice crystals to protect herself.\\n\\nShe'll also slam &3Ice&r down that can destroy the floor and deal massive damage.\\n\\nYou'll only be able to hit her top half, as she's protected by &3Ice&r.\\n\\nAfter defeating the &3Snow Queen&r, you'll unlock access to the &2Highlands&r."]
-	quest.6FD41DF7704466A4.title: "&bClear Skies"
 	quest.6FD4C60B547F4131.quest_desc: [
 		"Valid Upgrades:"
 		"- Ore Miner"
@@ -8828,9 +8685,6 @@
 	]
 	quest.70099F9B69F9D055.title: "&bIce Dragon Cave"
 	quest.700F3FF7C23D0C0F.quest_desc: ["The &5Ender Cell&r will store power for a channel in your &7Ender Network&r. To increase the power capacity of the network, right click on the Ender Cell to open up the interface, then add either a &aBattery&r or an &9Energy Cell&r to increase the overall capacity."]
-	quest.7026E46FD8B3A81D.quest_desc: ["The &9Hydra&r is the infamous multi-headed beast from Greek Mythology.\\n\\nRanged attacks aren't as effective, meaning you'll need to get up close and personal.\\n\\nOnce defeated, you'll be able to find the next boss in the &2Dark Forest&r."]
-	quest.7026E46FD8B3A81D.quest_subtitle: "The Firey Swamp"
-	quest.7026E46FD8B3A81D.title: "&9Hydra Slayer"
 	quest.7032AC2B9066CC39.quest_desc: ["Place it on an addon slot and you will get more space to place your addons."]
 	quest.7032AC2B9066CC39.quest_subtitle: "More addons!"
 	quest.703790CCCE440946.quest_desc: ["&3The Other&r, different from &b&lThe Other&r. &3The Other&r is the Biome, while &b&lThe Other&r is the Dimension. \\n\\nSee how helpful the Color and Bold is? \\n\\nThe Biome is made of &3Ancient Trees&r and &3Ancient Grass&r. As well as having massive Mountains to help distinguish them. \\n\\nI think the Color of this Biome fits &3Ancient Stone&r the best!"]
@@ -9117,8 +8971,6 @@
 	quest.730130CCF1CF5119.quest_desc: ["These Relics can be found in the &2Overworld&r!"]
 	quest.730130CCF1CF5119.title: "&2Overworld"
 	quest.7305EE0F7D73C231.quest_desc: ["Blank Upgrades are the base of all abilities. Abilities are seperated into two types, passive and active.\\n\\nPassive abilities require no active input by the player to work, however Active abilities only work when triggered by a keybind players set in the configuration menu, also active abilities consume durability/power when used. When installed on higher tier armor Active abilities have reduced cooldowns and Passived abilities have greater effects.\\n\\nThe smithing table is used to apply upgrades to JDT tools and armor. Holding shift when hovering over JDT tools or armor shows what upgrades are valid."]
-	quest.730AF9210F00018E.quest_desc: ["The &bDiamond Minotaur Axe&r is dropped by the &cMinoshroom&r. It deals more damage when the user is sprinting."]
-	quest.730AF9210F00018E.title: "&bMinotaur Axe"
 	quest.730F2D3329C4FF88.quest_desc: ["&nFermentation&r: \\nThe chemical process by which molecules such as glucose are broken down anaerobically. \\n\\nAKA &9Water&r and time change thing! \\n\\nTo use the Fermentation Vat put the Items and Fluid into the Vat then Shift Right Click to close it. \\n\\nAfter awhile it should ferment! This is how we turn &eAlchemical Sulfur&r into &3Alchemical Niter&r which can be turned into more Items!"]
 	quest.730F2D3329C4FF88.title: "Fermentation Vat"
 	quest.7310BBC4A90EDA9D.quest_desc: ["The &ePortable QIO Dashboard&r allows us to view our &e&lQIO System&r from anywhere! \\n\\nRight Click with the &eItem&r to make it yours! \\n\\nNow you can Right Click it and set a Network Frequency to our &e&lQIO System&r. \\n\\nBoom everything the &eQIO Dashboard&r does, we can do with this little friend!"]
@@ -9254,9 +9106,6 @@
 	quest.7503823ACDDB0491.quest_desc: ["This and the &aSuperstitious Hat&r gives you all the lucky charms you can need!\\nThe &2Lucky Scarf&r gives you an extra level of Fortune to your Pickaxes."]
 	quest.7503823ACDDB0491.quest_subtitle: "Scarf (Necklace)"
 	quest.7503823ACDDB0491.title: "&2Lucky Scarf&r"
-	quest.7509E4093010EA4C.quest_desc: ["The &aSeeker Bow&r is dropped from the &3Snow Queen&r, it can shoot Arrows that home in on your targets. No more missing!"]
-	quest.7509E4093010EA4C.quest_subtitle: "Bad Aim?"
-	quest.7509E4093010EA4C.title: "&aSeeker Bow"
 	quest.750B6316267CF574.quest_desc: ["When your Hives are vacant and in the dark you may find a little Bee visitor, the Skeletal Bee. \\n\\nYou can then feed your new visitor a &8Wither Rose&r to make them a &8Withered Bee&r. "]
 	quest.750B6316267CF574.title: "&8Withered Comb Block"
 	quest.752DD0BF36B70D88.quest_desc: ["Furnaces just aren't fast enough in normal &2&lMinecraft&r, so how do you think they're going to fair in Modded!?\\n\\nThankfully &7&lIron Furnaces&r helps speed them up by a lot! \\n\\nIt also has a Quest page it is just rooming together with &c&lGenerator Galore&r."]
@@ -9516,8 +9365,6 @@
 	quest.78BFDD3A9B996655.title: "&5Ender Lead"
 	quest.78CCD8075249E2B7.quest_subtitle: "Magmatic + Water"
 	quest.78CCD8075249E2B7.title: "BreezBee"
-	quest.78CE2ECEF0B651DA.quest_desc: ["Found in the &bAurora Palace&r, the &3Ice Sword&r will give enemies &bFrosted&r for 10 seconds when damaged."]
-	quest.78CE2ECEF0B651DA.title: "&3Ice Sword"
 	quest.78D1C97A542133D8.quest_desc: [
 		"Augments are Upgrades to Iron Furnace Furnaces!"
 		""
@@ -9756,8 +9603,6 @@
 	quest.7B40A9DAA119DE59.title: "Menril Bee"
 	quest.7B447E986493AD6B.quest_desc: ["&7Creosote Oil&r is a byproduct of the &lCoke Oven&r. \\n\\nIts main use will be for making Treated Wood, an essential Building Block of &8&lIE&r. \\n\\nYou will also need it for a different Fluid later, we'll worry about it when we get there."]
 	quest.7B447E986493AD6B.title: "&7Creosote Oil"
-	quest.7B4A687EB505C2FF.quest_desc: ["&cCarminite Builders&r, when powered with a Redstone signal, will generate temporary blocks in the direction the signal came from.\\n\\nThe &cCarminite Reactor&r will convert nearby Obsidian and Netherack into &eFalse Gold&r and &3False Diamond&r. After a short period of time, this will suck up nearby blocks and explode, creating &cCarminite Ghastlings&r around it."]
-	quest.7B4A687EB505C2FF.title: "&cCarmanite Builders \\& Reactors"
 	quest.7B4AAC741F0A6073.quest_desc: ["Every reactor needs &9Reactor Control Rods&r and &9Fuel Rods&r. These control how fuel is inserted into the reactor.\\n\\nThe Control Rods are placed on the top face of the reactor. You can also have more than one per reactor, but you must have at least 1. Typically, the more you have, the more fuel the reactor can use and burn. That can mean more overall power, but at the cost of higher burn rates, depending on the setup of your reactor.\\n\\nFor every Control Rod, you'll need enough Fuel Rods to extend to the base of the reactor. For example, if your reactor is 5 blocks tall, you'll need 3 Fuel Rods extending from each Control Rod.\\n\\nIf you right-click on a Control Rod, you can control how much fuel is burned in the reactor by inserting or retracting the fuel rods. The further that you extend the rods, the less fuel that will be burned."]
 	quest.7B4AAC741F0A6073.title: "Reactor Control Rods"
 	quest.7B4AF35313D7D779.quest_subtitle: "Tier: &64"
@@ -9895,8 +9740,8 @@
 	]
 	quest.7D159D333B2AC57E.quest_subtitle: "Now we pray and hope..."
 	quest.7D159D333B2AC57E.title: "Activating the Reactor"
-	quest.7D1A27CBF1508712.quest_desc: ["The &3Snow Queen&r lives in the &bAurora Palace&r within the Glacier Biome. \\n\\nYou'll need to kill the Alpha Yeti in order to enter the Glacier Biome. \\n\\nOnce usurped, she will drop a ton of loot, Trophy included!"]
-	quest.7D1A27CBF1508712.title: "&3Snow Queen &eTrophy"
+	quest.7D1A27CBF1508712.quest_desc: ["The &6Ancient Remnant&r is one of the &cCataclysm&r bosses, sleeping in a cursed pyramid out in the desert. \\n\\nDefeat it and it will drop its &eSkull&r, which you need for the &5&lOblivion Shard&r."]
+	quest.7D1A27CBF1508712.title: "&6Remnant's &eSkull"
 	quest.7D1D2A4E07E98709.quest_desc: ["A simple block breaker that requires a tool to break blocks."]
 	quest.7D220876E8FF7AED.quest_desc: [
 		"The &#65C2A6Unpacker&r has a lot of uses from being able to unpack &#53E67BBlock into Ingots&r and more to &#53E67Brecycling parts&r of machines."
@@ -10078,8 +9923,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_priest.png width:100 height:200 align:center}"
 	]
 	quest.7F85669FEA41CD97.title: "&6&lPriest"
-	quest.7F8B6D5F360D985A.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_fiery.png width:100 height:150 align:center}"]
-	quest.7F8B6D5F360D985A.title: "&eFiery"
 	quest.7F8DEDD0A54D1E11.quest_desc: ["I wonder what Droppers do? \\nI think they drop things... \\n\\nAny item in the Buffer will be dropped on the ground. \\n\\nCould be helpful with something like Botania!"]
 	quest.7F8E50FA436DB4E6.quest_desc: ["&dEncased Chain Drives&r will act similar to &eBelts&r, by connecting &8Shafts&r to each other in a row. \\n\\nThere is quite a few differences though, like that &dEncased Chain Drives&r can be used with a &6Wrench&r to rotate. They also need to be placed directly next to other &dChain Drives&r to keep &dRotating&r. \\n\\nLike &eBelts&r though, they keep the same Speed and Stress Units as the original &8Shaft&r. Plus they keep the same direction!"]
 	quest.7F8E50FA436DB4E6.title: "&dEncased Chain Drives"
@@ -10094,8 +9937,6 @@
 	quest.7FB12EC3A5888123.quest_desc: ["The &3Tube Junction&r gives you more control over the transportation of your pressure by allowing you to move your Pressure Tubes in more directions."]
 	quest.7FB12EC3A5888123.quest_subtitle: "No, go this way!"
 	quest.7FBB431AC055FE93.quest_desc: ["The Soulit Spectator is crafted with a Trapped Soul and a Nightfal Spider Eye. \\n\\nIt works similar to a Sticky Camera from Tom Clancy's Splinter Cell. You can Right Click to send the Spectator and after a bit you will be able to see out of it. You can even see yourself with it! \\n\\nIt can't be ended early so careful when you use it. It also has durability and a cooldown."]
-	quest.7FBC64E6408D8D7F.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_knightmetal.png width:100 height:150 align:center}"]
-	quest.7FBC64E6408D8D7F.title: "&7Knightmetal"
 	quest.7FC54AF87CBDD222.quest_desc: [
 		"&5Ancient Battlegrounds&r are only a fragment of the past. \\n\\nWho knows what happened. \\n\\nWho knows who fought who. All we have now are parts of the walls and these &5Piles of Armor&r. Might as well just pick them up by Mining them with your Pickaxe."
 		"{image:atm:textures/questpics/iron_spells/spells_battleground.png width:200 height:100 align:center}"
@@ -10116,7 +9957,6 @@
 	reward_table.04285B94275AB879.title: "Powah: Rods and Cables"
 	reward_table.047C4C58EC06DBF3.title: "Powah: Hardened"
 	reward_table.06C4634E81851A6C.title: "Reward: Common"
-	reward_table.08F142CC52B97FF5.title: "Twilight Forest: Rewards"
 	reward_table.0A18991D9745743A.title: "AE2: Basic Rewards"
 	reward_table.0A4D0C6441DBF319.title: "Immersive: Resources"
 	reward_table.0C83C7A93ED80A36.title: "Nature's Aura: Rewards"

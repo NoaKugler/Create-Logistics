@@ -30,8 +30,6 @@
 	quest.11374A3B5BD644F5.title: "&lIndustrial Foregoing"
 	quest.14B7EEBE0F6C2776.quest_desc: ["&dBafo de Dragão Infundido&r é obtido... bem, Infundindo &dBafo de Dragão&r. \\n\\nVocê pode usar 2 &9Soul-Touched Sculkshelves&r, 3 &bHeart-Forged Seashelves&r, 8 Estantes de Livros normais e 1 &6Estante de Livros de Estabilidade Encapsulada em Geodo&r. \\n\\nTambém será necessário para outras receitas, mas não falamos sobre isso!"]
 	quest.14B7EEBE0F6C2776.title: "&dBafo de Dragão Infundido"
-	quest.1682CED78D9D4BA7.quest_desc: ["&9&lTwilight Forest&r é um dos Mods mais conhecidos e reconhecidos, e por um bom motivo. Ele praticamente definiu os Mods de Aventura! \\n\\nPara chegar lá, basta ter uma piscina de 2x2 de Água, cercá-la com Flores e jogar um Diamante nela! \\n\\nEntão, seu Portal se abrirá, e você poderá entrar na &l&9Twilight Forest&r. \\n\\nAqui você precisará seguir uma ordem estrita de Chefes para matar e progredir!"]
-	quest.1682CED78D9D4BA7.title: "&9&lTwilight Forest"
 	quest.174D18D9D732EC10.quest_subtitle: "8 Blocos Verdes Molhados"
 	quest.17542D7633FBF098.quest_desc: [""]
 	quest.17542D7633FBF098.quest_subtitle: "&oPena que o Bob Esponja não é uma Estrela."
@@ -259,8 +257,6 @@
 	quest.7B140A034DF1291C.title: "&6Braço Mecânico&f ou &6Motor Avançado Grande"
 	quest.7BC616DDB5933479.quest_desc: ["Este pode ser criado com um &5Frasco de Sangue&r e ingredientes normais para Pergaminhos. \\nVocê precisará garantir que ele seja Nível 10 e &6Lendário&r, para o qual você pode atualizá-lo."]
 	quest.7BC616DDB5933479.title: "&4Pergaminho de Caveira de Wither"
-	quest.7D1A27CBF1508712.quest_desc: ["A &3Rainha da Neve&r vive no &bPalácio da Aurora&r dentro do Bioma Glacial. \\n\\nVocê precisará matar o Yeti Alfa para entrar no Bioma Glacial. \\n\\nUma vez usurpada, ela dropará uma tonelada de loot, Troféu incluído!"]
-	quest.7D1A27CBF1508712.title: "&3Troféu da Rainha da Neve &e"
 	quest.7D359283625C1869.quest_desc: ["&4&lCataclysm&r é um Mod de aventura que se concentra em adicionar novos Chefes! E tudo que vem deles e ao redor deles! \\n\\nVocê encontrará as Estruturas por todo o &2&lMundo Superior&r, &4&lO Nether&r e &5&lO End&r. \\n\\nDentro haverá novos Mobs, Minichefes e Chefes muito difíceis. Você pode matá-los todos para obter novas Armas, Armaduras e Itens!"]
 	quest.7D359283625C1869.title: "&4&lCataclysm"
 	quest.7D972A3C4211EB26.quest_desc: ["&zCarvão de Arco-íris&r é obtido ao explodir uma &zFornalha de Arco-íris&r."]

@@ -308,8 +308,6 @@
 		"{image:atm:textures/questpics/allthemodium/all_2.png width:100 height:100 align:center}"
 	]
 	quest.144BB025516E0994.title: "&3Vibranium Külçesi&r"
-	quest.1452D9CF827782B5.quest_desc: ["Arctic Ekipmanı, Arctic Fur ile yapılır. Arctic Fur, Winter Wolf'lardan ve Yeti'lerden düşer! \\n\\nHayır, ikisini de kırpamazsın. \\n\\nEkipman, &7Deri Zırh&r gibi boyanabilir!"]
-	quest.1452D9CF827782B5.title: "&fArctic Ekipmanlar"
 	quest.145E7D1A88B83DDD.quest_desc: ["Nereye kayboldun?"]
 	quest.145E7D1A88B83DDD.quest_subtitle: "Atkı (Kolye)"
 	quest.146AF0937D9C63DE.quest_desc: ["Diğer elinde Yay ve ana elinde &7Güçleniş Parşomeni&r tut ve Sağ Tıklamayı basılı tut."]
@@ -357,7 +355,6 @@
 	quest.1659A59303C15CC9.quest_desc: ["Fıçılar, Sandıklarla aynı şekilde çalışır. Sadece sandıklar gibi 1 tane olacak şekilde birleştirilemezler. Yine de havalı görünüyorlar."]
 	quest.167E1474644C9908.quest_desc: ["Kuvars, diğer eşya ne yaparsa yapsın, Canavar Çağırıcı için tam tersini yapar. Kuvars diğer elinde ve diğer Canavar Çağırıcı Modifikasyonu eşyası ana elindeyken, rolünün tam tersini yapacaktır. Kuvars ve Piston, Doğma Menzilini artırmak yerine azaltacaktır. Kuvars ve Ghast Gözyaşları, En Fazla Varlığı azaltacaktır."]
 	quest.167E1474644C9908.title: "Ters Çevirme"
-	quest.1682CED78D9D4BA7.quest_desc: ["&9&lTwilight Forest&r en çok bilinen ve tanınan Modlardan biridir. Bunun iyi bir nedeni var. Neredeyse Macera Modlarının temelini oluşturdu!  \\n\\nOraya ulaşmak için 2x2'lik bir Su havuzuna sahip ol, etrafını Çiçeklerle çevrele ve içine bir Elmas bırak! \\n\\nArdından, Geçit açılacak ve &l&9Twilight Forest&r'a girebileceksin. \\n\\nBurada belirli bir Patron sırasını takip ederek öldürmen ve ilerlemen gerekecek!"]
 	quest.1697CC05D08B388D.quest_subtitle: "Nefiss, Kızarmış Tavuk!"
 	quest.1697CC05D08B388D.title: "Tavuklar Gitmeli"
 	quest.16D0F1E3CEB60ABF.title: "Demir Olta"
@@ -704,11 +701,7 @@
 	quest.2FB231069D2E4E77.title: "İlk Depolama Hücresinin Oluşturulması"
 	quest.2FC15D3916DBF4E4.quest_subtitle: "Daha Fazla Filtreleme Seçeneği"
 	quest.2FC15D3916DBF4E4.title: "&eGelişmiş Geçersiz Kılma Yükseltmesi"
-	quest.3061B67330367CE2.quest_desc: ["Eğer bir şekilde Hydra ya da Ur-Ghast öldürdüysen, o zaman &4Fiery Tears/Blood&r'a erişebilirsin. Her ikisi de işe yarar! \\n\\nArtık Demir Zırhını, &4Fiery Şişe&r'lerden biriyle yükselterek &4Fiery Zırh&r yapabilirsin. \\n\\nArtık Zırhın &cNetherit&r'den daha güçlü oldu ve sana vuran talihsiz herkes alev alev yanacak!"]
-	quest.3061B67330367CE2.title: "&4Fiery Zırhı"
 	quest.309B0B2898893B4E.quest_desc: ["&b&lSteve's Carts&r tamamen yükseltme ile ilgili... yani Vagonlarını! \\n\\nNe tür yükseltmeler? Lavabo hariç hemen hemen her şey! \\n\\nMatkaplardan silahlara ve atari makinelerine kadar! Vagonlarında daha ne isteyebilirsin ki?"]
-	quest.30A61E1A1EFA81E6.quest_desc: ["&2Steeleaf&r teknik olarak bir Külçedir. &9&lThe Twilight Forest&r içindeki Sandıklarda bulunur. \\nZırhın her parçası farklı bir Büyü verir!"]
-	quest.30A61E1A1EFA81E6.title: "&2Steeleaf Zırhı"
 	quest.30B0240543253EFB.quest_desc: ["Pylons, kendi &aMutant Gumdrop&r'umuz tarafından yapılmış harika bir moddur!\\n\\nModun boyutunun onu hafife almana neden olmasına izin verme! Minecraft oynamayı kolaylaştırmaya yardımcı olmak için birçok şey için kullanılabilecek birçok Pylon'lar sağlar.\\n\\nBunları yapmaya başlamak için biraz Cilalı Kara Taşa ihtiyacın olacak."]
 	quest.30B3BC91460C9B19.quest_desc: ["&bMacaw Sketch&r çok popüler bir Mod Geliştiricisidir. Dekor Modları ile tanınır. \\nPencerelerden, Yollara ve Çekmecelere kadar Hemen hemen her şeyi yapıyor. \\n\\nHepsini üretebilir misin?"]
 	quest.30B3BC91460C9B19.title: "&bMacaw's Modları"
@@ -728,8 +721,6 @@
 	quest.3145B847A15F97F2.title: "&5Insanium Kömür Bloğu"
 	quest.3195A7AA874163CD.quest_desc: ["&bEşit Dağıtım Kartı&f, depolama hücreleri için herhangi bir tür tarafından alınabilecek belirli miktarda eşyayı önceden tahsis eden bir yükseltmedir.\\n\\nBu davranış Functional Storage çekmecesi gibi bir şeye benzemektedir; burada bir bölmedeki eşyaların diğerlerine sızmasına ve diğer eşya türlerinin dışarıda kalmasına izin vermek yerine her bölme belirli sayıda istif tutmaktadır."]
 	quest.3195A7AA874163CD.quest_subtitle: "ME Depolama &mHücreleri&r Çekmeceleri"
-	quest.3215A3D706CECCEF.quest_desc: ["Biraz Liveroot, bir Demir Külçesi ve bir &eAltın Parçası&r'nı birleştirerek &7Ironwood&r üretebilirsin! \\n\\nGörünüşe göre biraz elde etmek için Balta ve Kazmaya ihtiyacın olacak. \\n\\nTüm &7Ironwood Zırhları&r ücretsiz bir Koruma seviyesi ile birlikte gelir!"]
-	quest.3215A3D706CECCEF.title: "&7Ironwood Zırhı"
 	quest.321F16645640C462.quest_desc: ["Ender İnciler seyahat etmenin eğlenceli bir yolu! (Bumblezone için faydalı, acaba bu Mod için bir Görev bölümü elde edecek miyiz?) Ama Ender İncisini kullandıktan sonra tükenmesinden ve her kullanımda 2 Kalp hasar vermesinden sende rahatsız olmuyor musun? \\n\\n&9Warp Drive&r ile tüm bunlar ortadan kalkıyor ve Ender İncileri açıkça en iyi ulaşım aracı haline geliyor! Açlık, Ender İncileri yerine tüketilir ve artık Ender İncisi kullanıldığında hasar alınmaz. Tüm Açlık Çubukları tükendiğinde, Ender İncisi tüketmeye devam edecek."]
 	quest.321F16645640C462.quest_subtitle: "Kemer"
 	quest.3260EDAD3A619479.quest_desc: ["&5Aethersent Ore&r, &5&lEternal Starlight&r'daki Meteor Yağmuru sırasında bulunur. Küçük olanlar çarpma anında kırılır, büyük Meteorları beklemen gerekir! \\n\\nYoksa Meteorit mi? Ne fark eder ki?"]
@@ -1192,8 +1183,6 @@
 	]
 	quest.525F25F4ADE45B50.quest_subtitle: "DIŞARI ÇIK"
 	quest.52672B7FFFD51D16.quest_desc: ["Sırt Çantasına Taş Yontma Makinesi GUI'si ekler."]
-	quest.52A29269A23F85B3.quest_desc: ["&9Yeti Kıyafeti&r'nin düşündüğün gibi Alpha Yeti Fur'a ihtiyacı var! Sadece Alpha Yeti'lerden düşer. \\n\\nEn azından Kıyafet, Düşmanlarını soğutarak yavaşlatır!"]
-	quest.52A29269A23F85B3.title: "&9Yeti Kıyafetleri"
 	quest.52AFABA08674B6A8.quest_desc: ["&3Vibranium Zırhı&r ama ayrıyeten &d&lArs Nouveau&r Büyülerine güçlendirmeler ekliyor!"]
 	quest.52AFABA08674B6A8.title: "&3Vibranium Arcanist Ekipmanları"
 	quest.52B61FB01D7C12A4.quest_desc: ["&aInferium&r'un yükseltilmiş versiyonu."]
@@ -1552,8 +1541,6 @@
 	quest.6EE5BE5693E8ACE4.title: "&5Son"
 	quest.6EE68EEFE388CF8A.quest_subtitle: "&f4 &cSaldırı Hasarı"
 	quest.6EFA73A4D01F0052.quest_subtitle: "&f7 &cSaldırı Hasarı"
-	quest.6F335B4F3FD660E7.quest_desc: ["Bunları elde etmek eğlenceli değil. \\n\\n&aArmor Shard Cluster&r'larını eriterek elde edilen &aKnightmetal Ingot&r'larına ihtiyacın var. \\n\\n9 &aArmor Shard&r'ı birleştirerek &aArmor Shard Cluster&r'ları elde edersin. \\n\\n&aArmor Shard&r'lar, &l&9Twilight Forest&r Goblinlerinden ve nadiren Helmet Crab'lerden düşer."]
-	quest.6F335B4F3FD660E7.title: "&aKnightmetal Zırhı"
 	quest.6F3D0A248B5A9CA2.quest_desc: [
 		"&bMekansal Depolama Hücreleri&f her biri tanımlanmış bir hacmi tutmak için kullanılır ve maksimum 2x2x2, 16x16x16 ve 128x128x128 blok değerinde alan sağlayan üç farklı kapasiteye sahiptir. "
 		""
@@ -1796,7 +1783,6 @@
 	quest.7CC96CE9901F25BB.quest_desc: ["&l&5Forbidden and Arcanus&r başka bir büyü modudur. Bu mod Hephaestus Forge adı verilen Çoklu Blok yapısı etrafında şekillenmektedir.\\n\\nBunu yapmak için forge'un alet ipucundaki talimatları takip et! Yaptıktan sonra Ritüelleri güçlendirmek için 4 Malzemeyi kullanarak onu besleyebilirsin: Aureal, Souls, Blood, ve Experience(Tecrübe).\\n\\nAyrıca Ritüeller aracılığıyla Forge'u yükseltmen gerekecek (tüm bunları JEI'de bulabilirsin)."]
 	quest.7CF13A4941F608E5.quest_desc: ["Normal Camdan, İnce Camlara ve hatta Mozaiklere kadar!"]
 	quest.7CF13A4941F608E5.title: "&l&bChipped&r Camı"
-	quest.7D1A27CBF1508712.quest_desc: ["&3Snow Queen&r, Glacier Biyomu içinde &bAurora Palace&r'da yaşamaktadır. \\n\\nGlacier Biyomuna girmek için Alpha Yeti'yi öldürmen gerekecek. \\n\\nYenildiğinde, Trophy de dahil olmak üzere bir sürü ganimet düşürecektir!"]
 	quest.7D38BC3DB3406F51.quest_desc: ["Tahta Kazmamız ile taş kırmak sorun olmamalı!\\n\\n&3Kırık Taş&r, cevherlerimizi eritebileceğimiz Ocak üretmek için kullanarak ilerlemenin bir sonraki bölümünü açar.\\n\\nAyrıca &bDemir&r gibi daha iyi cevherleri çıkarmak için kazmanı taşa yükseltmek isteyeceksin!"]
 	quest.7D38BC3DB3406F51.title: "Taş Çağı"
 	quest.7D52DD751DDADA1B.quest_desc: ["Güç aktarımı için temel kablolar."]

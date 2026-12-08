@@ -30,8 +30,6 @@
 	quest.11374A3B5BD644F5.title: "&lIndustrial Foregoing"
 	quest.14B7EEBE0F6C2776.quest_desc: ["El &dAliento de Dragón Infundido&r se obtiene... bueno, Infundiendo &dAliento de Dragón&r. \\n\\nPuedes usar 2 &9Estanterías de Sculk Tocadas por el Alma&r, 3 &bEstanterías Marinas Forjadas con Corazón&r, 8 Estanterías Normales y 1 &6Estantería de Geoda de Estabilidad&r. \\n\\n¡También será necesario para otras recetas pero no hablamos de eso!"]
 	quest.14B7EEBE0F6C2776.title: "&dAliento de Dragón Infundido"
-	quest.1682CED78D9D4BA7.quest_desc: ["&9&lTwilight Forest&r es uno de los Mods más conocidos y reconocidos, y por una buena razón. ¡Prácticamente ha definido los Mods de Aventura! \\n\\n¡Para llegar allí simplemente ten un estanque de Agua de 2x2, rodéalo con Flores y deja caer un Diamante en él! \\n\\nEntonces, tu Portal se abrirá, y podrás entrar al &l&9Bosque Crepuscular&r. \\n\\n¡Aquí necesitarás seguir un orden estricto de Jefes para matar y progresar!"]
-	quest.1682CED78D9D4BA7.title: "&9&lTwilight Forest"
 	quest.174D18D9D732EC10.quest_subtitle: "8 Bloques Verdes Húmedos"
 	quest.17542D7633FBF098.quest_desc: [""]
 	quest.17542D7633FBF098.quest_subtitle: "&oQué pena que Bob Esponja no sea una Estrella."
@@ -247,8 +245,6 @@
 	quest.7A579E233C69871F.title: "&b&lRedes Neuronales Hostiles"
 	quest.7BC616DDB5933479.quest_desc: ["Este se puede crear con una &5Ampolla de Sangre&r e ingredientes normales para Pergaminos. \\nNecesitarás asegurarte de que sea de Nivel 10 y &6Legendario&r, a lo cual puedes mejorarlo."]
 	quest.7BC616DDB5933479.title: "&4Pergamino de Cráneo de Wither"
-	quest.7D1A27CBF1508712.quest_desc: ["La &3Reina de las Nieves&r vive en el &bPalacio de la Aurora&r dentro del Bioma Glaciar. \\n\\nNecesitarás matar al Yeti Alfa para poder entrar al Bioma Glaciar. \\n\\nUna vez usurpada, ¡soltará un montón de botín, Trofeo incluido!"]
-	quest.7D1A27CBF1508712.title: "&3Trofeo de la Reina de las Nieves&r"
 	quest.7D359283625C1869.quest_desc: ["¡&4&lCataclismo&r es un Mod de aventura que trata sobre añadir nuevos Jefes! ¡Y todo lo relacionado con ellos! \\n\\nEncontrarás las Estructuras por todo el &2&lMundo Principal&r, &4&lEl Nether&r, y &5&lEl End&r. \\n\\nDentro habrá nuevos Mobs, Minijefes, y Jefes muy difíciles. ¡Puedes matarlos a todos para conseguir nuevas Armas, Armaduras y Objetos!"]
 	quest.7D359283625C1869.title: "&4&lCataclismo"
 	quest.7D972A3C4211EB26.quest_desc: ["El &cC&6a&er&2b&3ó&9n &5A&cr&ec&eo&3í&5r&di&cs se obtiene haciendo explotar un &cH&6o&er&2n&3o &9A&5r&cc&eo&3í&5r&di&cs."]

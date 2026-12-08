@@ -83,7 +83,7 @@ allthemods.shaped('allthetweaks:oblivion_shard', ['DAB', 'ECF', 'BGH'], {
   D: 'allthemodium:unobtainium_pickaxe',
   H: 'create_sa:portable_drill',
   E: 'cataclysm:meat_shredder',
-  G: 'twilightforest:snow_queen_trophy',
+  G: 'cataclysm:remnant_skull',
   F: 'cataclysm:void_forge'
 }).id('allthemods:allthetweaks/oblivion_shard')
 

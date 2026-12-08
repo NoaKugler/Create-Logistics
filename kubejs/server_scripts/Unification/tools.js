@@ -14,14 +14,6 @@ ServerEvents.recipes(allthemods => {
     allthemods.remove({ id: 'railcraft:steel_chestplate'})
     allthemods.remove({ id: 'railcraft:steel_leggings'})
     allthemods.remove({ id: 'railcraft:steel_boots'})
-
-    // Shields
-    allthemods.remove({ id: 'twilightforest:equipment/knightmetal_shield'})
-
-    allthemods.shaped('twilightforest:knightmetal_shield', ['KSK', 'KKK', ' K '], {
-        S: 'minecraft:shield',
-        K: '#c:ingots/knightmetal'
-    }).id('allthemods:twilightforest/knightmetal_shield')
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 10.
