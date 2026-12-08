@@ -8196,6 +8196,7 @@
 	quest.64E85274D24FE394.quest_desc: ["When connected to your system, the &9Storage Monitor&r will display the current number of an item within your network."]
 	quest.64EC182B81BD8B86.quest_desc: ["To progress, we'll need to create our first &5Dark Power Gem&r.\\n\\nTo do this, you'll need to collect at least 5 buckets worth of blood in your &aBlood Extractor&r. Once collected, make a hole with at least 5 blocks of space, and then fill it with the blood.\\n\\nOnce you've created your pool of blood, toss in a &9Dark Gem&r to infuse it."]
 	quest.64EC182B81BD8B86.title: "&dInfusing Gems with&r &cBlood"
+	quest.64EED65F80A91D9E.quest_subtitle: "Tier: &b3"
 	quest.64FF7118E29931C0.quest_desc: ["Before we get into the many &eItems&r we can get from the &6Millstone&r, let's talk about how to use it! \\n\\nFirst, it will need some &dRotational Power&r, don't worry it only needs a little. \\n\\nThen, you'll need to Drop the &eItem&r you want &6Milled&r, into the top of the &6Millstone&r. After it gets &6Milled&r, just Right Click the &6Millstone&r to take out your &eItems&r. \\n\\nNow, what &eItems&r can we get from the &6Millstone&r? We can get Dyes from pretty much every Flower, we can crush &7Stone&r into Gravel or other &7Stone&r like Blocks into similar Gravel Items. You can even get Wheat Flour from Wheat!"]
 	quest.64FF7118E29931C0.title: "&6Millstone"
 	quest.6501A410F1543C70.quest_desc: ["Mystical Fertilizer works as Bonemeal, but better. It instantly grows whatever it is used on to full maturity."]
@@ -10601,6 +10602,7 @@
 	task.1817E18CF4034F52.title: "Weather Tolerance Genes"
 	task.1854DDA036C8A2BA.title: "Entro Seeds/Combs"
 	task.1869893A4F8E9E9C.title: "Ore Hammers"
+	task.18DA9065596F9097.title: "Modded Metal Iron Pickaxes"
 	task.194776374F591632.title: "Postboxes"
 	task.194C02E800F974D6.title: "Vibranium Arcanist Armor"
 	task.195338A3977C682E.title: "Mystical Agriculture Blocks"

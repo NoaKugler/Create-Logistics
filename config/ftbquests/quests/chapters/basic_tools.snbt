@@ -830,6 +830,23 @@
 		}
 		{
 			dependencies: ["5151CDD8FCDE7A07"]
+			id: "64EED65F80A91D9E"
+			optional: true
+			rewards: [{
+				id: "72FC10DCCDF97263"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "18DA9065596F9097"
+				item: { components: { "ftbfiltersystem:filter": "or(item(everythingcopper:copper_pickaxe)item(justdirethings:ferricore_pickaxe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5151CDD8FCDE7A07"]
 			id: "275D97BF0CE9DCD4"
 			optional: true
 			rewards: [{

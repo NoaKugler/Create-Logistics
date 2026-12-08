@@ -60,6 +60,7 @@
 	quest.5CD65553EF60029B.quest_subtitle: "Nivel: &54"
 	quest.5D46EEC88D662443.quest_subtitle: "&f9 &cDaño de Ataque"
 	quest.609D03E335CF32E2.quest_subtitle: "Nivel: &d6"
+	quest.64EED65F80A91D9E.quest_subtitle: "Nivel: &b3"
 	quest.6552E301C370D203.quest_subtitle: "&f7 &cDaño de Ataque"
 	quest.6601450C63FEEE61.quest_desc: ["&bNivel 3&r es nivel de Pico de Hierro, mina la mayoría de los minerales como Diamante, Esmeralda y Oro."]
 	quest.6601450C63FEEE61.title: "&bNivel de Recolección 3"
@@ -81,6 +82,7 @@
 	quest.7F076FC4F2187692.quest_subtitle: "&f8 &cDaño de Ataque"
 	task.01EFD73293B10452.title: "Dagas de Soulium Armonizadas"
 	task.04048BE5351DB782.title: "Espadas de Diamante del Mod de Exploración"
+	task.18DA9065596F9097.title: "Picos de Hierro de Metal Modificado"
 	task.20210147BF5613E5.title: "Espadas de Hierro del Mod de Exploración"
 	task.224A2A7012749DFC.title: "Picos de Hierro de Mod de Magia"
 	task.2363F64BEC430933.title: "Espadas de Cuarzo"

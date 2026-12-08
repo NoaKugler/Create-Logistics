@@ -1432,6 +1432,7 @@
 	quest.6431A384DDFBF439.title: "Ağ Araçları"
 	quest.6451D5022BCB5E7E.quest_desc: ["Eternal Steak, bir dakika yanlış mod. &cInfinity Ham&r sonsuz bir besin kaynağı olarak çalışır. Kemikteki tüm Eti ye. Bittiğinde bir süre sonra Yenilenecektir. Karnını daha fazla doldurmak için onu yükseltebilirsin.  \\n \\n&cInfinity Ham&r'ın İkinci Yeteneği onu İksirlerle marine etmektir. Bunu yaptığında, &cHam&r'dan her yediğinde o İksir Etkisini elde edersin. Ancak tüm Eti yersen Etkiyi kaybedersin."]
 	quest.6451D5022BCB5E7E.quest_subtitle: "Maden Ocaklarında veya Stronghold'larda Bulunur"
+	quest.64EED65F80A91D9E.quest_subtitle: "Kademe: &b3"
 	quest.654F5C84114A31A1.quest_desc: ["Çok basit ve ucuz &e&lIron's Spells&r Zırhı. Oyun başlangıcı için faydalı!"]
 	quest.654F5C84114A31A1.title: "&4Scarecrow Kıyafetleri"
 	quest.6552E301C370D203.quest_subtitle: "&f7 &cSaldırı Hasarı"
@@ -1890,6 +1891,7 @@
 	task.1809F1F9A3043683.title: "1 Ender Ejderhası Öldür"
 	task.18644A08B73A4B12.title: "5 Örümcek Öldür"
 	task.1869893A4F8E9E9C.title: "Cevher Çekiçleri"
+	task.18DA9065596F9097.title: "Modlu Metal Demir Kazmalar"
 	task.194C02E800F974D6.title: "Vibranium Arcanist Zırhı"
 	task.195338A3977C682E.title: "Mystical Agriculture Blokları"
 	task.1960B985B54B9FBD.title: "Güç Kabloları"

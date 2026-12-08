@@ -6145,6 +6145,7 @@
 	quest.64E2E05B228EA53E.quest_subtitle: "¡Un Nivel Completamente Nuevo!"
 	quest.64EC182B81BD8B86.quest_desc: ["Para progresar, necesitaremos crear nuestra primera &5Gema de Poder Oscuro&r.\\n\\nPara hacer esto, necesitarás recolectar al menos 5 cubos de sangre en tu &aExtractor de Sangre&r. Una vez recolectada, haz un agujero con al menos 5 bloques de espacio, y luego llénalo con la sangre.\\n\\nUna vez que hayas creado tu piscina de sangre, lanza una &9Gema Oscura&r para infundirla."]
 	quest.64EC182B81BD8B86.title: "&dInfusionando Gemas con&r &cSangre"
+	quest.64EED65F80A91D9E.quest_subtitle: "Nivel: &b3"
 	quest.64FF7118E29931C0.quest_desc: ["Antes de entrar en los muchos &eObjetos&r que podemos obtener del &6Molino&r, ¡hablemos de cómo usarlo! \\n\\nPrimero, necesitará algo de &dPotencia Rotacional&r, no te preocupes, solo necesita un poco. \\n\\nLuego, necesitarás Dejar caer el &eObjeto&r que quieres &6Moler&r, en la parte superior del &6Molino&r. Después de que se &6Muela&r, simplemente Haz Clic Derecho en el &6Molino&r para sacar tus &eObjetos&r. \\n\\nAhora, ¿qué &eObjetos&r podemos obtener del &6Molino&r? Podemos obtener Tintes de prácticamente todas las Flores, podemos triturar &7Piedra&r en Grava u otros &7Bloques&r similares a la Piedra en Objetos de Grava similares. ¡Incluso puedes obtener Harina de Trigo a partir de Trigo!"]
 	quest.64FF7118E29931C0.title: "&6Molino"
 	quest.6501A410F1543C70.quest_desc: ["El Fertilizante Místico funciona como Hueso Molido, pero mejor. Hace crecer instantáneamente cualquier cosa en la que se use hasta su madurez completa."]
@@ -7885,6 +7886,7 @@
 	task.1809F1F9A3043683.title: "Matar 1 Dragón del End"
 	task.181135E3A83C5B9E.title: "Panal de Zinc"
 	task.1869893A4F8E9E9C.title: "Martillos de Mineral"
+	task.18DA9065596F9097.title: "Picos de Hierro de Metal Modificado"
 	task.194776374F591632.title: "Buzones"
 	task.194C02E800F974D6.title: "Armadura Arcanista de Vibranium"
 	task.195338A3977C682E.title: "Bloques de Agricultura Mística"

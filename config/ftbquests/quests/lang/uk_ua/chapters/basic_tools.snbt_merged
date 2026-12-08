@@ -60,6 +60,7 @@
 	quest.5CD65553EF60029B.quest_subtitle: "Рівень: &54"
 	quest.5D46EEC88D662443.quest_subtitle: "&f9 &cшкоди"
 	quest.609D03E335CF32E2.quest_subtitle: "Рівень: &d6"
+	quest.64EED65F80A91D9E.quest_subtitle: "Рівень: &b3"
 	quest.6552E301C370D203.quest_subtitle: "&f7 &cшкоди"
 	quest.6601450C63FEEE61.quest_desc: ["&bРівень 3&r — це рівень залізного кайла, він дозволяє добувати більшість руд, як-от діаманти, смарагди та золото."]
 	quest.6601450C63FEEE61.title: "&bДоступ до руди 3 рівня"
@@ -81,6 +82,7 @@
 	quest.7F076FC4F2187692.quest_subtitle: "&f8 &cшкоди"
 	task.01EFD73293B10452.title: "Налаштовані кинджали з соуліуму"
 	task.04048BE5351DB782.title: "Дослідницькі діамантові мечі (моди)"
+	task.18DA9065596F9097.title: "Моддові залізні кайла"
 	task.20210147BF5613E5.title: "Дослідницькі залізні мечі (моди)"
 	task.224A2A7012749DFC.title: "Магічні залізні кайла (моди)"
 	task.2363F64BEC430933.title: "Кварцові мечі"

@@ -68,6 +68,7 @@
 	quest.5CD65553EF60029B.quest_subtitle: "ティア: &54"
 	quest.5D46EEC88D662443.quest_subtitle: "&f9 &c攻撃力"
 	quest.609D03E335CF32E2.quest_subtitle: "&dティア 6&r"
+	quest.64EED65F80A91D9E.quest_subtitle: "ティア: &b3"
 	quest.6552E301C370D203.quest_subtitle: "&f7 &c攻撃力"
 	quest.6601450C63FEEE61.quest_desc: ["&bティア 3&r は鉄のツルハシレベルで、ダイヤモンド、エメラルド、金などのほとんどの鉱石を採掘できます"]
 	quest.6601450C63FEEE61.title: "&b収穫レベル 3&r"
@@ -89,6 +90,7 @@
 	quest.7F076FC4F2187692.quest_subtitle: "&f8&r &4ダメージ&r"
 	task.01EFD73293B10452.title: "Attuned Soulium Daggers"
 	task.04048BE5351DB782.title: "Exploration Mod ダイアモンドの剣"
+	task.18DA9065596F9097.title: "Mod 製の鉄のツルハシ"
 	task.20210147BF5613E5.title: "探検 Mod の鉄の剣"
 	task.224A2A7012749DFC.title: "魔法 Mod の鉄のツルハシ"
 	task.2363F64BEC430933.title: "クォーツの剣"

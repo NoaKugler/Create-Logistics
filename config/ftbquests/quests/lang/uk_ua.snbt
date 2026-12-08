@@ -6411,6 +6411,7 @@
 	quest.64E2E05B228EA53E.quest_subtitle: "A Whole new Level!"
 	quest.64EC182B81BD8B86.quest_desc: ["To progress, we'll need to create our first &5Dark Power Gem&r.\\n\\nTo do this, you'll need to collect at least 5 buckets worth of blood in your &aBlood Extractor&r. Once collected, make a hole with at least 5 blocks of space, and then fill it with the blood.\\n\\nOnce you've created your pool of blood, toss in a &9Dark Gem&r to infuse it."]
 	quest.64EC182B81BD8B86.title: "&dInfusing Gems with&r &cBlood"
+	quest.64EED65F80A91D9E.quest_subtitle: "Рівень: &b3"
 	quest.64FF7118E29931C0.quest_desc: ["Перш ніж перейти до багатьох &eпредметів&r, які можна отримати з &6жорен&r, поговоримо, як ними користуватися! \\n\\nСпочатку потрібна &dсила обертання&r — не хвилюйся, потрібно зовсім трохи. \\n\\nПотім кинь &eпредмет&r, який хочеш &6перемолоти&r, зверху у &6жорна&r. Після помелу просто клацни правою по &6жорнах&r, щоб забрати &eпредмети&r. \\n\\nЯкі &eпредмети&r можна отримати з &6жорен&r? Фарби майже з усіх квітів, можна дробити &7камінь&r у гравій чи інші кам'яні блоки у відповідний гравій. Навіть отримати пшеничне борошно з пшениці!"]
 	quest.64FF7118E29931C0.title: "&6Жорна"
 	quest.6501A410F1543C70.quest_desc: ["Містичне добриво працює як кісткове борошно, але краще. Воно миттєво вирощує будь-яку рослину до повної зрілості."]
@@ -8275,6 +8276,7 @@
 	task.1809F1F9A3043683.title: "Вбийте 1 Дракона Енду"
 	task.181135E3A83C5B9E.title: "Zinc Comb"
 	task.1869893A4F8E9E9C.title: "Молоти для руди"
+	task.18DA9065596F9097.title: "Моддові залізні кайла"
 	task.194776374F591632.title: "Поштова скринька"
 	task.194C02E800F974D6.title: "Вібранієві арканічні обладунки"
 	task.195338A3977C682E.title: "Mystical Agriculture Blocks"

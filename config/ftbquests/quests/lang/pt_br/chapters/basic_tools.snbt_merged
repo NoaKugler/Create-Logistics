@@ -60,6 +60,7 @@
 	quest.5CD65553EF60029B.quest_subtitle: "Nível: &54"
 	quest.5D46EEC88D662443.quest_subtitle: "&f9 &cde Dano de Ataque"
 	quest.609D03E335CF32E2.quest_subtitle: "Nível: &d6"
+	quest.64EED65F80A91D9E.quest_subtitle: "Nível: &b3"
 	quest.6552E301C370D203.quest_subtitle: "&f7 de &cDano de Ataque"
 	quest.6601450C63FEEE61.quest_desc: ["&bNível 3&r é o nível da Picareta de Ferro, ela minera a maioria dos minérios como Diamante, Esmeralda e Ouro."]
 	quest.6601450C63FEEE61.title: "&bNível de Coleta 3"
@@ -81,6 +82,7 @@
 	quest.7F076FC4F2187692.quest_subtitle: "&f8 &cde Dano de Ataque"
 	task.01EFD73293B10452.title: "Adagas de Soulium Sintonizadas"
 	task.04048BE5351DB782.title: "Espadas de Diamante de Mods de Exploração"
+	task.18DA9065596F9097.title: "Picaretas de Ferro de Mods de Metal"
 	task.20210147BF5613E5.title: "Espadas de Ferro de Mods de Exploração"
 	task.224A2A7012749DFC.title: "Picaretas de Ferro de Mods de Magia"
 	task.2363F64BEC430933.title: "Espadas de Quartzo"

@@ -8034,6 +8034,7 @@
 	quest.64E85274D24FE394.title: "Storage Monitor"
 	quest.64EC182B81BD8B86.quest_desc: ["Buat maju, kita harus bikin &5Dark Power Gem&r pertama.\\n\\nBuat ini, kamu butuh kumpulin minimal 5 bucket darah di &aBlood Extractor&r kamu. Kalau udah dikumpulin, bikin lubang dengan minimal 5 blok ruang, terus isi dengan darah.\\n\\nKalau udah bikin kolam darah, lempar &9Dark Gem&r buat infuse."]
 	quest.64EC182B81BD8B86.title: "&dMeng-infuse Gem dengan&r &cDarah"
+	quest.64EED65F80A91D9E.quest_subtitle: "Tingkat: &b3"
 	quest.64FF7118E29931C0.quest_desc: ["Sebelum membahas berbagai &eItem&r yang bisa dihasilkan dari &6Batu Giling&r, mari bahas cara penggunaannya! \\n\\nPertama, butuh &dTenaga Rotasi&r, tenang saja — hanya sedikit yang dibutuhkan. \\n\\nKemudian, jatuhkan &eItem&r yang ingin di-&6Giling&r ke bagian atas &6Batu Giling&r. Setelah selesai, cukup Klik Kanan &6Batu Giling&r untuk mengambil &eItem&r-mu. \\n\\nLalu, &eItem&r apa saja yang bisa kita dapatkan dari &6Batu Giling&r? Kita bisa mendapat Pewarna dari hampir semua Bunga, menghancurkan &7Batu&r menjadi Kerikil atau Blok &7Batu&r lain menjadi Kerikil serupa. Bahkan bisa mendapatkan Tepung Gandum dari Gandum!"]
 	quest.64FF7118E29931C0.title: "&6Batu Giling"
 	quest.6501A410F1543C70.quest_desc: ["Mystical Fertilizer kerjanya kayak Bonemeal, tapi lebih bagus. Dia langsung ngegedein apapun yang dipake sampe matang penuh."]
@@ -10395,6 +10396,7 @@
 	task.1817E18CF4034F52.title: "Gen Ketahanan Cuaca"
 	task.1854DDA036C8A2BA.title: "Entro Seed/Comb"
 	task.1869893A4F8E9E9C.title: "Ore Hammer"
+	task.18DA9065596F9097.title: "Iron Pickaxes (Logam Modded)"
 	task.194776374F591632.title: "Kotak Pos"
 	task.194C02E800F974D6.title: "Vibranium Arcanist Armor"
 	task.195338A3977C682E.title: "Blok Mystical Agriculture"

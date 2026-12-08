@@ -8424,6 +8424,7 @@
 	quest.64E85274D24FE394.quest_desc: ["Quando conectado ao seu sistema, o &9Monitor de Armazenamento&r exibirá o número atual de um item dentro da sua rede."]
 	quest.64EC182B81BD8B86.quest_desc: ["Para progredir, precisaremos criar nossa primeira &5Gema de Poder Sombrio&r.\\n\\nPara fazer isso, você precisará coletar pelo menos 5 baldes de sangue em seu &aExtrator de Sangue&r. Uma vez coletado, faça um buraco com pelo menos 5 blocos de espaço e, em seguida, preencha-o com o sangue.\\n\\nDepois de criar sua poça de sangue, jogue uma &9Gema Sombria&r para infundi-la."]
 	quest.64EC182B81BD8B86.title: "&dInfundindo Gemas com&r &cSangue"
+	quest.64EED65F80A91D9E.quest_subtitle: "Nível: &b3"
 	quest.64FF7118E29931C0.quest_desc: ["Antes de entrarmos nos muitos &eItens&r que podemos obter do &6Moinho&r, vamos falar sobre como usá-lo! \\n\\nPrimeiro, ele precisará de um pouco de &dPotência Rotacional&r, não se preocupe, ele só precisa de um pouco. \\n\\nEntão, você precisará Soltar o &eItem&r que deseja &6Moer&r, no topo do &6Moinho&r. Depois que for &6Moído&r, basta Clicar com o Botão Direito no &6Moinho&r para retirar seus &eItens&r. \\n\\nAgora, quais &eItens&r podemos obter do &6Moinho&r? Podemos obter Corantes de praticamente todas as Flores, podemos triturar &7Pedra&r em Cascalho ou outros Blocos de &7Pedra&r em Itens de Cascalho semelhantes. Você pode até obter Farinha de Trigo do Trigo!"]
 	quest.64FF7118E29931C0.title: "&6Moinho"
 	quest.6501A410F1543C70.quest_desc: ["O Fertilizante Místico funciona como Farinha de Osso, mas melhor. Ele faz crescer instantaneamente qualquer coisa em que é usado até a maturidade completa."]
@@ -10922,6 +10923,7 @@
 	task.181135E3A83C5B9E.title: "Favo de Zinco"
 	task.1817E18CF4034F52.title: "Genes de Tolerância Climática"
 	task.1869893A4F8E9E9C.title: "Martelos de Minério"
+	task.18DA9065596F9097.title: "Picaretas de Ferro de Mods de Metal"
 	task.194776374F591632.title: "Caixas de Correio"
 	task.194C02E800F974D6.title: "Armadura Arcanista de Vibranium"
 	task.195338A3977C682E.title: "Blocos de Mystical Agriculture"
