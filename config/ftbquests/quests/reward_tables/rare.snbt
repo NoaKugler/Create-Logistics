@@ -71,7 +71,6 @@
 			weight: 2.0f
 		}
 		{ id: "35F09774D0E762D1", item: { components: { "ftbquests:missing_item": "functionalstorage:netherite_upgrade" }, count: 1, id: "ftbquests:missing_item" } }
-		{ id: "0223CD7DD3AB214E", item: { count: 1, id: "pipez:ultimate_upgrade" } }
 		{ id: "6F821708643D4A00", item: { count: 1, id: "mekanism:basic_fluid_tank" } }
 		{ id: "1019C684FFDD8352", item: { count: 1, id: "productivelib:upgrade_productivity" } }
 	]

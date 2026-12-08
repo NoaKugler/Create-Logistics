@@ -102,16 +102,6 @@
 			weight: 3.0f
 		}
 		{
-			count: 8
-			id: "068F40A46B8FD109"
-			item: {
-				count: 1
-				id: "pipez:universal_pipe"
-			}
-			random_bonus: 8
-			weight: 5.0f
-		}
-		{
 			id: "30B2567CC9436642"
 			item: {
 				count: 1
@@ -119,14 +109,6 @@
 			}
 			random_bonus: 2
 			weight: 3.0f
-		}
-		{
-			id: "2844067F153CA56B"
-			item: {
-				count: 1
-				id: "pipez:basic_upgrade"
-			}
-			weight: 7.0f
 		}
 		{
 			id: "02944E22246B9CE9"

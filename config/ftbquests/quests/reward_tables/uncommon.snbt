@@ -18,25 +18,6 @@
 			}
 			random_bonus: 4
 		}
-		{
-			id: "311549F4802AED6F"
-			item: {
-				count: 1
-				id: "pipez:advanced_upgrade"
-			}
-			random_bonus: 1
-			weight: 3.0f
-		}
-		{
-			count: 8
-			id: "41B8E73CF883EF82"
-			item: {
-				count: 1
-				id: "pipez:universal_pipe"
-			}
-			random_bonus: 16
-			weight: 10.0f
-		}
 		{ id: "3C49601F199E6602", item: { count: 1, id: "mekanism:advanced_tier_installer" } }
 		{
 			id: "14E3E72B0DD5CA88"

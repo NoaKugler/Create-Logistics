@@ -4,7 +4,7 @@
 	filename: "basic_logistics"
 	group: "3D4E23B1100491AB"
 	icon: {
-		id: "pipez:wrench"
+		id: "mekanism:basic_logistical_transporter"
 	}
 	id: "3DEB33F78398EAD6"
 	images: [
@@ -23,14 +23,6 @@
 			width: 8.941747572815533d
 			x: 10.0d
 			y: 3.0d
-		}
-		{
-			height: 1.0d
-			image: "atm:textures/questpics/logistics/pipez.png"
-			rotation: 0.0d
-			width: 3.4761904761904763d
-			x: 0.0d
-			y: -3.0d
 		}
 		{
 			height: 1.0d
@@ -55,30 +47,6 @@
 			width: 7.232142857142857d
 			x: 4.5d
 			y: 10.5d
-		}
-		{
-			height: 1.0d
-			image: "atm:textures/questpics/logistics/pipez_item.png"
-			rotation: 90.0d
-			width: 4.461077844311378d
-			x: -3.5d
-			y: -0.5d
-		}
-		{
-			height: 1.0d
-			image: "atm:textures/questpics/logistics/pipez_fluid.png"
-			rotation: 90.0d
-			width: 4.578313253012048d
-			x: -2.5d
-			y: -0.5d
-		}
-		{
-			height: 1.0d
-			image: "atm:textures/questpics/logistics/pipez_energy.png"
-			rotation: 90.0d
-			width: 4.578313253012048d
-			x: -1.5d
-			y: -0.5d
 		}
 		{
 			height: 0.9d
@@ -108,179 +76,6 @@
 	order_index: 0
 	quest_links: [ ]
 	quests: [
-		{
-			id: "2329AA0AFBEF1E13"
-			rewards: [{
-				count: 3
-				id: "71FDE5AB12145B69"
-				item: {
-					count: 1
-					id: "minecraft:iron_ingot"
-				}
-				type: "item"
-			}]
-			shape: "pentagon"
-			size: 1.5d
-			tasks: [{
-				id: "43D2013855BF5F17"
-				item: { count: 1, id: "pipez:wrench" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["2329AA0AFBEF1E13"]
-			id: "36836AD948F96B9F"
-			rewards: [{
-				count: 16
-				id: "22360F382F0BA4CE"
-				item: {
-					count: 1
-					id: "pipez:item_pipe"
-				}
-				type: "item"
-			}]
-			size: 1.1d
-			tasks: [{
-				id: "04CFDEC2D4C671F2"
-				item: { count: 1, id: "pipez:item_pipe" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: -0.5d
-		}
-		{
-			dependencies: ["2329AA0AFBEF1E13"]
-			id: "33433A443B65D252"
-			min_width: 250
-			rewards: [{
-				count: 16
-				id: "78309F82E7E4AE69"
-				item: {
-					count: 1
-					id: "pipez:fluid_pipe"
-				}
-				type: "item"
-			}]
-			size: 1.1d
-			tasks: [{
-				id: "2E1254C3F9F6079C"
-				item: { count: 1, id: "pipez:fluid_pipe" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: -0.5d
-		}
-		{
-			dependencies: ["2329AA0AFBEF1E13"]
-			id: "53EC96FA0E7C4ED4"
-			rewards: [{
-				count: 16
-				id: "6BFD87108A2B3FE8"
-				item: {
-					count: 1
-					id: "pipez:energy_pipe"
-				}
-				type: "item"
-			}]
-			size: 1.1d
-			tasks: [{
-				id: "17BE12E1047A68A4"
-				item: { count: 1, id: "pipez:energy_pipe" }
-				type: "item"
-			}]
-			x: 2.0d
-			y: -0.5d
-		}
-		{
-			dependencies: [
-				"33433A443B65D252"
-				"36836AD948F96B9F"
-				"53EC96FA0E7C4ED4"
-			]
-			id: "4FBAB3A0FBF8CE2F"
-			rewards: [{
-				count: 16
-				id: "02B1975FE7F3C29A"
-				item: {
-					count: 1
-					id: "pipez:universal_pipe"
-				}
-				type: "item"
-			}]
-			size: 1.1d
-			tasks: [{
-				id: "1E0BB9A36487B272"
-				item: { count: 1, id: "pipez:universal_pipe" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["2329AA0AFBEF1E13"]
-			id: "2F4458E9921DEB86"
-			rewards: [{
-				count: 16
-				id: "51371416132329E3"
-				item: {
-					count: 1
-					id: "pipez:gas_pipe"
-				}
-				type: "item"
-			}]
-			size: 1.1d
-			tasks: [{
-				id: "7E1C1FB56CFCADF6"
-				item: { count: 1, id: "pipez:gas_pipe" }
-				type: "item"
-			}]
-			x: -0.5d
-			y: 1.0d
-		}
-		{
-			dependencies: ["2329AA0AFBEF1E13"]
-			id: "2A976D41F79C34B1"
-			rewards: [{
-				id: "11D2714AB566A00B"
-				item: {
-					count: 1
-					id: "pipez:advanced_upgrade"
-				}
-				type: "item"
-			}]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [{
-				id: "5F9D69AF08F576AB"
-				item: { count: 1, id: "pipez:filter_destination_tool" }
-				type: "item"
-			}]
-			x: 2.5d
-			y: 1.5d
-		}
-		{
-			dependencies: ["2329AA0AFBEF1E13"]
-			id: "6A962535CD68713E"
-			rewards: [{
-				id: "4DDD2CDC825A9BE3"
-				item: {
-					count: 1
-					id: "pipez:advanced_upgrade"
-				}
-				type: "item"
-			}]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [{
-				id: "48CF7A7622423DEA"
-				item: { components: { "ftbfiltersystem:filter": "or(item(pipez:basic_upgrade)item(pipez:improved_upgrade)item(pipez:advanced_upgrade)item(pipez:ultimate_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 2.5d
-			y: 0.5d
-		}
 		{
 			id: "34CFE1439262AA72"
 			rewards: [{

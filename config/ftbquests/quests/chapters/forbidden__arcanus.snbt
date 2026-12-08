@@ -710,7 +710,7 @@
 				id: "6382ECAF771645DE"
 				item: {
 					count: 1
-					id: "pipez:item_pipe"
+					id: "create:belt_connector"
 				}
 				type: "item"
 			}]

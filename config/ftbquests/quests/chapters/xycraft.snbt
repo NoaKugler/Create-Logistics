@@ -568,7 +568,7 @@
 					id: "313071486C91900D"
 					item: {
 						count: 1
-						id: "pipez:item_pipe"
+						id: "create:belt_connector"
 					}
 					random_bonus: 4
 					type: "item"
@@ -751,7 +751,7 @@
 				}
 				{
 					id: "55DD09212E3DB168"
-					item: { components: { "ftbfiltersystem:filter": "or(item(pipez:fluid_pipe)item(moderndynamics:fluid_pipe)item(mekanism:basic_mechanical_pipe)item(mekanism:advanced_mechanical_pipe)item(mekanism:elite_mechanical_pipe)item(mekanism:ultimate_mechanical_pipe)item(immersiveengineering:fluid_pipe)item(pipez:universal_pipe)item_tag(modern_industrialization:fluid_pipes))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(moderndynamics:fluid_pipe)item(mekanism:basic_mechanical_pipe)item(mekanism:advanced_mechanical_pipe)item(mekanism:elite_mechanical_pipe)item(mekanism:ultimate_mechanical_pipe)item(immersiveengineering:fluid_pipe)item(pipez:universal_pipe)item_tag(modern_industrialization:fluid_pipes))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]

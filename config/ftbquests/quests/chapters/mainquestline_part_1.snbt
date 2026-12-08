@@ -497,7 +497,7 @@
 			shape: "square"
 			tasks: [{
 				id: "1960B985B54B9FBD"
-				item: { components: { "ftbfiltersystem:filter": "or(item(mekanism:basic_universal_cable)item(pipez:energy_pipe)item(powah:energy_cable_basic))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(mekanism:basic_universal_cable)item(powah:energy_cable_basic))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 8.0d

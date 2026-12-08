@@ -151,41 +151,6 @@
 		}
 		{
 			dependencies: ["1F81EA5E45424308"]
-			id: "4EEAB467C722ECE7"
-			rewards: [
-				{
-					count: 8
-					id: "08460933939CF881"
-					item: {
-						count: 1
-						id: "pipez:energy_pipe"
-					}
-					type: "item"
-				}
-				{
-					id: "4A14E1A2F4FAB17A"
-					type: "xp"
-					xp: 50
-				}
-			]
-			shape: "rsquare"
-			tasks: [
-				{
-					id: "467584E3BB06E9CD"
-					item: { count: 1, id: "pipez:energy_pipe" }
-					type: "item"
-				}
-				{
-					id: "5299A78587A00044"
-					item: { count: 1, id: "pipez:wrench" }
-					type: "item"
-				}
-			]
-			x: -7.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["1F81EA5E45424308"]
 			id: "5C47935A3B2877FF"
 			rewards: [
 				{
@@ -448,31 +413,6 @@
 			}]
 			x: 0.0d
 			y: 4.0d
-		}
-		{
-			dependencies: ["4EEAB467C722ECE7"]
-			hide_until_deps_visible: true
-			id: "1409C17773B6A131"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "2C5A013A4D52E1A4"
-					table_id: 487623848494439020L
-					type: "random"
-				}
-				{
-					id: "468EF1A091C92102"
-					type: "xp"
-					xp: 100
-				}
-			]
-			tasks: [{
-				id: "098F1B932F851616"
-				item: { components: { "ftbfiltersystem:filter": "or(item(pipez:basic_upgrade)item(pipez:improved_upgrade)item(pipez:advanced_upgrade)item(pipez:ultimate_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -8.0d
-			y: 0.0d
 		}
 		{
 			dependencies: ["477B411F84342EEA"]
