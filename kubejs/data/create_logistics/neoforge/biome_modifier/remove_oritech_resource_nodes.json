@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "features": [
+    "oritech:resource_node_common",
+    "oritech:resource_node_rare",
+    "oritech:resource_node_other"
+  ]
+}
