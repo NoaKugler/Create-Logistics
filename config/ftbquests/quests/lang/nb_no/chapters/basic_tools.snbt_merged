@@ -8,7 +8,6 @@
 	quest.17FE0C7748DD65CA.quest_desc: ["&5Tier 4&r is Diamond tool level, used to get Obsidian and Netherite. Also some modded ores like Uranium and Platinum."]
 	quest.17FE0C7748DD65CA.title: "&5Harvest Tier 4&r"
 	quest.2007EF64F0406090.quest_subtitle: "&f24&r &4Damage&r"
-	quest.2664388EBA1E8F90.quest_subtitle: "&f8&r &4Damage&r"
 	quest.299F56B753286D0C.quest_subtitle: "&eTier 5&r"
 	quest.29A05589E96C0569.quest_subtitle: "&5Tier 4&r"
 	quest.2B9AF0D6ED8BA628.quest_subtitle: "&f6&r &4Damage&r"
@@ -22,7 +21,6 @@
 	quest.47AED7219704EB3E.quest_subtitle: "&f22&r &4Damage&r"
 	quest.4C8C56F960D92E9D.quest_subtitle: "&f47&r &4Damage&r"
 	quest.4DCEC4B97E24B6F1.quest_subtitle: "&f17&r &4Damage&r"
-	quest.512396B331108BAF.quest_subtitle: "&eTier 5&r"
 	quest.5151CDD8FCDE7A07.quest_desc: [
 		"Welcome to Basic Tools! "
 		""
@@ -33,7 +31,6 @@
 		"(Please do not use this as a bucket list, finding all the tools and weapons will 99%% make you insane.)"
 	]
 	quest.5151CDD8FCDE7A07.title: "Tools!"
-	quest.51DBE688ED630DB1.quest_subtitle: "&5Tier 4&r"
 	quest.54D3D6806C1F33F3.quest_subtitle: "&f5&r &4Damage&r"
 	quest.55A9EB63F4964FCF.quest_subtitle: "&f7&r &4Damage&r"
 	quest.57F47BA495B27F83.quest_desc: ["&9Tier 1&r Harvest Level is the lowest pickaxe level, needing a pickaxe. Any pickaxe can mine these. Items that are Tier 1 would be like Stone, Furnace, and Coal Ore."]

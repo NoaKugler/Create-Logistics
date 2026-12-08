@@ -170,9 +170,6 @@
 	quest.3A2047CC0F59C6CC.title: "&aДоспехи из лесной чащи"
 	quest.3AA836E8EDB52097.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_lapis.png width:100 height:150 align:center}"]
 	quest.3AA836E8EDB52097.title: "&9Лазурит&r"
-	quest.3ABE7074E500494D.quest_desc: ["&7Сталь&r используется для большинства машин в &5&lMekanism&r... а также для брони, что приятно!"]
-	quest.3ABE7074E500494D.quest_subtitle: "20"
-	quest.3ABE7074E500494D.title: "&7Стальная броня"
 	quest.3AE0198177A8E91B.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_coast.png width:100 height:150 align:center}"]
 	quest.3AE0198177A8E91B.quest_subtitle: "Затонувший корабль и зарытый клад"
 	quest.3AE0198177A8E91B.title: "Украшение брони «Берег»"
@@ -237,9 +234,6 @@
 	quest.5391385A75535EC8.quest_desc: ["&2Природная броня&r из &e&lIron's Spells&r!"]
 	quest.5391385A75535EC8.quest_subtitle: "20"
 	quest.5391385A75535EC8.title: "&2Одеяние чумного"
-	quest.5865951E4F81C91F.quest_desc: ["&7Осмий&r + &6светокамень&r = &eочищенный светокамень&r!"]
-	quest.5865951E4F81C91F.quest_subtitle: "20"
-	quest.5865951E4F81C91F.title: "&eБроня из светокамня"
 	quest.5A9C646718EE92C2.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_vibranium.png width:100 height:150 align:center}"]
 	quest.5A9C646718EE92C2.title: "&3Вибраний&r"
 	quest.5BA84F6282D9CAF1.quest_desc: ["&6Броня из всемодия&r, но с усилениями для заклинаний &e&lIron's Spells&r!"]
@@ -263,9 +257,6 @@
 	quest.654F5C84114A31A1.quest_desc: ["Очень простая и дешёвая броня из &e&lIron's Spells&r, полезная для ранней игры!"]
 	quest.654F5C84114A31A1.quest_subtitle: "20"
 	quest.654F5C84114A31A1.title: "&4Одеяние пугалы"
-	quest.65A529C8238E89F1.quest_desc: ["Благодаря &5&lMekanism&r теперь мы можем делать броню из &9лазурита&r! \\n\\nХотя она так себе..."]
-	quest.65A529C8238E89F1.quest_subtitle: "9"
-	quest.65A529C8238E89F1.title: "&9Броня из лазурита"
 	quest.65E733AACBE62EDB.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_ward.png width:100 height:150 align:center}"]
 	quest.65E733AACBE62EDB.quest_subtitle: "Древние города"
 	quest.65E733AACBE62EDB.title: "Украшение брони «Хранитель»"
@@ -301,9 +292,6 @@
 	quest.6F76DA3BBAE8337B.quest_desc: ["Лучшая броня, которую мы можем получить из &6&lAllthemodium&r, — &5унобтаниумная броня&r! \\n\\nТеперь с 100% сопротивлением отбрасыванию и улучшенными характеристиками во всём! \\n\\nДля её создания также понадобится &3вибраниумная броня&r."]
 	quest.6F76DA3BBAE8337B.quest_subtitle: "40"
 	quest.6F76DA3BBAE8337B.title: "&5Унобтаниумная броня"
-	quest.71C552678A0F649F.quest_desc: ["&7Осмий&r генерируется рядом с глубинным сланцем, и для его добычи нужен только железный инструмент, но его характеристики лучше, чем у &cнезерита&r!"]
-	quest.71C552678A0F649F.quest_subtitle: "21"
-	quest.71C552678A0F649F.title: "&7Осмиевая броня"
 	quest.7279700A93E8630B.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_unobtainium.png width:100 height:150 align:center}"]
 	quest.7279700A93E8630B.title: "&5Унобтаний&r"
 	quest.729DCB919A92B735.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_bolt.png width:100 height:150 align:center}"]
@@ -327,9 +315,6 @@
 	quest.7ADE27F9398D97F1.quest_desc: ["Этот ничем не отличается, зачем ты это проверяешь?"]
 	quest.7ADE27F9398D97F1.quest_subtitle: "10"
 	quest.7ADE27F9398D97F1.title: "Пчелиная броня 2"
-	quest.7B500E0577BDFF8F.quest_desc: ["&6Бронза&r — это сплав &6меди&r и олова. \\n\\nСуществует десяток способов создать этот сплав, но я не скажу вам правильный."]
-	quest.7B500E0577BDFF8F.quest_subtitle: "18"
-	quest.7B500E0577BDFF8F.title: "&6Бронзовая броня"
 	quest.7B76EC62E3F7E12C.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_aethersent.png width:100 height:150 align:center}"]
 	quest.7B76EC62E3F7E12C.title: "&5Эфиросцент&r"
 	quest.7C1D407CF67786F6.quest_desc: ["Броня воздуха из &d&lArs Elemental&r!"]
@@ -339,9 +324,6 @@
 	quest.7F11ABFB2E21B7E4.title: "&l&bБазовая броня&r"
 	quest.7F8B6D5F360D985A.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_fiery.png width:100 height:150 align:center}"]
 	quest.7F8B6D5F360D985A.title: "&eОгонь"
-	quest.7FABB77A60E7962C.quest_desc: ["Соединив обсидиан с &bалмазами&r, мы можем получить очищенную обсидиановую пыль! \\n\\nЗатем мы можем сжать &7осмий&r в неё, чтобы получить слитки. \\n\\nПосле этого из этих слитков можно создать броню, которая даже лучше, чем &6всемодиевая броня&r!"]
-	quest.7FABB77A60E7962C.quest_subtitle: "31"
-	quest.7FABB77A60E7962C.title: "&5Обсидиановая броня"
 	quest.7FBC64E6408D8D7F.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_knightmetal.png width:100 height:150 align:center}"]
 	quest.7FBC64E6408D8D7F.title: "&7Рацарский металл"
 	task.4BDF268861CA744F.title: "Все права защищены"

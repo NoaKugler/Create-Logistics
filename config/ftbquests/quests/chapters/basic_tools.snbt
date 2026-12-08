@@ -392,40 +392,6 @@
 		}
 		{
 			dependencies: ["5151CDD8FCDE7A07"]
-			id: "512396B331108BAF"
-			optional: true
-			rewards: [{
-				id: "7FDAE2A47A801B74"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				id: "40971F256D8743D9"
-				item: { count: 1, id: "mekanismtools:refined_obsidian_pickaxe" }
-				type: "item"
-			}]
-			x: -1.5d
-			y: -4.0d
-		}
-		{
-			dependencies: ["5151CDD8FCDE7A07"]
-			id: "51DBE688ED630DB1"
-			optional: true
-			rewards: [{
-				id: "64D71708653AFB97"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				id: "2962DF63EE602AD6"
-				item: { components: { "ftbfiltersystem:filter": "or(item(mekanismtools:steel_pickaxe)item(mekanismtools:refined_glowstone_pickaxe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -1.0d
-			y: -3.5d
-		}
-		{
-			dependencies: ["5151CDD8FCDE7A07"]
 			id: "58DDD32F849940A0"
 			optional: true
 			rewards: [{
@@ -589,23 +555,6 @@
 			}]
 			x: -1.5d
 			y: 4.5d
-		}
-		{
-			dependencies: ["5151CDD8FCDE7A07"]
-			id: "2664388EBA1E8F90"
-			optional: true
-			rewards: [{
-				id: "0899AB85EEF3D327"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				id: "41D9CCC7AD3283EE"
-				item: { count: 1, id: "mekanismtools:osmium_sword" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 6.0d
 		}
 		{
 			dependencies: ["5151CDD8FCDE7A07"]
@@ -881,23 +830,6 @@
 		}
 		{
 			dependencies: ["5151CDD8FCDE7A07"]
-			id: "64EED65F80A91D9E"
-			optional: true
-			rewards: [{
-				id: "72FC10DCCDF97263"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				id: "18DA9065596F9097"
-				item: { components: { "ftbfiltersystem:filter": "or(item(everythingcopper:copper_pickaxe)item(mekanismtools:bronze_pickaxe)item(mekanismtools:osmium_pickaxe)item(justdirethings:ferricore_pickaxe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -1.5d
-			y: -3.0d
-		}
-		{
-			dependencies: ["5151CDD8FCDE7A07"]
 			id: "275D97BF0CE9DCD4"
 			optional: true
 			rewards: [{
@@ -946,23 +878,6 @@
 			}]
 			x: 1.5d
 			y: -3.0d
-		}
-		{
-			dependencies: ["5151CDD8FCDE7A07"]
-			id: "79EF24E396779B9F"
-			optional: true
-			rewards: [{
-				id: "5E48A7A8BE6EBA09"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				id: "79517961795A4001"
-				item: { count: 1, id: "mekanismtools:lapis_lazuli_pickaxe" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: -2.5d
 		}
 		{
 			dependencies: ["5151CDD8FCDE7A07"]
@@ -1162,74 +1077,6 @@
 			}]
 			x: -1.5d
 			y: 6.5d
-		}
-		{
-			dependencies: ["5151CDD8FCDE7A07"]
-			id: "149BD1A9F82FA19A"
-			optional: true
-			rewards: [{
-				id: "16ABE8428A6B98F5"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				id: "57DD9261905988F3"
-				item: { components: { "ftbfiltersystem:filter": "or(item(mekanismtools:refined_glowstone_sword)item(mekanismtools:bronze_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 4.0d
-		}
-		{
-			dependencies: ["5151CDD8FCDE7A07"]
-			id: "480FA9FE57743B66"
-			optional: true
-			rewards: [{
-				id: "6AF9A183D1858FCC"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				id: "74207FBCFF7C35FE"
-				item: { count: 1, id: "mekanismtools:lapis_lazuli_sword" }
-				type: "item"
-			}]
-			x: -1.0d
-			y: 3.0d
-		}
-		{
-			dependencies: ["5151CDD8FCDE7A07"]
-			id: "7338CA23B27B2AF8"
-			optional: true
-			rewards: [{
-				id: "427249A700641F71"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				id: "0091058F18AC4445"
-				item: { count: 1, id: "mekanismtools:refined_obsidian_sword" }
-				type: "item"
-			}]
-			x: -2.0d
-			y: 8.0d
-		}
-		{
-			dependencies: ["5151CDD8FCDE7A07"]
-			id: "79E30114ED8870EE"
-			optional: true
-			rewards: [{
-				id: "5D74BF51FEA4B675"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				id: "17CDE0A299431350"
-				item: { count: 1, id: "mekanismtools:steel_sword" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 5.0d
 		}
 		{
 			dependencies: ["5151CDD8FCDE7A07"]

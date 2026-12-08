@@ -170,9 +170,6 @@
 	quest.3A2047CC0F59C6CC.title: "&aEquipo de Wildwood"
 	quest.3AA836E8EDB52097.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_lapis.png width:100 height:150 align:center}"]
 	quest.3AA836E8EDB52097.title: "&9Lapislázuli&r"
-	quest.3ABE7074E500494D.quest_desc: ["El &7Acero&r se usa para la mayoría de las Máquinas en &5&lMekanism&r... ¡además de Armadura que es agradable!"]
-	quest.3ABE7074E500494D.quest_subtitle: "20"
-	quest.3ABE7074E500494D.title: "&7Armadura de Acero"
 	quest.3AE0198177A8E91B.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_coast.png width:100 height:150 align:center}"]
 	quest.3AE0198177A8E91B.quest_subtitle: "Naufragios y Tesoro Enterrado"
 	quest.3AE0198177A8E91B.title: "Coast Armor Trim"
@@ -237,9 +234,6 @@
 	quest.5391385A75535EC8.quest_desc: ["¡&e&lHechizos de Hierro&r &2Armadura de Naturaleza&r!"]
 	quest.5391385A75535EC8.quest_subtitle: "20"
 	quest.5391385A75535EC8.title: "&2Atuendo Asolado"
-	quest.5865951E4F81C91F.quest_desc: ["¡&7Osmio&r + &6Piedra Brillante&r = &ePiedra Brillante Refinada&r!"]
-	quest.5865951E4F81C91F.quest_subtitle: "20"
-	quest.5865951E4F81C91F.title: "&eArmadura de Piedra Brillante Refinada"
 	quest.5A9C646718EE92C2.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_vibranium.png width:100 height:150 align:center}"]
 	quest.5A9C646718EE92C2.title: "&3Vibranium&r"
 	quest.5BA84F6282D9CAF1.quest_desc: ["¡&6Armadura de Allthemodium&r pero con mejoras para los Hechizos de &e&lIron's Spells&r!"]
@@ -263,9 +257,6 @@
 	quest.654F5C84114A31A1.quest_desc: ["¡Armadura de &e&lIron's Spells&r muy simple y barata, útil para el principio del juego!"]
 	quest.654F5C84114A31A1.quest_subtitle: "20"
 	quest.654F5C84114A31A1.title: "&4Atuendo de Espantapájaros"
-	quest.65A529C8238E89F1.quest_desc: ["¡Gracias a &5&lMekanism&r ahora podemos hacer Armadura de &9Lapislázuli&r! \\n\\nAunque es un poco mala..."]
-	quest.65A529C8238E89F1.quest_subtitle: "9"
-	quest.65A529C8238E89F1.title: "&9Armadura de Lapislázuli"
 	quest.65E733AACBE62EDB.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_ward.png width:100 height:150 align:center}"]
 	quest.65E733AACBE62EDB.quest_subtitle: "Ciudades Antiguas"
 	quest.65E733AACBE62EDB.title: "Diseño de Armadura de Guardián"
@@ -301,9 +292,6 @@
 	quest.6F76DA3BBAE8337B.quest_desc: ["¡La mejor Armadura que podemos obtener de &6&lAllthemodium&r, &5Unobtainium&r! \\n\\n¡Ahora con 100% de Resistencia al Retroceso y estadísticas más altas en todas partes! \\n\\nTambién necesita &3Armadura de Vibranium&r para hacerla."]
 	quest.6F76DA3BBAE8337B.quest_subtitle: "40"
 	quest.6F76DA3BBAE8337B.title: "&5Armadura de Unobtainium"
-	quest.71C552678A0F649F.quest_desc: ["¡El &7Osmio&r aparece alrededor de la Pizarra Profunda y solo necesita Hierro para Minar pero da mejores estadísticas que la &cNetherita&r!"]
-	quest.71C552678A0F649F.quest_subtitle: "21"
-	quest.71C552678A0F649F.title: "&7Armadura de Osmio"
 	quest.7279700A93E8630B.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_unobtainium.png width:100 height:150 align:center}"]
 	quest.7279700A93E8630B.title: "&5Inobtenium&r"
 	quest.729DCB919A92B735.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_bolt.png width:100 height:150 align:center}"]
@@ -327,9 +315,6 @@
 	quest.7ADE27F9398D97F1.quest_desc: ["Este no es diferente, ¿por qué lo estás revisando?"]
 	quest.7ADE27F9398D97F1.quest_subtitle: "10"
 	quest.7ADE27F9398D97F1.title: "Armadura de Abeja 2"
-	quest.7B500E0577BDFF8F.quest_desc: ["El &6Bronce&r es una combinación de &6Cobre&r y Estaño. \\n\\nHay una docena de formas diferentes de hacer la aleación, no te diré la forma correcta de hacerlo."]
-	quest.7B500E0577BDFF8F.quest_subtitle: "18"
-	quest.7B500E0577BDFF8F.title: "&6Armadura de Bronce"
 	quest.7B76EC62E3F7E12C.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_aethersent.png width:100 height:150 align:center}"]
 	quest.7B76EC62E3F7E12C.title: "&5Enviado del Éter&r"
 	quest.7C1D407CF67786F6.quest_desc: ["¡&d&lArs Elemental&r Armadura de Aire!"]
@@ -339,9 +324,6 @@
 	quest.7F11ABFB2E21B7E4.title: "&l&bArmadura Básica&r"
 	quest.7F8B6D5F360D985A.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_fiery.png width:100 height:150 align:center}"]
 	quest.7F8B6D5F360D985A.title: "&eArdiente"
-	quest.7FABB77A60E7962C.quest_desc: ["¡Infundiendo Obsidiana con &bDiamantes&r podemos obtener Polvo de Obsidiana Refinada! \\n\\nLuego, podemos comprimir &7Osmio&r en él para obtenerlo en forma de Lingote. \\n\\n¡Después de eso, podemos convertir esos Lingotes en Armadura con mejores estadísticas que incluso la &6Armadura de Allthemodium&r!"]
-	quest.7FABB77A60E7962C.quest_subtitle: "31"
-	quest.7FABB77A60E7962C.title: "&5Armadura de Obsidiana Refinada"
 	quest.7FBC64E6408D8D7F.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_knightmetal.png width:100 height:150 align:center}"]
 	quest.7FBC64E6408D8D7F.title: "&7Metal de Caballero"
 	task.4BDF268861CA744F.title: "TodosLosDerechosReservados"

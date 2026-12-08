@@ -170,9 +170,6 @@
 	quest.3A2047CC0F59C6CC.title: "&a荒野装备"
 	quest.3AA836E8EDB52097.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_lapis.png width:100 height:150 align:center}"]
 	quest.3AA836E8EDB52097.title: "&9青金石&r"
-	quest.3ABE7074E500494D.quest_desc: ["&7钢&r用于&5&l通用机械&r中的大多数机器……加上盔甲也不错！"]
-	quest.3ABE7074E500494D.quest_subtitle: "20"
-	quest.3ABE7074E500494D.title: "&7钢甲"
 	quest.3AE0198177A8E91B.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_coast.png width:100 height:150 align:center}"]
 	quest.3AE0198177A8E91B.quest_subtitle: "沉船和埋藏的宝藏"
 	quest.3AE0198177A8E91B.title: "海岸盔甲纹饰"
@@ -237,9 +234,6 @@
 	quest.5391385A75535EC8.quest_desc: ["&e&lIron的魔法&r &2自然盔甲&r！"]
 	quest.5391385A75535EC8.quest_subtitle: "20"
 	quest.5391385A75535EC8.title: "&2瘟疫术士套装"
-	quest.5865951E4F81C91F.quest_desc: ["&7锇&r + &6荧石&r = &e强化荧石&r！"]
-	quest.5865951E4F81C91F.quest_subtitle: "20"
-	quest.5865951E4F81C91F.title: "&e强化荧石盔甲"
 	quest.5A9C646718EE92C2.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_vibranium.png width:100 height:150 align:center}"]
 	quest.5A9C646718EE92C2.title: "&3振金&r"
 	quest.5BA84F6282D9CAF1.quest_desc: ["&6Allthemodium盔甲&r，但增强了&e&lIron的魔法&r法术！"]
@@ -263,9 +257,6 @@
 	quest.654F5C84114A31A1.quest_desc: ["非常简易且便宜的&e&lIron的魔法&r盔甲，对游戏前期很有帮助！"]
 	quest.654F5C84114A31A1.quest_subtitle: "20"
 	quest.654F5C84114A31A1.title: "&4稻草人套装"
-	quest.65A529C8238E89F1.quest_desc: ["感谢&5&l通用机械&r，我们现在可以用&9青金石&r制作盔甲了！\\n\\n不过它性能一般..."]
-	quest.65A529C8238E89F1.quest_subtitle: "9"
-	quest.65A529C8238E89F1.title: "&9青金石盔甲"
 	quest.65E733AACBE62EDB.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_ward.png width:100 height:150 align:center}"]
 	quest.65E733AACBE62EDB.quest_subtitle: "远古城市"
 	quest.65E733AACBE62EDB.title: "监守盔甲纹饰"
@@ -301,9 +292,6 @@
 	quest.6F76DA3BBAE8337B.quest_desc: ["我们能从&6&lAllthemodium&r获得的最好盔甲，&5难得素&r！\\n\\n现在拥有100%击退抗性和全方位的更高属性！\\n\\n并且需要&3振金盔甲&r来制作。"]
 	quest.6F76DA3BBAE8337B.quest_subtitle: "40"
 	quest.6F76DA3BBAE8337B.title: "&5难得素盔甲"
-	quest.71C552678A0F649F.quest_desc: ["&7锇&r生成在深板岩附近，只需要铁镐即可开采，但它的属性比&c下界合金&r更好！"]
-	quest.71C552678A0F649F.quest_subtitle: "21"
-	quest.71C552678A0F649F.title: "&7锇盔甲"
 	quest.7279700A93E8630B.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_unobtainium.png width:100 height:150 align:center}"]
 	quest.7279700A93E8630B.title: "&5难得素&r"
 	quest.729DCB919A92B735.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_bolt.png width:100 height:150 align:center}"]
@@ -327,9 +315,6 @@
 	quest.7ADE27F9398D97F1.quest_desc: ["这套盔甲没什么不同，你为什么要检查它？"]
 	quest.7ADE27F9398D97F1.quest_subtitle: "10"
 	quest.7ADE27F9398D97F1.title: "蜜蜂盔甲 2"
-	quest.7B500E0577BDFF8F.quest_desc: ["&6青铜&r是&6铜&r和锡的合金。\\n\\n制作这种合金的方法有很多种，我不会告诉你正确的方法。"]
-	quest.7B500E0577BDFF8F.quest_subtitle: "18"
-	quest.7B500E0577BDFF8F.title: "&6青铜盔甲"
 	quest.7B76EC62E3F7E12C.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_aethersent.png width:100 height:150 align:center}"]
 	quest.7B76EC62E3F7E12C.title: "&5天赐质&r"
 	quest.7C1D407CF67786F6.quest_desc: ["&d&l元素魔艺&r的气元素盔甲！"]
@@ -339,9 +324,6 @@
 	quest.7F11ABFB2E21B7E4.title: "&l&b基础盔甲&r"
 	quest.7F8B6D5F360D985A.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_fiery.png width:100 height:150 align:center}"]
 	quest.7F8B6D5F360D985A.title: "&e炽铁"
-	quest.7FABB77A60E7962C.quest_desc: ["通过将黑曜石与&b钻石&r融合，我们可以得到强化黑曜石粉！\\n\\n然后，我们可以将&7锇&r压缩进去，使其成为锭的形式。\\n\\n之后，我们可以将这些锭制成盔甲，其属性甚至比&6ATM盔甲&r更好！"]
-	quest.7FABB77A60E7962C.quest_subtitle: "31"
-	quest.7FABB77A60E7962C.title: "&5强化黑曜石盔甲"
 	quest.7FBC64E6408D8D7F.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_knightmetal.png width:100 height:150 align:center}"]
 	quest.7FBC64E6408D8D7F.title: "&7骑士金属"
 	task.4BDF268861CA744F.title: "保留所有权利"

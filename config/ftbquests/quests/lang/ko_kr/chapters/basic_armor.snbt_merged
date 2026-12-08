@@ -170,9 +170,6 @@
 	quest.3A2047CC0F59C6CC.title: "&a와일드우드 장비"
 	quest.3AA836E8EDB52097.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_lapis.png width:100 height:150 align:center}"]
 	quest.3AA836E8EDB52097.title: "&9청금석&r"
-	quest.3ABE7074E500494D.quest_desc: ["&7강철&r은 &5&lMekanism&r의 대부분의 기계에 사용됩니다... 게다가 갑옷에도 쓰여서 좋죠!"]
-	quest.3ABE7074E500494D.quest_subtitle: "20"
-	quest.3ABE7074E500494D.title: "&7강철 갑옷"
 	quest.3AE0198177A8E91B.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_coast.png width:100 height:150 align:center}"]
 	quest.3AE0198177A8E91B.quest_subtitle: "난파선과 땅에 묻힌 보물"
 	quest.3AE0198177A8E91B.title: "해안 갑옷 장식"
@@ -237,9 +234,6 @@
 	quest.5391385A75535EC8.quest_desc: ["&e&l아이언의 마법&r &2자연 갑옷&r!"]
 	quest.5391385A75535EC8.quest_subtitle: "20"
 	quest.5391385A75535EC8.title: "&2역병 의상"
-	quest.5865951E4F81C91F.quest_desc: ["&7오스뮴&r + &6발광석&r = &e정제된 발광석&r!"]
-	quest.5865951E4F81C91F.quest_subtitle: "20"
-	quest.5865951E4F81C91F.title: "&e정제된 발광석 갑옷"
 	quest.5A9C646718EE92C2.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_vibranium.png width:100 height:150 align:center}"]
 	quest.5A9C646718EE92C2.title: "&3바이브라늄&r"
 	quest.5BA84F6282D9CAF1.quest_desc: ["&6올더모듐 갑옷&r이지만 &e&lIron's Spells&r 마법에 버프가 있습니다!"]
@@ -263,9 +257,6 @@
 	quest.654F5C84114A31A1.quest_desc: ["매우 단순하고 저렴한 &e&l아이언의 마법&r 갑옷, 초반 게임에 도움이 됩니다!"]
 	quest.654F5C84114A31A1.quest_subtitle: "20"
 	quest.654F5C84114A31A1.title: "&4허수아비 의상"
-	quest.65A529C8238E89F1.quest_desc: ["&5&lMekanism&r 덕분에 이제 &9청금석&r으로 갑옷을 만들 수 있습니다! \\n\\n좀 별로네요 though..."]
-	quest.65A529C8238E89F1.quest_subtitle: "9"
-	quest.65A529C8238E89F1.title: "&9청금석 갑옷"
 	quest.65E733AACBE62EDB.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_ward.png width:100 height:150 align:center}"]
 	quest.65E733AACBE62EDB.quest_subtitle: "고대 도시"
 	quest.65E733AACBE62EDB.title: "파수 갑옷 장식"
@@ -301,9 +292,6 @@
 	quest.6F76DA3BBAE8337B.quest_desc: ["저희가 &6&l올더모듐&r, &5언옵테이니움&r에서 얻을 수 있는 최고의 갑옷입니다! \\n\\n이제 100% 밀치기 저항과 더 높은 스탯을 모두 갖추었습니다!\\n\\n또한 제작하려면 &3바이브라늄 갑옷&r이 필요합니다."]
 	quest.6F76DA3BBAE8337B.quest_subtitle: "40"
 	quest.6F76DA3BBAE8337B.title: "&5언옵테이니움 갑옷"
-	quest.71C552678A0F649F.quest_desc: ["&7오스뮴&r은 심층암 주변에 스폰되며, 광물을 채굴하는 데 철만 필요하지만 &c네더라이트&r보다 더 좋은 스탯을 제공합니다!"]
-	quest.71C552678A0F649F.quest_subtitle: "21"
-	quest.71C552678A0F649F.title: "&7오스뮴 갑옷"
 	quest.7279700A93E8630B.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_unobtainium.png width:100 height:150 align:center}"]
 	quest.7279700A93E8630B.title: "&5언옵테이니움&r"
 	quest.729DCB919A92B735.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_bolt.png width:100 height:150 align:center}"]
@@ -327,9 +315,6 @@
 	quest.7ADE27F9398D97F1.quest_desc: ["이것은 다른 것과 다르지 않은데, 왜 확인하고 있습니까?"]
 	quest.7ADE27F9398D97F1.quest_subtitle: "10"
 	quest.7ADE27F9398D97F1.title: "벌 갑옷 2"
-	quest.7B500E0577BDFF8F.quest_desc: ["&6청동&r은 &6구리&r와 주석의 조합입니다.\\n\\n합금을 만드는 방법은 12가지나 되지만, 올바른 방법은 알려주지 않겠습니다."]
-	quest.7B500E0577BDFF8F.quest_subtitle: "18"
-	quest.7B500E0577BDFF8F.title: "&6청동 갑옷"
 	quest.7B76EC62E3F7E12C.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_aethersent.png width:100 height:150 align:center}"]
 	quest.7B76EC62E3F7E12C.title: "&5에테르센트&r"
 	quest.7C1D407CF67786F6.quest_desc: ["&d&l아르스 엘리멘탈&r 공기 갑옷!"]
@@ -339,9 +324,6 @@
 	quest.7F11ABFB2E21B7E4.title: "&l&b기본 방어구&r"
 	quest.7F8B6D5F360D985A.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_fiery.png width:100 height:150 align:center}"]
 	quest.7F8B6D5F360D985A.title: "&e파이어리"
-	quest.7FABB77A60E7962C.quest_desc: ["&b다이아몬드&r를 흑요석에 주입하여 정제된 흑요석 가루를 얻을 수 있습니다! \\n\\n그런 다음 &7오스뮴&r을 압축하여 주괴 형태로 만들 수 있습니다. \\n\\그 후, 그 주괴들을 &6올더모듐 갑옷&r보다 더 나은 스탯을 가진 갑옷으로 만들 수 있습니다!"]
-	quest.7FABB77A60E7962C.quest_subtitle: "31"
-	quest.7FABB77A60E7962C.title: "&5정제된 흑요석 갑옷"
 	quest.7FBC64E6408D8D7F.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_knightmetal.png width:100 height:150 align:center}"]
 	quest.7FBC64E6408D8D7F.title: "&7기사금속"
 	task.4BDF268861CA744F.title: "AllRightsReserved"

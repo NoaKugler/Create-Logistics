@@ -170,9 +170,6 @@
 	quest.3A2047CC0F59C6CC.title: "&aWildwood 装備"
 	quest.3AA836E8EDB52097.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_lapis.png width:100 height:150 align:center}"]
 	quest.3AA836E8EDB52097.title: "&9ラピスラズリ&r"
-	quest.3ABE7074E500494D.quest_desc: ["&7鋼鉄&rは&5&lMekanism&rのほとんどの機械に使用されます...防具にも使えて便利です！"]
-	quest.3ABE7074E500494D.quest_subtitle: "20"
-	quest.3ABE7074E500494D.title: "&7鋼鉄の防具"
 	quest.3AE0198177A8E91B.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_coast.png width:100 height:150 align:center}"]
 	quest.3AE0198177A8E91B.quest_subtitle: "難破船と埋蔵された宝物"
 	quest.3AE0198177A8E91B.title: "Coast アーマートリム"
@@ -237,9 +234,6 @@
 	quest.5391385A75535EC8.quest_desc: ["&e&lIron's Spells&r &2Nature Armor&r！"]
 	quest.5391385A75535EC8.quest_subtitle: "20"
 	quest.5391385A75535EC8.title: "&2Plagued Outfit"
-	quest.5865951E4F81C91F.quest_desc: ["&7Osmium&r + &6グロウストーン&r = &eRefined Glowstone&r！"]
-	quest.5865951E4F81C91F.quest_subtitle: "20"
-	quest.5865951E4F81C91F.title: "&eRefined Glowstone 防具"
 	quest.5A9C646718EE92C2.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_vibranium.png width:100 height:150 align:center}"]
 	quest.5A9C646718EE92C2.title: "&3ヴィブラニウム&r"
 	quest.5BA84F6282D9CAF1.quest_desc: ["&6オールザモディウムアーマー&rですが、&e&lアイアンズスペルズ&rの呪文にバフがあります！"]
@@ -263,9 +257,6 @@
 	quest.654F5C84114A31A1.quest_desc: ["とてもシンプルで安価な &e&lIron's Spells&r 防具で、序盤に役立ちます！"]
 	quest.654F5C84114A31A1.quest_subtitle: "20"
 	quest.654F5C84114A31A1.title: "&4かかし装備"
-	quest.65A529C8238E89F1.quest_desc: ["&5&lMekanism&r のおかげで、&9ラピスラズリ&rで防具を作れるようになりました！\n\nでも、あまり良くないですが..."]
-	quest.65A529C8238E89F1.quest_subtitle: "9"
-	quest.65A529C8238E89F1.title: "&9ラピスラズリ防具"
 	quest.65E733AACBE62EDB.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_ward.png width:100 height:150 align:center}"]
 	quest.65E733AACBE62EDB.quest_subtitle: "古代都市"
 	quest.65E733AACBE62EDB.title: "Ward アーマートリム"
@@ -301,9 +292,6 @@
 	quest.6F76DA3BBAE8337B.quest_desc: ["&6&lオールザモディウム&rから得られる最高の防具、&5アンオブタニウム&r！\\n\\n100%のノックバック耐性と全体的に高いステータスを持っています！\\n\\n作成には&3ヴィブラニウム防具&rが必要です。"]
 	quest.6F76DA3BBAE8337B.quest_subtitle: "40"
 	quest.6F76DA3BBAE8337B.title: "&5アンオブタニウム防具"
-	quest.71C552678A0F649F.quest_desc: ["&7オスミウム&rは深層岩周辺で生成され、採掘には鉄のツールが必要ですが、&cネザライト&rよりも優れた性能を持っています！"]
-	quest.71C552678A0F649F.quest_subtitle: "21"
-	quest.71C552678A0F649F.title: "&7オスミウム 防具"
 	quest.7279700A93E8630B.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_unobtainium.png width:100 height:150 align:center}"]
 	quest.7279700A93E8630B.title: "アンオブタニウム"
 	quest.729DCB919A92B735.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_bolt.png width:100 height:150 align:center}"]
@@ -327,9 +315,6 @@
 	quest.7ADE27F9398D97F1.quest_desc: ["これは何も違いはありません。なぜ確認しているのですか？"]
 	quest.7ADE27F9398D97F1.quest_subtitle: "10"
 	quest.7ADE27F9398D97F1.title: "ミツバチ アーマー 2"
-	quest.7B500E0577BDFF8F.quest_desc: ["&6青銅&rは&6銅&rと錫の組み合わせです。\n\n合金を作る方法は十数種類ありますが、正しい方法は教えません"]
-	quest.7B500E0577BDFF8F.quest_subtitle: "18"
-	quest.7B500E0577BDFF8F.title: "&6青銅の防具"
 	quest.7B76EC62E3F7E12C.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_aethersent.png width:100 height:150 align:center}"]
 	quest.7B76EC62E3F7E12C.title: "&5Aethersent&r"
 	quest.7C1D407CF67786F6.quest_desc: ["&d&lArs Elemental&r Air 防具！"]
@@ -339,9 +324,6 @@
 	quest.7F11ABFB2E21B7E4.title: "&l&b基本的な防具&r"
 	quest.7F8B6D5F360D985A.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_fiery.png width:100 height:150 align:center}"]
 	quest.7F8B6D5F360D985A.title: "&e炎の"
-	quest.7FABB77A60E7962C.quest_desc: ["黒曜石に&bダイアモンド&rを注入することで、精製黒曜石の粉を得ることができます！\\n\\nそして、&7オスミウム&rをそれに圧縮してインゴット形式にすることができます。\\n\\nその後、これらのインゴットを&6オールザモディウム防具&rよりも優れたステータスを持つ防具に変えることができます！"]
-	quest.7FABB77A60E7962C.quest_subtitle: "31"
-	quest.7FABB77A60E7962C.title: "&5精製黒曜石の防具"
 	quest.7FBC64E6408D8D7F.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_knightmetal.png width:100 height:150 align:center}"]
 	quest.7FBC64E6408D8D7F.title: "&7Knightmetal"
 	task.4BDF268861CA744F.title: "AllRightsReserved"

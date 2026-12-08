@@ -170,9 +170,6 @@
 	quest.3A2047CC0F59C6CC.title: "&aWildwood Gear"
 	quest.3AA836E8EDB52097.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_lapis.png width:100 height:150 align:center}"]
 	quest.3AA836E8EDB52097.title: "&9Lapis Lazuli&r"
-	quest.3ABE7074E500494D.quest_desc: ["&7Steel&r (Baja) digunakan untuk sebagian besar mesin di mod &5&lMekanism&r... plus bisa jadi Armor juga, keren kan!"]
-	quest.3ABE7074E500494D.quest_subtitle: "20"
-	quest.3ABE7074E500494D.title: "&7Steel Armor"
 	quest.3AE0198177A8E91B.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_coast.png width:100 height:150 align:center}"]
 	quest.3AE0198177A8E91B.quest_subtitle: "Shipwrecks dan Buried Treasure"
 	quest.3AE0198177A8E91B.title: "Coast Armor Trim"
@@ -237,9 +234,6 @@
 	quest.5391385A75535EC8.quest_desc: ["&2Nature Armor&r dari mod &e&lIron's Spells&r!"]
 	quest.5391385A75535EC8.quest_subtitle: "20"
 	quest.5391385A75535EC8.title: "&2Plagued Outfit"
-	quest.5865951E4F81C91F.quest_desc: ["&7Osmium&r + &6Glowstone&r = &eRefined Glowstone&r!"]
-	quest.5865951E4F81C91F.quest_subtitle: "20"
-	quest.5865951E4F81C91F.title: "&eRefined Glowstone Armor"
 	quest.5A9C646718EE92C2.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_vibranium.png width:100 height:150 align:center}"]
 	quest.5A9C646718EE92C2.title: "&3Vibranium&r"
 	quest.5BA84F6282D9CAF1.quest_desc: ["&6Allthemodium Armor&r tapi dengan buff untuk mantra &e&lIron's Spells&r!"]
@@ -263,9 +257,6 @@
 	quest.654F5C84114A31A1.quest_desc: ["Armor mod &e&lIron's Spells&r yang sangat simpel dan murah, sangat membantu di awal permainan!"]
 	quest.654F5C84114A31A1.quest_subtitle: "20"
 	quest.654F5C84114A31A1.title: "&4Scarecrow Outfit"
-	quest.65A529C8238E89F1.quest_desc: ["Berkat &5&lMekanism&r kita sekarang bisa membuat Armor dari &9Lapis Lazuli&r! \\n\\nTapi sejujurnya... armor ini agak ampas."]
-	quest.65A529C8238E89F1.quest_subtitle: "9"
-	quest.65A529C8238E89F1.title: "&9Lapis Lazuli Armor"
 	quest.65E733AACBE62EDB.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_ward.png width:100 height:150 align:center}"]
 	quest.65E733AACBE62EDB.quest_subtitle: "Ancient Cities"
 	quest.65E733AACBE62EDB.title: "Ward Armor Trim"
@@ -301,9 +292,6 @@
 	quest.6F76DA3BBAE8337B.quest_desc: ["Armor terhebat yang bisa kita dapatkan dari mod &6&lAllthemodium&r, &5Unobtainium&r! \\n\\nKini dengan 100% Knockback Resistance dan statistik yang lebih tinggi di segala aspek! \\n\\nKamu butuh &3Vibranium Armor&r untuk membuatnya."]
 	quest.6F76DA3BBAE8337B.quest_subtitle: "40"
 	quest.6F76DA3BBAE8337B.title: "&5Unobtainium Armor"
-	quest.71C552678A0F649F.quest_desc: ["&7Osmium&r muncul di sekitar lapisan Deepslate dan hanya butuh Besi (Iron) untuk menambangnya, tapi ia memberikan statistik yang lebih baik daripada &cNetherite&r!"]
-	quest.71C552678A0F649F.quest_subtitle: "21"
-	quest.71C552678A0F649F.title: "&7Osmium Armor"
 	quest.7279700A93E8630B.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_unobtainium.png width:100 height:150 align:center}"]
 	quest.7279700A93E8630B.title: "&5Unobtainium&r"
 	quest.729DCB919A92B735.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_bolt.png width:100 height:150 align:center}"]
@@ -327,9 +315,6 @@
 	quest.7ADE27F9398D97F1.quest_desc: ["Yang ini nggak ada bedanya, ngapain kamu ngecek?"]
 	quest.7ADE27F9398D97F1.quest_subtitle: "10"
 	quest.7ADE27F9398D97F1.title: "Bee Armor 2"
-	quest.7B500E0577BDFF8F.quest_desc: ["&6Bronze&r (Perunggu) adalah kombinasi dari &6Tembaga&r dan Timah (Tin). \\n\\nAda lusinan cara berbeda untuk membuat logam paduan ini, aku nggak akan bilang mana cara yang paling benar."]
-	quest.7B500E0577BDFF8F.quest_subtitle: "18"
-	quest.7B500E0577BDFF8F.title: "&6Bronze Armor"
 	quest.7B76EC62E3F7E12C.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_aethersent.png width:100 height:150 align:center}"]
 	quest.7B76EC62E3F7E12C.title: "&5Aethersent&r"
 	quest.7C1D407CF67786F6.quest_desc: ["&fAir Armor&r dari mod &d&lArs Elemental&r!"]
@@ -339,9 +324,6 @@
 	quest.7F11ABFB2E21B7E4.title: "&l&bArmor Dasar&r"
 	quest.7F8B6D5F360D985A.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_fiery.png width:100 height:150 align:center}"]
 	quest.7F8B6D5F360D985A.title: "&eFiery"
-	quest.7FABB77A60E7962C.quest_desc: ["Dengan mencampurkan Obsidian dengan &bDiamond&r, kita bisa mendapatkan Refined Obsidian Dust! \\n\\nLalu, kita bisa memadatkan &7Osmium&r ke dalamnya untuk menjadikannya bentuk Ingot. \\n\\nSetelah itu, kita bisa mengubah Ingot tersebut menjadi Armor dengan statistik yang bahkan lebih baik daripada &6Allthemodium Armor&r!"]
-	quest.7FABB77A60E7962C.quest_subtitle: "31"
-	quest.7FABB77A60E7962C.title: "&5Refined Obsidian Armor"
 	quest.7FBC64E6408D8D7F.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_knightmetal.png width:100 height:150 align:center}"]
 	quest.7FBC64E6408D8D7F.title: "&7Knightmetal"
 	task.4BDF268861CA744F.title: "Hak Cipta Dilindungi"
