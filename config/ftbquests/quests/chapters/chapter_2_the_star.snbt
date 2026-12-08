@@ -33,14 +33,6 @@
 			y: 5.5d
 		}
 		{
-			height: 3.0d
-			image: "atm:textures/questpics/extremereactors/titleimage2.png"
-			rotation: 0.0d
-			width: 3.9338654503990877d
-			x: 10.0d
-			y: 2.5d
-		}
-		{
 			height: 2.0d
 			image: "productivebees:item/all_bees"
 			rotation: 0.0d
@@ -95,14 +87,6 @@
 			width: 2.9328671328671327d
 			x: -17.0d
 			y: -3.0d
-		}
-		{
-			height: 3.0d
-			image: "atm:textures/questpics/gettingstarted/started_reactor.png"
-			rotation: 0.0d
-			width: 2.644736842105263d
-			x: -15.0d
-			y: -6.0d
 		}
 		{
 			height: 2.0d
@@ -1646,18 +1630,9 @@
 			y: 8.0d
 		}
 		{
-			dependencies: ["3331EBE1BB4BF64D"]
 			hide_dependent_lines: true
 			id: "561B5FB009744D2B"
 			rewards: [
-				{
-					id: "22DE42681FB61E7B"
-					item: {
-						count: 1
-						id: "bigreactors:insanite_block"
-					}
-					type: "item"
-				}
 				{
 					id: "2A9EABD6D87C3E63"
 					type: "xp_levels"
@@ -1667,7 +1642,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "45DCA38B3C6440DF"
-				item: { count: 1, id: "bigreactors:insanite_block" }
+				item: { count: 1, id: "allthecompressed:uranium_block_3x" }
 				type: "item"
 			}]
 			x: 8.0d
@@ -3090,36 +3065,6 @@
 			}]
 			x: 5.5d
 			y: -8.0d
-		}
-		{
-			icon: {
-				id: "bigreactors:energizerchargingport_fe"
-			}
-			id: "3331EBE1BB4BF64D"
-			rewards: [
-				{
-					id: "4C4717AB0D510404"
-					item: {
-						count: 1
-						id: "alltheores:uranium_block"
-					}
-					type: "item"
-				}
-				{
-					id: "0D227CD4C7E3E084"
-					type: "xp"
-					xp: 100
-				}
-			]
-			shape: "rsquare"
-			size: 2.0d
-			tasks: [{
-				id: "1BB0FB49B96E22E2"
-				item: { count: 1, id: "alltheores:uranium_ingot" }
-				type: "item"
-			}]
-			x: 8.0d
-			y: 4.0d
 		}
 		{
 			icon: {

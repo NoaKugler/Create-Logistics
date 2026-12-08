@@ -55,7 +55,7 @@ ServerEvents.recipes(allthemods => {
   allthemods.shaped('allthetweaks:philosophers_fuel', ['ABC', 'DEF', 'GHI'], {
   A: 'createaddition:alternator',
 	B: 'ironfurnaces:rainbow_coal'  ,
-	C: 'bigreactors:insanite_block' ,
+	C: 'allthecompressed:uranium_block_3x',
 	D: Ingredient.of(['modern_industrialization:uranium_fuel_rod_quad','create:blaze_burner']),
 	E: 'mysticalagradditions:insanium_coal_block',
   F: 'forbidden_arcanus:smelter_prism',

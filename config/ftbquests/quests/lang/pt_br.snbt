@@ -26,7 +26,6 @@
 	chapter.2A6EBEEBAB882679.title: "Powah"
 	chapter.306DBE1EBB85D02E.title: "A Era Elétrica"
 	chapter.3456E0C530C0038E.title: "EvilCraft"
-	chapter.3C78926E5D301BA0.title: "Extreme Reactors"
 	chapter.3DEB33F78398EAD6.chapter_subtitle: ["LaserIO"]
 	chapter.3DEB33F78398EAD6.title: "Logística Básica"
 	chapter.415BA265E2C00859.title: "Começando"
@@ -958,8 +957,6 @@
 		"{image:atm:textures/questpics/allthemodium/all_city.png width:200 height:100 align:center}"
 	]
 	quest.0B11EAB8D76529E0.title: "Visite uma &6Cidade Ancestral&r"
-	quest.0B1DF8A040826D87.quest_desc: ["Agora que você tem &cRossinita&r, pode misturá-la com &aBenitoíta&r para criar Barras de &dInsanita&r.\\n\\nO &aMinério de Benitoíta&r pode ser encontrado no Nether."]
-	quest.0B1DF8A040826D87.title: "Insanita"
 	quest.0B218DD73FE8D985.quest_desc: ["Se você fez a última missão corretamente, deve ter transformado aquela singularidade em um par de &5Singularidades Quanticamente Entrelaçadas&f. Essas novas singularidades são usadas para conectar um dispositivo em forma de anel conhecido como &ePonte de Rede Quântica&f.\\n\\nQuando dois desses anéis individuais são conectados usando as &5Singularidades Quanticamente Entrelaçadas&r e inicializados com um pouco de energia AE (por exemplo, uma célula de energia), uma Rede ME pode ser expandida sem fio do outro lado da ponte, seja por longas distâncias ou até mesmo entre dimensões."]
 	quest.0B218DD73FE8D985.title: "Ponte de Rede Quântica"
 	quest.0B2210804594E7B8.quest_subtitle: "Você apenas o cria"
@@ -1755,11 +1752,6 @@
 	quest.14CF23064A6035CD.title: "&aFantasmas"
 	quest.14D9C071E184DE3B.quest_subtitle: "Murta-de-crepe Roxa + Sorte"
 	quest.14DB8A515CA50932.quest_desc: ["A &9Espada do Encantador&r permite que você anexe um Feitiço de Toque à espada. \\n\\nTodos os feitiços na Espada ganham 1 aumento de Amplificação adicional ao último efeito do feitiço. \\n\\nPara aplicar um feitiço à espada, use uma Mesa do Escriba. Crie o feitiço sem usar uma forma."]
-	quest.14E5349DD740D026.quest_desc: [
-		"Para inserir combustível no reator, você precisará escolher um dos lados que tenha uma &9Porta de Acesso Sólido ao Reator&r e bombear &eUrânio&r de um inventário.\\n\\nA maneira mais fácil de fazer isso é usar algo como uma &aGaveta de Armazenamento&r ou até mesmo um &aBaú&r com um &9Tubo de Item&r conectado na parte superior, como na imagem mostrada abaixo.\\n"
-		"{image:atm:textures/questpics/extremereactors/importexample.png width:150 height:150 align:1}"
-	]
-	quest.14E5349DD740D026.title: "Abastecendo nosso Reator Passivo"
 	quest.14F7F256DA863280.quest_subtitle: "Faz vários Materiais da Twilight Forest"
 	quest.14F856E0D32FBB5B.quest_subtitle: "Teca + Balsa"
 	quest.14FC9E4A3C80C0AE.quest_desc: [
@@ -1934,8 +1926,6 @@
 	quest.170118E3C3C072E5.title: "Trilhos de &6Junção"
 	quest.1705175C20CE91DD.quest_desc: ["A Liga do Eclipse é um novo material adicionado pelo JDT. A Liga do Eclipse é adquirida realizando a Propagação de Gosma em Blocos de Netherita usando gosma de tier quatro. O Minério de Liga do Eclipse é afetado por fortuna."]
 	quest.1705175C20CE91DD.title: "Liga do Eclipse"
-	quest.170C31F3BAF050BC.quest_subtitle: "Feito em Reprocessador"
-	quest.170C31F3BAF050BC.title: "&fAbelha de Blutônio"
 	quest.1710B3D05215A71E.quest_desc: [
 		"&bP2P&f (ponto a ponto) é um sistema poderoso dentro do AE2, permitindo a transferência de itens, fluidos e muito mais sem a necessidade de qualquer armazenamento ME intermediário."
 		""
@@ -2122,8 +2112,6 @@
 		"Quanto maior a área, mais espaço eles terão para nascer. Quanto menor a área, mais barata será a fábrica."
 	]
 	quest.186593EBCE3FE8D8.title: "Raio de Spawn"
-	quest.186731580B14F9D2.quest_desc: ["Para interagir com nossa Turbina, precisaremos de várias &6Portas&r.\\n\\nA &9Porta de Fluido&r é usada para inserir vapores como &bVapor&r, ou extrair exaustão, como &9água&r. Por causa disso, você precisará de duas para sua Turbina.\\n\\nA &cTomada de Energia&r extrai energia e é necessária para completar o multibloco."]
-	quest.186731580B14F9D2.title: "Portas da Turbina"
 	quest.1873205CF5247E3E.quest_desc: [
 		"A última e maior das &7Estantes&r, as &dEstantes do End&r! \\n\\nElas são criadas com 6 &eTijolos de Endstone&r, 1 &3Pérola do End&r, 1 &7Estante de Livros&r e, claro, o &dBafo de Dragão Infundido&r. \\n\\nSeus status não são os melhores atualmente, dando apenas 5 para cada. Mas seu máximo de &aEterna&r de &a90&r é incrível! \\n\\nAh, sim, e elas podem ser Criadas com outros Itens para atualizá-las!"
 		"{image:atm:textures/questpics/apothic/enchant_endshelf.png width:100 height:100 align:center}"
@@ -2225,7 +2213,6 @@
 	quest.19B393433FB0C62F.title: "Sapatos de &4Strider&r"
 	quest.19C22C5B247F4D7D.quest_subtitle: "Ébano do Ceilão + Mafumeira"
 	quest.19D02325579F2AA8.quest_desc: ["O Elo de Fonte Vulcânico gera Fonte consumindo itens combustíveis. Troncos de Arcomadeira gerarão Fonte bônus. \\n\\nÀ medida que queima itens, ele converterá pedra próxima em lava. \\n\\nIsso também gera Lírios de Lava."]
-	quest.19DE6EBEA8219E8E.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods. \\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. \\n\\nEsta missão está intencionalmente oculta; se você está vendo isso, está no modo de edição."]
 	quest.19DFAEB6D88F3580.quest_desc: ["A Melhoria de Empurrar permite que as Gavetas empurrem itens para qualquer lado."]
 	quest.19E356E67EF17E4A.quest_desc: ["Apenas a melhor Ferramenta da história! Como um canivete suíço, mas melhor! \\n\\nMaior Tier de Mineração, derruba Árvores como manteiga, faz caminhos e, claro, bate muito para ser atingido!"]
 	quest.19E356E67EF17E4A.title: "&6Paxel de &5Liga de &3Allthemodium"
@@ -2865,8 +2852,6 @@
 	quest.226187AA3F1B6DB1.quest_desc: ["Misturar &#D4C35DAreia&r, &8Pederneira&r, &#8DF0EENitrogênio&r e &#69C9C7Tolueno&r nos dará &#D66D40TNT Industrial&r."]
 	quest.2262AB9F934165D0.quest_desc: ["Eu não me importo como você conseguiu, só preciso que você o consiga! \\n\\nO &8&lImmersive Engineering&r adiciona muitos outros usos para o &8Aço&r além de simples construções, quase tudo precisará de &8Aço&r para ser feito! \\n\\nFerramentas, Peças Mecânicas e Blocos de Construção principalmente. Muitos são feitos com &8Placas de Aço&r ou &8Andaimes&r. \\n\\nVocê precisará de muito, mas o &l&cAlto-forno Rústico&r e o &l&6Alloy Kin&r não podem ser automatizados, então talvez precisemos de um... "]
 	quest.2262AB9F934165D0.title: "&8Lingote de Aço"
-	quest.22647504C37E547C.quest_subtitle: "Alimente uma Abelha Radioativa com um Bloco de Cyanita"
-	quest.22647504C37E547C.title: "&fAbelha de Cianite"
 	quest.226B8B60AF864FEF.quest_desc: [
 		"Para aprimorar &6Allthemodium&r para &3Vibranium&r, você precisará de outro Molde de Forja.\\nEste pode ser encontrado ao Escovar Areia das Almas Suspeita.\\n\\nEla é encontrada em Bastiões no &l&cNether&r.\\n"
 		"{image:atm:textures/questpics/allthemodium/all_bastion.png width:200 height:100 align:center}"
@@ -3110,15 +3095,11 @@
 	quest.2581B7D8E6C6E510.quest_subtitle: "Tier: &63"
 	quest.258B4890CF13D199.quest_desc: ["O &aCaçador de Magos&r é uma Arma bem estranha de se obter. Estranha no sentido de que o jeito de obtê-la é muito específico. \\n\\nPara obtê-la, você precisará ir ao &aFortaleza do Evocador&r e o &aVindicador&r no 2º andar a terá. Mate-o para conseguir. \\n\\nA &aEspada&r é uma boa Espada, causando 10 &4Corações de Dano&r com a velocidade normal de uma Espada. \\n\\nEnquanto a segura, você ganhará um pouco de &3Resistência a Feitiços&r. Além disso, algumas podem vir com Encantamentos, a minha veio!"]
 	quest.258B4890CF13D199.title: "&aCaçador de Magos"
-	quest.2598273041353196.quest_desc: ["Ao construir o &aReprocessador&r, você precisará de pelo menos um &eColetor&r e um &9Injetor de Resíduos&r.\\n\\nO &eColetor do Reprocessador&r deve ser colocado no centro da face inferior da estrutura.\\n\\nO &9Injetor de Resíduos&r deve ir no centro da face superior, que é onde você vai canalizar ou inserir resíduos como &9Barras de Cianita&r."]
-	quest.2598273041353196.title: "Importando Resíduos"
 	quest.25A3E30F722B38B6.quest_desc: ["Por que você está surpreso que o &eOuro&r é realmente usado em mods? Você já viu na vida real que ele faz muita coisa! Também abre portas para Geradores mais únicos que não usam apenas essas Barras ustível de Fornalha!"]
 	quest.25A3E30F722B38B6.title: "&eGold Generator"
 	quest.25ACB08E4F12CE79.quest_desc: ["A &cMinimonstruosidade de Netherite&r é um Pet que nos é dado pelo &4&lCataclysm&r! \\n\\nPrimeiro, você precisará criar uma &cEfígie de Netherite&r. \\n\\nDepois, podemos matar a &c&lMonstruosidade de Netherite&r para obter as &cCélulas de Poder de Lava&r. \\n\\nFinalmente, coloque a &cEfígie&r e alimente-a com uma &cCélula de Poder&r para domá-lo! \\n\\nUma vez domado, ele pode ser clicado com Shift + botão direito para editar se ele está seguindo, parado ou vagando. \\n\\nVocê também pode clicar com o botão direito nele para abrir seu inventário, ou seja, abrir sua cabeça inteira como um Monstro de Pedra da Lego Power Miners. Ele tem um inventário de 15 slots. \\n\\nEle também tem 960 &4Corações&r e não consigo encontrar uma maneira de curá-lo..."]
 	quest.25ACB08E4F12CE79.title: "&cMinimonstruosidade de Netherite"
 	quest.25AFD10D008DF30B.quest_desc: ["Os Baús do End todos compartilham o mesmo inventário e esse inventário é diferente para cada jogador. Eles não podem ser combinados em 1."]
-	quest.25D4406CB86C8CBB.quest_desc: ["Agora que estamos coletando alguns &9resíduos&r do nosso reator, parte da progressão exige que você \"fluidize\" alguma das Barras que você obtém. Sabe o que isso significa?\\n\\nPrecisamos fazer um &aFluidificador&r! O componente principal é o &aControlador do Fluidificador&r. Uma vez construído, você pode clicar com o botão direito sobre ele para abrir a interface. Aqui, você pode ligá-lo ou desligá-lo, ver o que está dentro e o nível de energia atual."]
-	quest.25D4406CB86C8CBB.title: "O Fluidificador"
 	quest.25D84D82DBADA0DB.quest_subtitle: "Tier: &b4"
 	quest.25D8BE0280B6E7F1.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods. \\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. \\n\\nEsta missão está intencionalmente oculta, se você está vendo isso, você está no modo de edição."]
 	quest.25DBA00422301EDC.quest_desc: ["O segundo Tier &5MEGA&r de Componente de Armazenamento, fornecendo &e4194304&f (4096k) bytes de armazenamento."]
@@ -3174,8 +3155,6 @@
 	quest.26F9DB31A835B69C.title: "Fundindo Itens"
 	quest.26FADB78B04F592B.quest_desc: ["&l&aBuilding Gadgets 2&r é um Mod que adiciona alguns Itens muito úteis. \\n\\nTodos, claro, para construir! \\n\\nCada um requer &aEnergia&r para funcionar e tem um Menu que é aberto por padrão com &lG&r.\\n\\nVocê pode até mesmo conectar isso a uma rede AE2 colocando-o em um Ponto de Acesso Sem Fio!"]
 	quest.26FADB78B04F592B.title: "&l&aBuilding Gadgets&r"
-	quest.26FB7A789981BD3C.quest_subtitle: "Alimente uma Abelha de Carvão com um Bloco de Grafite"
-	quest.26FB7A789981BD3C.title: "&fAbelha de Grafite"
 	quest.27195E9A3482C158.quest_desc: ["A &bUnidade de Purificação por Inalação&r na verdade faz algumas coisas. \\n\\n1. Ela usará &aEnergia&r para bloquear Dano Mágico. Como Poções de Dano Instantâneo! \\n\\n2. Ela pode ser Configurada para bloquear Efeitos de Poção com base em seu nível de ajuda ou dano: Benéficos, Neutros e Prejudiciais. \\n\\nBenéficos ajudarão o Jogador de alguma forma. Como Regeneração, Cura, Velocidade e Força. \\n\\nNeutros não fazem muita coisa, como Brilho. \\n\\nPrejudiciais tornarão o Jogo mais difícil para o Jogador. Como Wither, Fraqueza ou Cegueira."]
 	quest.27195E9A3482C158.quest_subtitle: "Helmet"
 	quest.27195E9A3482C158.title: "&bUnidade de Purificação por Inalação"
@@ -3401,8 +3380,6 @@
 	quest.2A196974431FCC42.title: "&cForja Infernal"
 	quest.2A1BFB2E0F1F3312.quest_desc: ["A &dVareta do End&r causa 10 de Dano e também atinge Endermen. \\nAs &5Pérolas do Ender&r não atingirão Mobs, em vez disso, elas o teleportarão para muito mais longe quando disparadas. \\nO &3Tridente&r age como um arremesso de &3Tridente&r normal, causando 8 de Dano. \\nAs &cVaras de Blaze&r causam 10 de Dano e incendeiam os Mobs!"]
 	quest.2A1BFB2E0F1F3312.title: "Munição da &5&lRailgun&r do &2&lMinecraft"
-	quest.2A20000FAEC2E16A.quest_desc: ["Para extrair energia ou itens do seu reator, ou mesmo inserir combustível, você precisará desses blocos &cobrigatórios&r.\\n\\nA &cTomada de Energia (Power Tap)&r fornece uma maneira de você \"acessar\" a energia que um reator &9passivo&r produz. Você pode conectar canos e cabos para extrair a energia dele.\\n\\nAs &aPortas de Acesso (Access Ports)&r são necessárias para todo reator e permitem que você insira combustível no reator ou extraia resíduos. Geralmente é uma boa ideia ter 2 por reator, um para cada tarefa."]
-	quest.2A20000FAEC2E16A.title: "Interagindo com o Reator"
 	quest.2A26CE0E88B62002.quest_desc: ["Ao morrer, o &4&lCiclope&r pode deixar alguns itens relacionados a ovelhas, como carne de carneiro, lã e até couro? \\n\\nMuito raramente, pode deixar seu Crânio ou seu &4Olho&r! \\n\\nO &4Olho do Ciclope&r, quando segurado, fará com que todos os inimigos hostis próximos tenham Fraqueza II. \\n\\nRecomendo segurá-lo na mão secundária para que sua mão principal possa usar suas armas!"]
 	quest.2A26CE0E88B62002.title: "&4Olho do Ciclope"
 	quest.2A2CC461B9620BDC.quest_subtitle: "Nível: &a2"
@@ -3495,11 +3472,6 @@
 	quest.2AED15E3AC0346FE.title: "Melhorias Simples"
 	quest.2AEEDCC6826CF4AB.quest_subtitle: "Negócio Suspeito"
 	quest.2AEEDCC6826CF4AB.title: "&fAbelha de Petróleo"
-	quest.2AF31F1769085641.quest_desc: [
-		"O &aReprocessador&r é uma estrutura multibloco de 3x3x7 que possui regras específicas para concluir a construção do multibloco."
-		""
-		"O coração deste multibloco é o &aControlador&r, e pode ser colocado em qualquer face vertical, desde que não esteja na estrutura."
-	]
 	quest.2AFBE48DA832FF02.quest_subtitle: "Nível: &c5"
 	quest.2B0553F307A024F7.quest_subtitle: "Nível: &c5"
 	quest.2B05A29C62676EB2.title: "&l&9Recompensa do Mundo Superior:&r&e Zumbis"
@@ -3573,8 +3545,6 @@
 	quest.2C0984E03F308959.quest_subtitle: "Ipê Rosa + Sorte"
 	quest.2C2958E38293717E.quest_desc: ["Para começar com os novos &eItens&r do &6&lCreate&r, precisaremos de &ePapelão&r! \\n\\nQue é feito de &6Prensagem&r de Polpa. \\n\\nPolpa é feita de &6Mistura&r de 4 Mudas e &9Água&f em um &6Misturador Mecânico&r e &8Bacia&r. \\n\\nVocê pode combinar &ePapelões&r para fazer &eBlocos de Papelão&r que podem fazer os novos &eItens&r no &6&lCreate&r... ou &eArmadura de Papelão&r!"]
 	quest.2C2958E38293717E.title: "&6&lCreate&r 1.21"
-	quest.2C29683DA28A8D47.quest_subtitle: "Feito no Reprocessador"
-	quest.2C29683DA28A8D47.title: "&fAbelha de Insanite"
 	quest.2C2EF4EBB3C9EAE3.quest_subtitle: "Nível: &a2"
 	quest.2C4299D33D419AA0.quest_desc: ["Coloque o Bloco de Teleporte no &2&lMundo Superior&r para ir para a &7&lDimensão de Mineração&r."]
 	quest.2C4299D33D419AA0.title: "&2&lMundo Superior"
@@ -3656,8 +3626,6 @@
 	quest.2D4749DF9642F334.quest_subtitle: "O poder do Sol, na palma da sua mão"
 	quest.2D4749DF9642F334.title: "&eDyson Cube"
 	quest.2D474F8075E9DBD0.quest_desc: ["Primeiro você precisa colocar o Altar de Fundição e as Pedras Verticais no padrão especificado no JEI. \\n\\nEntão, você precisará colocar um Bloco de Diamante, uma Vara e Pó de Blaze no Altar. \\n\\nDepois disso, coloque 4 Braseiros de Incenso ao redor do Altar, coloque o Bloco de Carvão em um, Casca de Acácia em outro, Casca Verdejante no terceiro e Casca de Bétula no último. E acenda todos eles com um Isqueiro! \\n\\nEntão segure Shift e clique com o botão direito no Altar para iniciar o Ritual! Se não funcionou, verifique o padrão em que as Pedras Verticais estão."]
-	quest.2D592669F4D41793.quest_desc: ["Assim como o Reator, a estrutura deve ser construída com &dInvólucros&r, mas as paredes podem ser de &9Vidro de Turbina&r em vez disso!"]
-	quest.2D592669F4D41793.title: "Construção da Turbina"
 	quest.2D64EF8D803AF9DA.quest_desc: ["O Portal mais caro que podemos fazer. Primeiro, para os &dOvos de Dragão&r, você não precisa continuar ordenhando o &dDragão&r, você pode usar &l&bHNN&r ou &l&2MA&r para obtê-los ou um Extrator para fazer mais! \\n\\nEntão, você precisará do &dInfused Dragon's Breath&r do Encantamento. \\n\\nLá você precisará de &9Soul-Touched Sculkshelves&r para Encantá-lo e para fazer o Portal. \\n\\nSe você está se perguntando por que o Portal não funciona, é porque você já está no &2&lMundo Superior&r! Brincadeira, você não pode usá-lo!"]
 	quest.2D6FDCC948DB927D.quest_subtitle: "Mahogany + Teak"
 	quest.2D71532A99C167AA.quest_desc: [
@@ -4062,8 +4030,6 @@
 	quest.3314FBC4FEAE1D08.quest_desc: ["O &6Deployer&r é uma &6Máquina&r muito divertida para cutucar! \\n\\nPor cutucar, eu quero dizer principalmente &eInterações de Itens&r que podemos realizar. Coloque um &eItem&r na &6Mão do Deployer&r, e então dê a ele &dPoder Rotacional&r. Ele então colocará o &eItem&r no Bloco em um &eDepot&f ou &eCorreia&r abaixo. \\n\\nIsso imitará muitas ações que podemos fazer, como adicionar &6Cera&r ao &cCobre&r. \\n\\nVocê provavelmente o usará para &8Carcaças de Andesito&r/&cCobre&r/&eLatão&r e &4Quartzo Rosa Polido&r."]
 	quest.3314FBC4FEAE1D08.quest_subtitle: "Cutucar"
 	quest.3314FBC4FEAE1D08.title: "&6Deployer"
-	quest.3331EBE1BB4BF64D.quest_desc: ["Reatores Nucleares podem ser bem assustadores para alguns, especialmente com os efeitos perigosos deles! \\n\\nFelizmente, a única coisa assustadora sobre &a&lExtreme Reactors&r é o quão confuso pode ser seguir as receitas! \\n\\nNão a parte da explosão, eles não fazem isso."]
-	quest.3331EBE1BB4BF64D.title: "&a&lExtreme Reactors"
 	quest.3334D15766A47A46.quest_desc: ["Usando um Programa de Montagem a Laser, você pode acelerar a produção de &3PCBs Não Montadas&r. Basta colocar um PCB Vazio no baú de entrada, bombear um pouco de pressão e esperar."]
 	quest.3334D15766A47A46.title: "Automatizando PCBs"
 	quest.333682022948E2F3.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_thioquartz.png width:100 height:150 align:center}"]
@@ -4196,14 +4162,6 @@
 	quest.3526D444F81AD6D9.quest_subtitle: "Você é forte!?"
 	quest.3526D444F81AD6D9.title: "&4Unidade de Amplificação de Ataque"
 	quest.352A226915809E1B.quest_desc: ["O &#A57DE3Empacotador&r agora permitirá combinar &#7DD2E3Aço Inoxidável&r, &#B37DE3Tungstênio&r e &#E37DDBLingote de Titânio&r em uma nova &#3946E3Barra Mista à Prova de Explosão&r. "]
-	quest.354086C858E10154.quest_desc: [
-		"Agora que temos um pouco de Cianita do nosso reator bebê, vamos querer uma maneira de reprocessar esse resíduo em algo útil."
-		""
-		"Para fazer isso, precisaremos construir outro multibloco: o &aReprocessador&r."
-		""
-		"Isso leva muita Cianita, então comece a estocar! Você também pode querer atualizar para um reator maior. "
-	]
-	quest.354086C858E10154.title: "Reprocessando nosso Resíduo"
 	quest.3543563DF036D461.quest_desc: ["Para criar o Pó de Dragonyst, você precisará realizar a &9Torre Invertida de Uphyxes&r. No entanto, para criar o Giz Magenta, você também precisará de alguns materiais que só pode obter através do &9Marid Triturador&r."]
 	quest.3543563DF036D461.title: "&#AD00C8Giz Magenta"
 	quest.355244420EA47546.quest_desc: ["Fabricador é o Auto-Criador. Ele pegará itens do inventário abaixo e fará uma receita definida.\\n\\nVocê pode bloquear receitas com CTRL Click. Ele precisará ejetar os itens criados, no entanto."]
@@ -4338,8 +4296,6 @@
 	]
 	quest.3621155A4138EBCA.title: "Condensador de Matéria em uma Célula: A Célula do Vazio"
 	quest.362F4CFD1B8B12B1.quest_desc: ["Todos os seres vivos morrerão em Éter como se fosse Lava. Engraçado que você pode colocá-lo em um Balde, no entanto! \\n\\nA única maneira de obtê-lo é encontrando-o no Rio de Éter. \\n\\nQuando a Água toca o Éter, formará Blocos de Thioquartz!"]
-	quest.36541A2179A7E76B.quest_subtitle: "Alimente a Abelha de Blaze com Minério de Benitoíta"
-	quest.36541A2179A7E76B.title: "&fAbelha de Benitoíte"
 	quest.365D4B1DC953D406.quest_desc: ["O Dispensador de &7Carrinhos&r fará o que o nome sugere. Ele pode dispensar quaisquer &7Carrinhos&r nos &6Trilhos&r à sua frente. Precisa de um sinal de Redstone para dispensar."]
 	quest.365D4B1DC953D406.title: "Dispensador de &7Carrinhos&r"
 	quest.366431661CC43A6E.quest_desc: [
@@ -4476,8 +4432,6 @@
 	quest.378BF828DC931F0C.title: "&fCrafting, mas em um Graveto"
 	quest.378C95C18798D413.quest_desc: ["Uma maneira rápida de alternar entre ferramentas.\\n\\nAtualize com bolsas de cinto em uma bigorna para aumentar a capacidade."]
 	quest.378C95C18798D413.title: "Cinto de Ferramentas"
-	quest.379B33D0BCBC47AA.quest_subtitle: "Feito no Reprocessador"
-	quest.379B33D0BCBC47AA.title: "&fAbelha de Magentite"
 	quest.37AD651E91FE3E20.quest_subtitle: "Pomelo + Lima Chave"
 	quest.37B055397B21D936.quest_subtitle: "&f4 &cde Dano de Ataque"
 	quest.37B297640F537383.quest_desc: ["O Augmento Não Sintonizado é usado em um Altar de Infusão para criar vários augmentos. Obtenha &ePressa&r, &1Visão Noturna&r, &bResistência a Dano de Queda&r, &6Resistência ao Fogo&r e muito mais com esses incríveis augmentos!"]
@@ -4848,7 +4802,6 @@
 	quest.3C0F8EB779E56F2A.quest_desc: ["Aqui está a sua Garra de Caranguejo da Votação dos Mobs! \\n\\nMas o Caranguejo que você precisa matar é muito maior... e mais feroz... \\n\\nA Garra de Quitina é um item solto pelo Clawdian. \\n\\nQuando usada, você terá aumento no Alcance de Bloqueio e no Alcance de Entidade. Assim, você pode colocar Blocos mais longe e golpear Mobs mais longe também!"]
 	quest.3C0F8EB779E56F2A.title: "&9Garra de Quitina"
 	quest.3C2F5AB815A6C949.quest_desc: ["Para fazer um &2Lingote de Ferro Infundido&r, coloque um Lingote de Ferro no &2Altar Natural&r.\\n\\nEste processo será mais rápido do que com &6Ouro Contaminado."]
-	quest.3C3FE45CEF5E242B.quest_desc: ["Enquanto as outras &aPeças do Reprocessador&r têm um local obrigatório na construção, estas três peças podem ser colocadas em qualquer face vertical, desde que não estejam na estrutura!\\n\\nA &cPorta de Energia&r é usada para fornecer energia à máquina multibloco para processar resíduos.\\n\\nA &9Porta Injetora de Fluido&r é usada para injetar o líquido necessário, que dependerá do tipo de resíduo injetado. Para Cianeto, isso significa água!\\n\\nA &aPorta de Saída&r é usada para expelir o material reprocessado. Você pode clicar com o botão direito para pegar o material manualmente, ou usar canos para automatizar a extração."]
 	quest.3C54C36CE97A48DC.quest_desc: ["Droppers dropam,\\nDispensers dispensam, \\nE Flingers arremessam! \\n\\nEm vez de colocar delicadamente os itens do Buffer, o Módulo Flinger irá jogá-los? Quão longe? Você determina isso!"]
 	quest.3C5734448FEC128B.quest_desc: ["A Vareta de Adivinhação mais barata, a Vareta de Adivinhação de Vidro. \\n\\nEla pode encontrar todos os Minérios que uma Picareta de Pedra pode minerar. Ou seja, Cobre, Carvão e Ferro. Nada superior."]
 	quest.3C5A5432E6B1EF9E.quest_desc: [
@@ -4975,8 +4928,6 @@
 	quest.3D862A3D3F83CA26.title: "Aparelho de Encantamento"
 	quest.3D88FEFA4C63CB20.quest_desc: ["Esta Missão foi criada pela equipe &6AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods.\\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodososDireitosReservados&r, esta Missão não pode ser usada em nenhum pacote público que não seja lançado pela equipe &6AllTheMods&r sem permissão explícita.\\n\\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição."]
 	quest.3D9964CB0440DD5A.quest_desc: ["Jogar Brasa de Blaze em Polymorphic Fluid criará Combustível de Brasa de Blaze Não Refinado. Realizar a Dispersão de Gosma com gosma de Tier Dois ou superior converterá o Combustível de Brasa de Blaze Não Refinado em Combustível de Brasa de Blaze."]
-	quest.3DA5F622E3266AE5.quest_subtitle: "Feito no Reprocessador"
-	quest.3DA5F622E3266AE5.title: "&fAbelha de Ridiculite"
 	quest.3DB5874FA93FDA50.quest_subtitle: "Eletrolise 3 Ovos de Geração de Abelha de Esmeralda em um Ovo de Geração de Abelha de Berílio"
 	quest.3DB5874FA93FDA50.title: "&fAbelha de Berílio"
 	quest.3DCD38634176BD92.quest_desc: ["Combine o &eLivro de Feitiços&r de &6Allthemodium&r com um Lingote de Vibranium e um Molde em uma Mesa de Ferraria.\\n\\nEste molde pode ser obtido Escovando Areia das Almas Suspeita em um Bastião."]
@@ -5163,8 +5114,6 @@
 	quest.3F9CCCFEF4E84166.quest_desc: ["Para aumentar sua produção de calor, coloque um &3Dissipador de Calor&r no lado frio do seu Tubo de Vórtice."]
 	quest.3F9CCCFEF4E84166.quest_subtitle: "Mais Calor"
 	quest.3F9CCCFEF4E84166.title: "Melhor Produção de Calor"
-	quest.3F9D553C9FA64F2A.quest_desc: ["Os reatores são estruturas multi-bloco, o que significa que você pode criar seu próprio tamanho personalizado!\\n\\nSe estiver usando &aPeças de Reator Básicas&r, o maior reator que você pode construir é de 5x5x5.\\n\\nO &lMaior&r Reator que você pode fazer usando &ePeças de Reator Reforçadas&r é de 32x32x48. Há muitas variáveis que contribuem para a produção geral de um reator, então certifique-se de experimentar!\\n\\nAlgumas dicas gerais:\\n\\nQuanto mais alto o reator, mais combustível ele pode conter e queimar, porque há mais barras de combustível, o que significa mais energia geral. Isso também significa uma &ctaxa de queima&r maior.\\n\\nQuanto mais largo o reator, mais eficiente ele é, desde que você não adicione mais barras de combustível ao design. Isso significa menos consumo geral."]
-	quest.3F9D553C9FA64F2A.title: "Expandindo Nossos Reatores"
 	quest.3FB0F22BEF7FE622.quest_desc: ["Um &7Pergaminho&r, você precisará aplicar para obter a &8&lRéplica&r, é o &7Pergaminho de Troca de Dano&r. \\n\\nPara obtê-lo, faça o Ritual de Troca de Dano: com 1 Pó de Ferro e 2 &aPós de Esmeralda&r."]
 	quest.3FB0F22BEF7FE622.title: "&7Pergaminho de Troca de Dano"
 	quest.3FBCBBEBB78B83FC.quest_desc: ["Finalmente, faça um &5Trem&r! \\n\\nNós já devemos ter nossos &5Truques&r da Missão da &5Estação de Trem&r, o design do &5Truque&r não importa. \\n\\nEntão, podemos colocar Blocos no &5Truque&r com &aSupercola&r. Não importa quais Blocos, praticamente qualquer Bloco que possa ser movido pode ser &aColado&r! \\n\\nÉ aqui que você tenta deixá-lo bonito! Dê uma olhada na Exibição de Construções Artísticas no Discord para ver alguns deles. \\n\\nO Bloco mais importante para o nosso &5Trem&r são os &5Controles do Trem&r. Você precisará de um para realmente mover o &5Trem&r. \\n\\nVocê também pode adicionar um &5Assento&r para os &5Condutores&r (mais sobre isso depois) ou até mesmo para você! \\n\\nQuando estiver tudo pronto, basta clicar em \"Montar Trem\" e ou seu &5Trem&r será feito, ou ele dirá o que você fez de errado!"]
@@ -5531,8 +5480,6 @@
 		"{image:atm:textures/questpics/pneumaticcraft/smart_chest_ui.png width:200 height:100 align:center}"
 	]
 	quest.440B1E1D4951F808.quest_subtitle: "O Nerd dos Baús"
-	quest.4415C9F8DA2D7E68.quest_desc: ["Com Cyanite, podemos criar o coração da Turbina, o &9Turbine Controller&r.\\n\\nTurbinas são estruturas multibloco, assim como os Reatores! Elas recebem vapores como &7Vapor&r feitos por Reatores &dResfriados Ativamente&r para criar TONELADAS de energia! Precisaremos de algumas outras peças para poder construir nossa primeira.\\n\\nNota: Peças de Turbina básicas só podem ser usadas para construir uma Turbina de tamanho máximo de 5x5x10. Para construir uma Turbina maior, você deve usar &aPeças de Turbina Reforçadas&r."]
-	quest.4415C9F8DA2D7E68.title: "Fabricando Turbinas"
 	quest.441C0659ED28D935.quest_desc: ["Glifos de Tier 1 requerem 3 níveis de experiência para serem feitos."]
 	quest.441F37A95AB66E6B.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods. \\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. \\n\\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição."]
 	quest.442B1A1900BADAFC.quest_desc: ["Algumas Máquinas no &8&lIE&r не são Multiblocos, mas sim de um único bloco! \\n\\nNão pense que, só porque são feitas com 1 Bloco, não são importantes!"]
@@ -5762,9 +5709,6 @@
 	]
 	quest.47358ADC1470C82A.quest_subtitle: "Prepare-se para uma Viagem"
 	quest.47358ADC1470C82A.title: "&cFruta do Demônio"
-	quest.4745152F6FF242B3.quest_desc: ["Quando o reator queima combustível, ele cria &9resíduos&r ou um &dReagente&r que você também vai querer extrair. É para isso que serve a outra Porta de Acesso a Sólidos! Certifique-se de configurá-la para saída e, em seguida, canalize-a para algum tipo de armazenamento."]
-	quest.4745152F6FF242B3.quest_subtitle: "Quem não quer não tem ou algo assim...."
-	quest.4745152F6FF242B3.title: "Lidando com Resíduos"
 	quest.4745488579AAF603.quest_subtitle: "&f5.8 &cde Dano de Ataque"
 	quest.475E1B94A61B9EB0.quest_desc: ["Como o MK1, este puxa! Só que não apenas de Inventários adjacentes, mas de qualquer Inventário próximo!"]
 	quest.475E307844E3AF7F.quest_desc: [
@@ -5774,9 +5718,6 @@
 	quest.475E307844E3AF7F.title: "Caldeiras"
 	quest.47656073894224AF.quest_desc: ["Sim, é como as dos navios de guerra gigantes! \\n\\nA &5&lRailgun&r é uma Arma especial. Primeiro, ela usa Munição especial, não Cartuchos como o Revólver usa. Segundo, ela usa &cEnergia&r e precisa carregar antes de atirar. \\n\\nA Munição que ela usa são &eItens&r do seu Inventário: &7Hastes de Alumínio&r, &7Ferro&r e &8Aço&r, &0Eletrodos de Grafite&r, Lâminas de Serra, Pérolas do Ender, Tridentes, Varas de Blaze e Varas do End. \\n\\nEla pegará o que estiver no seu Inventário, para mudar o que ela Atira, Segure Shift e Role o mouse. \\n\\nEm seguida, ela precisa de &cEnergia&r dentro dela para Atirar, para carregá-la podemos usar qualquer &cCarregador de Itens&r, incluindo o adicionado pelo &8&lImmersive Engineering&r! \\n\\nAssim que tivermos tudo isso, Segure o Botão Direito do Mouse até a Railgun chegar ao Nível 99, então solte! \\n\\nAs Melhorias da &5&lRailgun&r são: Mira de Precisão e Dissipadores de Calor. \\n\\nEla pode segurar 2 Melhorias, bem, faz sentido que não possa usar mais do que isso!"]
 	quest.47656073894224AF.title: "&5&lRailgun"
-	quest.476755275B948A5F.quest_desc: ["Reatores também podem ser usados para aquecer &brefrigerantes&r como água para criar &bvapor&r, como &bVapor&r.\\n\\nPara fazer isso, você precisará construir um reator reforçado. Isso é construído da mesma maneira que você construiu seu reator 3x3x3, mas todas as peças precisarão ser &aPeças de Reator Reforçadas&r em vez disso. Eu também sugeriria que ele seja maior que um 3x3x3.\\n\\nPara inserir um refrigerante, você precisará de uma &9Porta de Fluido da Forja&r. Isso irá portar quaisquer fluidos como Água para o reator. Isso também será usado para exportar o vapor criado no reator.\\n\\nSe quiser, você pode criar uma &aPorta de Fluido Mekanism&r para converter o fluido Vapor no gás Vapor do Mekanism."]
-	quest.476755275B948A5F.quest_subtitle: "Para Fazer Vapor!!"
-	quest.476755275B948A5F.title: "Construindo um Reator com Resfriamento Ativo"
 	quest.476C7317510198D9.quest_desc: ["Essa é divertida! Você gosta de arremessar &eItens&r? Tipo, arremessá-los de verdade! \\n\\nEntão, o &eEjetor Ponderado&r é para você! \\n\\nPrimeiro, você precisa segurar Shift e clicar com o botão direito em um Bloco com o &eEjetor Ponderado&r para defini-lo como alvo. O alvo tem que estar alinhado com a mira do &eEjetor&r para acertá-lo. \\n\\nUma vez que tenha um alvo e esteja posicionado, ele pode ser alimentado com &dPotência Rotacional&r para carregá-lo! Então, quando um &eItem&r é colocado no &eEjetor Ponderado&r, ele o arremessará! \\nVocê pode segurar em alguns dos Lados para alterar o Tamanho da Pilha necessário para arremessar &eItens&r."]
 	quest.476C7317510198D9.title: "&eEjetor Ponderado"
 	quest.4773421DC70009AB.quest_desc: [
@@ -5921,8 +5862,6 @@
 	quest.49636B3C6E6D0C2A.quest_desc: ["Não tem utilidade, mas é legal."]
 	quest.4966162FBA933453.title: "&4Parte de Armazenamento de 262m"
 	quest.49772923B8AF0F1F.title: "&bParte de Armazenamento de Fluido de 1048kB"
-	quest.49776AC58E535E6A.quest_subtitle: "Feito no Reprocessador"
-	quest.49776AC58E535E6A.title: "&fAbelha de Inanite"
 	quest.4978A9B616362CCE.title: "&aRank 2&r: Mais &cSangue"
 	quest.497AE687B7E95DE8.quest_desc: [
 		"O &aRitual da Floresta&r pode ser feito criando uma estrutura multibloco usando 8 Suportes de Madeira, 16 &ePó de Ouro&r e uma Muda de Carvalho ou de Selva, dependendo da receita.\\n\\nPara iniciar um ritual, coloque os itens necessários para a receita nos Suportes de Madeira e Faça Crescer a Muda necessária no meio. O &ePó de Ouro&r é consumido na receita, então você precisará de muito."
@@ -6038,16 +5977,6 @@
 	]
 	quest.4AD4FDF70B9BFCC9.quest_desc: ["Usar seus Tokens na Mesa de Oferendas irá aprimorá-los. Esses Tokens aprimorados serão necessários para receitas de fabricação mais avançadas."]
 	quest.4AD4FDF70B9BFCC9.title: "Tokens Aprimorados"
-	quest.4AD8363D7359A072.quest_desc: [
-		"Vamos construir o menor reator passivo possível, o &93x3x3&r. Os requisitos para a missão são as quantidades exatas do que você precisará para construir um.\\n\\nPara construir isso, você começa construindo uma estrutura 3x3x3 feita de Casings. No meio da face inferior, você pode usar outro Reator Casing. Você vai querer que cada parede externa tenha um &9componente do reator&r, como uma Torneira de Energia Ativa ou Porta de Acesso a Sólidos."
-		"{@pagebreak}"
-		"Todo reator que você construir exigirá exatamente 1 &6Controlador de Reator&r, que geralmente é colocado no meio da parede frontal. Em seguida, colocaremos 1 &aVareta de Combustível&r no centro do multibloco, e 1 &eVareta de Controle&r acima dela na face superior.\\n\\nVocê precisará de uma maneira de inserir e remover resíduos, o que é feito usando &9Portas de Acesso a Sólidos do Reator&r. Para esta construção, coloque uma no lado esquerdo e uma no lado direito.\\n\\nPara extrair energia, colocaremos a &cTorneira de Energia Ativa&r no meio da parede traseira. Uma vez colocada, o reator deve ser concluído! Agora você pode clicar com o botão direito no Controlador para abrir a interface e ligá-lo!\\n\\nNota: O maior reator que você pode fazer usando &aPeças de Reator Básicas&r é 5x5x5. Para construir um reator maior, você precisará de &ePeças de Reator Reforçadas&r."
-		"{@pagebreak}"
-		"Isto é como um reator 3x3x3 se parecerá:\\n"
-		"{image:atm:textures/questpics/extremereactors/3x3sample.png width:150 height:150 align:1}"
-	]
-	quest.4AD8363D7359A072.quest_subtitle: "Aprendendo o Básico"
-	quest.4AD8363D7359A072.title: "&dNosso Primeiro Reator"
 	quest.4AE8D8826F894EC7.quest_desc: ["&l&5Domun Ornamentum&r é uma espécie de mistura de &l&6Framed Blocks&r e &l&bChipped&r! \\n\\nUsando o Cortador de Arquiteto, podemos fazer toneladas de diferentes Formas e Variações de Blocos. \\n\\nAo fazer um Bloco, primeiro escolha qual Grupo: Portas, Luzes, ETC. \\nDepois, escolha uma Variante. \\nDepois disso, precisamos adicionar nossos Blocos dos quais queremos que seja feito! Alguns Blocos precisarão de dois Blocos diferentes de escolha, enquanto outros levam apenas um."]
 	quest.4AE8D8826F894EC7.title: "&l&5Domun Ornamentum&r"
 	quest.4AEB4BF7624ABA0F.quest_subtitle: "Árvore-de-fogo + Árvore da Alma"
@@ -6095,8 +6024,6 @@
 	quest.4B9C54DA5CB6D5C9.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_host.png width:100 height:150 align:center}"]
 	quest.4B9C54DA5CB6D5C9.quest_subtitle: "Ruínas de Trilha"
 	quest.4B9C54DA5CB6D5C9.title: "Ornamento de Armadura Host"
-	quest.4B9E9497E44D0096.quest_desc: ["Para construir um reator, você precisará começar fazendo &6Invólucros de Reator&r.\\n\\nEles compõem a estrutura e as paredes do seu reator, embora as paredes possam ser substituídas por &9Vidro de Reator&r se você quiser ver o interior do seu reator.\\n\\nPara referência futura, quando uma peça diz \"Básica\", isso significa que ela só pode ser usada com outras peças básicas. As peças Básicas também só podem ser usadas para construir reatores menores, pois têm um certo limite de tamanho. Tenha isso em mente!"]
-	quest.4B9E9497E44D0096.title: "Componentes de Construção do Reator"
 	quest.4B9FF9E972B0E530.quest_desc: ["Quanto melhor o Link ou Túnel de Energia, obviamente mais OP ele pode transferir, mas você também pode ter notado algo faltando no Link de Energia. Ele não funciona entre Dimensões! Felizmente, os melhores podem, apenas certifique-se de que o outro lado esteja carregado (chunkloaded)."]
 	quest.4B9FF9E972B0E530.title: "Túnel de Energia Quântica"
 	quest.4BA2F4AC2A08C294.quest_desc: [
@@ -6378,8 +6305,6 @@
 	quest.4ED01E04D55999D9.quest_subtitle: "Despeje Uru Derretido sobre um Ovo de Geração de BeeBee"
 	quest.4ED01E04D55999D9.title: "&fAbelha de Uru Metal"
 	quest.4ED29ACF4A699E1B.quest_subtitle: "É 'mais melhor'"
-	quest.4ED36AA3766E842B.quest_desc: ["Em vez de construir a menor Turbina neste ponto, é melhor construir uma Turbina baseada no design do seu &9Reator&r.\\n\\nPara começar, você quer construir uma Turbina que possa lidar com a &9Taxa de Produção de Vapor&r do seu reator. Para obter o máximo de energia dela, ela precisará manter 900RPM ou 1800RPM também. Isso exige muita experimentação com diferentes bobinas, número de pás e tamanho geral da Turbina!\\n\\nNota: Para completar esta missão, você precisará criar uma &dTela de Tarefas&r de qualquer tamanho. Uma vez colocada, você pode clicar com o botão direito na tela e selecionar esta missão como o requisito, então fornecer energia ao bloco da tela de tarefas para preenchê-la e completar a missão."]
-	quest.4ED36AA3766E842B.title: "&dA Turbina"
 	quest.4ED6B18DF7D51E13.quest_desc: [
 		"&eVermes da Morte&r são monstros tipo sanguessuga que cavam através das Areias do &eDeserto&r. \\n\\nEles têm 3 Cores: Branco, Bege e Vermelho. Porém, todos têm a mesma aparência. Uma boca grande e cheia de dentes, e um Corpo com Espinhos escuros. Só isso! Sem olhos, nariz, orelhas, ou qualquer outra coisa. \\n\\nEles vêm em vários tamanhos, desde pouco menos que um quarto de Bloco de largura até 3x3 Blocos. O tamanho determina a Vida deles, desde 50 &4Corações &faté mais de 300 &4Corações&r. Todos têm 4 &7Pontos de Armadura&r! \\n\\nTodos os &eVermes da Morte&r cavam sob a &eAreia&r e investem contra você quando são vistos. Então eles surgem para morder! Se forem maiores, alguns podem até pular para fora da &eAreia&r e cair em cima de você. Isso espalha &eAreia&r por todo lado se forem grandes o bastante! \\n\\nVocê precisa esperar eles saírem da &eAreia&r para atacá-los... ou acender um pouco de &4T&0N&4T&r perto deles que eles vão engolir!"
 		"{image:atm:textures/questpics/iceandfire/iaf_worm.png width:100 height:100 align:center}"
@@ -6464,9 +6389,6 @@
 	quest.4FA156C383C9C438.quest_subtitle: "Mini Dinos!"
 	quest.4FA156C383C9C438.title: "&eKoboletons"
 	quest.4FA5192164E4A427.quest_desc: ["Fluidos não se empilham como Itens, então sua atualização é um pouco diferente. Ainda move mais, só que a uma taxa diferente."]
-	quest.4FA6BEA4E646B742.quest_desc: ["Antes de podermos começar a construir nosso reator, precisaremos fundir um pouco de Carvão ou Carvão Vegetal para criar &9Barras de Grafite&r.\\n\\nGrafite, juntamente com Ferro, é um dos principais materiais ao fazer um Reator."]
-	quest.4FA6BEA4E646B742.quest_subtitle: "Carbono Endurecido"
-	quest.4FA6BEA4E646B742.title: "Grafite para Carcaças"
 	quest.4FA7774D89171BB3.quest_desc: ["Quer outro pet de &4&lCataclysm&r? Então o Crânio Remanescente é o que você precisa! \\n\\nÉ um drop confirmado do &eRemanescente Ancestral&r e quando usado irá gerar um Revenant Moderno. \\n\\nEste é muito menor e mais legal que o &eAncestral&r. Você pode domesticá-lo alimentando-o com um Ovo de Sniffer e então ele agirá como um cachorro. \\n\\nAtacando o que te ataca ou o que você ataca. Ele também tem 3 modos: seguir, vagar e ficar. Seguir, ele vai... bem, te seguir. Vagar fará com que ele ande por uma determinada área. E ficar fará com que ele se deite em um lugar. \\n\\nEles têm 1,500 &4Corações&r e eu aprendi que você pode alimentá-los com &eOssos de Koboleton&r para curá-los! \\n\\nAproveite seu novo dino!"]
 	quest.4FA7774D89171BB3.title: "O que não deve ser nomeado por minhas razões de travamento"
 	quest.4FBAB3A0FBF8CE2F.quest_desc: [
@@ -6484,8 +6406,6 @@
 	quest.500BEAD94C97DF96.title: "&fMelhoria de &6Velocidade"
 	quest.501A0AEEC73C0790.quest_desc: ["&6Piglich&r é um Chefe adicionado por &6&lAllthemodium&r que vive na Pirâmide Ancestral em &l&bO Outro&r. \\n\\nNa morte, ele dropará 1 de seus Corações! Você precisará matar 9 deles para fazer um Bloco... \\n\\nFelizmente, existem maneiras de farmá-los!"]
 	quest.501A0AEEC73C0790.title: "Bloco de Coração de &6Piglich"
-	quest.501C6B7580453410.quest_desc: ["O &aFluidificador&r é um multibloco personalizável que tem um tamanho mínimo de 3x3x3. Assim como os outros multiblocos, a estrutura precisará ser feita de Carcaças, enquanto as faces podem ser feitas de Vidro."]
-	quest.501C6B7580453410.title: "Construção do Fluidificador"
 	quest.5021D159A5EC2315.title: "Módulo de Energia Dracônico"
 	quest.50243E5CF1B156ED.quest_desc: ["Para obter &5Pó de Plutônio&r, você deve fragmentar &aUrânio Bruto&r na Forja de Fragmentos para adquirir &5Pó de Plutônio Pequeno&r ou disparar um &5Laser Endérico&r em um &aCristal de Uranita&r."]
 	quest.50243E5CF1B156ED.quest_subtitle: "De Uranita a Plutônio"
@@ -6977,8 +6897,6 @@
 	quest.55C6BBC996B51838.title: "&fA &#ED9553Caldeira de Bronze&r"
 	quest.55D7CD0FA8F1AE48.quest_desc: ["A razão pela qual estamos todos aqui, &5Trens&r. O mod se chama &l&7RailCraft&r, não finja surpresa. \\n\\nExistem 2 &5Trens&r principais diferentes e 1 &5Trem&r de mineração especial. \\n\\nEsses &5Trens&r, por si só, podem ficar um pouco chatos, então por que não anexar &7Carrinhos&r a eles! Conectar &7Carrinhos&r com &7Carrinhos&r e com &5Trens&r é chamado de Acoplamento, e desconectá-los é Desacoplar. Para Acoplar &5Trens&r e &7Carrinhos&r, use uma &4Pé-de-cabra&r ou um &6Trilho&r com o &cKit de Trilho&r de Acoplamento."]
 	quest.55D7CD0FA8F1AE48.title: "&7&lCarrinhos&r e &5&lTrens&r!"
-	quest.55DCA040C84DCEF3.quest_desc: ["Se você quiser obter o produto que o &aFluidificador&r faz, precisará de uma &aPorta de Saída&r em uma das faces.\\n\\nO &aFluidificador&r precisará de energia para operar, então uma &cPorta de Energia&r é necessária para completar a estrutura."]
-	quest.55DCA040C84DCEF3.title: "Portas Necessárias"
 	quest.55DCCC4035B8BB2A.quest_subtitle: "Misture netherita e platina"
 	quest.55DFC96B4CDBFA7D.quest_desc: ["O Núcleo de Computador Quântico é o coração do Computador Quântico. Ele possui 256M de armazenamento de crafting e 8 threads de coprocessamento por si só. É também o único bloco capaz de formar um Computador Quântico sozinho, quando alimentado pelos lados de Cima ou de Baixo, onde estão os conectores. No entanto, se usado para criar um multibloco, um computador muito mais poderoso pode ser criado."]
 	quest.55DFC96B4CDBFA7D.title: "Coração dos Crafts: Núcleo de Computador Quântico"
@@ -6986,8 +6904,6 @@
 	quest.55E321EFBE8956DE.title: "Fermentação Facilitada"
 	quest.5608C74936CA9E81.quest_desc: ["O &6Braço Mecânico&r é uma Máquina muito confusa, mas também muito útil do &6&lCreate&r. Graças a Deus, não preciso explicar como usá-los, apenas como Criá-los! \\n\\nPrimeiro, e mais simples, é a &8Liga de Andesito&r. São apenas 2 &8Blocos de Andesito&r e 2 &7Pepitas de Zinco/Ferro&r. \\n\\nEm seguida, temos as &eChapas de Latão&r e &eInvólucro&r. Ambos obviamente requerem &eLatão&r, que é uma Liga feita de &6Cobre&r e &7Zinco&r! \\n\\nPor último, é definitivamente o mais difícil deles, o &eMecanismo de Precisão&r. Você precisará de toda uma configuração de &6Posicionadores&r e &eCorreias&r para continuar movendo nossa &eChapa de Ouro&r para adicionar mais Itens a ela. \\n\\n1º passo: é usar o &6Posicionador&r para adicionar uma &dRoda Dentada&r à nossa &eChapa de Ouro&r. 2º: é usar algo semelhante para adicionar uma &dRoda Dentada Grande&r a ela. 3º passo: temos que adicionar uma &7Pepita de Ferro&r com o &6Posicionador&r. \\n\\nPrecisaremos repetir isso 5 vezes para, com sorte, obter nosso &eMecanismo de Precisão&r! Sim, há uma chance de 20% de você não conseguir o Item no final! \\n\\nEi, se você não gosta de todo esse trabalho, sempre pode Criar o &6Grande Motor Avançado&r."]
 	quest.5608C74936CA9E81.title: "&6Braço Mecânico"
-	quest.561B5FB009744D2B.quest_desc: ["Para obter &aBlocos de Insanite&r, você precisará de 8 &aBarras de Insanite&r e 1 &cBloco de Inanite&r. Sim, eu sei que é confuso com apenas uma letra de diferença. \\n\\nPara obter &aBarras de Insanite&r, você precisará reprocessar &bBenitoite&r com &4Rossinite&r em um Reprocessador. \\n\\n&bBenitoite&r precisa ser Minerado no &c&lNether&r. \\n\\n&cBlocos de Inanite&r são feitos combinando 8 &cBarras de Inanite&r com um &cBloco de Netherita&r! &cInanite&r, não &aInsanite&r. \\n\\nPara obter Barras de Inanite, você precisará reprocessar &dRidiculite&r com &4Rossinite&r em um Reprocessador. \\n\\n&dRidiculite&r é outra cadeia de receitas que, francamente, estou cansado de olhar!"]
-	quest.561B5FB009744D2B.title: "&aBlocos de Insanite"
 	quest.562BD37539EE318E.title: "Nível: &cFlamejante"
 	quest.565376084F05ED6E.quest_desc: ["A Dimensão conhecida por abrigar os piglins, blazes e esqueletos wither, agora abriga mais 2 chefes para lutar!"]
 	quest.565376084F05ED6E.title: "&4Nether&r: Terra de 2 chefes"
@@ -7185,8 +7101,6 @@
 	quest.59036A2741E7A8AA.title: "&aCriando &9Ovos de Spawn"
 	quest.59135B04FC7C3E61.quest_subtitle: "Alimente uma Abelha Ferro com um Bloco de Cloggrum"
 	quest.59135B04FC7C3E61.title: "&fAbelha de Cloggrum"
-	quest.5914D015D8543875.quest_desc: ["O &aFluidificador&r pode operar em um dos 3 modos: Sólido para Fluido, Combinando 2 Sólidos em um Fluido, ou combinando 2 Fluidos em um novo Fluido. Tudo isso depende do tipo de &aInjetores&r que você usa para o multiblock.\\n\\nPor exemplo, se você quiser converter &dBlutonium&r em um fluido, você pode usar 1 &aInjetor de Sólidos&r.\\n\\nSe você quiser combinar dois sólidos para criar algo novo, você construirá o multiblock com 2 &aInjetores de Sólidos&r.\\n\\nSe você quiser combinar dois fluidos, usará 2 &9Injetores de Fluidos&r.\\n\\nIsso pode parecer confuso, mas é importante para a progressão. Por exemplo, você vai querer converter Magnetita em um fluido no Fluidificador primeiro, e depois enviá-lo para um &aReprocessador&r com Ludicrita para criar Ridiculita."]
-	quest.5914D015D8543875.title: "Modos Operacionais"
 	quest.591E6964ABCC638C.quest_desc: ["&eCorreias Transportadoras&r são como podemos mover &eItens&r (e algumas Entidades). \\n\\nQuando &eItens&r são dropados nas &eCorreias&r, elas os seguram e os movem. Eles podem então ser movidos para diferentes Inventários, se quisermos extrair de Inventários, precisaremos de um tipo especial de &eCorreia&r! \\n\\nA maneira como você coloca sua &eCorreia&r determinará para onde ela se move, isso também pode ser alterado com o &6Martelo de Engenheiro&r! \\nElas precisam ser colocadas sobre Blocos, mas, curiosamente, não precisam de Blocos abaixo para continuar de pé e funcionando!"]
 	quest.591E6964ABCC638C.quest_subtitle: "e algumas Entidades!"
 	quest.591E6964ABCC638C.title: "Movendo &eItens&r"
@@ -7270,8 +7184,6 @@
 	quest.5A4C9F7F81D6B9DB.quest_desc: ["A &5Unidade Adicional de Modulação Gravitacional&r, como você pode ver pelo nome, é um aprimoramento para a &dUnidade de Modulação Gravitacional&r. \\n\\nAmbas precisarão ser Instaladas para usá-las! \\n\\nEntão, quais são esses Aprimoramentos? Bem, você irá parar instantaneamente ao soltar suas Teclas de Movimento durante o Voo. Você pode subir mais rápido! E até mesmo Voar sempre!"]
 	quest.5A4C9F7F81D6B9DB.quest_subtitle: "Peitoral"
 	quest.5A4C9F7F81D6B9DB.title: "&5Unidade Adicional de Modulação Gravitacional"
-	quest.5A615BB74A5CD332.quest_desc: ["Usando o &aReprocessador&r, podemos combinar tudo o que fizemos até agora para fazer algumas Barras novas.\\n\\nNota: Você pode precisar de um &9Fluidificador&r para completar esta etapa!"]
-	quest.5A615BB74A5CD332.title: "Ludicrita e Ridiculita"
 	quest.5A62260FB3850092.quest_desc: ["Misturar &eEnxofre&r, &#6ACDE6Oxigênio&r e &9Água&r resultará em &#D3D955Ácido Sulfúrico&r. Isso será usado para processar &7Pó de Manganês&r."]
 	quest.5A6670364ADE0858.quest_subtitle: "&f29 &cde Dano de Ataque"
 	quest.5A6831E0BD2F6AB5.quest_desc: ["Você vai precisar de muitas &8Gemas Sombrias&r!"]
@@ -7329,8 +7241,6 @@
 	quest.5ACE97EE75813006.title: "Os Fundamentos dos Rituais"
 	quest.5AD09CCEEDC0B50F.quest_desc: ["Agora, estes são super úteis, você definitivamente deveria dar uma olhada! \\n\\nA verdadeira Fonte de Luz é a Lanterna Feral Flare. Ela colocará Fontes de Luz invisíveis em torno de 20 Blocos ou mais ao seu redor. \\n\\nA Mega Tocha é diferente: ela não emite Luz, mas Bloqueia todos os spawns de Mobs Hostis a 64 Blocos dela! Útil para quem usa Visão Noturna. \\n\\nA Lâmpada do Medo faz o oposto, ela bloqueia os spawns de Mobs Passivos na mesma área."]
 	quest.5AD09CCEEDC0B50F.title: "&l&eTorchmaster&r"
-	quest.5AD80D3242DD3F60.quest_desc: ["Um dos materiais mais difíceis de obter no mod!\\n\\nIsso também é usado para criar a &6Estrela ATM&r!"]
-	quest.5AD80D3242DD3F60.title: "&dBloco de Insanite"
 	quest.5ADFC45B03BAB852.quest_desc: ["É para isso que servem os Núcleos Dracônicos."]
 	quest.5ADFC45B03BAB852.title: "Nível Dracônico"
 	quest.5AE80FF518B1BBA6.quest_desc: [
@@ -7530,8 +7440,6 @@
 		"{image:atm:textures/questpics/iceandfire/iaf_troll.png width:100 height:200 align:center}"
 	]
 	quest.5D6A4E574823446F.title: "&8Trolls"
-	quest.5D71589555637DB0.quest_subtitle: "Alimente uma Abelha Dracônica com Minério de Anglesita"
-	quest.5D71589555637DB0.title: "&fAbelha de Anglesita"
 	quest.5D71ED16FD4E725A.quest_desc: ["Torna os Piglins Passivos (o mesmo que usar Armadura de Ouro), você só precisa colocar a Melhoria em uma peça."]
 	quest.5D71ED16FD4E725A.quest_subtitle: "Máx: 1"
 	quest.5D74D73092ACD2F2.quest_desc: ["Os &5Golems de Coral&r aparecem na &5Cidade Submersa&r e nos Oceanos depois de você ter derrotado o &5&lLeviatã&r. \\n\\nEles são semelhantes a seus parentes maiores: os &5Coralssus&r, mas têm menos &4Corações&r, com 110, e não podem ser montados por &5Deeplings&r. \\n\\nEles têm mais ataques que seus parentes, no entanto! Como pular em você e esmagar o chão ao seu lado. E pode te dar um tapa. \\n\\nNa morte, eles dropam Fragmentos de Coral Cristalizado, que podem ser transformados em Coral Cristalizado. Estes podem ser transformados no &5Sacrifício Abissal&r."]
@@ -8283,11 +8191,6 @@
 	quest.67A9329C05F98633.quest_desc: ["Honestamente, se você não precisa de mais &aEnergia&r e prefere estar o mais seguro possível com seu &2&lReator&r, então simplesmente delete-o! \\n\\nAh, sim, você me ouviu! Simplesmente delete o Vapor! \\n\\nEu sei que muitas coisas são importantes no &2&lMinecraft&r e geralmente é melhor guardar essas coisas em vez de jogá-las fora... \\n\\nMas o Vapor é praticamente só para as Turbinas fazerem &aEnergia&r. \\n\\nNão precisa dele? Então, Encane-o para uma Lixeira Suprema!"]
 	quest.67A9329C05F98633.title: "Jogue fora!"
 	quest.67AA59BD340FEC62.quest_subtitle: "Tier: &63"
-	quest.67AFCBCE7AAC3089.quest_desc: [
-		"Para fazer uma Turbina girar, precisaremos destes componentes &cobrigatórios&r:\\n\\n- &9Rotor Bearings&r são colocados em uma extremidade do eixo da turbina. Isso pode ser em qualquer face, mas dita de onde o eixo se projeta. Geralmente é colocado no centro da face inferior.\\n\\n- &eRotor Shafts&r se estendem de um Rotor Bearing até o lado oposto da turbina, até um único bloco de Carcaça da Turbina, criando o eixo para a Turbina.\\n\\n- &9Rotor Blades&r fazem o rotor girar. Elas são colocadas nos Eixos do Rotor e podem ter vários blocos de comprimento. Cada Lâmina pode lidar com uma certa quantidade de vapor e determina quantas são necessárias com base nas taxas de produção do seu reator.\\n\\nAqui está um exemplo de uma configuração de Eixo Vertical para uma Turbina, com a Bobina de Turbina de Chumbo no topo.\\n"
-		"{image:atm:textures/questpics/extremereactors/maxbasicturbine.png width:100 height:150 align:1}"
-	]
-	quest.67AFCBCE7AAC3089.title: "Criando o Eixo da Turbina"
 	quest.67B87570C340C243.title: "Melhorias de Armadura"
 	quest.67C76EDD4BCCFF3F.quest_desc: ["Através do &bVínculo Superior de Strigeor&r podemos fazer uma &bGema de Alma Vazia&r. \\n\\nElas podem ser usadas para transportar Mobs com segurança, ou para fazer a &d&lAlma de Dragão&r. \\n\\nPessoalmente, acho que deveríamos fazer ambos!"]
 	quest.67C76EDD4BCCFF3F.title: "&bGema de Alma Vazia"
@@ -8424,16 +8327,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_magrovehut.png width:200 height:100 align:center}"
 	]
 	quest.6963EC8A71D66AE3.title: "&2Cabana de Mangue"
-	quest.69642A3618E86DED.quest_desc: [
-		"Para construir a estrutura do &aReprocessador&r, você precisará de muitas Carcaças. Isso também significa muito Cianeto.\\n\\nComece construindo uma estrutura oca de 3 blocos de largura, 3 blocos de profundidade e 7 blocos de altura. Esta é a estrutura.\\n\\nSe feito corretamente, você terá um espaço vazio no meio da face inferior e superior. Para as faces verticais, você pode usar &aVidro de Reprocessador&r ou uma das partes &aReprocessador&r necessárias, como a Porta de Energia, Controlador, etc.\\n\\nSe você quiser ver uma imagem de como a estrutura ficará, confira a próxima página!"
-		"{@pagebreak}"
-		"A estrutura do multiblock Reprocessador.\\n"
-		"{image:atm:textures/questpics/extremereactors/reprocessorframe.png width:100 height:175 align:1}"
-		"{@pagebreak}"
-		"Um Reprocessador totalmente construído:\\n"
-		"{image:atm:textures/questpics/extremereactors/reprocessorfull.png width:100 height:150 align:1}"
-	]
-	quest.69642A3618E86DED.title: "Construindo a Estrutura"
 	quest.696A33E7D91A487E.quest_desc: ["&9Cindaria&r são Mobs de Água-Viva/Humana que protegem &9Acropolis&r. Eles são esverdeados/púrpura e transparentes. \\n\\nEles têm 60 &4Corações&r sem Armadura. \\n\\nEles também empunham o que parece um Guarda-chuva, mas na verdade é uma Arma mortal! \\n\\nSe você estiver muito perto, eles balançarão sua Arma para te atingir com ela. Se estiver mais distante, eles lançarão uma &9Lança de Raios&r em você. \\n\\n&9Lanças de Raios&r ricocheteiam nas Paredes, felizmente &9Acropolis&r não tem muitas delas! \\n\\nAo morrer, os &9Cindaria&r vão soltar &9Lacrima&r."]
 	quest.696A33E7D91A487E.title: "&9Cindaria"
 	quest.696E063016CAD1B9.quest_desc: ["Adiciona interfaces de criação para Bancadas de Trabalho Chipped à sua Mochila."]
@@ -8534,8 +8427,6 @@
 	quest.6AC85C203E7C3482.title: "&bMacaw&r Completo"
 	quest.6AD061C4331BE1F8.quest_desc: ["&4Mahou&r é a fonte de vida de tudo em &4&lMahou Tsukai&r. Você precisará aumentá-lo e ter toneladas para usar &eFeitiços&r e fazer Armas. \\n\\nQuando você usa &4Mahou&r, seu limite aumenta. \\nUma maneira fácil de gastar &4Mahou&r é usando &aEsmeralda&r ou &bDiamante&r Sintonizados para armazenar mais &4Mahou&r. \\n\\nUma vez que você tenha &4Mahou&r suficiente, pode tentar estes &eFeitiços&r..."]
 	quest.6AD061C4331BE1F8.title: "Como aumentar seu &4Mahou&r"
-	quest.6ADDFD55AD0DF7D4.quest_desc: ["Combinar &9Barras de Ridiculite&r com &cRossinite&r em um &aReprocessador&r criará &dBarras de Inanite&r.\\n\\nAgora podemos usá-los para fazer um bloco de &dInanite&r."]
-	quest.6ADDFD55AD0DF7D4.title: "Inanite"
 	quest.6ADE6F9E004055F7.quest_desc: [
 		"Os Cristais de Tempo são um novo material adicionado por JDT. Eles crescem em Blocos de Drusa Cristal de Tempo, que são criados ao espalhar goo em Blocos de Drusa de Ametista ou Blocos de Cristal de Tempo.\\n\\nNO ENTANTO, o Bloco de Drusa de Cristal de Tempo deve coletar tempo do &9Mundo Superior&r, do &6Nether&r, e do &aEnd&r para poder crescer Agregados de Cristal de Tempo. Você NÃO PODE quebrar ou usar toque suave no Bloco de Drusa de Cristal de Tempo. Você deve usar um Trocador, Caixa de Papelão, ou Gadget de Cortar e Colar para movê-los.\\n\\nDepois de um tempo, o Bloco de Drusa de Cristal de Tempo vai &2ficar sem energia&r, e deverá fazer outra viagem para o &9Mundo Superior&r, &6Nether&r, e &aEnd&r."
 		"{@pagebreak}"
@@ -9038,9 +8929,6 @@
 	quest.70ED849A2EB44DEE.quest_subtitle: "Tier: &b3"
 	quest.70F7B018CD61E946.quest_subtitle: "Dark Oak + Jungle"
 	quest.70FAD4013FA8A14A.quest_subtitle: "Aumente a velocidade de processamento"
-	quest.70FB4088084018D3.quest_desc: [""]
-	quest.70FB4088084018D3.quest_subtitle: "Feito no Reprocessador"
-	quest.70FB4088084018D3.title: "&fAbelha de Ludicrite"
 	quest.71055E7BBB337C4D.quest_desc: [
 		"O &3&lMaledictus&r pode ser trazido de volta de Valhalla ou qualquer que seja a versão nórdica do Inferno, clicando com o botão direito na &3Cursed Tombstone&r. \\n\\nEle tem 8.400 &4Corações&r e Asas enormes.\\n\\nEle te atacará com seus 2 &3Annihilators&r e pode até mesmo te esmagar no chão com eles, criando uma Onda de Choque, é claro! \\n\\nSuas Asas permitem que ele manobre e realize muitos outros ataques. Ele pode avançar em sua direção, quebrando todos os Blocos em seu caminho ou até mesmo desviar de ataques! \\n\\nEle pode voar para o ar e de lá pode atirar em você com seu &3Cursed Bow&r ou descer com sua &3Soul Render&r. O &3Cursed Bow&r atirará 4 Flechas em você. Com sua &3Soul Render&r, ele trará uma chuva de &3Phantom Halberds&r sobre você."
 		"{image:atm:textures/questpics/cataclysm/cataclysm_maledictus.png width:125 height:100 align:center}"
@@ -9412,8 +9300,6 @@
 	quest.757B14D08A9A03C4.title: "Configurações"
 	quest.7580037DB8ADEB3C.quest_desc: ["Miau miau, eu sou uma Vaca..."]
 	quest.7580037DB8ADEB3C.quest_subtitle: "Tier: &a2"
-	quest.75AD0CEBC1335915.quest_desc: ["O &dReactor Controller&r é o coração do reator. Quando um reator é formado, você pode clicar com o botão direito no terminal para abrir a interface do reator.\\n\\nDependendo se é um reator &9Resfriado Passivamente&r ou um &eResfriado Ativamente&r, a interface mudará. Reatores Resfriados Passivamente são usados para produzir energia diretamente queimando combustível. Reatores Resfriados Ativamente usam o calor criado para vaporizar o refrigerante, que é então enviado para uma Turbina para criar energia.\\n\\nNa interface de um reator passivo, você pode ver e alternar o status e a ejeção de resíduos. Você também verá as temperaturas, quanto FE/t o reator está produzindo e quanto combustível o reator está queimando por tick."]
-	quest.75AD0CEBC1335915.quest_subtitle: "O Coração do Reator"
 	quest.75B14A09FE39EDDA.quest_desc: ["Você gosta das suas &aEngenhocas&r indo apenas em linha reta? Então, o &aCarro de Pórtico&r é perfeito para você! \\n\\nColoque os &aEixos de Pórtico&r na linha que você deseja que sua &aEngenhoca&r siga e dê a ela &dEnergia Rotacional&r. \\n\\nDepois, coloque seu &aCarro de Pórtico&r em cima do &aPórtico &fe do&a Eixo&r e ele se moverá junto. \\n\\nVocê pode &aColar&r Blocos e &6Máquinas&r em cima do &aCarro de Pórtico&r para que também se movam com ele! \\n\\nOs &aEixos de Pórtico&r podem ser parados com um &4Sinal de Redstone&r. Você também percebe como eles se parecem com aqueles postes de barbearia?"]
 	quest.75B14A09FE39EDDA.quest_subtitle: "Barbershop Poles"
 	quest.75B14A09FE39EDDA.title: "&aGantry Carriage"
@@ -9542,10 +9428,6 @@
 	quest.774D61FEFABEFD9A.title: "&3Minhoca Sonora"
 	quest.775AB10F8196F27B.quest_desc: ["O &4Olho de Mec&r o levará à &4Fábrica Ancestral&r para lutar contra o &4&lPresságio (The Harbinger)&r."]
 	quest.775AB10F8196F27B.title: "&4Olho de Mec&r"
-	quest.775D176081DD75F5.quest_desc: [
-		"Clicar com o botão direito em um Controlador de Turbina quando ele estiver totalmente construído mostrará a Interface da Turbina.\\n\\nAqui, você pode ver todas as estatísticas da Turbina. Passar o mouse sobre cada uma delas lhe dará mais informações sobre cada uma.\\n\\nNo canto inferior esquerdo, você terá 2 setas para controlar a &9Taxa de Fluxo&r. Isso controla a quantidade de vapor aquecido que é bombeada para a Turbina. Para saber quanto você deve definir, verifique a &dTaxa de Produção de Vapor&r do seu reator como ponto de partida. "
-		"{image:atm:textures/questpics/extremereactors/turbineui.png width:200 height:150 align:1}"
-	]
 	quest.7766E66A14643F4D.quest_desc: ["O &6Despertar&r é uma adição relativamente nova ao &2&lMystical Agriculture&r. Através do &6Ritual do Despertar&r, você pode fazer &6Essência Despertada&r. \\n\\nEntão você pode combinar isso com Barras para obter este Bloco!"]
 	quest.7766E66A14643F4D.title: "&6Bloco de Lingote de Supremium Despertado"
 	quest.7770F0D62457096D.quest_desc: ["Embora essas missões não abordem Drones, eles são incríveis! Pesquise sobre como usá-los se quiser."]
@@ -9901,8 +9783,6 @@
 	quest.7B40A9DAA119DE59.title: "Abelha Menril"
 	quest.7B447E986493AD6B.quest_desc: ["&7Óleo de Creosoto&r é um subproduto do &lForno de Coque&r. \\n\\nSeu uso principal será para fazer Madeira Tratada, um Bloco de Construção essencial do &8&lIE&r. \\n\\nVocê também precisará dele para um Fluido diferente mais tarde, nos preocuparemos com isso quando chegarmos lá."]
 	quest.7B447E986493AD6B.title: "&7Óleo de Creosoto"
-	quest.7B4AAC741F0A6073.quest_desc: ["Todo reator precisa de &9Varas de Controle do Reator&r e &9Varas de Combustível&r. Elas controlam como o combustível é inserido no reator.\\n\\nAs Varas de Controle são colocadas na face superior do reator. Você também pode ter mais de uma por reator, mas deve ter pelo menos 1. Normalmente, quanto mais você tiver, mais combustível o reator pode usar e queimar. Isso pode significar mais energia geral, mas ao custo de taxas de queima mais altas, dependendo da configuração do seu reator.\\n\\nPara cada Vara de Controle, você precisará de Varas de Combustível suficientes para se estender até a base do reator. Por exemplo, se seu reator tiver 5 blocos de altura, você precisará de 3 Varas de Combustível se estendendo de cada Vara de Controle.\\n\\nSe você clicar com o botão direito em uma Vara de Controle, poderá controlar quanto combustível é queimado no reator, inserindo ou retraindo as varas de combustível. Quanto mais você estender as varas, menos combustível será queimado."]
-	quest.7B4AAC741F0A6073.title: "Varas de Controle do Reator"
 	quest.7B4AF35313D7D779.quest_subtitle: "Nível: &64"
 	quest.7B4AF35313D7D779.title: "&6Chassi de Máquina Supremo"
 	quest.7B524DAD8A33BF85.quest_desc: ["Precisa de mais sangue dos seus inimigos? Claro que precisa!\\n\\nA &dEspada de Veia&r permite coletar mais sangue, bem como mais drops com Pilhagem anexada a ela!"]
@@ -9966,11 +9846,6 @@
 		"{\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.youtube.com/playlist?list=PLz9AkOmMlH1lI4H3GeBQ3VzEKlcDDNO8_\"},\"color\":\"blue\",\"text\":\"Playlist do Guia AE2 por The MindCrafters\",\"underlined\":true}"
 		"{\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.youtube.com/watch?v=2_s1srWvq20\"},\"color\":\"blue\",\"text\":\"Guia do Advanced AE por The MindCrafters\",\"underlined\":true}"
 	]
-	quest.7C4D8AA107780795.quest_desc: ["Usando o &aFluidificador&r, podemos combinar &dBlutonium&r com &eYellorium&r para criar &2Verderium.\\n\\nQuando usado como combustível em um reator, o &2Verderium&r produz &cRossinita&r como reagente. Nós precisamos disso!\\n\\nPara usar o &2Verderium&r como combustível, você precisará fazer &cPortas de Injeção de Combustível&r para o seu reator.\\n\\nNota: Você pode precisar esvaziar o combustível atualmente em seu reator, ou fazer um novo reator para este propósito."]
-	quest.7C4D8AA107780795.title: "Rossinita"
-	quest.7C4E4793DA887DE4.quest_desc: ["Baseado no mod original &eBig Reactors&r, &aExtreme Reactors&r permite que você construa Reatores multibloco personalizáveis!\\n\\nO elemento principal é, claro, o Urânio. Você precisará disso e de muito carvão e ferro para começar a construir.\\n\\nSe você se perder no caminho, consulte &aO Livro Extremo&r para obter ajuda!"]
-	quest.7C4E4793DA887DE4.quest_subtitle: "Não é comestível... confie em mim"
-	quest.7C4E4793DA887DE4.title: "Bem-vindo ao &9Extreme Reactors&r!"
 	quest.7C54581562D2EA75.quest_desc: ["Módulos de Velocidade são divertidos, eles funcionam em quase tudo e os tornam mais rápidos! Espadas balançam mais rápido, Picaretas mineram mais rápido, Machados cortam mais rápido, Arcos disparam mais rápido, e Peitorais te deixam mais rápido. Quanto melhor o Módulo de Velocidade, mais rápido eles vão! (A propósito, bom momento para mencionar que a maioria dos atributos se acumula. 2 Módulos de Velocidade Básicos aumentam a Velocidade em 20%% então!)"]
 	quest.7C54581562D2EA75.title: "Módulo de Velocidade Básico"
 	quest.7C5FC2015F1E6DB1.quest_desc: ["Todos os &8Trolls&r carregam Armas. Eles usam essas &8Armas&r para tentar te matar. \\n\\nMuito raramente, eles deixam cair suas &8Armas&r quando morrem. \\n\\nTodas essas &8Armas&r são enormes! Mas o jogador ainda pode segurá-las e usá-las! Elas causam muito dano, porém são lentas para balançar."]
@@ -10090,12 +9965,6 @@
 	quest.7DE2154159D273C3.title: "&3Armadura de Vibranium"
 	quest.7DFF18CFEB0B8DBE.quest_desc: ["Você vai querer começar a cultivar &aInferium&r assim que puder!\\n\\nEmbora não seja necessário para o cultivo dessas sementes, você também pode criar &eTerra de Cultivo de Essência&r que aumentará a velocidade de crescimento das sementes (especialmente Sementes de Inferium). No entanto, certas sementes exigirão que certas terras de cultivo sejam plantadas."]
 	quest.7DFF18CFEB0B8DBE.title: "&aTerra de Cultivo de Inferium"
-	quest.7E07C5A6FA6B6B1F.quest_desc: [
-		"Depois de construir um &aReprocessador&r totalmente funcional, você pode injetar energia, água e &9Cianita&r para criar &dBlutônio&r."
-		""
-		"Isso pode ser usado como combustível para o seu reator e cria seu próprio resíduo chamado &9Magentita&r. "
-	]
-	quest.7E07C5A6FA6B6B1F.title: "Blutônio"
 	quest.7E13007340A818C5.quest_desc: ["Esta é uma Tampa de Pilar Nível 1 para o Carregador da Luz Estelar."]
 	quest.7E13007340A818C5.title: "Tampa de Pilar do Carregador da Luz Estelar Nível 1"
 	quest.7E373212AE6B27D0.quest_subtitle: "Fabricação por Infusão"
@@ -10485,11 +10354,9 @@
 	task.2725700B5EA1CD75.title: "Tesouras"
 	task.279AB1DAAFD60C52.title: "Métodos de Desencantamento"
 	task.27BABC4910038807.title: "Pedras Vanilla"
-	task.27D8027E1B88F02A.title: "TodosOsDireitosReservados"
 	task.27DF6EE4B85F1792.title: "Blocos de AllTheOres"
 	task.2828B5EAFCCB03E0.title: "Banheiro"
 	task.285A53DB9D54595D.title: "Troncos"
-	task.2905C4386A407A1E.title: "Uma Interface da Turbina"
 	task.2923D1E2BEAF94B0.title: "Guias Adicionais"
 	task.293B86458729C26E.title: "TodosOsDireitosReservados"
 	task.293E660E52F15F10.title: "Área Externa"
@@ -10648,7 +10515,6 @@
 	task.47A1F59A538E3C4B.title: "Building Gadgets"
 	task.47BAD4AA76F9CF82.title: "Favo de Prata"
 	task.484375E0BC0F9177.title: "Construções dos nossos amigos"
-	task.4851C74261B5FA25.title: "TodosOsDireitosReservados"
 	task.485E17B9E80D5DFF.title: "Picaretas do Occultism"
 	task.4892144C32DCEB55.title: "Tábuas Pintadas"
 	task.48A30B08A090BD75.title: "Chaves Inglesas"

@@ -143,8 +143,6 @@
 	quest.160BD0185954C891.quest_subtitle: "Lures a Gold Bee when placed in the Nether"
 	quest.16987C41D4F5BA47.quest_subtitle: "Made in Alloy Smelter"
 	quest.16987C41D4F5BA47.title: "Copper Alloy Bee"
-	quest.170C31F3BAF050BC.quest_subtitle: "Made in Reprocessor"
-	quest.170C31F3BAF050BC.title: "Blutonium Bee"
 	quest.17419401147B5C02.quest_desc: [
 		"Aside from luring bees in with nests, most bees require either &eBreeding&r or &9Conversion&r to bee created. (No, that isn't a typo.)"
 		""
@@ -208,8 +206,6 @@
 	quest.21FDF07571B5DCA7.quest_subtitle: "Feed Primogel Goo to an Iron Bee"
 	quest.21FDF07571B5DCA7.title: "Ferricore Bee"
 	quest.2226555D9552236E.quest_subtitle: "Spawns from most Wood Nests"
-	quest.22647504C37E547C.quest_subtitle: "Feed a Cyanite Block to a Radioactive Bee"
-	quest.22647504C37E547C.title: "Cyanite Bee"
 	quest.22CF5AD56C1BB8D5.quest_subtitle: "Feed a Dark Block to a Diamond Bee"
 	quest.22CF5AD56C1BB8D5.title: "Dark Gem Bee"
 	quest.23820B0DCEC022D1.quest_subtitle: "Resin + Lumber"
@@ -227,8 +223,6 @@
 	quest.26B3AE1E77A84BCB.title: "Sky Osmium Bee"
 	quest.26B9909717528D5E.quest_subtitle: "Found in the Undergarden"
 	quest.26B9909717528D5E.title: "Utheric Bee"
-	quest.26FB7A789981BD3C.quest_subtitle: "Feed a Graphite Block to a Coal Bee"
-	quest.26FB7A789981BD3C.title: "Graphite Bee"
 	quest.28AE3B536D23E138.quest_subtitle: "Infusion Crafting"
 	quest.28AE3B536D23E138.title: "Inferium Bee"
 	quest.2982D38BD5EE6349.quest_desc: ["You can find these bees roaming around Warped Forests. Its nest can also be obtained from growing Warped Fungi, at a 2% chance."]
@@ -252,8 +246,6 @@
 	quest.2AEEDCC6826CF4AB.title: "Oily Bee"
 	quest.2BE538246C672689.quest_desc: ["Using a Foundry, pour &#9332D9Molten Unobtainium&r over an &#F2EB2EVibranium Bee Spawn Egg&r."]
 	quest.2BE538246C672689.title: "Unobtainium Bee"
-	quest.2C29683DA28A8D47.quest_subtitle: "Made in Reprocessor"
-	quest.2C29683DA28A8D47.title: "Insanite Bee"
 	quest.2CA3707BEE2E3C0D.quest_subtitle: "Feed Diamond Bee a Block of Netherite"
 	quest.2CA3707BEE2E3C0D.title: "Ancient Bee"
 	quest.2CA4D7253DA1825F.quest_subtitle: "Spawned using a Wood Nest"
@@ -304,8 +296,6 @@
 	quest.35EAB77C195E594E.title: "Amethyst Bee"
 	quest.35FE9C3395491433.quest_subtitle: "Pressurize the Iron Bee Spawn Egg"
 	quest.35FE9C3395491433.title: "Compressed Iron Bee"
-	quest.36541A2179A7E76B.quest_subtitle: "Feed Benitoite Ore to BlazBee"
-	quest.36541A2179A7E76B.title: "Benitoite Bee"
 	quest.369D3AF332181DA8.quest_desc: ["The Stone Nest can be placed in any overworld biome to lure in a Mason Bee or Digger Bee."]
 	quest.369D3AF332181DA8.quest_subtitle: "Lures Bees in any Overworld Biome"
 	quest.37045B986619A03D.quest_subtitle: "Yellow + Green Carpenter Bee"
@@ -314,8 +304,6 @@
 	quest.371E09ED2A3F6BDC.title: "ZomBee"
 	quest.37367101B3DAA70F.quest_desc: ["The Ashy Mining Bee is spawned from a Dirt, Gravel, or Sand Nest."]
 	quest.37367101B3DAA70F.quest_subtitle: "Spawns from a Dirt Nest"
-	quest.379B33D0BCBC47AA.quest_subtitle: "Made in Reprocessor"
-	quest.379B33D0BCBC47AA.title: "Magentite Bee"
 	quest.37CD9BF281903F56.quest_subtitle: "Feed a Shroombee a Red Mushroom"
 	quest.37CD9BF281903F56.title: "Red Shroombee"
 	quest.38622692756F1F27.quest_subtitle: "Crystalline + Ender"
@@ -337,8 +325,6 @@
 	quest.3D63868AC4393EBC.title: "Experience Bee"
 	quest.3D7480E4F9063E93.quest_subtitle: "Lumber + Sweat"
 	quest.3D7480E4F9063E93.title: "Rancher Bee"
-	quest.3DA5F622E3266AE5.quest_subtitle: "Made in Reprocessor"
-	quest.3DA5F622E3266AE5.title: "Ridiculite Bee"
 	quest.3DB5874FA93FDA50.quest_subtitle: "Electrolyze 3 Emerald Bee Spawn Eggs into a Beryllium Bee Spawn Egg"
 	quest.3DB5874FA93FDA50.title: "Beryllium Bee"
 	quest.3E301F3EEC8C763A.quest_desc: [
@@ -376,8 +362,6 @@
 	quest.47CEFA06392C4211.title: "Expansion Box"
 	quest.486060882E507CF1.quest_subtitle: "Spawns from a Dirt Nest"
 	quest.4897C7BB3139C6C6.quest_subtitle: "Lumber + Rancher"
-	quest.49776AC58E535E6A.quest_subtitle: "Made in Reprocessor"
-	quest.49776AC58E535E6A.title: "Inanite Bee"
 	quest.4C0302FF4F63B52E.quest_desc: [
 		"If you want the ATM bees, it takes a lot of capturing and breeding and feeding."
 		""
@@ -438,8 +422,6 @@
 	quest.5CC9CB0911954215.quest_subtitle: "Lures bees in any Overworld Biome"
 	quest.5CF2A069A3CC4EF6.quest_subtitle: "Resin + Reed"
 	quest.5CF2A069A3CC4EF6.title: "Silky Bee"
-	quest.5D71589555637DB0.quest_subtitle: "Feed Anglesite Ore to Draconic Bee"
-	quest.5D71589555637DB0.title: "Anglesite Bee"
 	quest.5DF26D712B643655.quest_subtitle: "Molten Brass over Zinc/Copper Bee Spawn Egg"
 	quest.5DF26D712B643655.title: "Brass Bee"
 	quest.5F080CFA1DC7F435.quest_subtitle: "Spawned using a Soul Sand Nest in the Nether."
@@ -508,9 +490,6 @@
 	quest.6F978C4D561F35EC.quest_subtitle: "Honey I Squished The Bees"
 	quest.70C878DB6AE413B2.quest_subtitle: "Magmatic + Coal"
 	quest.70C878DB6AE413B2.title: "Sulfur Bee"
-	quest.70FB4088084018D3.quest_desc: [""]
-	quest.70FB4088084018D3.quest_subtitle: "Made in Reprocessor"
-	quest.70FB4088084018D3.title: "Ludicrite Bee"
 	quest.715588642623A8A1.quest_subtitle: "Crystalline + Iron"
 	quest.715588642623A8A1.title: "Quartz Enriched Iron Bee"
 	quest.71667FFC8011525C.quest_subtitle: "Magmatic + Leafcutter"

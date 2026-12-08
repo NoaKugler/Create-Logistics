@@ -42,8 +42,6 @@ const useBlocks = [
   {resource:"refined_glowstone", essence:"imperium", block:"mekanism:block_refined_glowstone"},
   {resource:"refined_obsidian", essence:"imperium", block:"mekanism:block_refined_obsidian"},
   {resource:"constantan", essence:"imperium"},
-  {resource:"cyanite", essence:"supremium", block:"bigreactors:cyanite_block"},
-  {resource:"graphite", essence:"tertium", block:"bigreactors:graphite_block"},
   {resource:"compressed_iron", essence:"imperium"},
   {resource:"electrum", essence:"imperium"},
   {resource:"invar", essence: "imperium"}

@@ -67,7 +67,6 @@
 		"(İngilizce versiyonunda çılgınca kısmında insane kullanmışlar. Anlamayanlar için kısaca kelime oyunu yapılmış)"
 	]
 	quest.3145B847A15F97F2.title: "&5Insanium Kömür Bloğu"
-	quest.3331EBE1BB4BF64D.quest_desc: ["Nükleer Reaktörler, özellikle tehlikeli etkileri nedeniyle bazıları için oldukça korkutucu olabilir! \\n\\nNeyse ki &a&lExtreme Reactors&r ile ilgili korkutucu olan tek şey tarifleri takip etmenin ne kadar kafa karıştırıcı olabileceğidir! \\n\\nPatlama kısmı değil, onlar bunu yapmaz."]
 	quest.340CDF4357E22A43.quest_desc: ["Iron bizi çok eğlenceli Keşif ve Büyü Modu ile ödüllendirdi! Büyü ile ve Büyü için savaşmak! Hiçbir şey bundan daha havalı olamaz! \\n\\nBakmak istersen Görev Sayfası var."]
 	quest.36CF8D1DD1EF6307.quest_subtitle: "2 Islak Açık Yeşil Blok"
 	quest.36DF0D83EBC2B6A9.quest_subtitle: "&oBilgeliğin eksikliği bununla geçmişte kaldı."
@@ -106,7 +105,6 @@
 	quest.554F47A0AF7506EC.quest_subtitle: "59,049 End Taşı"
 	quest.55BF254B1831359B.quest_desc: ["&5Galadorian Drill&r'ler Vagonlarımıza takabileceğimiz en büyük Matkaplardır. \\n\\nBüyüklüğü nedeniyle, bu aynı zamanda onu üretmenin daha zor olacağı anlamına da geliyor... \\nDiyelim ki çok fazla &3Stabilized Metal&r'e ihtiyacın olacak! O zaman tarifleri takip et!"]
 	quest.55BF254B1831359B.title: "&5Galadorian Drill'ler"
-	quest.561B5FB009744D2B.quest_desc: ["&aInsanite Block&r'ları elde etmek için 8 &aInsanite Ingot&r'a ve 1 &cBlock of Inanite&r'e ihtiyacın olacak. Evet, sadece tek bir harf farkıyla kafa karıştırıcı olduğunu biliyorum. \\n\\n&aInsanite Ingot&r'ları elde etmek için &bBenitoite&r'i &4Rossinite&r ile Reprocessor'da yeniden işlemen gerekir. \\n\\n&bBenitoite&r'in &c&lNether&r'da Kazılması gerekir. \\n\\n&cInanite Block&r'ları 8 &cInanite Ingot&r'ın bir &cNetherit Bloğu&r ile birleştirilmesiyle elde edilir! &cInanite&r, &aInsanite&r değildir. \\n\\nInanite Ingot'ları elde etmek için &dRidiculite&r ile &4Rossinite&r'i bir Reprocessor'da yeniden işlemen gerekecektir. \\n\\n&dRidiculite&r, açıkçası bakmaktan yorulduğum bir başka tarif zinciri!"]
 	quest.5791F3000D18E2C9.quest_desc: ["&8Wither&r, Blokları kırma ve havaya uçurma eğilimindedir. \\n\\nÇoğu oyuncu bundan hoşlanmaz, bu yüzden &8Wither'a Dayanıklı Tuğla&r tam da aradığın şey! \\n\\nTıpkı &8Wither'a Dayanıklı Blok&r'lar gibidir, sadece daha iyi bir tasarıma sahiptirler!"]
 	quest.5791F3000D18E2C9.title: "&8Wither'a Dayanaklı Tuğla"
 	quest.57F107892FFA1F52.quest_desc: ["Nether Yıldız Tohumlarını yetiştirmek için Tarım Arazisinin altında bir Katalizör'e ihtiyacın olacak. Evet, Nether Yıldızları yetiştirmenin daha pahalı hale getirilmesi gerekiyordu! \\n\\nNether Yıldızı Katalizör yapmak için &8Wither&r'lardan 1/3 ihtimalle düşen &7Solduran Ruh&r'lara ihtiyacın olacak."]

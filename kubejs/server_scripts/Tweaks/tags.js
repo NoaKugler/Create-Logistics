@@ -41,9 +41,6 @@ ServerEvents.tags('fluid', allthemods => {
 })
 
 ServerEvents.tags('item', allthemods => {
-  // Extreme Reactors (using config/almostunified/tags.json)
-  // allthemods.add('c:ingots/yellorium', 'alltheores:uranium_ingot')
-  allthemods.add('c:storage_blocks/raw_yellorium', 'bigreactors:raw_yellorium_block')
 
   // Tiny Coal
   allthemods.add('atm10:tiny_coals', [

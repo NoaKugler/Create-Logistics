@@ -25,7 +25,6 @@
 	chapter.2A6EBEEBAB882679.title: "Powah"
 	chapter.306DBE1EBB85D02E.title: "Zaman Listrik"
 	chapter.3456E0C530C0038E.title: "EvilCraft"
-	chapter.3C78926E5D301BA0.title: "Extreme Reactors"
 	chapter.3DEB33F78398EAD6.chapter_subtitle: ["Dan LaserIO"]
 	chapter.3DEB33F78398EAD6.title: "Logistik Dasar"
 	chapter.415BA265E2C00859.title: "Memulai Petualangan"
@@ -916,8 +915,6 @@
 		"{image:atm:textures/questpics/allthemodium/all_city.png width:200 height:100 align:center}"
 	]
 	quest.0B11EAB8D76529E0.title: "Kunjungi &6Ancient City&r"
-	quest.0B1DF8A040826D87.quest_desc: ["Sekarang kamu punya &cRossinite&r, bisa dicampur dengan &aBenitoite&r untuk bikin ingot &dInsanite&r.\\n\\n&aBenitoite Ore&r bisa ditemukan di Nether."]
-	quest.0B1DF8A040826D87.title: "Insanite"
 	quest.0B218DD73FE8D985.quest_desc: ["Jika kamu menyelesaikan quest sebelumnya dengan benar, kamu seharusnya sudah mengubah singularity tersebut menjadi sepasang &bQuantum Entangled Singularities&f. Singularity baru ini digunakan untuk menghubungkan perangkat berbentuk cincin yang dikenal sebagai &eQuantum Network Bridge&f.\\n\\nSaat dua cincin ini telah dihubungkan menggunakan Quantum Entangled Singularities dan dipancing dengan daya AE (misal: energy cell), jaringan ME dapat diperluas secara nirkabel (wireless) ke sisi lain jembatan, baik dalam jarak jauh maupun lintas dimensi."]
 	quest.0B218DD73FE8D985.title: "Quantum Network Bridge"
 	quest.0B2210804594E7B8.quest_subtitle: "Cukup di-craft saja"
@@ -1671,11 +1668,6 @@
 	quest.14CF23064A6035CD.title: "&aHantu"
 	quest.14D9C071E184DE3B.quest_subtitle: "Purple Crepe Myrtle + Luck"
 	quest.14DB8A515CA50932.quest_desc: ["&9Enchanter's Sword&r memungkinkanmu memasangkan mantra tipe sentuh (Touch Spell) ke pedang. \\n\\nSemua mantra pada pedang ini mendapatkan 1 tambahan augment Amplify pada efek terakhir mantra tersebut. \\n\\nUntuk memasang mantra ke pedang, gunakan Scribe's Table. Buatlah mantranya tanpa menggunakan 'form'."]
-	quest.14E5349DD740D026.quest_desc: [
-		"Untuk masukin fuel ke reactor, kamu harus pilih salah satu sisi yang ada &9Reactor Solid Access Port&r dan pompa &eUranium&r dari inventory.\\n\\nCara paling gampang adalah pakai &aStorage Drawer&r atau bahkan cuma &aChest&r dengan &9Item Pipe&r yang konek di atas, seperti gambar di bawah.\\n"
-		"{image:atm:textures/questpics/extremereactors/importexample.png width:150 height:150 align:1}"
-	]
-	quest.14E5349DD740D026.title: "Ngisi Bahan Bakar Passive Reactor"
 	quest.14F7F256DA863280.quest_subtitle: "Membuat berbagai Material Twilight Forest"
 	quest.14F856E0D32FBB5B.quest_subtitle: "Teak + Balsa"
 	quest.14FC9E4A3C80C0AE.quest_desc: [
@@ -1831,8 +1823,6 @@
 	quest.170118E3C3C072E5.title: "&6Jalur Persimpangan (Junction)"
 	quest.1705175C20CE91DD.quest_desc: ["Paduan Gerhana adalah material baru yang ditambahkan oleh JDT. Paduan Gerhana didapatkan dengan melakukan Penyebaran Lendir pada Balok Netherite menggunakan lendir tingkat empat. Bijih Paduan Gerhana dipengaruhi oleh keberuntungan."]
 	quest.1705175C20CE91DD.title: "Paduan Gerhana"
-	quest.170C31F3BAF050BC.quest_subtitle: "Dibuat di Reprocessor"
-	quest.170C31F3BAF050BC.title: "Blutonium Bee"
 	quest.1710B3D05215A71E.quest_desc: [
 		"&bP2P&f (peer-to-peer) adalah sistem yang sangat kuat dalam AE2, memungkinkan transfer item, cairan, dan bahkan lebih banyak lagi tanpa perlu penyimpanan perantara ME. "
 		""
@@ -2013,8 +2003,6 @@
 	quest.18601369F049D10D.quest_subtitle: "Ceylon Ebony + Purple Crepe Myrtle"
 	quest.186593EBCE3FE8D8.quest_desc: ["Spawn Range adalah luas area di mana mob bisa muncul. Semakin besar areanya, semakin banyak ruang bagi mereka untuk muncul. Semakin kecil areanya, semakin hemat tempat untuk pabrik mob kamu."]
 	quest.186593EBCE3FE8D8.title: "Spawn Range"
-	quest.186731580B14F9D2.quest_desc: ["Untuk berinteraksi dengan Turbine, kita butuh beberapa &6Port&r.\\n\\n&9Fluid Port&r dipakai buat masukin vapor kayak &bSteam&r, atau ngeluarin exhaust, kayak &9air&r. Karena itu, kamu butuh dua buat Turbine.\\n\\n&cPower Tap&r ngeluarin power, dan diperlukan buat ngelengkapin multiblock."]
-	quest.186731580B14F9D2.title: "Turbine Port"
 	quest.1873205CF5247E3E.quest_desc: [
 		"Rak buku terakhir dan yang paling hebat, &dEndshelves&r! \\n\\nIni dibuat dengan 6 &eEndstone Brick&r, 1 &3Ender Pearl&r, 1 &7Bookshelf&r, dan tentu saja &dInfused Dragon's Breath&r. \\n\\nStatistiknya saat ini mungkin bukan yang terbaik (hanya memberikan 5 poin untuk masing-masing), tapi batas maksimal &aEterna&r-nya yang mencapai &a90&r sungguh luar biasa! \\n\\nOh ya, rak ini juga bisa di-craft dengan item lain untuk di-upgrade!"
 		"{image:atm:textures/questpics/apothic/enchant_endshelf.png width:100 height:100 align:center}"
@@ -2111,7 +2099,6 @@
 	quest.19B393433FB0C62F.title: "&4Strider Shoes&r"
 	quest.19C22C5B247F4D7D.quest_subtitle: "Ceylon Ebony + Kapok"
 	quest.19D02325579F2AA8.quest_desc: ["Volcanic Sourcelink menghasilkan Source dengan membakar item yang mudah terbakar. Batang kayu Archwood akan menghasilkan bonus Source. \\n\\nSaat membakar item, alat ini akan mengubah batu di sekitarnya menjadi lava. \\n\\nProses ini juga menghasilkan Lava Lily."]
-	quest.19DE6EBEA8219E8E.quest_desc: ["Quest ini dibuat oleh &6AllTheMods Staff&r, atau &2Kontributor Komunitas&r untuk dipakai di AllTheMods Modpack. \\n\\nKarena semua pack &6AllTheMods&r dilisensikan di bawah &eAll Rights Reserved&r, Quest ini tidak boleh dipakai di pack publik yang tidak dirilis oleh &6AllTheMods Team&r tanpa izin eksplisit. \\n\\nQuest ini sengaja disembunyikan, kalau kamu lihat ini, kamu lagi di mode editing."]
 	quest.19DFAEB6D88F3580.quest_desc: ["Pusher Upgrade memungkinkan Drawer untuk mendorong item keluar ke sisi mana pun."]
 	quest.19E356E67EF17E4A.quest_desc: ["Peralatan paling hebat dalam sejarah! Seperti pisau lipat (Swiss army knife) tapi jauh lebih baik! \\n\\nTingkat penambangan (Mining Tier) tertinggi, menebang pohon seperti mentega, membuat jalan setapak, dan tentu saja sangat kuat untuk memukul apa pun!"]
 	quest.19E356E67EF17E4A.title: "&6Allthemodium &5Alloy &3Paxel"
@@ -2717,8 +2704,6 @@
 	quest.226187AA3F1B6DB1.quest_desc: ["Mencampur &#D4C35DPasir&r, &8Flint&r, &#8DF0EENitrogen&r, dan &#69C9C7Toluene&r akan menghasilkan &#D66D40Industrial TNT&r."]
 	quest.2262AB9F934165D0.quest_desc: ["Aku tidak peduli bagaimana mendapatkannya, aku hanya perlu kamu mendapatkannya! \\n\\n&8&lImmersive Engineering&r menambahkan lebih banyak kegunaan untuk &8Baja&r daripada sekadar bangunan sederhana, hampir semuanya memerlukan &8Baja&r untuk membuatnya! \\n\\nPeralatan, Bagian Mekanik, dan Blok Bangunan terutama. Banyak dibuat dengan &8Pelat Baja&r atau &8Perancah&r. \\n\\nKamu akan membutuhkan banyak tetapi &l&cTungku Blast Sederhana&r dan &l&6Kiln Paduan&r tidak bisa diotomatisasi jadi kita mungkin perlu..."]
 	quest.2262AB9F934165D0.title: "&8Batang Baja"
-	quest.22647504C37E547C.quest_subtitle: "Berikan sebuah blok Cyanite ke Radioactive Bee"
-	quest.22647504C37E547C.title: "Cyanite Bee"
 	quest.226B8B60AF864FEF.quest_desc: [
 		"Untuk meningkatkan &6Allthemodium&r ke &3Vibranium&r, kamu butuh Smithing Template lain. \\nTemplate yang ini bisa ditemukan dengan menyikat (brushing) Suspicious Soul Sand. \\n\\nBisa ditemukan di Bastion di &l&cThe Nether&r.\\n"
 		"{image:atm:textures/questpics/allthemodium/all_bastion.png width:200 height:100 align:center}"
@@ -2935,15 +2920,11 @@
 	quest.2581B7D8E6C6E510.quest_subtitle: "Tingkat: &63"
 	quest.258B4890CF13D199.quest_desc: ["&aMagehunter&r adalah Senjata yang sangat aneh untuk didapatkan. Aneh dalam arti cara mendapatkannya sangat spesifik. \\n\\nUntuk mendapatkannya, kamu harus pergi ke &aEvoker Fort&r dan &aVindicator&r di lantai 2 akan memilikinya. Bunuh dia untuk mendapatkannya. \\n\\n&aPedang&r ini adalah Pedang yang bagus, memberikan 10 &4Heart Damage&r dengan kecepatan Pedang normal. \\n\\nSaat Memegangnya kamu akan mendapat sedikit &3Spell Resistance&r. Plus beberapa mungkin datang dengan Enchantment, punyaku begitu!"]
 	quest.258B4890CF13D199.title: "&aMagehunter"
-	quest.2598273041353196.quest_desc: ["Saat bangun &aReprocessor&r, kamu butuh minimal satu &eCollector&r dan &9Waste Injector&r.\\n\\n&eReprocessor Collector&r harus ditaruh di tengah sisi bawah struktur.\\n\\n&9Waste Injector&r harus di tengah sisi atas, dimana kamu akan pompa atau masukin waste kayak &9Cyanite Ingot&r."]
-	quest.2598273041353196.title: "Import Waste"
 	quest.25A3E30F722B38B6.quest_desc: ["Kenapa kaget kalau &eGold&r ternyata dipake di mod? Kamu udah liat di real life kan fungsinya banyak! Juga buka jalan buat Generator unik yang ga cuma pakai Fuel Furnace biasa!"]
 	quest.25A3E30F722B38B6.title: "&eGold Generator"
 	quest.25ACB08E4F12CE79.quest_desc: ["&cNetherite Ministrosity&r adalah peliharaan (Pet) yang diberikan oleh mod &4&lCataclysm&r! \\n\\nPertama, kamu perlu membuat &cNetherite Effigy&r. \\n\\nLalu, kita bisa membunuh &c&lNetherite Monstrosity&r untuk mendapatkan &cLava Power Cell&r. \\n\\nTerakhir, letakkan &cEffigy&r dan beri makan &cPower Cell&r untuk menjinakkannya! \\n\\nSetelah jinak, ia bisa di-Shift+Klik Kanan untuk mengatur apakah ia mengikuti, diam, atau berkeliaran. \\n\\nKamu juga bisa Klik Kanan padanya untuk membuka inventarisnya (alias membelah kepalanya seperti Monster Batu di Lego Power Miners). Ia punya 15 slot inventaris. \\n\\nIa punya 3000 &4HP&r dan aku belum menemukan cara untuk menyembuhkannya..."]
 	quest.25ACB08E4F12CE79.title: "&cNetherite Ministrosity"
 	quest.25AFD10D008DF30B.quest_desc: ["Semua Ender Chest berbagi inventaris yang sama, dan inventaris ini berbeda untuk setiap pemain. Mereka tidak bisa digabung menjadi satu."]
-	quest.25D4406CB86C8CBB.quest_desc: ["Sekarang kita ngumpulin &9waste&r dari reactor, bagian dari progres mengharuskan kamu \"Fluidize\" beberapa ingot yang didapat. Tau artinya apa?\\n\\nKita butuh bikin &aFluidizer&r! Komponen utamanya adalah &aFluidizer Controller&r. Setelah dibangun, kamu bisa klik kanan untuk buka interface. Di sini, kamu bisa nyalain atau matiin, lihat isinya, dan level power saat ini."]
-	quest.25D4406CB86C8CBB.title: "Fluidizer"
 	quest.25D84D82DBADA0DB.quest_subtitle: "Tingkat: &b4"
 	quest.25D8BE0280B6E7F1.quest_desc: ["Quest ini ditulis oleh &6Staf AllTheMods&r, atau &2Kontributor Komunitas&r untuk digunakan dalam Modpack AllTheMods. \\n\\nKarena semua pack &6AllTheMods&r dilisensikan di bawah &eAll Rights Reserved&r, quest ini tidak diperbolehkan untuk digunakan dalam pack publik mana pun yang tidak dirilis oleh &6Tim AllTheMods&r tanpa izin eksplisit. \\n\\nQuest ini sengaja disembunyikan; jika kamu melihat ini, berarti kamu sedang dalam mode pengeditan."]
 	quest.25DBA00422301EDC.quest_desc: ["Tingkat MEGA kedua dari komponen penyimpanan, menyediakan &e4.194.304&f (4096k) byte penyimpanan."]
@@ -2995,8 +2976,6 @@
 	quest.26F9DB31A835B69C.title: "Pencetakan Item"
 	quest.26FADB78B04F592B.quest_desc: ["&l&aBuilding Gadgets 2&r adalah mod yang menambahkan beberapa item yang sangat membantu. \\n\\nSemuanya tentu saja untuk membangun! \\n\\nMasing-masing membutuhkan &cEnergi&r untuk bekerja dan memiliki menu yang bisa dibuka secara standar dengan tombol &lG&r."]
 	quest.26FADB78B04F592B.title: "&l&aBuilding Gadgets&r"
-	quest.26FB7A789981BD3C.quest_subtitle: "Berikan sebuah blok Graphite ke Coal Bee"
-	quest.26FB7A789981BD3C.title: "Graphite Bee"
 	quest.27195E9A3482C158.quest_desc: ["&bInhalation Purification &7Unit&r sebenernya lakuin beberapa hal. \\n\\n1. Bakal pake &aEnergi&r buat blokir Magic Damage. Kayak Potion of Instant Harming! \\n\\n2. Bisa di-Configure buat blokir Efek Potion berdasarkan level bantuan atau bahayanya. Beneficial, Neutral, sama Harmful. \\n\\nBeneficial bakal bantu Player dengan cara apapun. Kayak Regeneration, Healing, Speed, sama Strength. Neutral gak ngapa-ngapain, kayak Glowing. Harmful bakal bikin Game lebih susah buat Player. Kayak Wither, Weakness, atau Blindness."]
 	quest.27195E9A3482C158.quest_subtitle: "Helmet"
 	quest.27195E9A3482C158.title: "&bInhalation Purification &7Unit"
@@ -3214,8 +3193,6 @@
 	quest.2A196974431FCC42.title: "&cInfernal Forge"
 	quest.2A1BFB2E0F1F3312.quest_desc: ["&dEnd Rod&r memberikan 10 Kerusakan serta mengenai Endermen. \\n&5Enderpearls&r tidak akan mengenai Mob, melainkan akan menteleportasi jauh lebih jauh saat ditembak. \\n&3Trisula&r bertindak seperti lemparan &3Trisula&r normal, memberikan 8 Kerusakan. \\n&cBlaze Rods&r memberikan 10 Kerusakan dan membakar Mob!"]
 	quest.2A1BFB2E0F1F3312.title: "Ammo &5&lRailgun&r dari &2&lMinecraft"
-	quest.2A20000FAEC2E16A.quest_desc: ["Untuk ngeluarin power atau item dari reactor, atau bahkan masukin fuel, kamu butuh blok &crequired&r ini.\\n\\n&cPower Tap&r kasih cara buat \"tap\" ke power yang dibuat reactor &9passive&r. Kamu bisa pasang pipe dan kabel buat ngeluarin power dari sini.\\n\\n&aAccess Port&r diperlukan buat setiap reactor, dan memungkinkan kamu masukin fuel ke reactor, atau ngeluarin waste. Biasanya ide bagus punya 2 per reactor, satu buat tiap job."]
-	quest.2A20000FAEC2E16A.title: "Berinteraksi dengan Reactor"
 	quest.2A26CE0E88B62002.quest_desc: ["Pas Mati &4&lCyclops&r bakal Drop beberapa Item yang berhubungan dengan Domba kayak Daging Domba dan Wool bahkan Kulit? \\n\\nSangat jarang dia mungkin Drop Tengkorak atau &4Mata&r-nya! \\n\\n&4Mata Cyclops&r, pas dipegang bakal bikin semua Musuh Hostile yang deket punya Weakness II. \\n\\nGue rekomen pegang di Offhand jadi Tangan Utama bisa pake Senjata kamu!"]
 	quest.2A26CE0E88B62002.title: "&4Mata Cyclops"
 	quest.2A2CC461B9620BDC.quest_subtitle: "Tingkat: &a2"
@@ -3306,11 +3283,6 @@
 	quest.2AED15E3AC0346FE.title: "Upgrade Sederhana"
 	quest.2AEEDCC6826CF4AB.quest_subtitle: "Urusan Ikan"
 	quest.2AEEDCC6826CF4AB.title: "Oily Bee"
-	quest.2AF31F1769085641.quest_desc: [
-		"&aReprocessor&r adalah struktur multiblock 3x3x7 yang punya aturan spesifik buat ngelengkapin konstruksi multiblock."
-		""
-		"Jantung multiblock ini adalah &aController&r, dan bisa ditaruh di sisi vertikal manapun selama bukan di frame."
-	]
 	quest.2AFBE48DA832FF02.quest_subtitle: "Tingkat: &c5"
 	quest.2B0553F307A024F7.quest_subtitle: "Tingkat: &c5"
 	quest.2B05A29C62676EB2.title: "&l&9Overworld Bounty:&r&e Zombies"
@@ -3385,8 +3357,6 @@
 	quest.2C0984E03F308959.quest_subtitle: "Pink Ipe + Luck"
 	quest.2C2958E38293717E.quest_desc: ["Untuk mulai menggunakan &eItem&r baru dari &6&lCreate&r kita butuh &eKardus&r! \\n\\nDibuat dengan &6Menekan&r Pulp. \\n\\nPulp dibuat dengan &6Mencampur&r 4 Bibit dan &9Air&f dalam &6Pengaduk Mekanik&r dan &8Wadah&r. \\n\\nKamu bisa menggabungkan &eKardus&r untuk membuat &eBlok Kardus&r yang bisa digunakan untuk membuat &eItem&r baru di &6&lCreate&r... atau &eArmor Kardus&r!"]
 	quest.2C2958E38293717E.title: "&6&lCreate&r 1.21"
-	quest.2C29683DA28A8D47.quest_subtitle: "Dibuat di Reprocessor"
-	quest.2C29683DA28A8D47.title: "Insanite Bee"
 	quest.2C2EF4EBB3C9EAE3.quest_subtitle: "Tingkat: &a2"
 	quest.2C4299D33D419AA0.quest_desc: ["Letakkan Teleport Pad di &2&lOverworld&r untuk pergi ke &7&lMining Dimension&r."]
 	quest.2C4299D33D419AA0.title: "&2&lOverworld"
@@ -3467,8 +3437,6 @@
 	quest.2D4749DF9642F334.quest_subtitle: "Kekuatan Matahari di genggamanmu"
 	quest.2D4749DF9642F334.title: "&eDyson Cube"
 	quest.2D474F8075E9DBD0.quest_desc: ["Pertama kamu harus taruh Casting Altar dan Standing Stone sesuai pola yang dijelasin di JEI. \\n\\nTerus, kamu harus masukin Diamond Block, Stick, dan Blaze Powder ke Altar. \\n\\nSetelah itu, taruh 4 Incense Blazier di sekitar Altar, masukin Block of Coal di satu, Acacia Bark di lain, Verdant Bark di ketiga, dan Birch Bark di terakhir. Terus nyalain semua pake Flint and Steel! \\n\\nTerus Shift Klik Kanan Altar buat mulai Ritual! Kalo gak jalan cek pola Standing Stone-nya."]
-	quest.2D592669F4D41793.quest_desc: ["Sama kayak Reactor, frame harus dibuat dari &dCasing&r, tapi dinding bisa pakai &9Turbine Glass&r!"]
-	quest.2D592669F4D41793.title: "Konstruksi Turbine"
 	quest.2D64EF8D803AF9DA.quest_desc: ["Portal paling mahal yang bisa kita bikin. Pertama buat &dDragon Egg&r kamu gak harus terus milk &dDragon&r kamu bisa pake &l&bHNN&r atau &l&2MA&r buat dapetin atau Extractor buat bikin lebih banyak! \\n\\nTerus, kamu butuh &dInfused Dragon's Breath&r dari Enchanting. \\n\\nDi sana kamu butuh &9Soul-Touched Sculkshelf&r buat Enchant dan bikin Portal. \\n\\nKalo kamu tanya kenapa Portal gak jalan, itu karena kamu udah di &2&lOverworld&r! Becanda kamu gak bisa pake ini!"]
 	quest.2D6FDCC948DB927D.quest_subtitle: "Mahogany + Teak"
 	quest.2D71532A99C167AA.quest_desc: [
@@ -3856,8 +3824,6 @@
 	quest.3314FBC4FEAE1D08.quest_desc: ["&6Penyebar&r adalah &6Mesin&r yang sangat menyenangkan untuk mencolok-colok! \\n\\nMencolok yang kumaksud adalah &eInteraksi Item&r yang bisa kita lakukan. Taruh &eItem&r di &6Tangan Penyebar&r, lalu beri &dTenaga Rotasi&r. Ia kemudian akan menempatkan &eItem&r tersebut ke Blok di &ePenampang&f atau &eSabuk&r di bawahnya. \\n\\nIni akan meniru banyak tindakan yang bisa kita lakukan sendiri, seperti menambahkan &6Lilin&r ke &cTembaga&r. \\n\\nKemungkinan besar kamu akan sering menggunakannya untuk Casing &8Andesit&r/&cTembaga&r/&eKuningan&r dan &4Kuarsa Mawar Dipoles&r."]
 	quest.3314FBC4FEAE1D08.quest_subtitle: "Colok"
 	quest.3314FBC4FEAE1D08.title: "&6Penyebar"
-	quest.3331EBE1BB4BF64D.quest_desc: ["Reaktor Nuklir bisa cukup serem buat sebagian orang terutama sama efek berbahayanya! \\n\\nUntungnya satu-satunya yang serem dari &a&lExtreme Reactors&r adalah betapa membingungkannya ngikutin resep-resepnya! \\n\\nBukan bagian meledaknya mereka gak ngelakuin itu."]
-	quest.3331EBE1BB4BF64D.title: "&a&lExtreme Reactors"
 	quest.3334D15766A47A46.quest_desc: ["Menggunakan Laser Assembly Program, kamu bisa mempercepat produksi &3Unassembled PCB&r. Cukup taruh Empty PCB di peti input, alirkan tekanan udara, dan tunggu."]
 	quest.3334D15766A47A46.title: "Otomatisasi PCB"
 	quest.333682022948E2F3.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_thioquartz.png width:100 height:150 align:center}"]
@@ -3983,14 +3949,6 @@
 	quest.3526D444F81AD6D9.quest_subtitle: "Meka-Tool"
 	quest.3526D444F81AD6D9.title: "&4Attack Amplification &7Unit"
 	quest.352A226915809E1B.quest_desc: ["&#A57DE3Packer&r sekarang memungkinkan kita menggabungkan &#7DD2E3Stainless Steel&r, &#B37DE3Tungsten&r, dan &#E37DDBTitanium Ingot&r menjadi &#3946E3Mixed Blastproof Ingot&r yang baru."]
-	quest.354086C858E10154.quest_desc: [
-		"Sekarang kita punya Cyanite dari baby reactor, kita mau cara buat reprocess waste itu jadi sesuatu yang berguna."
-		""
-		"Buat ini, kita perlu bangun multiblock lain: &aReprocessor&r."
-		""
-		"Ini butuh banyak Cyanite, jadi mulai stock up! Kamu mungkin juga mau upgrade ke reactor lebih besar. "
-	]
-	quest.354086C858E10154.title: "Reprocess Waste Kita"
 	quest.3543563DF036D461.quest_desc: ["Untuk menciptakan Dragonyst Dust, kamu perlu melakukan ritual &9Uphyxes' Inverted Tower&r. Namun, untuk membuat Magenta Chalk, kamu juga butuh beberapa material yang hanya bisa didapat melalui &9Marid Crusher&r."]
 	quest.3543563DF036D461.title: "&#AD00C8Magenta Chalk (Kapur Magenta)"
 	quest.355244420EA47546.quest_desc: ["Fabricator adalah alat Auto-Crafter. Ia akan mengambil item dari inventaris di bawahnya dan membuat resep yang telah ditentukan.\\n\\nKamu bisa mengunci resep dengan CTRL + Klik. Kamu tetap perlu memindahkan item hasil crafting keluar menggunakan pipa."]
@@ -4115,8 +4073,6 @@
 	]
 	quest.3621155A4138EBCA.title: "Matter Condenser dalam Cell: Void Cell"
 	quest.362F4CFD1B8B12B1.quest_desc: ["Semua makhluk hidup bakal mati di Ether seolah itu Lava. Lucunya kamu bisa masukin ke Bucket! \\n\\nSatu-satunya cara dapetin adalah nemuin di Ether River. \\n\\nKalau Air kena Ether bakal terbentuk Thioquartz Block!"]
-	quest.36541A2179A7E76B.quest_subtitle: "Berikan bijih Benitoite ke BlazBee"
-	quest.36541A2179A7E76B.title: "Benitoite Bee"
 	quest.365D4B1DC953D406.quest_desc: ["&7Cart&r Dispenser bekerja sesuai namanya. Alat ini bisa mengeluarkan &7Cart&r apa pun ke &6Rel&r di depannya. Membutuhkan sinyal Redstone untuk bekerja."]
 	quest.365D4B1DC953D406.title: "Dispenser &7Cart&r"
 	quest.366431661CC43A6E.quest_desc: [
@@ -4250,8 +4206,6 @@
 	quest.378BF828DC931F0C.title: "Crafting, tapi di Stick"
 	quest.378C95C18798D413.quest_desc: ["Cara cepat untuk berganti-ganti alat.\\n\\nUpgrade dengan kantong sabuk (belt pouch) di Anvil untuk meningkatkan kapasitasnya."]
 	quest.378C95C18798D413.title: "Sabuk Perkakas (Tool Belt)"
-	quest.379B33D0BCBC47AA.quest_subtitle: "Dibuat di Reprocessor"
-	quest.379B33D0BCBC47AA.title: "Magentite Bee"
 	quest.37AD651E91FE3E20.quest_subtitle: "Pomelo + Key Lime"
 	quest.37B055397B21D936.quest_subtitle: "&f4 &cAttack Damage"
 	quest.37B297640F537383.quest_desc: ["Augment Unattuned dipake di Altar Infus buat bikin berbagai augment. Dapetin &eHaste&r, &1Night Vision&r, &bFall Damage Resistance&r, &6Fire Resistance&r, dan banyak lagi dengan augment keren ini!"]
@@ -4607,7 +4561,6 @@
 	quest.3C0F8EB779E56F2A.quest_desc: ["Ini dia Crab Claw (Capit Kepiting) dari Mob Vote! \\n\\nHanya saja kepiting yang harus kamu bunuh jauh lebih besar... dan lebih jahat... \\n\\nChitin Claw dijatuhkan oleh Clawdian. \\n\\nSaat dipakai, kamu akan mendapatkan tambahan jarak jangkauan Blok (Block Reach) dan Entitas (Entity Reach). Jadi kamu bisa menaruh blok dan menghajar mob dari jarak yang lebih jauh!"]
 	quest.3C0F8EB779E56F2A.title: "&9Chitin Claw"
 	quest.3C2F5AB815A6C949.quest_desc: ["Untuk membuat &2Infused Iron Ingot&r, letakkan Iron Ingot di atas &2Natural Altar&r.\\n\\nProses ini akan lebih cepat dibanding dengan &6Tainted Gold&r."]
-	quest.3C3FE45CEF5E242B.quest_desc: ["Sementara &aReprocessor Part&r lainnya punya tempat wajib saat build, tiga part ini bisa ditaruh di sisi vertikal manapun selama bukan di frame!\\n\\n&cPower Port&r dipakai buat kasih power ke multiblock machine untuk process waste.\\n\\n&9Fluid Injector Port&r dipakai buat inject liquid yang diperlukan, tergantung tipe waste yang diinject. Untuk Cyanite, artinya air!\\n\\n&aOutput Port&r dipakai buat output material yang sudah direprocess. Kamu bisa klik kanan untuk ambil material langsung, atau pompa keluar untuk automasi."]
 	quest.3C54C36CE97A48DC.quest_desc: ["Dropper menjatuhkan,\\nDispenser mengeluarkan, \\ndan Flinger melontarkan! \\n\\nAlih-alih menaruh item dengan sopan dari Buffer, Flinger Module akan melemparnya. Seberapa jauh? Kamu yang tentukan!"]
 	quest.3C5734448FEC128B.quest_desc: ["Tongkat Divinasi termurah, Glass Divination Rod. \\n\\nAlat ini bisa menemukan semua bijih (ore) yang bisa ditambang dengan Beliung Batu (Stone Pickaxe). Jadi hanya sebatas Tembaga, Batu Bara, dan Besi. Tidak lebih dari itu."]
 	quest.3C5A5432E6B1EF9E.quest_desc: [
@@ -4738,8 +4691,6 @@
 	quest.3D862A3D3F83CA26.title: "Enchanting Apparatus"
 	quest.3D88FEFA4C63CB20.quest_desc: ["Quest ini dibuat oleh &6Staff AllTheMods&r, atau &2Kontributor Komunitas&r buat dipake di Modpack AllTheMods.\\n\\nKarena semua pack &6AllTheMods&r dilindungi &eAll Rights Reserved&r, Quest ini gak boleh dipake di pack publik manapun yang gak dirilis sama &6Tim AllTheMods&r tanpa izin eksplisit.\\n\\nQuest ini sengaja disembunyiin, kalo kamu liat ini, kamu lagi di mode editing."]
 	quest.3D9964CB0440DD5A.quest_desc: ["Menjatuhkan Bara Blaze ke dalam Cairan Polimorfik akan membuat Bahan Bakar Bara Blaze Mentah. Melakukan Penyebaran Lendir dengan lendir Tingkat Dua atau lebih tinggi akan mengubah Bahan Bakar Bara Blaze Mentah menjadi Bahan Bakar Bara Blaze."]
-	quest.3DA5F622E3266AE5.quest_subtitle: "Dibuat di Reprocessor"
-	quest.3DA5F622E3266AE5.title: "Ridiculite Bee"
 	quest.3DB5874FA93FDA50.quest_subtitle: "Elektrolisis 3 Telur Spawn Emerald Bee menjadi 1 Telur Spawn Beryllium Bee"
 	quest.3DB5874FA93FDA50.title: "Beryllium Bee"
 	quest.3DCD38634176BD92.quest_desc: ["Gabungkan &6Allthemodium&r &eSpell Book&r dengan Vibranium Ingot dan Template di Smithing Table.\\n\\nTemplate ini bisa didapat dari Brushing Suspicious Soul Sand di Bastion."]
@@ -4907,8 +4858,6 @@
 	quest.3F9CCCFEF4E84166.quest_desc: ["Untuk meningkatkan produksi panasmu, letakkan &3Heat Sink&r di sisi dingin Vortex Tube milikmu."]
 	quest.3F9CCCFEF4E84166.quest_subtitle: "Lebih Banyak Panas"
 	quest.3F9CCCFEF4E84166.title: "Produksi Panas Lebih Baik"
-	quest.3F9D553C9FA64F2A.quest_desc: ["Reactor adalah struktur multi-block, artinya kamu bisa bikin ukuran custom sendiri!\\n\\nKalau pakai &aBasic Reactor Part&r, reactor terbesar yang bisa dibuat adalah 5x5x5.\\n\\n&lReactor Terbesar&r yang bisa dibuat pakai &eReinforced Reactor Part&r adalah 32x32x48. Ada banyak variabel yang berkontribusi ke output reactor secara keseluruhan, jadi pastikan eksperimen!\\n\\nBeberapa tips umum:\\n\\nSemakin tinggi reactor, semakin banyak fuel yang bisa ditampung dan dibakar karena ada lebih banyak fuel rod, artinya lebih banyak power keseluruhan. Ini juga artinya &cburn rate&r lebih tinggi.\\n\\nSemakin lebar reactor, semakin efisien, selama kamu gak nambah fuel rod ke design. Ini artinya konsumsi lebih rendah secara keseluruhan."]
-	quest.3F9D553C9FA64F2A.title: "Perluas Reactor Kita"
 	quest.3FB0F22BEF7FE622.quest_desc: ["Satu &7Scroll&r yang perlu diterapkan untuk mendapat &8&lReplica&r adalah &7Scroll of Damage Exchange&r. \\n\\nUntuk mendapatkannya lakukan Ritual of Damage Exchange: dengan 1 Powdered Iron dan 2 &aPowdered Emerald&r."]
 	quest.3FB0F22BEF7FE622.title: "&7Scroll of Damage Exchange"
 	quest.3FBCBBEBB78B83FC.quest_desc: ["Akhirnya buat &5Kereta&r! \\n\\nKita harusnya sudah punya &5Bogie&r dari Quest &5Stasiun Kereta&r, desain &5Bogie&r tidak berpengaruh. \\n\\nKemudian, kita bisa menaruh Blok ke &5Bogie&r dengan &aLem Super&r. Blok apa saja tidak masalah — hampir semua Blok yang bisa digerakkan bisa di-&aGlue&r! \\n\\nInilah saatnya membuat tampilannya cantik! Cek Artwork-Builds Showoff di Discord untuk melihat beberapa contohnya. \\n\\nBlok terpenting untuk &5Kereta&r kita adalah &5Kontrol Kereta&r. Kamu butuh satu untuk bisa menggerakkan &5Kereta&r. \\n\\nKamu juga bisa menambahkan &5Kursi&r untuk &5Kondektur&r (lebih lanjut nanti) atau bahkan dirimu sendiri! \\n\\nSetelah semuanya siap, cukup tekan \"Rakit Kereta\" dan &5Kereta&r-mu akan jadi, atau ia akan memberitahu apa yang kamu lakukan salah!"]
@@ -5246,8 +5195,6 @@
 		"{image:atm:textures/questpics/pneumaticcraft/smart_chest_ui.png width:200 height:100 align:center}"
 	]
 	quest.440B1E1D4951F808.quest_subtitle: "Peti Pintar"
-	quest.4415C9F8DA2D7E68.quest_desc: ["Dengan Cyanite, kita bisa bikin jantung Turbine, &9Turbine Controller&r.\\n\\nTurbine adalah struktur multi-block, sama kayak Reactor! Mereka input vapor kayak &7Steam&r yang dibuat oleh Reactor &dActively Cooled&r untuk bikin BANYAK power! Kita butuh beberapa part lain buat bisa bangun yang pertama.\\n\\nCatatan: Basic Turbine part cuma bisa dipakai buat bangun Turbine ukuran max 5x5x10. Untuk bangun Turbine lebih besar, harus pakai &aReinforced Turbine Part&r."]
-	quest.4415C9F8DA2D7E68.title: "Bikin Turbine"
 	quest.441C0659ED28D935.quest_desc: ["Glyph Tingkat 1 membutuhkan 3 level experience untuk dibuat."]
 	quest.441F37A95AB66E6B.quest_desc: ["Quest ini dibuat oleh &6Staf AllTheMods&r, atau &2kontributor Komunitas&r untuk digunakan di Modpack AllTheMods. \\n\\nKarena semua paket &6AllTheMods&r dilisensikan di bawah &eHak Cipta Dilindungi&r, Quest ini tidak boleh digunakan di paket publik manapun yang tidak dirilis oleh &6Tim AllTheMods&r tanpa izin eksplisit. \\n\\nQuest ini sengaja disembunyikan, kalau kamu melihat ini, kamu sedang dalam mode sunting."]
 	quest.442B1A1900BADAFC.quest_desc: ["Beberapa Mesin di &8&lIE&r bukan Multiblok, melainkan satu blok! \\n\\nJangan berpikir bahwa, hanya karena mereka dibuat dengan 1 Blok, mereka tidak penting!"]
@@ -5461,9 +5408,6 @@
 	]
 	quest.47358ADC1470C82A.quest_subtitle: "Bersiaplah untuk Berhalusinasi"
 	quest.47358ADC1470C82A.title: "&cBuah Setan"
-	quest.4745152F6FF242B3.quest_desc: ["Saat reactor bakar fuel, bikin &9waste&r atau &dReactant&r yang juga mau kamu keluarin. Itu gunanya Solid Access Port lain! Pastikan set ke output, lalu pompa ke storage."]
-	quest.4745152F6FF242B3.quest_subtitle: "Waste Not Want Not atau semacamnya...."
-	quest.4745152F6FF242B3.title: "Hadapi Waste"
 	quest.4745488579AAF603.quest_subtitle: "&f5.8 &cAttack Damage"
 	quest.475E1B94A61B9EB0.quest_desc: ["Seperti MK1, ini menarik item! Bedanya tidak hanya dari inventaris yang menempel, tapi dari inventaris mana pun di sekitar!"]
 	quest.475E307844E3AF7F.quest_desc: [
@@ -5473,9 +5417,6 @@
 	quest.475E307844E3AF7F.title: "Boiler"
 	quest.47656073894224AF.quest_desc: ["Ya, sama seperti yang ada di Kapal Perang raksasa! \\n\\n&5&lRailgun&r adalah Senjata khusus. Untuk 1. menggunakan Ammo khusus, bukan Kartrid seperti yang digunakan Revolver 2. menggunakan &cEnergi&r dan perlu mengisi sebelum menembak. \\n\\nAmmo yang digunakan adalah &eBarang&r dari Inventaris: &7Aluminium&r, &7Besi&r, dan &8Batang Baja&r, &0Elektroda Grafit&r, Bilah Gergaji, Enderpearls, Trisula, Blaze Rods, dan End Rods. \\n\\nAkan mengambil apa pun yang ada di Inventaris, untuk mengubah apa yang Ditembak, Tahan Shift dan Gulir. \\n\\nSelanjutnya, memerlukan &cEnergi&r di dalamnya untuk Menembak, untuk mengisinya bisa menggunakan &cPengisi Barang&r apa pun, termasuk yang ditambahkan oleh &8&lImmersive Engineering&r! \\n\\nSetelah memiliki semua ini, Tahan Klik Kanan sampai Railgun mencapai Level 99, lalu lepaskan! \\n\\nUpgrade &5&lRailgun&r adalah: Scope Presisi dan Heatsinks. \\n\\nBisa menampung 2 Upgrade, yah itu masuk akal tidak bisa menggunakan lebih dari itu!"]
 	quest.47656073894224AF.title: "&5&lRailgun"
-	quest.476755275B948A5F.quest_desc: ["Reactor juga bisa dipakai buat panasin &bcoolant&r kayak air untuk bikin &bvapor&r, kayak &bSteam&r.\\n\\nBuat ini, kamu perlu bangun reinforced reactor. Ini dibangun dengan cara yang sama kayak reactor 3x3x3 kamu, tapi semua part perlu jadi &aReinforced Reactor Part&r. Gue juga saranin lebih besar dari 3x3x3.\\n\\nBuat input coolant, kamu butuh &9Forge Fluid Port&r. Ini akan port in fluid kayak Water ke reactor. Ini juga akan dipakai buat export vapor yang dibuat di reactor.\\n\\nKalau mau, kamu bisa bikin &aMekanism Fluid Port&r untuk convert fluid Steam jadi gas Steam Mekanism."]
-	quest.476755275B948A5F.quest_subtitle: "Untuk Bikin Steam!!"
-	quest.476755275B948A5F.title: "Bangun Actively Cooled Reactor"
 	quest.476C7317510198D9.quest_desc: ["Oke yang ini seru! Suka melempar &eItem&r? Maksudnya, benar-benar melempar jauh! \\n\\nKalau iya, &ePelontar Berbobot&r cocok untukmu! \\n\\nPertama, Shift + Klik Kanan Blok dengan &ePelontar Berbobot&r untuk mengaturnya sebagai target. Target harus sejajar dengan arah &ePelontar&r agar bisa kena. \\n\\nSetelah punya target dan sudah dipasang, beri &dTenaga Rotasi&r untuk mengisi dayanya! Kemudian, saat &eItem&r diletakkan di &ePelontar Berbobot&r, ia akan melemparnya! \\nKamu bisa mengatur jumlah tumpukan yang dibutuhkan sebelum &eItem&r dilempar melalui sisi-sisinya."]
 	quest.476C7317510198D9.title: "&ePelontar Berbobot"
 	quest.4773421DC70009AB.quest_desc: [
@@ -5613,8 +5554,6 @@
 	quest.49636B3C6E6D0C2A.quest_desc: ["Gak ada kegunaannya, tapi kelihatan keren."]
 	quest.4966162FBA933453.title: "&4Komponen Penyimpanan 262m"
 	quest.49772923B8AF0F1F.title: "&bKomponen Penyimpanan Cairan 1048kB"
-	quest.49776AC58E535E6A.quest_subtitle: "Dibuat di Reprocessor"
-	quest.49776AC58E535E6A.title: "Inanite Bee"
 	quest.4978A9B616362CCE.title: "&aRank 2&r: Lebih Banyak &cDarah"
 	quest.497AE687B7E95DE8.quest_desc: [
 		"&aRitual of the Forest&r dapat dilakukan dengan membangun struktur multiblock menggunakan 8 Wooden Stand, 16 &eGold Powder&r, dan bibit pohon Oak atau Jungle, tergantung resepnya.\\n\\nUntuk memulai ritual, letakkan item yang dibutuhkan pada Wooden Stand dan tumbuhkan bibit pohon yang diminta di tengahnya. &eGold Powder&r akan terkonsumsi dalam proses ini, jadi kamu akan butuh banyak."
@@ -5726,16 +5665,6 @@
 	]
 	quest.4AD4FDF70B9BFCC9.quest_desc: ["Menggunakan Token milikmu pada Offering Table akan meningkatkannya. Token yang sudah ditingkatkan ini akan dibutuhkan untuk resep crafting yang lebih lanjut."]
 	quest.4AD4FDF70B9BFCC9.title: "Token yang Ditingkatkan"
-	quest.4AD8363D7359A072.quest_desc: [
-		"Kita akan bangun passive reactor terkecil yang mungkin, &93x3x3&r. Requirement untuk quest adalah jumlah pasti yang kamu butuh buat bangun satu.\\n\\nBuat bangun ini, mulai dengan bangun frame 3x3x3 dari Casing. Di tengah sisi bawah, kamu bisa pakai Reactor Casing lain. Kamu mau setiap dinding luar punya &9reactor component&r, kayak Active Power Tap atau Solid Access Port."
-		"{@pagebreak}"
-		"Setiap reactor yang kamu bangun memerlukan tepat 1 &6Reactor Controller&r, yang biasanya ditaruh di tengah dinding depan. Selanjutnya, kita taruh 1 &aFuel Rod&r di tengah multiblock, dan 1 &eControl Rod&r di atasnya di sisi atas.\\n\\nKamu butuh cara buat input dan output waste, yang dilakukan pakai &9Reactor Solid Access Port&r. Untuk build ini, taruh satu di sisi kiri dan satu di kanan.\\n\\nUntuk ngeluarin power, kita taruh &cActive Power Tap&r di tengah dinding belakang. Setelah ditaruh, reactor harusnya lengkap! Kamu sekarang bisa klik kanan Controller untuk buka interface dan nyalain!\\n\\nCatatan: Reactor terbesar yang bisa kamu buat pakai &aBasic Reactor Part&r adalah 5x5x5. Untuk bangun reactor lebih besar, kamu butuh &eReinforced Reactor Part&r."
-		"{@pagebreak}"
-		"Ini bentuk reactor 3x3x3:\\n"
-		"{image:atm:textures/questpics/extremereactors/3x3sample.png width:150 height:150 align:1}"
-	]
-	quest.4AD8363D7359A072.quest_subtitle: "Belajar Dasar"
-	quest.4AD8363D7359A072.title: "&dReactor Pertama Kita"
 	quest.4AE8D8826F894EC7.quest_desc: ["&l&5Domun Ornamentum&r itu semacam gabungan &l&6Framed Blocks&r dan &l&bChipped&r! \\n\\nMenggunakan Architects Cutter, kita bisa membuat banyak bentuk dan variasi blok yang berbeda. \\n\\nSaat membuat sebuah blok, pertama pilih grupnya: Pintu, Lampu, DLL. \\nLalu pilih variannya. \\nSetelah itu, kita perlu menambahkan blok dasar pembuatnya! Beberapa blok membutuhkan dua blok pilihan yang berbeda sementara yang lain hanya butuh satu."]
 	quest.4AE8D8826F894EC7.title: "&l&5Domun Ornamentum&r"
 	quest.4AEB4BF7624ABA0F.quest_subtitle: "Firecracker + Soul Tree"
@@ -5784,8 +5713,6 @@
 	quest.4B9C54DA5CB6D5C9.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_host.png width:100 height:150 align:center}"]
 	quest.4B9C54DA5CB6D5C9.quest_subtitle: "Trail Ruins"
 	quest.4B9C54DA5CB6D5C9.title: "Host Armor Trim"
-	quest.4B9E9497E44D0096.quest_desc: ["Untuk bangun reactor, kamu perlu mulai dengan bikin &6Reactor Casing&r.\\n\\nIni bikin frame dan dinding reactor kamu, meskipun dindingnya bisa diganti dengan &9Reactor Glass&r kalau mau lihat ke dalam reactor.\\n\\nBuat referensi nanti, saat part bilang \"Basic\", artinya cuma bisa dipakai dengan part basic lain. Part Basic juga cuma bisa dipakai buat bangun reactor lebih kecil, karena ada batas ukuran tertentu. Ingat ini!"]
-	quest.4B9E9497E44D0096.title: "Komponen Bangun Reactor"
 	quest.4B9FF9E972B0E530.quest_desc: ["Semakin baik Energy Link atau Tunnel jelas semakin banyak OP yang bisa transfer, tapi juga kamu mungkin menyadari sesuatu yang hilang dengan Energy Link. Tidak bekerja antar Dimension! Untungnya yang lebih baik bisa, pastikan sisi lainnya di-chunkload."]
 	quest.4B9FF9E972B0E530.title: "Quantum Energy Tunnel"
 	quest.4BA2F4AC2A08C294.quest_desc: [
@@ -6053,8 +5980,6 @@
 	quest.4EBED8ABC8C863A4.title: "&aRank 3&r: Lebih Banyak Lagi &cDarah"
 	quest.4ED01E04D55999D9.quest_subtitle: "Tuangkan Molten Uru ke atas Telur Spawn BeeBee"
 	quest.4ED01E04D55999D9.title: "Uru Metal Bee"
-	quest.4ED36AA3766E842B.quest_desc: ["Daripada bangun Turbine terkecil di titik ini, lebih baik bangun Turbine berdasarkan design &9Reactor&r kamu.\\n\\nBuat awal, kamu mau bangun Turbine yang bisa handle &9Vapor Production Rate&r reactor kamu. Untuk dapet power maksimal dari sana, perlu maintain 900RPM atau 1800RPM juga. Ini butuh banyak eksperimen dengan coil berbeda, # blade, dan ukuran keseluruhan Turbine!\\n\\nCatatan: Untuk lengkapin quest ini, kamu perlu bikin &dTask Screen&r ukuran apapun. Setelah ditaruh, kamu bisa klik kanan screen dan pilih quest ini sebagai requirement, lalu output power ke blok task screen untuk ngisi dan lengkapin quest."]
-	quest.4ED36AA3766E842B.title: "&dTurbine"
 	quest.4ED6B18DF7D51E13.quest_desc: [
 		"&eCacing Maut&r adalah Monster kayak lintah yang menggali lewat Pasir di &eGurun&r. \\n\\nMereka punya 3 Warna: Putih, Cokelat, dan Merah. Semuanya punya penampilan yang sama. Mulut gede bergigi, dan Badan dengan Duri gelap di atasnya. Itu aja! Gak ada mata, hidung, telinga, atau apapun lainnya. \\n\\nMereka dateng dalam banyak ukuran berbeda, dari hampir seperempat Blok lebar, sampai 3x3 Blok lebar. Ukuran mereka bakal nentuin Health mereka juga, dari 50 &4Hearts &fsampe lebih dari 300 &4Hearts&r. Semuanya punya 4 &7Armor Points&r! \\n\\nSemua &eCacing Maut&r bakal gali di bawah &ePasir&r dan nyerbu kamu lewat situ pas kamu ketahuan. Mereka bakal keluar buat Gigit kamu! Kalo mereka lebih gede beberapa mungkin bahkan lompat keluar dari &ePasir&r dan jatuh ke kamu. Ini bakal lempar &ePasir&r kemana-mana kalo mereka cukup gede! \\n\\nLo harus tunggu mereka keluar dari &ePasir&r buat Nyerang mereka... atau Nyalain beberapa &4T&0N&4T&r deket mereka dan mereka bakal telen!"
 		"{image:atm:textures/questpics/iceandfire/iaf_worm.png width:100 height:100 align:center}"
@@ -6137,9 +6062,6 @@
 	quest.4FA156C383C9C438.quest_subtitle: "Dino Mini!"
 	quest.4FA156C383C9C438.title: "&eKoboleton"
 	quest.4FA5192164E4A427.quest_desc: ["Cairan tidak menumpuk (stack) seperti item, jadi upgrade-nya sedikit berbeda. Tetap memindahkan lebih banyak, tapi dengan hitungan yang berbeda."]
-	quest.4FA6BEA4E646B742.quest_desc: ["Sebelum kita bisa mulai bangun reactor, kita perlu smelt Coal atau Charcoal untuk bikin &9Graphite Ingot&r.\\n\\nGraphite, ditambah Iron, adalah salah satu material utama saat bikin Reactor."]
-	quest.4FA6BEA4E646B742.quest_subtitle: "Hardened Carbon"
-	quest.4FA6BEA4E646B742.title: "Graphite untuk Casing"
 	quest.4FA7774D89171BB3.quest_desc: ["Ingin peliharaan lain dari &4&lCataclysm&r? Remnant Skull adalah yang kamu butuhkan! \\n\\nIni adalah drop yang dijamin dari &eAncient Remnant&r dan saat digunakan akan memunculkan Modern Revenant. \\n\\nYang satu ini jauh lebih kecil dan ramah dibanding versi &eAncient&r. Kamu bisa menjinakkannya dengan memberi makan Sniffer Egg, lalu ia akan bertindak seperti anjing; menyerang apa pun yang menyerangmu. Ia punya 3 mode: ikuti, berkeliaran, dan diam. \\n\\nMereka punya 2700 &4HP&r dan kamu bisa memberi mereka &eKoboleton Bone&r untuk menyembuhkannya! \\n\\nSelamat menikmati dino barumu!"]
 	quest.4FA7774D89171BB3.title: "Monster yang Tak Boleh Disebut Namanya Demi Kelancaran Game"
 	quest.4FBAB3A0FBF8CE2F.quest_desc: [
@@ -6156,8 +6078,6 @@
 	quest.500BEAD94C97DF96.quest_subtitle: "Lebah secepat kilat"
 	quest.501A0AEEC73C0790.quest_desc: ["&6Piglich&r adalah Boss yang ditambahin &6&lAllthemodium&r yang tinggal di Ancient Pyramid di &l&bThe Other&r. \\n\\nWaktu mati dia bakal drop 1 Heart-nya! Kamu butuh 9 dari mereka mati buat bikin Block... \\n\\nUntungnya ada cara buat farm mereka!"]
 	quest.501A0AEEC73C0790.title: "&6Piglich Heart Block"
-	quest.501C6B7580453410.quest_desc: ["&aFluidizer&r adalah multiblock yang bisa dikustomisasi dengan ukuran minimum 3x3x3. Sama kayak multiblock lain, frame perlu dibuat dari Casing, sementara sisi bisa dibuat dari Glass."]
-	quest.501C6B7580453410.title: "Konstruksi Fluidizer"
 	quest.5021D159A5EC2315.title: "Draconic Energy Module"
 	quest.5030F1D96457202E.quest_subtitle: "European Larch + Spruce"
 	quest.50326B1D6EE8FA0B.quest_desc: ["&cAkumulator&r adalah versi baterai &8&lIE&r. \\n\\nMenampung &cEnergi&r dengan &6LV&r menampung 100kFE, &eMV&r menampung 1MFE, dan &5HV&r menampung 4MFE! \\n\\nSecara default memiliki slot atas yang hanya memungkinkan &9Input&r, tetapi sisi mana pun bisa diubah dengan &6Palu Insinyur&r ke &9Input&r, &6Output&r, atau Tidak Ada."]
@@ -6609,16 +6529,12 @@
 	quest.55C6BBC996B51838.quest_subtitle: "Merebus air"
 	quest.55D7CD0FA8F1AE48.quest_desc: ["Alasan kita semua di sini: &5Kereta Api&r. Mod ini namanya &l&7RailCraft&r, jadi jangan kaget. \\n\\nAda 2 jenis rangkaian &5Kereta&r utama dan 1 &5Kereta&r khusus tambang. \\n\\nKereta-kereta ini kalau sendirian agak membosankan, jadi sambungkan &7Cart&r ke mereka! Menghubungkan &7Cart&r satu sama lain disebut Coupling, dan melepaskannya disebut Decouple. Gunakan &4Crowbar&r atau rel dengan Coupling &cTrack Kit&r untuk melakukannya."]
 	quest.55D7CD0FA8F1AE48.title: "&7&lCart&r dan &5&lKereta&r!"
-	quest.55DCA040C84DCEF3.quest_desc: ["Kalau mau ambil produk yang dibuat &aFluidizer&r, kamu butuh &aOutput Port&r di salah satu sisi.\\n\\n&aFluidizer&r butuh power untuk beroperasi, jadi &cPower Port&r diperlukan untuk ngelengkapin struktur."]
-	quest.55DCA040C84DCEF3.title: "Port yang Diperlukan"
 	quest.55DFC96B4CDBFA7D.quest_desc: ["Quantum Computer Core adalah jantung Quantum Computer. Punya 256M crafting storage dan 12 thread co-processing sendiri. Juga satu-satunya blok yang bisa jadi Quantum Computer sendiri, kalau dipowered lewat sisi Atas atau Bawah, dimana connector-nya ada. Tapi kalau dipakai bikin multiblock, computer jauh lebih kuat bisa dibuat."]
 	quest.55DFC96B4CDBFA7D.title: "Jantung Craft: Quantum Computer Core"
 	quest.55E321EFBE8956DE.quest_desc: ["Jika kamu ingin resep Fermentasi yang lebih murah, Fermentation Starter sangat cocok untukmu. \\n\\nPengganti yang sangat murah untuk item lain dalam proses Fermentasi."]
 	quest.55E321EFBE8956DE.title: "Fermentasi Lebih Mudah"
 	quest.5608C74936CA9E81.quest_desc: ["&6Mechanical Arm&r adalah Mesin yang membingungkan tapi juga sangat membantu dari &6&lCreate&r. Syukurin, gue gak perlu jelasin cara pakainya, cuma cara Craft-nya! \\n\\nPertama, dan paling simpel adalah &8Andesite Alloy&r. Itu cuma 2 &8Andesite Block&r dan 2 &7Zinc/Iron Nugget&r. \\n\\nSelanjutnya, adalah &eBrass Plate &fdan &eCasing&r. Keduanya jelas butuh &eBrass&r yang merupakan Alloy dari &6Copper&r dan &7Zinc&r! \\n\\nTerakhir, pasti yang paling susah dari ini, &ePrecision Mechanism&r. Kamu butuh seluruh setup &6Deployer &fdan &eBelt&r buat terus gerakin &eGold Plate&r kita buat nambah Item lagi ke itu. \\n\\nStep 1: pake &6Deployer&r buat nambah &dCogwheel&r ke &eGold Plate&r kita. 2: pake serupa buat nambah &dLarge Cogwheel&r. Step 3: nambah &7Iron Nugget&r pake &6Deployer&r. \\n\\nKita harus ulangi ini 5 kali buat semoga dapetin &ePrecision Mechanism&r kita! Yep, ada 20% kamu gak bakal dapetin Item di akhir! \\n\\nHey, kalo kamu gak suka semua kerjaan ini, kamu selalu bisa Craft &6Large Advanced Motor&r."]
 	quest.5608C74936CA9E81.title: "&6Mechanical Arm"
-	quest.561B5FB009744D2B.quest_desc: ["Buat dapetin &aInsanite Block&r kamu butuh 8 &aInsanite Ingot&r dan 1 &cBlock of Inanite&r. Iya, gue tau membingungkan dengan cuma beda satu huruf. \\n\\nBuat dapetin &aInsanite Ingot&r kamu harus reprocess &bBenitoite&r sama &4Rossinite&r di Reprocessor. \\n\\n&bBenitoite&r harus di-Mine di &c&lThe Nether&r. \\n\\n&cInanite Block&r dibuat dengan gabungin 8 &cInanite Ingot&r sama &cBlock of Netherite&r! &cInanite&r bukan &aInsanite&r. \\n\\nBuat dapetin Inanite Ingot kamu harus reprocess &dRidiculite&r sama &4Rossinite&r di Reprocessor. \\n\\n&dRidiculite&r adalah rantai resep lain yang sejujurnya gue capek liatin!"]
-	quest.561B5FB009744D2B.title: "&aInsanite Block"
 	quest.562BD37539EE318E.title: "Tingkat: &cBlazing"
 	quest.565376084F05ED6E.quest_desc: ["Dimensi yang dikenal sebagai rumah Piglin dan Blaze ini, sekarang memiliki 2 bos baru untuk dilawan!"]
 	quest.565376084F05ED6E.title: "&4Nether&r: Tanah dengan 2 Bos"
@@ -6806,8 +6722,6 @@
 	quest.59036A2741E7A8AA.title: "&aBikin &9Spawn Egg"
 	quest.59135B04FC7C3E61.quest_subtitle: "Berikan sebuah blok Cloggrum ke Iron Bee"
 	quest.59135B04FC7C3E61.title: "Cloggrum Bee"
-	quest.5914D015D8543875.quest_desc: ["&aFluidizer&r bisa beroperasi di salah satu dari 3 mode: Solid ke Fluid, Menggabungkan 2 Solid jadi Fluid, atau menggabungkan 2 Fluid jadi Fluid baru. Ini semua tergantung tipe &aInjector&r yang kamu pakai buat multiblock.\\n\\nContoh, kalau mau convert &dBlutonium&r jadi fluid, kamu bisa pakai 1 &aSolid Injector&r.\\n\\nKalau mau gabungin dua solid jadi sesuatu yang baru, kamu bangun multiblock dengan 2 &aSolid Injector&r.\\n\\nKalau mau gabungin dua fluid, kamu pakai 2 &9Fluid Injector&r.\\n\\nIni mungkin membingungkan, tapi penting untuk progres. Contoh, kamu mau convert Magentite jadi fluid di Fluidizer dulu, lalu kirim ke &aReprocessor&r dengan Ludicrite untuk bikin Ridiculite."]
-	quest.5914D015D8543875.title: "Mode Operasional"
 	quest.591E6964ABCC638C.quest_desc: ["&eSabuk Konveyor&r adalah cara memindahkan &eBarang&r (dan beberapa Entitas). \\n\\nKetika &eBarang&r dijatuhkan ke &eSabuk&r, akan menahan dan memindahkannya. Ini kemudian bisa dipindahkan ke Inventaris berbeda, jika ingin mengekstrak dari Inventaris perlu jenis khusus &eSabuk&r! \\n\\nCara menempatkan &eSabuk&r akan menentukan ke mana bergerak, ini juga bisa diubah dengan &6Palu Insinyur&r! \\nMereka perlu ditempatkan di Blok tetapi cukup lucu tidak memerlukan Blok di bawah untuk tetap berdiri dan bekerja!"]
 	quest.591E6964ABCC638C.quest_subtitle: "dan beberapa Entitas!"
 	quest.591E6964ABCC638C.title: "Memindahkan &eBarang&r"
@@ -6887,8 +6801,6 @@
 	quest.5A4C9F7F81D6B9DB.quest_desc: ["&5Gravitational Modulating Additional &7Unit&r, kayak lo bisa liat dari namanya adalah upgrade ke &dGravitational Modulating &7Unit&r. \\n\\nKeduanya harus di-Install buat pake mereka! \\n\\nJadi apa Upgrade-nya? Ya lo bakal langsung berhenti pas lo berhenti pencet tombol Movement saat Terbang. Lo bisa naik lebih cepet! Bahkan bisa Terbang terus!"]
 	quest.5A4C9F7F81D6B9DB.quest_subtitle: "Bodyarmor"
 	quest.5A4C9F7F81D6B9DB.title: "&5Gravitational Modulating Additional &7Unit"
-	quest.5A615BB74A5CD332.quest_desc: ["Pakai &aReprocessor&r, kita bisa gabungin semua yang sudah kita buat sejauh ini untuk bikin beberapa ingot baru.\\n\\nCatatan: Kamu mungkin butuh &9Fluidizer&r untuk ngelengkapin langkah ini!"]
-	quest.5A615BB74A5CD332.title: "Ludicrite \\& Ridiculite"
 	quest.5A62260FB3850092.quest_desc: ["Mencampur &eSulfur&r, &#6ACDE6Oksigen&r, dan &9Air&r akan memberimu &#D3D955Sulfuric Acid&r (Asam Sulfat). Ini akan digunakan untuk mengolah &7Manganese Dust&r."]
 	quest.5A6670364ADE0858.quest_subtitle: "&f29 &cAttack Damage"
 	quest.5A6831E0BD2F6AB5.quest_desc: ["Kamu butuh banyak banget &8Dark Gem&r!"]
@@ -6946,8 +6858,6 @@
 	quest.5ACE97EE75813006.title: "Dasar-Dasar Ritual"
 	quest.5AD09CCEEDC0B50F.quest_desc: ["Nah, alat-alat ini sangat membantu, kamu harus benar-benar mencobanya! \\n\\nSumber cahaya aslinya adalah Feral Flare Lantern. Ia akan meletakkan sumber cahaya tak terlihat di sekitar radius 20 blok atau lebih di sekelilingnya. \\n\\nMega Torch berbeda: ia tidak memancarkan cahaya tetapi ia MENCEGAH semua pemunculan (spawn) Mob Agresif dalam radius 64 blok! Berguna bagi mereka yang menggunakan Night Vision. \\n\\nDread Lamp melakukan sebaliknya, ia mencegah pemunculan Mob Pasif di area yang sama."]
 	quest.5AD09CCEEDC0B50F.title: "&l&eTorchmaster&r"
-	quest.5AD80D3242DD3F60.quest_desc: ["Salah satu material paling susah didapat di mod ini!\\n\\nIni juga dipakai buat bikin &6ATM Star&r!"]
-	quest.5AD80D3242DD3F60.title: "&dInsanite Block"
 	quest.5ADFC45B03BAB852.quest_desc: ["Inilah gunanya Draconic Cores."]
 	quest.5ADFC45B03BAB852.title: "Tier Draconic"
 	quest.5AE80FF518B1BBA6.quest_desc: [
@@ -7149,8 +7059,6 @@
 		"{image:atm:textures/questpics/iceandfire/iaf_troll.png width:100 height:200 align:center}"
 	]
 	quest.5D6A4E574823446F.title: "&8Troll"
-	quest.5D71589555637DB0.quest_subtitle: "Berikan bijih Anglesite ke Draconic Bee"
-	quest.5D71589555637DB0.title: "Anglesite Bee"
 	quest.5D71ED16FD4E725A.quest_desc: ["Membuat Piglin menjadi pasif (sama seperti memakai Gold Armor), kamu hanya perlu memasang upgrade ini di satu bagian armor saja."]
 	quest.5D71ED16FD4E725A.quest_subtitle: "Maks: 1"
 	quest.5D74D73092ACD2F2.quest_desc: ["&5Coral Golem&r muncul di dalam &5Sunken City&r. \\n\\nMereka mirip dengan versi besarnya, &5Coralssus&r, tapi HP-nya lebih sedikit yaitu 110 dan tidak bisa ditunggangi &5Deepling&r. \\n\\nTapi mereka punya lebih banyak serangan! Seperti melompat dan menghantam tanah di dekatmu, atau sekadar memukul. \\n\\nSaat mati mereka menjatuhkan Crystallized Coral Fragment, yang bisa dibuat menjadi Crystallized Coral untuk bahan &5Abyssal Sacrifice&r."]
@@ -7889,11 +7797,6 @@
 	quest.67A9329C05F98633.quest_desc: ["Jujur, kalo lo gak butuh lebih banyak &aEnergi&r dan lebih mau seaman mungkin dengan &2&lReaktor&r lo maka buang aja! \\n\\nOh iya, lo denger gue! Tinggal buang Steam-nya! \\n\\nGue tau banyak hal penting di &2&lMinecraft&r dan biasanya lebih bagus simpen ini, daripada buang... \\n\\nTapi Steam pada dasarnya cuma buat Turbine bikin &aEnergi&r. \\n\\nGak butuh? Tubing aja ke Ultimate Trash Can!"]
 	quest.67A9329C05F98633.title: "Buang aja!"
 	quest.67AA59BD340FEC62.quest_subtitle: "Tingkat: &63"
-	quest.67AFCBCE7AAC3089.quest_desc: [
-		"Untuk bikin Turbine berputar, kita butuh komponen &crequired&r ini:\\n\\n- &9Rotor Bearing&r ditaruh di salah satu ujung shaft turbine. Bisa di sisi manapun, tapi menentukan dimana shaft menonjol. Ini biasanya ditaruh di tengah sisi bawah.\\n\\n- &eRotor Shaft&r memanjang dari satu Rotor Bearing ke sisi berlawanan turbine, sampai ke satu blok Turbine Housing, bikin shaft untuk Turbine.\\n\\n- &9Rotor Blade&r bikin rotor berputar. Ini ditaruh ke Rotor Shaft dan bisa beberapa blok panjangnya. Tiap Blade bisa handle jumlah vapor tertentu, dan menentukan berapa banyak yang diperlukan berdasarkan production rate reactor kamu.\\n\\nIni contoh setup Vertical Shaft untuk Turbine, dengan Turbine Coil Lead di atas.\\n"
-		"{image:atm:textures/questpics/extremereactors/maxbasicturbine.png width:100 height:150 align:1}"
-	]
-	quest.67AFCBCE7AAC3089.title: "Bikin Shaft Turbine"
 	quest.67B87570C340C243.title: "Upgrade Armor"
 	quest.67C76EDD4BCCFF3F.quest_desc: ["Lewat &bStrigeor's Higher Binding&r kita bisa bikin &bEmpty Soul Gem&r. \\n\\nIni bisa dipake buat transport Mob dengan aman, atau bikin &d&lDragon Soul&r. \\n\\nMenurut gue kita harus lakuin keduanya!"]
 	quest.67C76EDD4BCCFF3F.title: "&bEmpty Soul Gem"
@@ -8029,16 +7932,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_magrovehut.png width:200 height:100 align:center}"
 	]
 	quest.6963EC8A71D66AE3.title: "&2Mangrove Hut"
-	quest.69642A3618E86DED.quest_desc: [
-		"Untuk bangun frame &aReprocessor&r, kamu butuh banyak Casing. Ini juga artinya banyak Cyanite.\\n\\nMulai dengan bangun struktur hollow 3 blok lebar, 3 blok dalam, dan 7 blok tinggi. Ini frame-nya.\\n\\nKalau bener, kamu akan punya tempat kosong di tengah sisi bawah dan atas. Untuk sisi vertikal, kamu bisa pakai &aReprocessor Glass&r atau salah satu &aReprocessor&r part required kayak Power Port, Controller, dll.\\n\\nKalau mau lihat gambar bentuk frame, cek halaman berikutnya!"
-		"{@pagebreak}"
-		"Frame multiblock Reprocessor.\\n"
-		"{image:atm:textures/questpics/extremereactors/reprocessorframe.png width:100 height:175 align:1}"
-		"{@pagebreak}"
-		"Reprocessor yang sudah dibangun penuh:\\n"
-		"{image:atm:textures/questpics/extremereactors/reprocessorfull.png width:100 height:150 align:1}"
-	]
-	quest.69642A3618E86DED.title: "Bangun Frame"
 	quest.696A33E7D91A487E.quest_desc: ["&9Cindaria&r adalah mob ubur-ubur humanoid yang melindungi &9Acropolis&r. Warnanya kehijauan/keunguan dan transparan. \\n\\nMereka punya 60 &4HP&r tanpa armor. \\n\\nMereka memegang benda mirip payung yang sebenarnya adalah senjata mematikan! \\n\\nJika terlalu dekat, mereka akan mengayunkan senjatanya. Jika jauh, mereka menembakkan &9Tombak Petir&r. \\n\\n&9Tombak Petir&r ini memantul di dinding, untungnya &9Acropolis&r sangat terbuka! \\n\\nSaat mati, &9Cindaria&r akan menjatuhkan &9Lacrima&r."]
 	quest.696A33E7D91A487E.title: "&9Cindaria"
 	quest.696E063016CAD1B9.quest_desc: ["Menambahkan fungsi meja kerja mod Chipped ke dalam Tas."]
@@ -8131,8 +8024,6 @@
 	quest.6AC85C203E7C3482.title: "Koleksi Macaw Lengkap"
 	quest.6AD061C4331BE1F8.quest_desc: ["&4Mahou&r adalah sumber kehidupan segala hal &4&lMahou Tsukai&r. Perlu meningkatkannya dan punya banyak untuk menggunakan &eSpell&r dan membuat Weapon. \\n\\nSaat menggunakan &4Mahou&r batas akan naik. \\nCara mudah menghabiskan &4Mahou&r adalah menggunakan Attuned &aEmerald&r atau &bDiamond&r untuk menyimpan lebih banyak &4Mahou&r. \\n\\nSetelah punya &4Mahou&r yang cukup tinggi bisa coba &eSpell&r ini..."]
 	quest.6AD061C4331BE1F8.title: "Cara menumbuhkan &4Mahou&r"
-	quest.6ADDFD55AD0DF7D4.quest_desc: ["Gabungin &9Ridiculite Ingot&r dengan &cRossinite&r di &aReprocessor&r akan bikin &dInanite Ingot&r.\\n\\nKita sekarang bisa pakai ini untuk bikin blok &dInanite&r."]
-	quest.6ADDFD55AD0DF7D4.title: "Inanite"
 	quest.6ADE6F9E004055F7.quest_desc: [
 		"Kristal Waktu adalah material baru yang ditambahkan oleh JDT. Ini tumbuh di Balok Kristal Waktu Bertunas, yang dibuat dengan melakukan penyebaran lendir pada Ametis Bertunas atau Balok Kristal Waktu.\\n\\nTAPI, Balok Kristal Waktu Bertunas harus mengumpulkan waktu dari Dunia Atas, Nether, dan Akhir agar bisa menumbuhkan Gugusan Kristal Waktu. Kamu TIDAK BISA hancurkan atau pakai sentuhan sutra pada Balok Kristal Waktu Bertunas. Kamu harus pakai Penukar, Kotak Kardus, atau Alat Potong Tempel untuk memindahkannya.\\n\\nSetelah beberapa waktu, Balok Kristal Waktu Bertunas akan kehabisan energi, dan harus pergi lagi ke Dunia Atas, Nether, dan Akhir."
 		"{@pagebreak}"
@@ -8591,8 +8482,6 @@
 	quest.70E4EBA7C9901007.quest_subtitle: "Tingkat: &b4"
 	quest.70ED849A2EB44DEE.quest_subtitle: "Tingkat: &b3"
 	quest.70F7B018CD61E946.quest_subtitle: "Dark Oak + Jungle"
-	quest.70FB4088084018D3.quest_subtitle: "Dibuat di Reprocessor"
-	quest.70FB4088084018D3.title: "Ludicrite Bee"
 	quest.71055E7BBB337C4D.quest_desc: [
 		"&3&lMaledictus&r bisa dipanggil kembali dari Valhalla atau apa pun sebutan neraka versi Norse, dengan Klik Kanan pada &3Cursed Tombstone&r. \\n\\nIa punya 50.400 &4HP&r dan sayap yang masif. \\n\\nIa akan menyerangmu dengan 2 &3Annihilator&r-nya dan bisa melakukan hantaman tanah yang memicu Shockwave! \\n\\nSayapnya membuatnya lincah dalam bermanuver dan melakukan banyak serangan. Ia bisa menyerudukmu sambil menghancurkan blok di jalurnya atau bahkan menghindar! \\n\\nIa bisa terbang ke udara dan dari sana menembakmu dengan &3Cursed Bow&r atau menukik turun dengan &3Soul Render&r. &3Cursed Bow&r akan menembakkan 4 anak panah padamu, sementara &3Soul Render&r akan menjatuhkan hujan &3Phantom Halberd&r."
 		"{image:atm:textures/questpics/cataclysm/cataclysm_maledictus.png width:125 height:100 align:center}"
@@ -8953,8 +8842,6 @@
 	quest.757B14D08A9A03C4.title: "Configuration"
 	quest.7580037DB8ADEB3C.quest_desc: ["Meong meong aku Sapi..."]
 	quest.7580037DB8ADEB3C.quest_subtitle: "Tingkat: &a2"
-	quest.75AD0CEBC1335915.quest_desc: ["&dReactor Controller&r adalah jantung reactor. Saat reactor terbentuk, kamu bisa klik kanan terminal untuk buka interface reactor.\\n\\nTergantung apakah itu reactor &9Passively Cooled&r atau &eActively Cooled&r, interface-nya akan berubah. Reactor Passively Cooled dipakai untuk produksi power langsung dengan bakar fuel. Reactor Actively Cooled pakai panas yang dibuat untuk vaporize coolant, yang lalu dikirim ke Turbine untuk bikin power.\\n\\nDi interface passive reactor, kamu bisa lihat dan toggle status dan waste ejection. Kamu juga akan lihat temp, berapa banyak FE/t yang diproduksi reactor, dan berapa banyak fuel yang dibakar reactor per tick."]
-	quest.75AD0CEBC1335915.quest_subtitle: "Jantung Reactor"
 	quest.75B14A09FE39EDDA.quest_desc: ["Sukamu &aKontraption&r bergerak hanya dalam garis lurus? Kalau begitu, &aGerbong Gantry&r cocok untukmu! \\n\\nLetakkan &aPoros Gantry&r di jalur yang kamu inginkan untuk &aKontraption&r bergerak dan beri &dTenaga Rotasi&r. \\n\\nKemudian, letakkan &aGerbong Gantry&r di atas &aGantry&f dan &aPoros&r — ia akan bergerak mengikutinya. \\n\\nKamu bisa men-&aGlue&r Blok dan &6Mesin&r di atas &aGerbong Gantry&r agar ikut bergerak! \\n\\n&aPoros Gantry&r bisa dihentikan dengan memberinya &4Sinyal Redstone&r. Eh, kamu juga perhatikan nggak kalau mereka mirip tiang-tiang yang ada di barbershop?"]
 	quest.75B14A09FE39EDDA.quest_subtitle: "Tiang Barbershop"
 	quest.75B14A09FE39EDDA.title: "&aGerbong Gantry"
@@ -9080,10 +8967,6 @@
 	quest.774D61FEFABEFD9A.title: "Shriek Worm"
 	quest.775AB10F8196F27B.quest_desc: ["&4Eye of Mech&r akan menuntunmu ke &4Ancient Factory&r untuk melawan &4&lThe Harbinger&r."]
 	quest.775AB10F8196F27B.title: "&4Eye of Mech&r"
-	quest.775D176081DD75F5.quest_desc: [
-		"Klik kanan Turbine Controller saat sudah dibangun penuh akan munculin Turbine Interface.\\n\\nDi sini, kamu bisa lihat semua stat untuk Turbine. Hover di masing-masing akan kasih tau info lebih tentang tiap satu.\\n\\nDi kiri bawah, kamu punya 2 panah untuk kontrol &9Flow Rate&r. Ini kontrol berapa banyak heated vapor yang dipompa ke Turbine. Untuk tau berapa banyak yang harus di-set, cek &dVapor Production Rate&r reactor kamu sebagai titik awal. "
-		"{image:atm:textures/questpics/extremereactors/turbineui.png width:200 height:150 align:1}"
-	]
 	quest.7766E66A14643F4D.quest_desc: ["&6Awakening&r adalah tambahan yang relatif baru ke &2&lMystical Agriculture&r. Lewat &6Awakening Ritual&r kamu bisa bikin &6Awakened Essence&r. \\n\\nTerus kamu bisa gabungin sama Ingot buat dapetin Block ini!"]
 	quest.7766E66A14643F4D.title: "&6Awakened Supremium Ingot Block"
 	quest.7770F0D62457096D.quest_desc: ["Meskipun quest ini tidak membahas Drone, mereka sangat luar biasa! Silakan pelajari sendiri jika kamu tertarik."]
@@ -9415,8 +9298,6 @@
 	quest.7B40A9DAA119DE59.title: "Menril Bee"
 	quest.7B447E986493AD6B.quest_desc: ["&7Minyak Kreosot&r adalah produk sampingan dari &lCoke Oven&r. \\n\\nPenggunaan utamanya akan untuk membuat Kayu yang Diolah, Blok Bangunan penting dari &8&lIE&r. \\n\\nJuga akan memerlukan untuk Cairan berbeda nanti, akan khawatir tentang itu ketika sampai di sana."]
 	quest.7B447E986493AD6B.title: "&7Minyak Kreosot"
-	quest.7B4AAC741F0A6073.quest_desc: ["Setiap reactor butuh &9Reactor Control Rod&r dan &9Fuel Rod&r. Ini kontrol bagaimana fuel dimasukkan ke reactor.\\n\\nControl Rod ditaruh di sisi atas reactor. Kamu juga bisa punya lebih dari satu per reactor, tapi harus minimal 1. Biasanya, semakin banyak yang kamu punya, semakin banyak fuel yang bisa dipakai dan dibakar reactor. Itu bisa artinya lebih banyak power secara keseluruhan, tapi dengan biaya burn rate lebih tinggi, tergantung setup reactor kamu.\\n\\nUntuk setiap Control Rod, kamu butuh cukup Fuel Rod untuk memanjang ke dasar reactor. Contoh, kalau reactor kamu tinggi 5 blok, kamu butuh 3 Fuel Rod memanjang dari setiap Control Rod.\\n\\nKalau kamu klik kanan Control Rod, kamu bisa kontrol berapa banyak fuel yang dibakar di reactor dengan memasukkan atau menarik fuel rod. Semakin jauh kamu extend rod, semakin sedikit fuel yang akan dibakar."]
-	quest.7B4AAC741F0A6073.title: "Reactor Control Rod"
 	quest.7B4AF35313D7D779.quest_subtitle: "Tier: &64"
 	quest.7B4AF35313D7D779.title: "&6Supreme Machine Frame"
 	quest.7B524DAD8A33BF85.quest_desc: ["Butuh lebih banyak darah dari musuh kamu? Tentu saja!\\n\\n&dVein Sword&r bikin kamu bisa kumpulin lebih banyak darah, plus lebih banyak drop dengan Looting!"]
@@ -9473,11 +9354,6 @@
 	quest.7C3F65B5DAC7E57B.quest_desc: ["&dShadow Glaive&r lebih mirip senjata daripada &6Relic&r. Kemampuan pertamanya adalah melempar 1 &dGlaive&r. Setelah mengenai mob, ia akan memantul ke mob lain, dan mungkin kembali padamu. Kamu bisa meng-upgrade-nya untuk damage lebih besar, pantulan lebih banyak, dan pengisian daya lebih cepat. \\n \\nKemampuan keduanya menggunakan semua muatannya untuk melepaskan &dgergaji&r raksasa! Sangat keren, aku sarankan untuk mencobanya!"]
 	quest.7C3F65B5DAC7E57B.quest_subtitle: "Ditemukan di End City dan End Ship"
 	quest.7C3F65B5DAC7E57B.title: "&dShadow Glaive"
-	quest.7C4D8AA107780795.quest_desc: ["Pakai &aFluidizer&r, kita bisa gabungin &dBlutonium&r dengan &eYellorium&r untuk bikin &2Verderium.\\n\\nSaat dipakai sebagai fuel di reactor, &2Verderium&r produksi &cRossinite&r sebagai reactant. Kita butuh ini!\\n\\nBuat pakai &2Verderium&r sebagai fuel, kamu perlu bikin &cFuel Injection Port&r untuk reactor kamu.\\n\\nCatatan: Kamu mungkin perlu kosongin fuel yang sekarang di reactor, atau bikin reactor baru untuk tujuan ini. "]
-	quest.7C4D8AA107780795.title: "Rossinite"
-	quest.7C4E4793DA887DE4.quest_desc: ["Berdasarkan mod original &eBig Reactors&r, &aExtreme Reactors&r memungkinkan kamu bangun Reactor multiblock yang bisa dikustomisasi!\\n\\nElemen utama tentu saja, Uranium. Kamu butuh ini dan banyak coal dan iron untuk mulai bangun.\\n\\nKalau pernah tersesat di sepanjang jalan, lihat &aThe Extreme Book&r untuk bantuan! "]
-	quest.7C4E4793DA887DE4.quest_subtitle: "Ini gak bisa dimakan... percaya deh"
-	quest.7C4E4793DA887DE4.title: "Selamat Datang di &9Extreme Reactors&r!"
 	quest.7C54581562D2EA75.quest_desc: ["Speed Module seru, bekerja di hampir semua hal dan membuat mereka lebih cepat! Sword swing lebih cepat, Pickaxe mine lebih cepat, Axe chop lebih cepat, Bow shoot lebih cepat, dan Chestplate membuatmu lebih cepat. Semakin baik Speed Module semakin cepat! (BTW waktu yang baik untuk menyebutkan kebanyakan stat stack. 2 Basic Speed Module meningkatkan Speed 20%% lalu!)"]
 	quest.7C54581562D2EA75.title: "Basic Speed Module"
 	quest.7C5FC2015F1E6DB1.quest_desc: ["Semua &8Troll&r bakal pegang Senjata. Mereka pake &8Senjata&r ini buat coba Bunuh kamu. \\n\\nSangat jarang mereka bakal Drop &8Senjata&r mereka pas Mati. \\n\\nSemua &8Senjata&r ini gede banget! Tapi Player tetep bisa Pegang dan Pake! Mereka kasih Damage banyak tapi sangat lambat buat Ayun."]
@@ -9594,12 +9470,6 @@
 	quest.7DE2154159D273C3.title: "&3Vibranium Armor"
 	quest.7DFF18CFEB0B8DBE.quest_desc: ["Kamu harus mulai nanem &aInferium&r secepat mungkin!\\n\\nWalaupun gak wajib buat nanem benih ini, kamu juga bisa bikin &eLahan Pertanian Essence&r yang bakal nambah kecepatan tumbuh benih (khususnya Benih Inferium). Tapi, benih tertentu bakal butuh lahan pertanian tertentu buat ditanem."]
 	quest.7DFF18CFEB0B8DBE.title: "&aLahan Pertanian Inferium"
-	quest.7E07C5A6FA6B6B1F.quest_desc: [
-		"Setelah kamu bangun &aReprocessor&r yang berfungsi penuh, kamu bisa pompa power, air, dan &9Cyanite&r untuk bikin &dBlutonium&r."
-		""
-		"Ini bisa dipakai sebagai fuel untuk reactor kamu, dan bikin waste sendiri yang disebut &9Magentite&r. "
-	]
-	quest.7E07C5A6FA6B6B1F.title: "Blutonium"
 	quest.7E13007340A818C5.quest_desc: ["Ini adalah Pillar Cap Tingkat 1 untuk Starlight Charger."]
 	quest.7E13007340A818C5.title: "Pillar Cap Starlight Charger Tingkat 1"
 	quest.7E373212AE6B27D0.quest_subtitle: "Infusion Crafting"
@@ -9954,11 +9824,9 @@
 	task.26CDA4EADF919D5C.title: "Generator"
 	task.2725700B5EA1CD75.title: "Shears"
 	task.27BABC4910038807.title: "Batu Vanilla"
-	task.27D8027E1B88F02A.title: "Hak Cipta Dilindungi"
 	task.27DF6EE4B85F1792.title: "Blok AllTheOres"
 	task.2828B5EAFCCB03E0.title: "Set Kamar Mandi"
 	task.285A53DB9D54595D.title: "Log"
-	task.2905C4386A407A1E.title: "Interface Turbine"
 	task.293B86458729C26E.title: "Hak Cipta Di lindungi"
 	task.293E660E52F15F10.title: "Set Luar Ruangan"
 	task.298EA976A7627731.title: "Cari Ancient City"
@@ -10099,7 +9967,6 @@
 	task.47A1F59A538E3C4B.title: "Building Gadgets"
 	task.47BAD4AA76F9CF82.title: "Sarang Lebah Silver"
 	task.484375E0BC0F9177.title: "Bangunan dari teman-teman kita"
-	task.4851C74261B5FA25.title: "Hak Cipta Dilindungi"
 	task.485E17B9E80D5DFF.title: "Occultism Pickaxes"
 	task.4892144C32DCEB55.title: "Papan Kayu Berwarna"
 	task.48A30B08A090BD75.title: "Kunci Inggris (Wrench)"

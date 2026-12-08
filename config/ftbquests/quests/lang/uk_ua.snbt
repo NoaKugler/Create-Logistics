@@ -22,7 +22,6 @@
 	chapter.3456E0C530C0038E.title: "EvilCraft"
 	chapter.37BC0E99F564D560.title: "Steam Age"
 	chapter.399A4F6D9CF8E1C9.title: "The Nuclear Age"
-	chapter.3C78926E5D301BA0.title: "Extreme Reactors"
 	chapter.3DEB33F78398EAD6.chapter_subtitle: ["Та LaserIO"]
 	chapter.3DEB33F78398EAD6.title: "Базова логістика"
 	chapter.415BA265E2C00859.title: "Getting Started"
@@ -715,8 +714,6 @@
 	quest.0AEC181F5E21A299.quest_subtitle: "Кавунова енергія!"
 	quest.0AEC181F5E21A299.title: "&9Mekanism: &dГазогенератор"
 	quest.0AF5FB1B5AA5AA11.quest_subtitle: "Рівень: &b4"
-	quest.0B1DF8A040826D87.quest_desc: ["Now that you have &cRossinite&r, you can mix it with &aBenitoite&r to create &dInsanite&r ingots.\\n\\n&aBenitoite Ore&r can be found in the Nether."]
-	quest.0B1DF8A040826D87.title: "Insanite"
 	quest.0B218DD73FE8D985.quest_desc: ["If you did that last quest correctly, you should have turned that singularity into a pair of &bQuantum Entangled Singularities&f. These new singularities are used to link together a ring-shaped device known as a &eQuantum Network Bridge&f.\\n\\nWhen two of these individual rings have been linked using the Quantum Entangled Singularities and jumpstarted with some AE power (e.g. an energy cell), an ME network can be expanded wirelessly on the other side of the bridge, across either long distances or even dimensions."]
 	quest.0B218DD73FE8D985.title: "Quantum Network Bridge"
 	quest.0B37355262121DD5.quest_desc: ["&aВівтар наповнення&r — це пристрій для створення всього насіння. Спочатку розмістіть вівтар, і він покаже, куди ставити п'єдестали.\\n\\nЩоб почати наповнення, вівтар потребує &4сигналу редстоуну&r."]
@@ -1282,11 +1279,6 @@
 	quest.14C27D44D3C8EDF5.title: "&cЧистий пил"
 	quest.14D9C071E184DE3B.quest_subtitle: "Purple Crepe Myrtle + Luck"
 	quest.14DB8A515CA50932.quest_desc: ["The &9Enchanter's Sword&r allows you to attach a Touch Spell to the sword. \\n\\nAll spells on the Sword gain 1 additional Amplify augment to the last effect on the spell. \\n\\nTo apply a spell to the sword, use a Scribe's Table. Create the spell without using a form."]
-	quest.14E5349DD740D026.quest_desc: [
-		"To insert fuel into the reactor, you'll need to pick one of the sides that has a &9Reactor Solid Access Port&r and pump in &eUranium&r from an inventory.\\n\\nThe easiest way to do this is to use something like a &aStorage Drawer&r or even just a &aChest&r with an &9Item Pipe&r connected at the top, like the image shown below.\\n"
-		"{image:atm:textures/questpics/extremereactors/importexample.png width:150 height:150 align:1}"
-	]
-	quest.14E5349DD740D026.title: "Fueling our Passive Reactor"
 	quest.14F7F256DA863280.quest_subtitle: "Створює різні матеріали Сутінкового Лісу"
 	quest.14F856E0D32FBB5B.quest_subtitle: "Teak + Balsa"
 	quest.15007DCAF701B361.quest_desc: ["Charges other pressurizable items in your inventory from the chestplate's storage."]
@@ -1551,8 +1543,6 @@
 	quest.18601369F049D10D.quest_subtitle: "Ceylon Ebony + Purple Crepe Myrtle"
 	quest.186593EBCE3FE8D8.quest_desc: ["Діапазон спавну — це область, у якій можуть з'являтися моби. Чим більша область, тим більше місця для спавну. Чим менша — тим дешевше ферма."]
 	quest.186593EBCE3FE8D8.title: "Діапазон спавну"
-	quest.186731580B14F9D2.quest_desc: ["To interact with our Turbine, we'll need several &6Ports&r.\\n\\nThe &9Fluid Port&r is used to insert vapors like &bSteam&r, or extract exhaust, like &9water&r. Because of this, you'll need two for your Turbine.\\n\\nThe &cPower Tap&r extracts power, and is required to complete the multiblock."]
-	quest.186731580B14F9D2.title: "Turbine Ports"
 	quest.186826F12973BA28.quest_desc: ["Around twice as fast as the Bronze Macerator. One of the most important machines during this age since you'll need such a huge amount of ores. You'll want a few of these so you can process large quantities of ores."]
 	quest.1873205CF5247E3E.quest_desc: [
 		"The last and greatest of the &7Bookshelves&r, the &dEndshelves&r! \\n\\nThese are created with 6 &eEndstone Bricks&r, 1 &3Ender Pearl&r, 1 &7Bookshelf&r, and of course the &dInfused Dragon's Breath&r. \\n\\nTheir stats aren't currently the best, only giving 5 for each. But their max &aEterna&r of &a90&r is incredible! \\n\\nOh yeah plus they can be Crafted with other Items to upgrade them!"
@@ -1636,7 +1626,6 @@
 	quest.19B393433FB0C62F.title: "&4Черевики Блукача&r"
 	quest.19C22C5B247F4D7D.quest_subtitle: "Ceylon Ebony + Kapok"
 	quest.19D02325579F2AA8.quest_desc: ["The Volcanic Sourcelink generates Source by consuming burnable items. Archwood logs will generate bonus Source. \\n\\nAs it burns items, it will convert nearby stone into lava. \\n\\nThis also generates Lava Lilys."]
-	quest.19DE6EBEA8219E8E.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
 	quest.19DFAEB6D88F3580.quest_desc: ["Покращення-виштовхувач дозволяє шухлядам виштовхувати предмети в будь-який бік."]
 	quest.19E356E67EF17E4A.quest_desc: ["Найкращий інструмент в історії! Як швейцарський ніж, тільки краще! \\n\\nНайвищий рівень добування, дерева рубає як масло, створює стежки, і, звісно, завдає багато ударів!"]
 	quest.19E356E67EF17E4A.title: "&3Паксель&r з &6Усемодієвого &5Сплаву"
@@ -2304,15 +2293,11 @@
 	quest.257C80468B080B3C.quest_desc: ["The Electromagnet is &8&lIE's&r take on the Absorption Hopper. \\n\\nWell, kinda! It won't hold the &eItems&r rather they will be moved closest to the Top face of the Electromagnet. \\n\\nThis can be used to get them onto &eBelts&r or hoppers! \\n\\nIt will require &cEnergy&r to be used though."]
 	quest.257D8912FC58DB59.quest_subtitle: "Brazilwood + Mahogany"
 	quest.2581B7D8E6C6E510.quest_subtitle: "Рівень: &63"
-	quest.2598273041353196.quest_desc: ["When building the &aReprocessor&r, you will need at least one &eCollector&r and &9Waste Injector&r.\\n\\nThe &eReprocessor Collector&r must be placed in the center of the bottom face of the structure.\\n\\nThe &9Waste Injector&r must go in the center of the top face, which is where you'll pipe in or insert waste like &9Cyanite Ingots&r."]
-	quest.2598273041353196.title: "Importing Waste"
 	quest.25A3E30F722B38B6.quest_desc: ["Why are you surprised that &eGold&r is actually used in mods? You've seen it in real life it does plenty! Also opens up for more unique Generators that don't just take Furnace Fuel!"]
 	quest.25A3E30F722B38B6.title: "&eGold Generator"
 	quest.25ACB08E4F12CE79.quest_desc: ["The &cNetherite Ministrosity&r is a Pet given to us by &4&lCataclysm&r! \\n\\nFirst, you'll need to Craft a &cNetherite Effigy&r. \\n\\nThen, we can kill the &c&lNetherite Monstrosity&r for the &cLava Power Cells&r. \\n\\nFinally, place down the &cEffigy&r and feed it a &cPower Cell&r to tame him! \\n\\nOnce tamed he can be Shift Right Clicked to edit whether he is following, staying, or wandering. \\n\\nYou can also Right Click him to open his Inventory, aka cracking open his entire head like a Rock Monster from Lego Power Miners. He has an Inventory of 15 Slots. \\n\\nHe also has 3000 &4Hearts&r and I can't find a way to heal him..."]
 	quest.25ACB08E4F12CE79.title: "&cNetherite Ministrosity"
 	quest.25AFD10D008DF30B.quest_desc: ["Скрині Енду мають спільний інвентар, який унікальний для кожного гравця. Їх не можна об'єднати в одну."]
-	quest.25D4406CB86C8CBB.quest_desc: ["Now that we are collecting some &9waste&r from our reactor, part of the progression requires you to \"Fluidize\" some of the ingots you get. You know what that means?\\n\\nWe need to make a &aFluidizer&r! The main component is the &aFluidizer Controller&r. Once built, you can right-click on this to open up the interface. Here, you can turn it on or off, see what's inside, and the current power level."]
-	quest.25D4406CB86C8CBB.title: "The Fluidizer"
 	quest.25D84D82DBADA0DB.quest_subtitle: "Рівень: &b4"
 	quest.25D8BE0280B6E7F1.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
 	quest.25DBA00422301EDC.quest_desc: ["The second MEGA tier of storage component, providing &e4194304&f (4096k) bytes of storage."]
@@ -2538,8 +2523,6 @@
 	quest.2A196974431FCC42.title: "&cInfernal Forge"
 	quest.2A1BFB2E0F1F3312.quest_desc: ["&dEnd Rod&r does 10 Damage as well as hits Endermen. \\n&5Enderpearls&r won't hit Mobs, rather they will teleport you much farther when shot. \\n&3Trident&r acts like a normal &3Trident&r throw, dealing 8 Damage. \\n&cBlaze Rods&r deal 10 Damage and set the Mobs on Fire!"]
 	quest.2A1BFB2E0F1F3312.title: "&5&lRailgun&r Ammo from &2&lMinecraft"
-	quest.2A20000FAEC2E16A.quest_desc: ["To extract power or items from your reactor, or even input fuel, you'll need these &crequired&r blocks.\\n\\nThe &cPower Tap&r provides a way for you to \"tap\" into the power that a &9passive&r reactor makes. You can attach pipes and cables to extract the power from it.\\n\\nThe &aAccess Ports&r are required for every reactor, and allows you to both input fuel from the reactor, or extract waste. It's usually a good idea to have 2 per reactor, one for each job."]
-	quest.2A20000FAEC2E16A.title: "Interacting with the Reactor"
 	quest.2A2CC461B9620BDC.quest_subtitle: "Рівень: &a2"
 	quest.2A30595DC6DDBFF7.quest_desc: [
 		"The &6Electric Tracks&r are used for the &eElectric Locomotives&r. They'll need to be powered by &eFrames&r and yes it will hurt you if you touch it."
@@ -2619,11 +2602,6 @@
 	]
 	quest.2AED15E3AC0346FE.quest_subtitle: "Very useful stuff"
 	quest.2AED15E3AC0346FE.title: "Simple Upgrades"
-	quest.2AF31F1769085641.quest_desc: [
-		"The &aReprocessor&r is a 3x3x7 multiblock structure that has specific rules to complete the construction of the multiblock."
-		""
-		"The heart of this multiblock is the &aController&r, and can be placed on any vertical face as long as it isn't on the frame."
-	]
 	quest.2AFBE48DA832FF02.quest_subtitle: "Рівень: &c5"
 	quest.2B0553F307A024F7.quest_subtitle: "Рівень: &c5"
 	quest.2B05A29C62676EB2.title: "&l&9Винагорода Верхнього світу:&r&e Зомбі"
@@ -2753,8 +2731,6 @@
 	]
 	quest.2D457E53BB6D63C7.title: "Permafrost Forest"
 	quest.2D474F8075E9DBD0.quest_desc: ["First you need to place down the Casting Altar and Standing Stones in the pattern specified in JEI. \\n\\nThen, you'll need to put a Diamond Block, a Stick, and Blaze Powder into the Altar. \\n\\nAfter that, place down 4 Incense Blaziers around the Altar, put the Block of Coal in one, Acacia Bark in another, Verdant Bark in the third, and Birch Bark in the last. And light them all up with a Flint and Steel! \\n\\nThen Shift Right Click the Altar to start the Ritual! If it didn't work check the pattern the Standing Stones are in."]
-	quest.2D592669F4D41793.quest_desc: ["Just like the Reactor, the frame must be built out of &dCasings&r, but the walls can be &9Turbine Glass&r instead!"]
-	quest.2D592669F4D41793.title: "Turbine Construction"
 	quest.2D64EF8D803AF9DA.quest_desc: ["The most expensive Portal we can make. First for &dDragon Eggs&r you don't have to keep milking the &dDragon&r you can use &l&bHNN&r or &l&2MA&r to get them or an Extrator to make more! \\n\\nThen, you'll need &dInfused Dragon's Breath&r from Enchanting. \\n\\nThere you'll need &9Soul-Touched Sculkshelves&r to Enchant it and to make the Portal. \\n\\nIf you are wondering why the Portal won't work, it's because you are already in the &2&lOverworld&r! Just kidding you can't use it!"]
 	quest.2D6FDCC948DB927D.quest_subtitle: "Mahogany + Teak"
 	quest.2D8026E10FBA7A72.quest_desc: ["Дуже швидке кайло."]
@@ -3063,8 +3039,6 @@
 	quest.3314FBC4FEAE1D08.quest_desc: ["&6Застосовувач&r — дуже веселий &6механізм&r для «тикання»! \\n\\nПід «тиканням» мається на увазі взаємодія з &eпредметами&r. Поклади &eпредмет&r у &6руку застосовувача&r, подай &dсилу обертання&r — і він покладе &eпредмет&r у блок на &eдепо&f чи &eстрічці&r під ним. \\n\\nЦе імітує багато дій, які ми можемо виконати, наприклад, нанесення &6воску&r на &cмідь&r. \\n\\nНайчастіше його використовують для &8андезитових&r/&cмідних&r/&eлатунних&r корпусів і &4полірованого рожевого кварцу&r."]
 	quest.3314FBC4FEAE1D08.quest_subtitle: "Тик"
 	quest.3314FBC4FEAE1D08.title: "&6Застосовувач"
-	quest.3331EBE1BB4BF64D.quest_desc: ["Nuclear Reactors can be pretty scary to some especially with the dangerous effects of them! \\n\\nLuckily the only thing scary about &a&lExtreme Reactors&r is how confusing it can be to follow the recipes! \\n\\nNot the explody part they don't do that."]
-	quest.3331EBE1BB4BF64D.title: "&a&lExtreme Reactors"
 	quest.3334D15766A47A46.quest_desc: ["Using a Laser Assembly Program you can speed up the production of &3Unassembled PCBs&r. Just put an Empty PCB in the input chest, pump in some pressure and wait."]
 	quest.3334D15766A47A46.title: "Automating PCBs"
 	quest.333682022948E2F3.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_thioquartz.png width:100 height:150 align:center}"]
@@ -3176,14 +3150,6 @@
 	quest.3525D5DCC3A534D9.quest_desc: ["Це одні з моїх улюблених! \\n\\n&9Рийні кігті&r: 1. Збільшують швидкість копання, наче додають рівень Ефективності до всіх кайл, 2. Твої кулаки працюють як кам'яне кайло! \\n\\nДуже корисно для будівництва та гри загалом!"]
 	quest.3525D5DCC3A534D9.quest_subtitle: "Руки"
 	quest.3525D5DCC3A534D9.title: "&9Рийні кігті&r"
-	quest.354086C858E10154.quest_desc: [
-		"Now that we have some Cyanite from our baby reactor, we'll want a way to reprocess that waste into something useful."
-		""
-		"To do this, we'll need to build another multiblock: the &aReprocessor&r."
-		""
-		"This takes a lot of Cyanite, so start stocking up! You might want to upgrade to a bigger reactor as well. "
-	]
-	quest.354086C858E10154.title: "Reprocessing our Waste"
 	quest.3543563DF036D461.quest_desc: ["To create Dragonyst Dust, you'll need to perform &9Uphyxes' Inverted Tower&r. However, to create Magenta Chalk, you'll also need some materials that you can only get through the &9Marid Crusher&r."]
 	quest.3543563DF036D461.title: "&#AD00C8Magenta Chalk"
 	quest.355244420EA47546.quest_desc: ["Фабрикатор — це автомайструвальник. Він бере предмети з інвентаря під собою й створює заданий рецепт.\\n\\nРецепти можна заблокувати через CTRL+клік. Готові предмети потрібно виводити трубами."]
@@ -3595,7 +3561,6 @@
 		"- Decoy"
 	]
 	quest.3C2F5AB815A6C949.quest_desc: ["Щоб отримати &2Злиток Насиченого Заліза&r, покладіть залізний злиток на &2Природний Алтар&r.\\n\\nЦей процес буде швидшим, ніж із &6Зіпсованим Золотом&r."]
-	quest.3C3FE45CEF5E242B.quest_desc: ["While the other &aReprocessor Parts&r have a mandatory spot when building, these three parts can be placed on any vertical face as long as they aren't on the frame!\\n\\nThe &cPower Port&r is used to give power to the multiblock machine to process waste.\\n\\nThe &9Fluid Injector Port&r is used to inject the liquid needed, which will depend on the type of waste injected. For Cyanite, that means water!\\n\\nThe &aOutput Port&r is used to output the reprocessed material. You can right click it to grab the material out by hand, or pipe it out for automation."]
 	quest.3C54C36CE97A48DC.quest_desc: ["Викидачі викидають,\\nроздавачі роздають, \\nа жбурлячі жбурляють! \\n\\nЗамість акуратно класти предмети з буфера, модуль Flinger їх жбурляє. Як далеко? Вирішувати вам!"]
 	quest.3C5734448FEC128B.quest_desc: ["The cheapest Divination Rod, the Glass Divination Rod. \\n\\nIt can find all Ores that a Stone Pickaxe can mine. So Copper, Coal, and Iron. Nothing higher."]
 	quest.3C5A5432E6B1EF9E.quest_desc: [
@@ -3846,8 +3811,6 @@
 	quest.3F9CCCFEF4E84166.quest_desc: ["To increase your heat production, place a &3Heat Sink&r on the cold side of your Vortex Tube."]
 	quest.3F9CCCFEF4E84166.quest_subtitle: "More Heat"
 	quest.3F9CCCFEF4E84166.title: "Better Heat Production"
-	quest.3F9D553C9FA64F2A.quest_desc: ["Reactors are multi-block structures, meaning you can create your own custom size!\\n\\nIf you're using &aBasic Reactor Parts&r, the largest size reactor you can build is 5x5x5.\\n\\nThe &lBiggest&r Reactor that you can make using &eReinforced Reactor Parts&r is 32x32x48. There are a lot of variables that contribute to the overall output of a reactor, so make sure to experiment!\\n\\nSome overall tips:\\n\\nThe taller the reactor, the more fuel it can hold and burn because there are more fuel rods, meaning more overall power. This also means a higher &cburn rate&r.\\n\\nThe wider the reactor, the more efficient it is, as long as you don't add more fuel rods to the design. This means less consumption overall."]
-	quest.3F9D553C9FA64F2A.title: "Expanding Our Reactors"
 	quest.3FB0F22BEF7FE622.quest_desc: ["One &7Scroll&r, you'll need applied to get &8&lReplica&r is the &7Scroll of Damage Exchange&r. \\n\\nTo get it do the Ritual of Damage Exchange: with 1 Powdered Iron and 2 &aPowdered Emeralds&r."]
 	quest.3FB0F22BEF7FE622.title: "&7Scroll of Damage Exchange"
 	quest.3FBCBBEBB78B83FC.quest_desc: ["Нарешті створюємо &5Потяг&r! \\n\\nУ нас вже мають бути &5Богі&r з квесту &5Залізнична станція&r, і неважливо, якого вони дизайну. \\n\\nТепер можна розміщувати блоки на &5Богі&r за допомогою &aСуперклею&r. Які саме блоки — не має значення, майже будь-який блок, який можна пересунути, можна &aсклеїти&r! \\n\\nОсь тут і починається творчість: зроби потяг гарним! Заглянь у Artwork-Builds Showoff на Discord, щоб побачити приклади. \\n\\nНайважливіший блок для нашого &5Потяга&r — це &5Керування потягом&r. Без нього потяг не поїде! \\n\\nМожна також додати &5Сидіння&r для &5Машиністів&r (про це далі) або навіть для себе! \\n\\nКоли все готово, натискай \"Зібрати потяг\" — або твій &5Потяг&r буде створено, або гра підкаже, що не так!"]
@@ -4091,8 +4054,6 @@
 		"{image:atm:textures/questpics/pneumaticcraft/smart_chest_ui.png width:200 height:100 align:center}"
 	]
 	quest.440B1E1D4951F808.quest_subtitle: "The Nerds of Chests"
-	quest.4415C9F8DA2D7E68.quest_desc: ["With Cyanite, we can create the heart of the Turbine, the &9Turbine Controller&r.\\n\\nTurbines are multi-block structures, just like Reactors! They input vapors like &7Steam&r made by &dActively Cooled&r Reactors to create TONS of power! We'll need a few other pieces to be able to build our first one.\\n\\nNote: Basic Turbine parts can only be used to build a max size Turbine of 5x5x10. To build a bigger Turbine, you must use &aReinforced Turbine Parts&r."]
-	quest.4415C9F8DA2D7E68.title: "Making Turbines"
 	quest.441C0659ED28D935.quest_desc: ["Tier 1 Glyphs require 3 levels of experience to be made."]
 	quest.441F37A95AB66E6B.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
 	quest.442B1A1900BADAFC.quest_desc: ["Some Machines in &8&lIE&r aren't Multiblocks, rather they are single-blocked! \\n\\nDon't think that, just because they are made with 1 Block that, they aren't important though! "]
@@ -4267,9 +4228,6 @@
 	]
 	quest.47358ADC1470C82A.quest_subtitle: "Get Ready for a Trip"
 	quest.47358ADC1470C82A.title: "&cDemon Fruit"
-	quest.4745152F6FF242B3.quest_desc: ["When the reactor burns up fuel, it creates &9waste&r or a &dReactant&r that you'll also want to extract. That is what the other Solid Access Port is for! Make sure to set it to output, then pipe it into some type of storage."]
-	quest.4745152F6FF242B3.quest_subtitle: "Waste Not Want Not or something...."
-	quest.4745152F6FF242B3.title: "Dealing with Waste"
 	quest.4745488579AAF603.quest_subtitle: "&f5.8 &cшкоди"
 	quest.475E1B94A61B9EB0.quest_desc: ["Як і MK1, цей модуль тягне предмети! Але не лише з сусідніх інвентарів, а з будь-яких поруч!"]
 	quest.475E307844E3AF7F.quest_desc: [
@@ -4279,9 +4237,6 @@
 	quest.475E307844E3AF7F.title: "Boilers"
 	quest.47656073894224AF.quest_desc: ["Yes, it is just like the ones on giant Battleships! \\n\\nThe &5&lRailgun&r is a special Gun. For 1. it uses special Ammo, not Cartridges like the Revolver uses 2. it uses &cEnergy&r and needs to charge before shooting. \\n\\nThe Ammo it uses is &eItems&r from your Inventory: &7Aluminum&r, &7Iron&r, and &8Steel Rods&r, &0Graphite Electrodes&r, Sawblades, Enderpearls, Tridents, Blaze Rods, and End Rods. \\n\\nIt'll take whatever is in your Inventory, to change what it Shoots, Hold Shift and Scroll. \\n\\nNext, it needs &cEnergy&r within it to Shoot, to charge it we can use any &cItem Charger&r, including the one added by &8&lImmersive Engineering&r! \\n\\nOnce we have all this, Hold Right Click until the Railgun gets to Level 99, then release! \\n\\nThe &5&lRailgun's&r Upgrades are: Precision Scope and Heatsinks. \\n\\nIt can hold 2 Upgrades, well that makes sense it can't use anymore than that!"]
 	quest.47656073894224AF.title: "&5&lRailgun"
-	quest.476755275B948A5F.quest_desc: ["Reactors can also be used to heat up &bcoolants&r like water to create &bvapor&r, like &bSteam&r.\\n\\nTo do this, you'll need to build a reinforced reactor. This is built in the same way that you built your 3x3x3 reactor, but all of the parts will need to be &aReinforced Reactor Parts&r instead. I'd also suggest on it being bigger than a 3x3x3.\\n\\nTo input a coolant, you'll need a &9Forge Fluid Port&r. This will port in any fluids like Water into the reactor. This will also be used to export the vapor created in the reactor.\\n\\nIf you want, you can create a &aMekanism Fluid Port&r to convert the fluid Steam into the Mekanism gas Steam instead."]
-	quest.476755275B948A5F.quest_subtitle: "To Make Steam!!"
-	quest.476755275B948A5F.title: "Building An Actively Cooled Reactor"
 	quest.476C7317510198D9.quest_desc: ["Оце весело! Любиш кидати &eпредмети&r? Прямо кидати! \\n\\nТоді &eзважений підкидач&r — для тебе! \\n\\nСпочатку затисни Shift і клацни правою по блоку з &eпідкидачем&r, щоб задати ціль. Ціль має бути на лінії польоту &eпідкидача&r. \\n\\nКоли ціль задана і підкидач розміщено, подай &dсилу обертання&r для зарядки! Коли &eпредмет&r покладено на &eпідкидач&r — він його підкине! \\nМожна утримувати на деяких сторонах, щоб змінити розмір стека для підкидання &eпредметів&r."]
 	quest.476C7317510198D9.title: "&eЗважений підкидач"
 	quest.4773421DC70009AB.quest_desc: [
@@ -4461,16 +4416,6 @@
 	]
 	quest.4AD4FDF70B9BFCC9.quest_desc: ["Використання жетонів на Жертовному Столі покращує їх. Покращені жетони потрібні для складніших рецептів майстрування."]
 	quest.4AD4FDF70B9BFCC9.title: "Покращені жетони"
-	quest.4AD8363D7359A072.quest_desc: [
-		"We're going to build the smallest passive reactor possible, the &93x3x3&r. The requirements for the quest are the exact amounts for what you'll need to build one.\\n\\nTo build this, you start by building a 3x3x3 frame made out of Casings. In the middle of the bottom face, you can just use another Reactor Casing. You'll want each outer wall to have a &9reactor component&r, like an Active Power Tap or Solid Access Port."
-		"{@pagebreak}"
-		"Every reactor you build will require exactly 1 &6Reactor Controller&r, which is usually put in the middle of the front wall. Next, we'll place 1 &aFuel Rod&r in the center of the multiblock, and 1 &eControl Rod&r above it on the top face.\\n\\nYou will need a way to input and output waste, which is done by using &9Reactor Solid Access Ports&r. For this build, place one on the left side and one on the right.\\n\\nTo extract power, we'll place the &cActive Power Tap&r on the middle of the back wall. Once placed, the reactor should complete! You can now right click the Controller to open up the interface and turn it on!\\n\\nNote: The biggest reactor you can make using &aBasic Reactor Parts&r is 5x5x5. To build a larger reactor, you will need &eReinforced Reactor Parts&r."
-		"{@pagebreak}"
-		"This is what a 3x3x3 reactor will look like:\\n"
-		"{image:atm:textures/questpics/extremereactors/3x3sample.png width:150 height:150 align:1}"
-	]
-	quest.4AD8363D7359A072.quest_subtitle: "Learning the Basics"
-	quest.4AD8363D7359A072.title: "&dOur First Reactor"
 	quest.4AE8D8826F894EC7.quest_desc: ["&l&5Domun Ornamentum&r is sort of like &l&6Framed Blocks&r and &l&bChipped&r put together! \\n\\nUsing the Architects Cutter we can make tons of different Shapes and Variations of Blocks. \\n\\nWhen making a Block first choose which Group: Doors, Lights, ETC. \\nThen, choose a Variant. \\nAfter that, we need to add our Blocks we want it made of! Some Blocks will need two different Blocks of choice while others only take one."]
 	quest.4AE8D8826F894EC7.title: "&l&5Domun Ornamentum&r"
 	quest.4AEB4BF7624ABA0F.quest_subtitle: "Firecracker + Soul Tree"
@@ -4509,8 +4454,6 @@
 	quest.4B9C54DA5CB6D5C9.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_host.png width:100 height:150 align:center}"]
 	quest.4B9C54DA5CB6D5C9.quest_subtitle: "Trail Ruins"
 	quest.4B9C54DA5CB6D5C9.title: "Host Armor Trim"
-	quest.4B9E9497E44D0096.quest_desc: ["To build a reactor, you'll need to start by making &6Reactor Casings&r.\\n\\nThese make up the frame and walls of your reactor, although the walls can be replaced by &9Reactor Glass&r if you'd like to see inside of your reactor.\\n\\nFor future reference, when a part says \"Basic\", this means that it can only be used with other basic parts. The Basic parts can also only be used to build smaller reactors, as it has a certain size limit. Keep this in mind!"]
-	quest.4B9E9497E44D0096.title: "Reactor Building Components"
 	quest.4BA2F4AC2A08C294.quest_desc: [
 		"What's that? It's only the hardest and most expensive Multiblock in &8&lImmersive Engineering&r. The &c&lExcavator&r! \\n\\nThis giant behemoth will automatically collect Ores and Blocks from the Ground. \\n\\nThe Items it picks up will be &6Output&r from a Port in the Back of it. If there's no Inventory next to it, it will dispense the Items. \\n\\nThis is also a super &cEnergy&r hungry Machine, you'll need to use the Energy Ports on the Left Side of it to feed it!"
 		"{@pagebreak}"
@@ -4766,8 +4709,6 @@
 	quest.4EB7245727EE1EF9.quest_subtitle: "Рівень: &63"
 	quest.4EBED8ABC8C863A4.title: "&aRank 3&r: Even More &cBlood"
 	quest.4ED29ACF4A699E1B.quest_subtitle: "Ще краще"
-	quest.4ED36AA3766E842B.quest_desc: ["Instead of building the smallest Turbine at this point, it's better to build a Turbine based off of the design of your &9Reactor&r.\\n\\nFor starters, you want to build a Turbine that can handle the &9Vapor Production Rate&r of your reactor. To get the most power out of it, it'll need to maintain either 900RPM or 1800RPM as well. This takes a lot of experimenting with different coils, # of blades, and overall size of the Turbine!\\n\\nNote: To complete this quest, you'll need to create a &dTask Screen&r of any size. Once placed, you can right-click the screen and select this quest as the requirement, then output power into the task screen block to fill it up and complete the quest."]
-	quest.4ED36AA3766E842B.title: "&dThe Turbine"
 	quest.4EDD96EB60EF5814.quest_desc: ["Якщо вагаєтесь, чи варто робити це покращення — так, варто.\\n\\n&e&l&oРозширені сонячні панелі&r займають більше місця і дорогі у майструванні, але виробляють набагато більше &aЕнергії&r. \\n\\nПрацюють так само, як звичайні &e&lСонячні генератори&r: &eВдень&f і з доступом до &bНеба&r. \\n\\nМожуть зберігати 100kFE! \\n\\nЇх можна ставити на &6&lТермічні випарні установки&r для додаткового &6Тепла&r."]
 	quest.4EDD96EB60EF5814.quest_subtitle: "Виробляє близько 480FE/т"
 	quest.4EDD96EB60EF5814.title: "&l&e&oРозширена сонячна панель"
@@ -4837,9 +4778,6 @@
 	quest.4FA156C383C9C438.quest_subtitle: "Mini Dinos!"
 	quest.4FA156C383C9C438.title: "&eKoboletons"
 	quest.4FA5192164E4A427.quest_desc: ["Рідина не складається в стоси, як предмети, тому її покращення трохи інше. Все одно переміщує більше, але з іншою швидкістю."]
-	quest.4FA6BEA4E646B742.quest_desc: ["Before we can start building our reactor, we'll need to smelt some Coal or Charcoal to create &9Graphite Ingots&r.\\n\\nGraphite, coupled with Iron, is one of the main materials when making a Reactor."]
-	quest.4FA6BEA4E646B742.quest_subtitle: "Hardened Carbon"
-	quest.4FA6BEA4E646B742.title: "Graphite for Casings"
 	quest.4FA7774D89171BB3.quest_desc: ["Want another pet from &4&lCataclysm&r? Then the Remnant Skull is what you need! \\n\\nIt's a confirmed drop from the &eAncient Remnant&r and when used will spawn a Modern Revenant. \\n\\nThis one is much smaller and nicer than the &eAncient&r one. You can tame it by feeding it a Sniffer Egg then it will act like a dog. \\n\\nAttacking what attacks you or what you attack. It also has 3 modes: follow, wander, and stay. Follow it will... well follow you. Wander will have it walking around a certain area. And stay will have it lay down in one spot. \\n\\nThey have 2700 &4Hearts&r and I've learned you can feed them &eKoboleton Bones&r to heal them! \\n\\nEnjoy your new dino!"]
 	quest.4FA7774D89171BB3.title: "What shall not be named for my crashing reasons"
 	quest.4FBAB3A0FBF8CE2F.quest_desc: [
@@ -4855,8 +4793,6 @@
 	quest.500BEAD94C97DF96.quest_subtitle: "Sonic Bees"
 	quest.501A0AEEC73C0790.quest_desc: ["&6Piglich&r is a Boss added by &6&lAllthemodium&r which lives in the Ancient Pyramid in &l&bThe Other&r. \\n\\nOn death he'll drop 1 of his Hearts! You'll need 9 of them dead to make a Block of it... \\n\\nThankfully there are ways to farm them!"]
 	quest.501A0AEEC73C0790.title: "&6Piglich Heart Block"
-	quest.501C6B7580453410.quest_desc: ["The &aFluidizer&r is a customizable multiblock that has a minimum size of 3x3x3. Just like the other multiblocks, the frame will need to be made out of Casings, while the faces can be made out of Glass."]
-	quest.501C6B7580453410.title: "Fluidizer Construction"
 	quest.50243E5CF1B156ED.quest_desc: ["Щоб отримати &5Плутонієвий пил&r, потрібно зарядити &aУранітові кристали&r, які можна знайти у світі."]
 	quest.50243E5CF1B156ED.quest_subtitle: "Заряджання уранітових кристалів"
 	quest.5030F1D96457202E.quest_subtitle: "European Larch + Spruce"
@@ -5200,15 +5136,11 @@
 	quest.55C4824DAD905512.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
 	quest.55D7CD0FA8F1AE48.quest_desc: ["The reason we're all here, &5Trains&r. The mod is called &l&7RailCraft&r don't act surprised. \\n\\nThere's 2 different main &5Trains&r and 1 special mining &5Train&r. \\n\\nThese &5Trains&r all by themselves can get a little boring, so why not attach &7Carts&r to them! Connecting &7Carts&r with &7Carts&r and with &5Trains&r is called Coupling, and to unconnect them is to Decouple. To Couple &5Trains&r and &7Carts&r use a &4Crowbar&r or a &6Track&r with the Coupling &cTrack Kit&r."]
 	quest.55D7CD0FA8F1AE48.title: "&7&lCarts&r 'N' &5&lTrains&r!"
-	quest.55DCA040C84DCEF3.quest_desc: ["If you want to get your hands on the product the &aFluidizer&r makes, you'll need an &aOutput Port&r on one of the faces.\\n\\nThe &aFluidizer&r will need power to operate, so a &cPower Port&r is required to complete the structure."]
-	quest.55DCA040C84DCEF3.title: "Required Ports"
 	quest.55DCCC4035B8BB2A.quest_subtitle: "Змішайте незерит і платину"
 	quest.55E321EFBE8956DE.quest_desc: ["If you want to be cheap with Fermenting Recipes then Fermentation Starter is perfect for you. \\n\\nVery cheap replacement for other Items in Fermenting."]
 	quest.55E321EFBE8956DE.title: "Easier Fermenting"
 	quest.5608C74936CA9E81.quest_desc: ["The &6Mechanical Arm&r is a very confusing but also very helpful Machine from &6&lCreate&r. Thank God, I don't need to explain how to use them, only how to Craft them! \\n\\nFirst, and simplest is the &8Andesite Alloy&r. That is just 2 &8Andesite Blocks&r and 2 &7Zinc/Iron Nuggets&r. \\n\\nNext, is the &eBrass Plates &fand &eCasing&r. Both obviously require &eBrass&r which is an Alloy made of &6Copper&r and &7Zinc&r! \\n\\nLast, is definitely the most difficult of these, the &ePrecision Mechanism&r. You'll need a whole set up of &6Deployers &fand &eBelts&r to keep moving our &eGold Plate&r to add more Items to it. \\n\\n1st step: is using the &6Deployer&r to add a &dCogwheel&r to our &eGold Plate&r. 2nd: is using similar to add a &dLarge Cogwheel&r to it. 3rd step: has us adding an &7Iron Nugget&r with the &6Deployer&r. \\n\\nWe'll need to repeat this 5 times to hopefully get our &ePrecision Mechanism&r! Yep, there is an 20% you won't get the Item in the end! \\n\\nHey, if you don't like all this work, you can always Craft the &6Large Advanced Motor&r."]
 	quest.5608C74936CA9E81.title: "&6Mechanical Arm"
-	quest.561B5FB009744D2B.quest_desc: ["To get &aInsanite Blocks&r you'll need 8 &aInsanite Ingots&r and 1 &cBlock of Inanite&r. Yes, I know it's confusing with only a single letter difference. \\n\\nTo get &aInsanite Ingots&r you'll need to reprocess &bBenitoite&r with &4Rossinite&r in a Reprocessor. \\n\\n&bBenitoite&r needs to be Mined in &c&lThe Nether&r. \\n\\n&cInanite Blocks&r are made by combining 8 &cInanite Ingots&r with a &cBlock of Netherite&r! &cInanite&r not &aInsanite&r. \\n\\nTo get Inanite Ingots you will need to reprocess &dRidiculite&r with &4Rossinite&r in a Reprocessor. \\n\\n&dRidiculite&r is another chain of recipes that quite frankly I'm tired of looking at!"]
-	quest.561B5FB009744D2B.title: "&aInsanite Blocks"
 	quest.562BD37539EE318E.title: "Рівень: &cПломеніючий"
 	quest.565376084F05ED6E.quest_desc: ["The Dimension known for housing the piglins and blazes and wither skeletons, now houses 2 more bosses to fight!"]
 	quest.565376084F05ED6E.title: "&4Nether&r: Land of 2 bosses"
@@ -5340,8 +5272,6 @@
 	quest.58EC47584C773B82.title: "Magebloom Seed"
 	quest.59036A2741E7A8AA.quest_desc: ["Want to create a Spawn Egg from the spirit you have trapped in that box?\\n\\nThe &9Spirit Reanimator&r does exactly that. Give it a lot of &cBlood&r and an Egg, and of course a &9Box of Eternal Closure&r with the Spirit you want to create the Spawn Egg from, and it will attempt to create the Spawn Egg!\\n\\nNote: Some mobs cannot be used to create Spawn Eggs."]
 	quest.59036A2741E7A8AA.title: "&aCreating &9Spawn Eggs"
-	quest.5914D015D8543875.quest_desc: ["The &aFluidizer&r can operate in one of 3 modes: Solid to Fluid, Combining 2 Solids into a Fluid, or combining 2 Fluids into a new Fluid. This all depends on the type of &aInjectors&r you use for the multiblock.\\n\\nFor example, if you want to convert &dBlutonium&r into a fluid, you can use 1 &aSolid Injector&r.\\n\\nIf you want to combine two solids together into something new, you'll build the multiblock with 2 &aSolid Injectors&r.\\n\\nIf you want to combine two fluids, you'll use 2 &9Fluid Injectors&r.\\n\\nThis might seem confusing, but is important for progression. For example, you'll want to convert Magentite into a fluid in the Fluidizer first, then send it to a &aReprocessor&r with Ludicrite to create Ridiculite."]
-	quest.5914D015D8543875.title: "Operational Modes"
 	quest.591E6964ABCC638C.quest_desc: ["&eConveyor Belts&r are how we can move &eItems&r (and some Entities). \\n\\nWhen &eItems&r are dropped onto &eBelts&r they will hold them and move them. These can then be moved into different Inventories, if we want to extract from Inventories we'll need a special type of &eBelt&r! \\n\\nThe way you place your &eBelt&r will determine where it moves, this can also be changed with the &6Engineer's Hammer&r! \\nThey need to be placed on Blocks but funny enough don't need Blocks below to keep standing and working!"]
 	quest.591E6964ABCC638C.quest_subtitle: "and some Entities!"
 	quest.591E6964ABCC638C.title: "Moving &eItems&r"
@@ -5403,8 +5333,6 @@
 		"Intrinsic Ability:"
 		"- Lava Ability"
 	]
-	quest.5A615BB74A5CD332.quest_desc: ["Using the &aReprocessor&r, we can combine everything we've made so far to make a few new ingots.\\n\\nNote: You might need a &9Fluidizer&r to complete this step!"]
-	quest.5A615BB74A5CD332.title: "Ludicrite  Ridiculite"
 	quest.5A6670364ADE0858.quest_subtitle: "&f29 &cшкоди"
 	quest.5A6831E0BD2F6AB5.quest_desc: ["You'll need a lotta &8Dark Gems&r!"]
 	quest.5A6831E0BD2F6AB5.title: "2 &4Piercing Vengeance Focuses"
@@ -5449,8 +5377,6 @@
 	quest.5ACE97EE75813006.title: "The Basics of Rituals"
 	quest.5AD09CCEEDC0B50F.quest_desc: ["Now these are super helpful, you should definitely check them out! \\n\\nThe actual Light Source is the Feral Flare Lantern. It will place invisible Light Sources around 20 Blocks or more around it. \\n\\nThe Mega Torch is different: it doesn't emit Light but it does Block all Hostile Mob spawns with 64 Blocks of it! Useful for those using Night Vision. \\n\\nThe Dread Lamp does the opposite, it blocks Passive Mob spawns in the same area."]
 	quest.5AD09CCEEDC0B50F.title: "&l&eTorchmaster&r"
-	quest.5AD80D3242DD3F60.quest_desc: ["One of the hardest materials to get in the mod!\\n\\nThis is also used to create the &6ATM Star&r!"]
-	quest.5AD80D3242DD3F60.title: "&dInsanite Block"
 	quest.5AE80FF518B1BBA6.quest_desc: [
 		"Tired of lugging around Chalks, Candles, Skulls, and Crystals? Just make a Ritual Satchel!"
 		""
@@ -6182,11 +6108,6 @@
 	quest.67A587F4BAD76C70.quest_desc: ["The most basic &eSpellbook&r, which also makes it the cheapest! \\n\\nIt can only hold a total of 5 &3Spells&r."]
 	quest.67A587F4BAD76C70.title: "Flimsy Journal"
 	quest.67AA59BD340FEC62.quest_subtitle: "Рівень: &63"
-	quest.67AFCBCE7AAC3089.quest_desc: [
-		"To get a Turbine spinning, we'll need these &crequired&r components:\\n\\n- &9Rotor Bearings&r are placed at one end of the shaft of the turbine. This can be on any face, but dictates where the shaft extrude from. This is typically placed in the center of the bottom face.\\n\\n- &eRotor Shafts&r extend from one Rotor Bearing to the opposite side of the turbine, all the way to a single Turbine Housing block, creating the shaft for the Turbine.\\n\\n- &9Rotor Blades&r make the rotor spin. These are placed onto the Rotor Shafts and can be multiple blocks in length. Each Blade can handle a certain amount of vapor, and determines how many are needed based on your reactor's production rates.\\n\\nHere is an example of a Vertical Shaft setup for a Turbine, with the Turbine Coil of Lead on the top.\\n"
-		"{image:atm:textures/questpics/extremereactors/maxbasicturbine.png width:100 height:150 align:1}"
-	]
-	quest.67AFCBCE7AAC3089.title: "Creating The Turbine Shaft"
 	quest.67B87570C340C243.title: "Armor Upgrades"
 	quest.67C76EDD4BCCFF3F.quest_desc: ["Through &bStrigeor's Higher Binding&r we can make an &bEmpty Soul Gem&r. \\n\\nThese can be used to transport Mobs safely, or make the &d&lDragon Soul&r. \\n\\nPersonally I think we should do both!"]
 	quest.67C76EDD4BCCFF3F.title: "&bEmpty Soul Gem"
@@ -6291,16 +6212,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_magrovehut.png width:200 height:100 align:center}"
 	]
 	quest.6963EC8A71D66AE3.title: "&2Mangrove Hut"
-	quest.69642A3618E86DED.quest_desc: [
-		"To build the frame for the &aReprocessor&r, you'll need a lot of Casings. This also means a lot of Cyanite.\\n\\nStart by building a hollow 3 block wide, 3 block deep, and 7 block tall structure. This is the frame.\\n\\nIf done right, you'll have an empty spot in the middle of the bottom and top face. For the vertical faces, you can either use &aReprocessor Glass&r or one of the required &aReprocessor&r parts like the Power Port, Controller, etc.\\n\\nIf you'd like to see an image of what the frame will look like, check out the next page!"
-		"{@pagebreak}"
-		"The frame of the Reprocessor multiblock.\\n"
-		"{image:atm:textures/questpics/extremereactors/reprocessorframe.png width:100 height:175 align:1}"
-		"{@pagebreak}"
-		"A fully built Reprocessor:\\n"
-		"{image:atm:textures/questpics/extremereactors/reprocessorfull.png width:100 height:150 align:1}"
-	]
-	quest.69642A3618E86DED.title: "Building The Frame"
 	quest.696E063016CAD1B9.quest_desc: ["Додає інтерфейси для верстаків Chipped у ваш ранець."]
 	quest.69763C2E2F454A73.quest_desc: ["&c&lFire&r is obviously related to &cFire&r. Most of the Scrolls are with using &cFire&r to burn and hurt things. \\n\\n&c&lFire's&r Focus Material is &cBlaze Rods&r. You can craft &cFire Runes&r or get them from killing the &c&lPyromancer&r. \\n\\nIts &cScrolls&r are &cLight Red&r with &8Grey&r text."]
 	quest.69763C2E2F454A73.title: "&c&lFire"
@@ -6379,8 +6290,6 @@
 	]
 	quest.6AD061C4331BE1F8.quest_desc: ["&4Mahou&r is the life source of everything &4&lMahou Tsukai&r. You'll need to increase it and have tons to use &eSpells&r and make Weapons. \\n\\nWhen you use &4Mahou&r your limit goes up. \\nAn easy way of spending &4Mahou&r is using Attuned &aEmerald&r or &bDiamond&r to store more &4Mahou&r. \\n\\nOnce you have a high enough &4Mahou&r you can try these &eSpells&r..."]
 	quest.6AD061C4331BE1F8.title: "How to grow your &4Mahou&r"
-	quest.6ADDFD55AD0DF7D4.quest_desc: ["Combining &9Ridiculite Ingots&r with &cRossinite&r in a &aReprocessor&r will create &dInanite Ingots&r.\\n\\nWe can now use these to make a block of &dInanite&r."]
-	quest.6ADDFD55AD0DF7D4.title: "Inanite"
 	quest.6AE0A69DB3CDBCAA.quest_subtitle: "Sweet Crabapple + Flowering Azalea"
 	quest.6B00D5DBB3552F15.quest_desc: [
 		"Tangled are enemies that spawn within the Cursed Garden. \\n\\nThey have 10 Hearts and will attack by smacking you. If you get hit, you'll get a small amount of poison. \\n\\nOn death they will drop Vines and Bones but also will spawn a Tangled Skull! \\n\\nTangled Skulls act similar to Vexes, they will fly around through blocks and hit you. They only have 5 Hearts and on death will give you them as an Item."
@@ -7041,8 +6950,6 @@
 	quest.757B14D08A9A03C4.title: "Configurations"
 	quest.7580037DB8ADEB3C.quest_desc: ["Мяу-мяу, я — корова..."]
 	quest.7580037DB8ADEB3C.quest_subtitle: "Рівень: &a2"
-	quest.75AD0CEBC1335915.quest_desc: ["The &dReactor Controller&r is the heart of the reactor. When a reactor is formed, you can right-click the terminal to open up the reactor interface.\\n\\nDepending on if it is a &9Passively Cooled&r or an &eActively Cooled&r reactor, the interface will change. Passively Cooled reactors are used to produce power directly by burning fuel. Actively Cooled Reactors use the heat created to vaporize the coolant, which is then sent into a Turbine to create power.\\n\\nIn the interface of a passive reactor, you can see and toggle the status and waste ejection. You'll also see the temps, how much FE/t the reactor is producing, and how much fuel the reactor is burning per tick."]
-	quest.75AD0CEBC1335915.quest_subtitle: "The Heart of the Reactor"
 	quest.75B14A09FE39EDDA.quest_desc: ["Любиш, коли твої &aпристрої&r рухаються лише по прямій? Тоді &aпортальний візок&r — саме для тебе! \\n\\nРозмісти &aпортальні вали&r у лінію, куди має їхати &aпристрій&r, і подай &dсилу обертання&r. \\n\\nПотім постав &aпортальний візок&r зверху на &aшасі &fта &aвал&r — і він поїде разом із ними. \\n\\nМожна &aсклеїти&r блоки та &6механізми&r зверху на &aпортальний візок&r, щоб вони теж рухалися! \\n\\n&aПортальні вали&r можна зупинити, подавши &4редстоун&r. До речі, помітив, що вони схожі на ті стовпи у перукарнях?"]
 	quest.75B14A09FE39EDDA.quest_subtitle: "Перукарські стовпи"
 	quest.75B14A09FE39EDDA.title: "&aПортальний візок"
@@ -7136,10 +7043,6 @@
 	quest.7749703A10B78AB1.title: "&8Пояс потопельника"
 	quest.775AB10F8196F27B.quest_desc: ["The &4Eye of Mech&r will take you to the &4Ancient Factory&r to fight &4&lThe Harbinger&r."]
 	quest.775AB10F8196F27B.title: "&4Eye of Mech&r"
-	quest.775D176081DD75F5.quest_desc: [
-		"Right-clicking on a Turbine Controller when it is fully built will show you the Turbine Interface.\\n\\nHere, you can see all of the stats for the Turbine. Hovering over each will tell you more info about each one.\\n\\nOn the bottom left, you'll have 2 arrows to control the &9Flow Rate&r. This controls how much heated vapor is pumped into the Turbine. To know how much you should set this to, check your reactor's &dVapor Production Rate&r as a starting point. "
-		"{image:atm:textures/questpics/extremereactors/turbineui.png width:200 height:150 align:1}"
-	]
 	quest.7766E66A14643F4D.quest_desc: ["&6Awakening&r is a relatively new addition to &2&lMystical Agriculture&r. Through the &6Awakening Ritual&r you can make &6Awakened Essence&r. \\n\\nThen you can combine those with Ingots to get this Block!"]
 	quest.7766E66A14643F4D.title: "&6Awakened Supremium Ingot Block"
 	quest.7770F0D62457096D.quest_desc: ["Although these quests won't go over Drones, they are amazing! Look into using them if you want to."]
@@ -7414,8 +7317,6 @@
 	quest.7B40A9DAA119DE59.title: "Menril Bee"
 	quest.7B447E986493AD6B.quest_desc: ["&7Creosote Oil&r is a byproduct of the &lCoke Oven&r. \\n\\nIts main use will be for making Treated Wood, an essential Building Block of &8&lIE&r. \\n\\nYou will also need it for a different Fluid later, we'll worry about it when we get there."]
 	quest.7B447E986493AD6B.title: "&7Creosote Oil"
-	quest.7B4AAC741F0A6073.quest_desc: ["Every reactor needs &9Reactor Control Rods&r and &9Fuel Rods&r. These control how fuel is inserted into the reactor.\\n\\nThe Control Rods are placed on the top face of the reactor. You can also have more than one per reactor, but you must have at least 1. Typically, the more you have, the more fuel the reactor can use and burn. That can mean more overall power, but at the cost of higher burn rates, depending on the setup of your reactor.\\n\\nFor every Control Rod, you'll need enough Fuel Rods to extend to the base of the reactor. For example, if your reactor is 5 blocks tall, you'll need 3 Fuel Rods extending from each Control Rod.\\n\\nIf you right-click on a Control Rod, you can control how much fuel is burned in the reactor by inserting or retracting the fuel rods. The further that you extend the rods, the less fuel that will be burned."]
-	quest.7B4AAC741F0A6073.title: "Reactor Control Rods"
 	quest.7B4AF35313D7D779.quest_subtitle: "Tier: &64"
 	quest.7B4AF35313D7D779.title: "&6Supreme Machine Frame"
 	quest.7B524DAD8A33BF85.quest_desc: ["Need more blood from your enemies? Of course you do!\\n\\nThe &dVein Sword&r allows you to collect more blood, as well as more drops with Looting attached to it!"]
@@ -7466,11 +7367,6 @@
 	quest.7C3F65B5DAC7E57B.quest_desc: ["&dТіньова Глефа&r — це радше зброя, ніж &6реліквія&r. Перша здібність — кидати одну &dглефу&r. Після удару по мобу вона відскакує до інших, а іноді повертається до вас. Її можна покращити для більшої шкоди, кількості відскоків і швидшої перезарядки. \\n \\nДруга здібність використовує всі заряди, щоб випустити величезну &dпилу&r! Дуже круто, раджу спробувати!"]
 	quest.7C3F65B5DAC7E57B.quest_subtitle: "Знаходиться у Містах Енду та Кораблях Енду"
 	quest.7C3F65B5DAC7E57B.title: "&dТіньова глефа"
-	quest.7C4D8AA107780795.quest_desc: ["By using the &aFluidizer&r, we can combine &dBlutonium&r with &eYellorium&r to make &2Verderium.\\n\\nWhen used as fuel in a reactor, &2Verderium&r produces &cRossinite&r as a reactant. We need this!\\n\\nTo use &2Verderium&r as a fuel, you'll need to make &cFuel Injection Ports&r for your reactor.\\n\\nNote: You might need to empty out the fuel currently in your reactor, or make a new reactor for this purpose. "]
-	quest.7C4D8AA107780795.title: "Rossinite"
-	quest.7C4E4793DA887DE4.quest_desc: ["Based off of the original mod &eBig Reactors&r, &aExtreme Reactors&r allows you to build customizable multiblock Reactors!\\n\\nThe main element is of course, Uranium. You'll need this and a lot of coal and iron to get building.\\n\\nIf you're ever lost along the way, refer to &aThe Extreme Book&r for help! "]
-	quest.7C4E4793DA887DE4.quest_subtitle: "It's not edible... trust me"
-	quest.7C4E4793DA887DE4.title: "Welcome to &9Extreme Reactors&r!"
 	quest.7C687DCF71D77761.quest_desc: ["&c&lРозширений рівень&r — це покращення для &a&lБазового&r. \\n\\n&c&lРозширені&r машини зберігають більше &eПредметів&f, швидше переміщують &eПредмети&r і мають більше слотів, ніж &a&lБазовий рівень&r. \\n\\n&c&lРозширені&r майструються з &cВлитих сплавів&f, &cРозширених схем управління&f і зазвичай &7Осмію&r! \\n\\n&cРозширені схеми управління&r — це 2 &cВлиті сплави&r та &aБазова схема управління&r."]
 	quest.7C687DCF71D77761.title: "&c&lРозширений рівень"
 	quest.7C758209D06ED0E3.quest_desc: ["By combining an &4Infused Hellshelf&r with some &eGlowstone&r we can make &4Glowing Hellshelves&r! \\n\\nThese have the same &aEterna&r and &cQuanta&r, but give &53% Arcana&r. \\n\\nThis will be helpful in later &d&lInfusions&r, like if we wish to use 12 of them to &d&lInfuse&r a &9Dormant Deepshelf&f into a &9Deepshelf&r!"]
@@ -7548,12 +7444,6 @@
 	quest.7DE2154159D273C3.title: "&3Вібранієві обладунки"
 	quest.7DFF18CFEB0B8DBE.quest_desc: ["Варто почати вирощувати &aІнферій&r якомога раніше!\\n\\nХоча це не обов'язково для вирощування цього насіння, ви також можете створити &eЕсенцієву ріллю&r, яка пришвидшить ріст насіння (особливо Інферію). Однак певне насіння вимагатиме певної ріллі."]
 	quest.7DFF18CFEB0B8DBE.title: "&aІнферієва рілля"
-	quest.7E07C5A6FA6B6B1F.quest_desc: [
-		"Once you've built a fully functional &aReprocessor&r, you can pump in power, water, and &9Cyanite&r to create &dBlutonium&r."
-		""
-		"This can be used as a fuel for your reactor, and creates its own waste called &9Magentite&r. "
-	]
-	quest.7E07C5A6FA6B6B1F.title: "Blutonium"
 	quest.7E13007340A818C5.quest_desc: ["This is a Tier 1 Pillar Cap for the Starlight Charger."]
 	quest.7E13007340A818C5.title: "Tier 1 Starlight Charger Pillar Cap"
 	quest.7E39FB9F3E973009.title: "Ether Gas"
@@ -7826,10 +7716,8 @@
 	task.26CDA4EADF919D5C.title: "Генератори"
 	task.2725700B5EA1CD75.title: "Shears"
 	task.27BABC4910038807.title: "Vanilla Stones"
-	task.27D8027E1B88F02A.title: "AllRightsReserved"
 	task.27DF6EE4B85F1792.title: "AllTheOres Blocks"
 	task.285A53DB9D54595D.title: "Колоди"
-	task.2905C4386A407A1E.title: "The Turbine Interface"
 	task.293B86458729C26E.title: "AllRightsReserved"
 	task.298EA976A7627731.title: "Знайдіть Стародавнє місто"
 	task.299DE26FF7293F34.title: "Electrum Comb"
@@ -7954,7 +7842,6 @@
 	task.47A1F59A538E3C4B.title: "Будівельні ґаджети"
 	task.47BAD4AA76F9CF82.title: "Silver Comb"
 	task.484375E0BC0F9177.title: "Builds from our friends"
-	task.4851C74261B5FA25.title: "AllRightsReserved"
 	task.485E17B9E80D5DFF.title: "Кайла Occultism"
 	task.4892144C32DCEB55.title: "Painted Planks"
 	task.48A30B08A090BD75.title: "Гайкові ключі"

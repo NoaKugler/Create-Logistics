@@ -154,8 +154,6 @@
 	quest.160BD0185954C891.title: "&fNinho de Ouro do &cNether"
 	quest.16987C41D4F5BA47.quest_subtitle: "Feito na Fundição de Ligas"
 	quest.16987C41D4F5BA47.title: "&fAbelha de Liga de Cobre"
-	quest.170C31F3BAF050BC.quest_subtitle: "Feito em Reprocessador"
-	quest.170C31F3BAF050BC.title: "&fAbelha de Blutônio"
 	quest.17419401147B5C02.quest_desc: [
 		"Além de atrair abelhas com ninhos, a maioria das abelhas requer &eCruzamento&r ou &9Conversão&r para serem criadas. (Não, isso não é um erro de digitação.)"
 		""
@@ -230,8 +228,6 @@
 	quest.21FDF07571B5DCA7.title: "&fAbelha de Ferricore"
 	quest.2226555D9552236E.quest_subtitle: "Aparece na maioria dos Ninhos de Madeira"
 	quest.2226555D9552236E.title: "&fAbelha Carpinteira Amarela"
-	quest.22647504C37E547C.quest_subtitle: "Alimente uma Abelha Radioativa com um Bloco de Cyanita"
-	quest.22647504C37E547C.title: "&fAbelha de Cianite"
 	quest.22CF5AD56C1BB8D5.quest_subtitle: "Alimente uma Abelha Diamante com um Bloco Escuro"
 	quest.22CF5AD56C1BB8D5.title: "&fAbelha de Gema Escura"
 	quest.23820B0DCEC022D1.quest_subtitle: "Resin + Lumber"
@@ -251,8 +247,6 @@
 	quest.26B3AE1E77A84BCB.title: "&fAbelha de Ósmio do Céu"
 	quest.26B9909717528D5E.quest_subtitle: "Encontrado no Undergarden"
 	quest.26B9909717528D5E.title: "&fAbelha Utérica"
-	quest.26FB7A789981BD3C.quest_subtitle: "Alimente uma Abelha de Carvão com um Bloco de Grafite"
-	quest.26FB7A789981BD3C.title: "&fAbelha de Grafite"
 	quest.28AE3B536D23E138.quest_subtitle: "Fabricação por Infusão"
 	quest.2982D38BD5EE6349.quest_desc: ["Você pode encontrar essas abelhas circulando pelas Florestas Distorcidas. O seu ninho também pode ser obtido ao cultivar Fungos Distorcidos, com uma chance de 2%."]
 	quest.28AE3B536D23E138.title: "&fAbelha de Inferium"
@@ -277,8 +271,6 @@
 	quest.2BE538246C672689.quest_desc: ["Usando uma fundição, despeje &#9332D9Unobtainium Derretido&r sobre um &#F2EB2EOvo de Geração de Abelha de Vibranium&r."]
 	quest.2BE538246C672689.quest_subtitle: "Fundindo ovos de montão!"
 	quest.2BE538246C672689.title: "&fAbelha de &dUnobtainium"
-	quest.2C29683DA28A8D47.quest_subtitle: "Feito no Reprocessador"
-	quest.2C29683DA28A8D47.title: "&fAbelha de Insanite"
 	quest.2CA3707BEE2E3C0D.quest_desc: ["Alimente uma &bAbelha de Diamante&r com um &8Bloco de Netherita&r"]
 	quest.2CA3707BEE2E3C0D.quest_subtitle: "Ancestral mas com uma grande utilidade!"
 	quest.2CA3707BEE2E3C0D.title: "&fAbelha &8Ancestral"
@@ -335,8 +327,6 @@
 	quest.35EAB77C195E594E.title: "&fAbelha de Ametista"
 	quest.35FE9C3395491433.quest_subtitle: "Pressurize o Ovo de Geração de Abelha de Ferro"
 	quest.35FE9C3395491433.title: "Abelha de Ferro Comprimido"
-	quest.36541A2179A7E76B.quest_subtitle: "Alimente a Abelha de Blaze com Minério de Benitoíta"
-	quest.36541A2179A7E76B.title: "&fAbelha de Benitoíte"
 	quest.369D3AF332181DA8.quest_desc: ["O Ninho de Pedra pode ser colocado em qualquer bioma do Mundo Superior para atrair uma Abelha Pedreira ou uma Abelha Escavadora."]
 	quest.369D3AF332181DA8.quest_subtitle: "Atrai Abelhas em qualquer Bioma do Mundo Superior"
 	quest.369D3AF332181DA8.title: "&fNinho de &7Pedra"
@@ -348,8 +338,6 @@
 	quest.37367101B3DAA70F.quest_desc: ["A Abelha Mineradora Cinzenta é gerada a partir de um Ninho de Terra, Cascalho ou Areia."]
 	quest.37367101B3DAA70F.quest_subtitle: "Gerada a partir de um Ninho de Terra"
 	quest.37367101B3DAA70F.title: "&fAbelha Mineradora Cinzenta"
-	quest.379B33D0BCBC47AA.quest_subtitle: "Feito no Reprocessador"
-	quest.379B33D0BCBC47AA.title: "&fAbelha de Magentite"
 	quest.37CD9BF281903F56.quest_subtitle: "Alimente uma Abelha de Cogumelo com um Cogumelo Vermelho"
 	quest.37CD9BF281903F56.title: "&fAbelha de Cogumelo Vermelho"
 	quest.38622692756F1F27.quest_subtitle: "Cristalina + Ender"
@@ -374,8 +362,6 @@
 	quest.3D63868AC4393EBC.title: "&fAbelha de Experiência"
 	quest.3D7480E4F9063E93.quest_subtitle: "Madeira + Suor"
 	quest.3D7480E4F9063E93.title: "&fAbelha Fazendeira"
-	quest.3DA5F622E3266AE5.quest_subtitle: "Feito no Reprocessador"
-	quest.3DA5F622E3266AE5.title: "&fAbelha de Ridiculite"
 	quest.3DB5874FA93FDA50.quest_subtitle: "Eletrolise 3 Ovos de Geração de Abelha de Esmeralda em um Ovo de Geração de Abelha de Berílio"
 	quest.3DB5874FA93FDA50.title: "&fAbelha de Berílio"
 	quest.3E301F3EEC8C763A.quest_desc: [
@@ -418,8 +404,6 @@
 	quest.486060882E507CF1.title: "&fAbelha Mineradora de Chocolate"
 	quest.4897C7BB3139C6C6.quest_subtitle: "Lenhador + Fazendeiro"
 	quest.4897C7BB3139C6C6.title: "&fAbelha Fazendeira"
-	quest.49776AC58E535E6A.quest_subtitle: "Feito no Reprocessador"
-	quest.49776AC58E535E6A.title: "&fAbelha de Inanite"
 	quest.4C0302FF4F63B52E.quest_desc: [
 		"Se você quer as abelhas ATM, é preciso muitas &6capturas&r, &6criações&r e &6alimentações&r."
 		""
@@ -490,8 +474,6 @@
 	quest.5CC9CB0911954215.title: "&fNinho de &aCana"
 	quest.5CF2A069A3CC4EF6.quest_subtitle: "Resina + Junco"
 	quest.5CF2A069A3CC4EF6.title: "&fAbelha de Linha"
-	quest.5D71589555637DB0.quest_subtitle: "Alimente uma Abelha Dracônica com Minério de Anglesita"
-	quest.5D71589555637DB0.title: "&fAbelha de Anglesita"
 	quest.5DF26D712B643655.quest_subtitle: "Despeje Latão Derretido sobre um Ovo de Geração de Abelha de Cobre/Zinco"
 	quest.5DF26D712B643655.title: "&fAbelha de Latão"
 	quest.5F080CFA1DC7F435.quest_subtitle: "Invocada usando um Ninho de Areia das Almas no Nether."
@@ -570,9 +552,6 @@
 	quest.6F978C4D561F35EC.title: "&fEngarrafador"
 	quest.70C878DB6AE413B2.quest_subtitle: "Magmatic + Carvão"
 	quest.70C878DB6AE413B2.title: "&fAbelha de Enxofre"
-	quest.70FB4088084018D3.quest_desc: [""]
-	quest.70FB4088084018D3.quest_subtitle: "Feito no Reprocessador"
-	quest.70FB4088084018D3.title: "&fAbelha de Ludicrite"
 	quest.715588642623A8A1.quest_subtitle: "Cristalino + Ferro"
 	quest.715588642623A8A1.title: "&fAbelha de Ferro Enriquecido em Quartzo "
 	quest.71667FFC8011525C.quest_subtitle: "Magmática + Cortadeira de Folhas"
