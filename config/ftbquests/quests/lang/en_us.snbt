@@ -7355,8 +7355,8 @@
 	]
 	quest.55B9B9C3AA01D323.title: "&5Overgrown Flower"
 	quest.55BB4005BB4CA316.title: "Monazite Processing"
-	quest.55BF254B1831359B.quest_desc: ["&5Galadorian Drills&r are the greatest Drills we can attach to our Carts. \\n\\nBecause of its greatness, that also means crafting it will be more difficult... \\nLet's just say you'll need a lot of &3Stabilized Metal&r! Follow the recipes!"]
-	quest.55BF254B1831359B.title: "&5Galadorian Drills"
+	quest.55BF254B1831359B.quest_desc: ["The &5&lOblivion Shard&r needs an &5Unobtainium Pickaxe&r and a &6Portable Drill&r from Create Stuff and Additions."]
+	quest.55BF254B1831359B.title: "&6Drills of Oblivion"
 	quest.55C4824DAD905512.quest_desc: ["This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks.\\n\\nAs all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission.\\n\\nThis quest is intentionally hidden, if you're seeing this, you're in editing mode."]
 	quest.55C6BBC996B51838.quest_desc: [
 		"&#ED9553Bronze Boiler&r converts &9water&r into steam. Steam will act as fuel for your machines to work in the &7&nSteam Age&r."

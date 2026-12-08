@@ -3813,7 +3813,6 @@
 			y: -14.0d
 		}
 		{
-			dependencies: ["309B0B2898893B4E"]
 			hide_dependent_lines: true
 			id: "55BF254B1831359B"
 			rewards: [
@@ -3833,12 +3832,18 @@
 				}
 			]
 			size: 1.25d
-			tasks: [{
-				count: 2L
-				id: "6373147D18B35DCE"
-				item: { count: 1, id: "stevescarts:module_galgadorian_drill" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "6373147D18B35DCE"
+					item: { count: 1, id: "allthemodium:unobtainium_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "2BC9FD823AD5A16D"
+					item: { count: 1, id: "create_sa:portable_drill" }
+					type: "item"
+				}
+			]
 			x: -2.0d
 			y: -12.0d
 		}
@@ -3872,37 +3877,6 @@
 			}]
 			x: -2.5d
 			y: -16.0d
-		}
-		{
-			icon: {
-				id: "stevescarts:module_standard_hull"
-			}
-			id: "309B0B2898893B4E"
-			rewards: [
-				{
-					count: 10
-					id: "435A23A4126CB2B4"
-					item: {
-						count: 1
-						id: "stevescarts:component_stabilized_metal"
-					}
-					type: "item"
-				}
-				{
-					id: "5E9BC570157BA3BD"
-					type: "xp"
-					xp: 100
-				}
-			]
-			shape: "rsquare"
-			size: 2.0d
-			tasks: [{
-				id: "7D87951BDCAF7377"
-				item: { count: 1, id: "stevescarts:component_stabilized_metal" }
-				type: "item"
-			}]
-			x: -3.5d
-			y: -12.0d
 		}
 		{
 			id: "62DDE5B1287BEB36"
