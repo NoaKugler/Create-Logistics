@@ -41,7 +41,6 @@
 	chapter.5C764279146E5E66.title: "Mystical Agriculture"
 	chapter.5D045EF1AB73DF70.title: "Базова енергія"
 	chapter.5E31DF282998B992.title: "PneumaticCraft"
-	chapter.69299302373C4CBC.title: "Integrated Dynamics"
 	chapter.6AEC23C6D526F362.title: "Eternal Starlight"
 	chapter.6AEDA2F9BEB57759.title: "Ars Nouveau"
 	chapter.6B13AF321AC831D1.title: "Age of Oil and Blastproof Plates"
@@ -276,11 +275,6 @@
 	quest.034A9FBCA6D79BB6.quest_desc: ["Для роботи Жниварного пілону потрібна мотика. \\n\\n(Незламні мотики працюватимуть вічно, а ті, що ламаються — доведеться замінювати)."]
 	quest.034DB3C64F24C7B7.quest_desc: ["&6&lAllTheOres&r is a built in-house mod made to help unify ores.\\n\\nWith that comes a ton of very useful decorative blocks!\\n\\n&dFluorite&r and &9Sapphire&r both look very cool!"]
 	quest.034DB3C64F24C7B7.title: "&l&6AllTheOres&r Blocks"
-	quest.034F2CDF0830254B.quest_desc: [
-		"Працює так само, як Імпортер предметів: встановіть &eІмпортер рідин&r на резервуар із рідиною. Далі під'єднайте &eІнтерфейс рідин&r до місця, куди потрібно передати рідину, і з'єднайте все Логічними кабелями. Нарешті, використайте Картку змінної, як і раніше! \\n\\nМоже також перекачувати рідину на максимальній швидкості (Integer Limit). \\n\\nНе забирає та не розміщує джерела рідини у світі — лише переміщує рідину з одного резервуару в інший."
-		"{image:atm:textures/questpics/logistics/id_fluid.png width:200 height:50 align:center}"
-	]
-	quest.034F2CDF0830254B.title: "&eІмпорт рідин"
 	quest.03564837ECB5CC79.quest_desc: ["Another Ritual of course, this one being &2Ihagan's Enthrallment&r. (BTW in order to sacrifice a Horse you need it nearby while doing the ritual) \\n\\nOnce done you will be given a Spawn Egg for a &2Dragon Familiar&r. These can either be used in crafting to get the &6&lATM Star&r, or you can spawn the &2Familiar&r. \\n\\nThis one will follow you around and can be pet by using Shift Right Click on it."]
 	quest.03564837ECB5CC79.title: "&2Dragon Familiar&r Spawn Egg"
 	quest.035C52EF63AD23A7.quest_desc: ["Hence the name of the mod, &lRailCraft&r, and what it revolves around, &5Trains&r, &6Rails&r are pretty important. \\n\\nThe &2Vanilla&r ones work for lots of these but come on we all know they suck. Upgraded ones will need some more special items for their recipes! Craft them! (They might require using machines to make the items so check out that part of the quest!)"]
@@ -295,7 +289,6 @@
 		"{image:atm:textures/questpics/eternal/starlight_river.png width:200 height:100 align:center}"
 	]
 	quest.03B40AB768FC0161.title: "Shimmer River"
-	quest.03C40D6A5D722543.quest_desc: ["Змінні картки потрібні для запуску взаємодій, наприклад, імпорту предметів. Їх вставляють у один зі слотів імпортера. \\n\\nДалі все можна налаштувати через кнопку +. Можна змінити кількість для імпорту, слот предмета, канал — практично все лише цією карткою. \\n\\nЯкщо ви, як і я, просто хочете переміщати предмети без зайвих складнощів — просто вставте картку і, можливо, змініть ліміт на кількість."]
 	quest.03C54B07106091DD.quest_desc: ["&cПризма плавильника&r — мабуть, найпотрібніший предмет з цих ритуалів, адже вона потрібна для &6&lУсемодієвої Зірки&r! \\n\\nПотрібно 4 &cПороху пломеня&r, 2 &8Вугілля&r та &bМістичний кристалічний блок&r. Не забудьте про реліквію &3Елементаріуму&r! \\nЗвісно, головна причина, чому ви хочете &cПризму плавильника&r — це &6&lУсемодієва Зірка&r. Її можна застосувати до інструментів, щоб вони автоматично переплавляли предмети: сировину в злитки, колоди у вугілля, пісок у скло. \\n\\nМожна також використовувати як паливо для печі, але воно не дуже ефективне. Дивно, бо назва натякає на краще!"]
 	quest.03C54B07106091DD.title: "&cПризма плавильника"
 	quest.03DCDFB32CD4BD85.quest_desc: ["&e&lCaliburn&r requires a few things, some already stated in quests, some not yet. \\nFirst, you need the &3Mahou Lake&r and 5000 &4Mahou&r. \\n\\nThen, you'll need an Enchanted &bDiamond Sword&r with &5Smite&r (the higher the level, the better). \\n\\nFinally, throw the &bSword&r into the &3Lake&r and you'll find &e&lCaliburn&r at the bottom of it!"]
@@ -1343,7 +1336,6 @@
 	quest.155A843A562DB7C4.quest_subtitle: "Рівень: &63"
 	quest.156605859D553276.quest_desc: ["Windows, Windows Panes, Winder Shutters, Curtains, Blinds, to even Parapets! \\n\\nI don't even know what that is!"]
 	quest.156605859D553276.title: "&l&bMacaw's Windows&r"
-	quest.1568CBFA09827137.quest_desc: ["Те ж саме, що й Логічний Програматор, але цим можна користуватися будь-де."]
 	quest.156FF8B7B724DC38.quest_desc: ["Додає фільтр для предметів, які перекачуються в ранець або з нього."]
 	quest.15849165CA8C00F9.quest_desc: [
 		"Остання, найпотужніша &6&lКузня&r — а отже, й найдорожча! \\n\\nВам знадобиться 2 &5Темні Зірки Незеру&r, які створюються з 4 &5Обсидіанової сталі&r та Зірки Незеру. \\n\\n2 &dЛуски дракона&r, які випадають із &dДракона Енду&r після його смерті. \\n\\n4 &3Скалкові каталізатори&r, які можна отримати з &3Боронителя&r або видобути з Шовковим дотиком у Темній глибині. \\n\\nІ &2Блок Стелариту&r, який складається з 9 &2Шматків стелариту&r! \\n\\nЦя кузня відкриває ще більше есенцій і рецепти для фінальної стадії гри."
@@ -1748,7 +1740,6 @@
 	quest.1B4ED65C614B102F.title: "&bIgnited Revenant&r"
 	quest.1B5177A774FCEF64.quest_desc: ["Before we start enlisting the help of our Demon friends, we will need to create the most important item needed for Rituals: &aChalk&r.\\n\\nThere are several colors of chalk needed, with higher level Rituals requiring several to activate. To start with, &bWhite Chalk&r is the easiest to get.\\n\\nStart by tossing Otherstone in a furnace, and tossing Otherworld Logs into &dSpiritfire&r. With the items you create, you'll be able to make the Impure White Chalk.\\n\\nTo purify any piece of Chalk, simply throw it into &dSpiritfire&r to cleanse it. Using the Purified Chalk on the ground will draw &mdemonic&r pretty symbols on the ground. These are a pain to remove, unless of course, you make yourself the &aChalk Brush&r. Do it, it's worth it."]
 	quest.1B5177A774FCEF64.title: "Preparing for a Ritual: &eChalk"
-	quest.1B5C86AE05678420.quest_desc: ["Коли ви натискаєте ПКМ на інтерфейсі, відкривається кілька опцій. Ось що вони означають:\\n\\n&lSet Side&r: У верхній частині екрана можна вибрати сторону, з якої інтерфейс буде «працювати». Це корисно для машин із конкретними сторонами для входу/виходу.\\n\\n&lTicks/Operation&r: Якщо інтерфейс налаштований на 10 тіків/операцію, він буде імпортувати/експортувати раз на 10 тіків (0,5 секунди).\\n\\n&lPriority&r: Надсилає предмети до інвентаря з інтерфейсом із вищим пріоритетом.\\n\\n&lItem/Energy Channels&r: Дозволяє розділити вашу систему на кілька каналів. Ви можете передавати предмети чи енергію з різних частин вашої мережі."]
 	quest.1B686954D34A0F23.quest_desc: ["The &bQuartz Wrench&f does what any regular tech mod wrench would do. It rotates blocks and devices along the face you right-click on and dismantles them when right-clicked while sneaking.\\n\\nThis Wrench comes in both Certus Quartz and Nether Quartz varieties."]
 	quest.1B686954D34A0F23.quest_subtitle: "Does exactly what you'd expect"
 	quest.1B686954D34A0F23.title: "Quartz Wrench"
@@ -2223,8 +2214,6 @@
 		"(Може викликати лаги при масовому використанні, але все одно не так сильно, як труби &5&lMekanism&r)."
 	]
 	quest.2329AA0AFBEF1E13.title: "&l&ePipez"
-	quest.232A06C9FF0EE7B2.quest_desc: ["Насіння менрілу можна використати для автоматизації отримання ягід, колод і саджанців менрілу."]
-	quest.232A06C9FF0EE7B2.quest_subtitle: "Автоматизація менрілу"
 	quest.2338E5269CA23C91.quest_desc: ["The &3Netherite Drill Bit&r is the best Drill Bit, it's even better than the Diamond Drill Bit."]
 	quest.2338E5269CA23C91.quest_subtitle: "This is the Best Bit"
 	quest.233C7CAA573D6045.quest_desc: ["Модулі визначають, яку дію виконує роутер.\\n\\nВони можуть змусити ваш роутер витягати предмети зі скринь, класти предмети у скрині або навіть і те, й інше! І ще багато чого!\\n\\nМодулі вставляються безпосередньо в роутер, і можна встановити кілька.\\n\\nФільтри та покращення вставляються у самі модулі."]
@@ -2260,8 +2249,6 @@
 	quest.23AE395433AED3C0.quest_desc: ["The &6&lATM Star&r needs a few Blocks to hold together the different Items, and make its star shape! \\n\\nThe first Blocks are &5Unobtainium&r - &6Allthemodium&r &5Alloy&r &6Blocks&r. You need to use an Enchanting Apparatus from &d&lArs Nouveau&r to make them! To make 28 to be exact. \\n\\nFor 17 X3 Netherstar Blocks you'll need 111,537 Netherstars. (Please I am begging you use &l&bHNN&r just don't spawn and kill 111,537, please!)"]
 	quest.23AE395433AED3C0.title: "&6&lThe Star's&r Casing"
 	quest.23C36E4B5DCEBFDD.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
-	quest.23DE60E57136C207.quest_desc: ["The easiest infinite Energy storage, only needing 4 &3Energy Batteries&r (from &3&lID&r) and a &6&lStar&r! \\n\\nYou'll need to energize them all with... well as much Energy as &2&lMinecraft&r can handle... Quite literally the integer limit!"]
-	quest.23DE60E57136C207.title: "&5&lCreative &3Energy Battery"
 	quest.23FDFA44A162023A.quest_desc: ["The &6Engineer's Workbench&r is a necessary Block needed for many Crafts and Upgrades. \\n\\nWe can use it with &9Blueprints&r to Craft special Items that we can't Craft elsewhere. Put the &9Blueprints&r in the Left Slot, and our &eCrafting Items&r into the Right Slots.\\n\\nOr we can throw our Tools into it, to add Upgrades to them, like the Revolver or Mining Drill! \\n\\nAlso when you add &eItems&r and &9Blueprints&r you can see them on the &6Block&r itself, pretty cool!"]
 	quest.23FDFA44A162023A.title: "&6Engineer's Workbench"
 	quest.24042326B4632DD4.quest_desc: ["To start with Logistics craft a &3Logistics Core&r, I recommend reading the PNC:R Manual for a full tutorial on how to use these items."]
@@ -2918,7 +2905,6 @@
 	]
 	quest.2F19529214CA9559.quest_desc: ["It's like Thorns but doesn't Damage, just disorients Attackers. \\n\\nIt'll just stop Mobs for a little, it is much more effective (and aggravating) to Players!"]
 	quest.2F19529214CA9559.quest_subtitle: "Blitz?"
-	quest.2F37E284BB83BFF6.quest_desc: ["Гайковий ключ використовується для обертання або знищення певних блоків, затисніть Shift і ПКМ у повітрі, щоб змінити режим."]
 	quest.2F3E7233129F2B89.quest_desc: [
 		"Acts exactly like a Luminofish just these have a horn on their head!"
 		"{image:atm:textures/questpics/eternal/starlight_fish2.png width:100 height:100 align:center}"
@@ -3184,8 +3170,6 @@
 	quest.33C69B5934BE4D64.title: "&bМеханічні труби"
 	quest.33D23C65E7274A8F.quest_desc: ["Щоб пробудити свою супремієву есенцію, потрібно створити новий Вівтар і 4 нові П'єдестали, а також 4 &cСудини есенції&r.\\n\\nСудини есенції потрібно наповнити початковими елементальними есенціями: Вогонь, Вода, Земля та Повітря."]
 	quest.33D23C65E7274A8F.title: "&dПробудження&r"
-	quest.33F4A7613764A016.quest_desc: ["Працює так само, як Імпортери, але експортує замість імпорту."]
-	quest.33F4A7613764A016.quest_subtitle: "Експорт"
 	quest.3403D7502F7BC897.quest_desc: ["Quite literally invincible, nothing can hit you and do damage. \\n\\nCurrently you need to upgrade &cNetherite Armor&r with a &eQuantum &bUpgrade&r but your friends in the &6&lATM Team&r are working at making that recipe harder! \\n\\nAnd you can't do anything to stop it! &lBWAHAHAHAHA"]
 	quest.3403D7502F7BC897.quest_subtitle: "Invincible"
 	quest.3403D7502F7BC897.title: "&eQuantum &bArmor&r (&l&7MI&r)"
@@ -3664,7 +3648,6 @@
 	quest.3BB3AA6C29285837.title: "&2Прудентієве яблуко"
 	quest.3BC0A50886A3222B.quest_desc: ["ATM10 — це всеохопна збірка, яка дозволяє досліджувати світ модифікованого Minecraft у власному стилі!\\n\\nЯкщо у вас виникли питання чи проблеми, приєднуйтесь до Discord ATM!"]
 	quest.3BC0A50886A3222B.title: "&dЛаскаво просимо до All The Mods 10!"
-	quest.3BC94B0B922C0708.quest_desc: ["Це інгредієнти для майстрування речей, які займаються імпортом — предметів, рідин чи енергії."]
 	quest.3BD304D851F49EC0.quest_subtitle: "Elderberry + Silver Fir"
 	quest.3BD73FEAE853D350.quest_desc: ["Дратує, як повільно рухатись по &bльоду&r без човна? Мене теж! &bКовзани&r це змінюють — ви розганяєтесь на &bльоду&r, коли вдягнені &bКовзани&r. Їх можна покращити для ще більшого прискорення! \\n \\nПісля покращення відкривається друга здібність: ви можете завдавати шкоди мобам, врізаючись у них на &bКовзанах&r."]
 	quest.3BD73FEAE853D350.quest_subtitle: "Знаходиться у селах тайги або снігової тайги"
@@ -3701,8 +3684,6 @@
 	quest.3C8C80345D3F5FE8.quest_desc: ["The item collecter collects items and deposits them into the inventory below it."]
 	quest.3C8D9278B81BB37A.quest_desc: ["У нас немає вічності — давайте &eПрискоримо&r процес! \\n\\n&2&lРеактори&r не чекатимуть вічно!"]
 	quest.3C8D9278B81BB37A.title: "&eПокращення швидкості"
-	quest.3C9539083BCC145C.quest_desc: ["Бджоли менрілу можна використати для автоматизації отримання шматків кристалізованого менрілу."]
-	quest.3C9539083BCC145C.quest_subtitle: "Автоматизація менрілу"
 	quest.3C99017FD32B6DE2.quest_desc: ["&eЛатунні корпуси&r виготовляються так само, як &8андезитові&r і &cмідні корпуси&r. Просто приклади &eпредмет&r до очищеної деревини. \\n\\nАле оскільки &eлатунні корпуси&r дають нам найпотужнішу &6техніку&r, отримати їх складніше, ніж &8андезитові&r чи &cмідні&r. \\n\\nНа щастя, це &6&lATM10&r, тож &eлатунь&r можна зробити багатьма способами! \\n\\nАле у стилі &6&lCreate&r — кинь &cмідний злиток&r і &7цинковий злиток&r у &8чашу&r під &6механічним змішувачем&r, поки чаша нагріта."]
 	quest.3C99017FD32B6DE2.title: "&eЛатунний корпус"
 	quest.3C9F5EB59D72AC90.quest_desc: ["Блок пробуджених супремієвих злитків потрібен для створення &6Усемодієвої зірки&r."]
@@ -4179,7 +4160,6 @@
 	quest.436E4E3515BCCDE9.title: "&bХмара в банці&r"
 	quest.437DB2CE10D33A08.quest_desc: ["You'll need to grab yourself a &6Glowstone Nest&r and head to the Nether to capture this bee!"]
 	quest.437DB2CE10D33A08.title: "Glowing Bee"
-	quest.437F4945AFBE0825.quest_desc: ["Коли ви натискаєте ПКМ на Імпортер або Експортер, відкривається меню. Це меню в основному використовується для фільтрації: наприклад, якщо у вас є Картка Змінної з налаштуванням на Кругляк, ваш Експортер буде відправляти лише Кругляк.\\n\\nЗліва від змінних, коли ви їх вставляєте, є маленький «+». Натиснувши на нього, відкриється ще одне вікно. Тут можна змінювати швидкість передачі, щоб надсилати &dНЕСКІНЧЕННУ&r кількість предметів/рідини/енергії, а також виконувати інші дії.\\n\\nУ верхньому лівому куті є налаштування — вони здебільшого такі ж, як і налаштування інтерфейсу."]
 	quest.43A5B83862D9E94C.quest_desc: ["The &bEye of Flame&r will take you to the &bBurning Arena&r to fight the &b&lIgnis&r."]
 	quest.43A5B83862D9E94C.title: "&bEye of Flame&r"
 	quest.43CDC28DC56BB3E2.quest_subtitle: "128,000mb"
@@ -4228,10 +4208,7 @@
 	quest.44BD0B40EB5451AF.title: "Cheating"
 	quest.44D5EDB8711EC7A0.quest_desc: ["&2&lВаніль&r не могла мати всі веселощі з булавами! Тож, звісно, є покращення з &6Усемодієм&r! \\n\\nПокращте булаву блоком &6Усемодію&r, щоб отримати &6Усемодієву Булаву&r. \\n\\nВона завдає більше базової шкоди та шкоди від падіння, і має ті ж зачарування!"]
 	quest.44D5EDB8711EC7A0.title: "&6Усемодієва Булава"
-	quest.44DA091B53473723.quest_desc: ["Механічний прес використовує енергію для вижимання."]
 	quest.44FEE957BD333241.quest_subtitle: "Silver Lime + Sour Cherry"
-	quest.450EDE68EC992A5A.quest_desc: ["Інтерфейси &cзчитують&r усе, на що вони дивляться. Це схоже на &bAE2&r Шину зберігання.\\n\\nНе знаєте, що це? Ось приклад: скриня зі 100 каменями має на собі інтерфейс — це означає, що у вашій ID-мережі є 100 каменю. Досить просто, так?"]
-	quest.450EDE68EC992A5A.quest_subtitle: "Інтерфейси мають GUI!"
 	quest.4510FD92BACF00FF.quest_subtitle: "Plum + Sweet Chestnut"
 	quest.45161821C221EF0B.quest_desc: ["Once we get those 15 &4Hellshelves&r around our &5Enchantment Table&r, we'll have &a45 Eterna&r and &c30% Quanta&r in our &5Table&r. \\n\\nThis is the perfect amount to &d&lInfuse&r our &4Hellshelves&r! \\n\\n&4Infused Hellshelves&r give &a5 Eterna&r with a max of &a60 Eterna&r, along with &c5% Quanta&r. \\n\\nThese can be Crafted with other Items to make different &7Bookshelves&r, for the ones we want we'll need 12 &4Infused Hellshelves&r! \\n\\nOf course, with me being soooo generous, you'll only need to collect 8!"]
 	quest.45161821C221EF0B.title: "&4Infused Hellshelves"
@@ -4502,9 +4479,6 @@
 	quest.497AE687B7E95DE8.title: "&aРитуал Лісу"
 	quest.497D222F74A52DF5.quest_desc: ["Now this is what I like! Iron is very common and its Armor is incredible for early game. \\n\\nZombies and Skeletons stand just about no chance!"]
 	quest.497D222F74A52DF5.quest_subtitle: "15"
-	quest.499CF9F39CED8899.quest_desc: ["&bIntegrated Dynamics&r (ID) — це логістичний мод, який дозволяє зберігати, передавати предмети/енергію/рідини та багато іншого!\\n\\nДерева менрілу можна знайти у біомах Менеґлін.\\n\\nЦі квести охоплюють основні поняття мода, а якщо хочете дізнатися більше — прочитайте гайдбук, який ви отримаєте як нагороду за цей квест."]
-	quest.499CF9F39CED8899.quest_subtitle: "Вирощування менрілу"
-	quest.499CF9F39CED8899.title: "&bIntegrated Dynamics"
 	quest.49D03933633D6A45.quest_subtitle: "Це ШІ"
 	quest.49D0B6D3ED3DCCCD.quest_desc: ["&bПил містичного кристалу&r дуже простий — просто переплав &bМістичні кристали&r і готово! \\n\\nТакож можна використати мультиблок Клібано, щоб повернути трохи &bМістичних кристалів&r!"]
 	quest.49D0B6D3ED3DCCCD.title: "&bПил містичного кристалу"
@@ -4525,9 +4499,6 @@
 	quest.49FDD8666356A3E7.quest_desc: ["We can use either or both &2Blastproof Casing&r or 256M Portable Item Cells to Craft the &3&lImprobable Probability Device&r. \\n\\nWait did I say either or both? \\n\\nYes I did! We can use 2 &2Blastproof Casings&r or 2 256M Portable Item Cells or one of each."]
 	quest.49FDD8666356A3E7.title: "Either or &2Blastproof Casings&f and 256M Portable Item Cells"
 	quest.4A03A671757B2EBF.quest_desc: ["Міцність, рівень рідини, рівень енергії, рівень чарів і поживна цінність — це все категорії, які можна використовувати з інспекційним фільтром.\\n\\nДалі обираємо, чи потрібно більше, менше, дорівнює або комбінацію з певною кількістю.\\n\\nПотім задаємо кількість і натискаємо кнопку плюс, щоб додати до фільтра.\\n\\nЦе дозволяє залишати лише інструменти з високою міцністю або їжу з високою поживністю."]
-	quest.4A05C037C0EE40BD.quest_desc: ["Логічні кабелі відрізняються від інших кабелів. Інші кабелі працюють як лійки: предмети переміщуються зі сховища в кабель, а потім у друге сховище. Логічні кабелі просто минають цей проміжний етап, що також зменшує лаг.\\n\\nВони потрібні лише для з'єднання Імпортерів та Інтерфейсів."]
-	quest.4A05C037C0EE40BD.quest_subtitle: "Створення мереж"
-	quest.4A05C037C0EE40BD.title: "Логічні кабелі"
 	quest.4A076530297F4A97.quest_desc: [
 		"With these 3 components you can create some amazing &3Elevators&r.\\n"
 		"{image:pneumaticcraft:textures/patchouli/elevator.png width:1 height:1 align:left fit:true}"
@@ -4783,16 +4754,12 @@
 	quest.4D3379D38237F830.quest_desc: ["Коли носиш &bБуйки&r на ногах, ти можеш творити дива! Ходити по &9Воді&r! \\n\\nНу, насправді бігати по &9Воді&r — треба спринтувати, щоб не потонути. Якщо зупинишся — почнеш тонути."]
 	quest.4D3379D38237F830.quest_subtitle: "Ноги"
 	quest.4D3379D38237F830.title: "&bБуйки&r"
-	quest.4D4152032F0410D2.quest_desc: ["Логічний Програматор дозволяє задавати значення змінних. Це можуть бути предмети чи рідини для фільтрації, або навіть числові значення. \\n\\nОсь простий приклад: оберіть &bItem&r зліва, покладіть потрібний предмет у центральний слот у вікні, що з'явиться, і вставте &bКартку змінної&r у нижній правий слот. Якщо потім вставити цю картку у імпортер/експортер, він буде імпортувати/експортувати лише цей блок!"]
-	quest.4D4152032F0410D2.quest_subtitle: "Поглиблене використання"
 	quest.4D4AB60B3B1CD437.quest_desc: ["From the scales of the &2Naga&r, you can craft some armor.\\n\\nThe armor isn't very strong, but it looks nice."]
 	quest.4D4AB60B3B1CD437.title: "&2Naga Scale Armor"
 	quest.4D4DE266A2A325B0.quest_desc: ["Redstone, Golem Steel, and Oxidized Golem Steel are Items used for finding the Golem Forge. \\n\\nHold one of these (most likely Redstone which does spawn in the Starlight underground) in your Offhand and use the Seeking Eye to find the Golem Forge which btw is underground!"]
 	quest.4D4DE266A2A325B0.title: "Golem Items"
 	quest.4D53D9BBD8279282.quest_desc: ["Lunar Trees can range from massive towering Trees, to itty bitty ones. They adapt to take as much room as they can! (That would explain Dense Forests). \\n\\nThey plant like normal Saplings and can have Lunar Berries spawn from their leaves!"]
 	quest.4D562F5D72038083.quest_subtitle: "Alder + European Larch"
-	quest.4D62C62B523C69EC.quest_desc: ["Генератор виробляє FE, використовуючи паливо, що горить, наприклад, вугілля."]
-	quest.4D62C62B523C69EC.quest_subtitle: "Постачання енергії!"
 	quest.4D644A9829C240CB.quest_desc: ["You like the &b&lIgnis'&r shield? Well you can make 1 of your own with &bIgnitium&r. \\n\\nThe &bBulwark of the Flame&r can be used like a normal Shield but also has a special effect. \\n\\nWhen Holding Right Click and Shift, letting go will let you charge at whatever is infront of you, like how goats do. \\n\\nWhatever gets hit will take Damage and if pinched against a wall will also get stunned. \\n\\nDefinitely nice to have around!"]
 	quest.4D644A9829C240CB.title: "&bBulwark of the Flame"
 	quest.4D7B6842B9F53459.quest_desc: ["The Effortless Ring gives you a speed boost and step height!"]
@@ -5369,8 +5336,6 @@
 	quest.56B6ABF3D6EA0D84.title: "Доступ до енергії мережі"
 	quest.56B80A7EBFE21428.quest_subtitle: "Більше варіантів фільтрації"
 	quest.56B80A7EBFE21428.title: "&eПросунуте покращення «Помпа»"
-	quest.56BF647EA84FFF7E.quest_desc: ["Показує, які рецепти майстрування виконуються у цей момент."]
-	quest.56BF647EA84FFF7E.quest_subtitle: "Показує рецепти"
 	quest.56CE6CF9C99FB522.quest_desc: ["For &8Radiators&r we'll need the usual &8Steel Sheetmetal&r, a &9Water Bucket&r which is a new one! And &6Constantan Plates&r. \\n\\n&6Constantan&r is an Alloy made by combining &6Copper&r and &7Nickel&r in an &l&6Alloy Kiln&r."]
 	quest.56CE6CF9C99FB522.title: "&8Radiator Block"
 	quest.56DA46DC82F6665D.quest_desc: ["Вілден-Химера — це бос, доданий модом Ars Nouveau, і потрібний для його проходження. \\n\\nЇї потрібно призвати ритуалом, а потім перемогти!"]
@@ -5978,7 +5943,6 @@
 	quest.60CECAAE2D43EC6E.quest_desc: ["&2Рука Ендермена&r має дві здібності: пасивну та активну. Пасивна — &5ендерамени&r не зляться, коли ви на них дивитесь. Активна — дозволяє помінятися місцями з мобом, на якого ви дивитесь, натиснувши лівий Alt."]
 	quest.60CECAAE2D43EC6E.quest_subtitle: "Знаходиться у Містах Енду та Кораблях Енду"
 	quest.60CECAAE2D43EC6E.title: "&2Рука ендермена"
-	quest.60D9F04E91171D16.quest_desc: ["Це може слугувати скринею для ваших змінних, або ж бути частиною просунутої мережі.\\n\\nЯкщо хочете створити складні мережі, обов'язково прочитайте про них у &eDynamics of Integration&r."]
 	quest.60ECCCAB66AAC05D.quest_desc: ["&eЛогістичні транспортери&r переміщують &eПредмети&f та &eБлоки&r з одного інвентаря в інший! \\n\\nЩоб переміщати &eПредмети&r у &5Машини&r, потрібно налаштувати конфігурацію у GUI &5Машини&r (верхній лівий кут, конфігурація сторін). Потрібно увімкнути авто-вивід для &eПредметів&r. \\n\\n&eЛогістичні транспортери&r майструються з 2 &8Сталевих злитків&r та 1 &aБазової схеми управління&r. Можна об'єднати 8 транспортерів з наступною схемою для покращення. \\n\\n&a&lБазовий&r: переміщує 2 блоки/предмети на 1 блок за секунду. \\n\\n&c&lРозширений&r: 32 блоки/предмети на 2 блоки за секунду. \\n\\n&b&lЕлітний&r: стос предметів/блоків на 4 блоки за секунду. \\n\\n&d&lОстаточний&r: 2 стоси на 10 блоків за секунду."]
 	quest.60ECCCAB66AAC05D.quest_subtitle: "Предмети"
 	quest.60ECCCAB66AAC05D.title: "&eЛогістичні транспортери"
@@ -5992,7 +5956,6 @@
 	quest.60FDCA2FDFE74056.title: "Scarlet Forest"
 	quest.610F9E9D0B5131C7.quest_desc: ["The &6Charm of Keeping I&r will prevent you from losing the items in your main hand and off-hand, as well as any armor you're wearing when you die."]
 	quest.610F9E9D0B5131C7.title: "&6Charm of Keeping I"
-	quest.6112956E19017D2D.quest_desc: ["Логічні кабелі відрізняються від інших &e&lPipez&r чи &5&lMeka Pipes&r. Інші труби працюють як вирви: предмети переміщуються з одного інвентарю, у трубу, потім у другий інвентар. Логічні кабелі просто з'єднують імпортери та інтерфейси, минаючи проміжний етап і зменшуючи лаги."]
 	quest.61213012615619C5.quest_desc: [
 		"&lAbility Type:&r Passive"
 		""
@@ -6086,7 +6049,6 @@
 	quest.62991D7431A48F6D.quest_subtitle: "Banana + Kapok"
 	quest.62A262A706CFCAF0.quest_desc: ["We won't be creating Dark Power Gems using pools of blood anymore.\\n\\nInstead, we can make the &9Blood Infuser&r to do all of the messy work for us. This allows you to directly infuse items with blood!\\n\\nThese can be upgraded using &6Promises&r as well. This is one of the main machines used for progression!"]
 	quest.62A262A706CFCAF0.title: "&aThe &cBlood Infuser"
-	quest.62B4A37CFDECA679.quest_desc: ["Смола менрілу потрапить на 2 сторони пресу. Якщо поставити поруч із пресом Сушильний Басейн, він підбере смолу менрілу.\\n\\nЧерез 7,5 секунд смола перетвориться на блок кристалізованого менрілу."]
 	quest.62B5A84753ADFC35.quest_subtitle: "8 Dry Dark Pink Blocks"
 	quest.62C32905C33E2D88.quest_desc: ["The &dEye of Void&r will take you to the &dRuined Citadel&r to fight the &d&lEnder Guardian&r."]
 	quest.62C32905C33E2D88.title: "&dEye of Void&r"
@@ -6231,16 +6193,12 @@
 	quest.6581D4AF1A6DE230.title: "Preparing for a Ritual: &aCandles"
 	quest.659A903F97F93BE2.quest_subtitle: "Quick and Simple"
 	quest.659A903F97F93BE2.title: "The Bread of Life"
-	quest.65D89991A45BC042.quest_desc: ["Поставте Інтерфейс Майстрування на верстак і клацніть по ньому ПКМ — це відкриє кілька слотів для &bКарток змінних&r. \\n\\nЗа допомогою Логічного Програматора знайдіть &eRecipe&r у верхньому лівому куті та створіть рецепт для автомайстрування, потім збережіть його на &bКартку змінної&r. Якщо рецепт &c&lпотребує&r предметів, які треба змайструвати, створіть рецепт для кожного з них і покладіть усе у Інтерфейс Майстрування."]
-	quest.65D89991A45BC042.quest_subtitle: "&l&cА&l&6В&l&eТ&l&aО&l&bМ&l&dА&l&9Й&l&3С&l&0Т&l&4Р&l&2У&l&1В&l&5А&l&8Н&l&7Н&l&fЯ"
 	quest.65E2AF881709C896.quest_desc: ["One of the most important materials you'll be needing is &3Reinforced Stone&r, start by making 32 using Compressed Iron and some regular stone."]
 	quest.65E2AF881709C896.quest_subtitle: "You'll need a lot of this"
 	quest.65E2AF881709C896.title: "Reinforced Stone"
 	quest.65E733AACBE62EDB.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_ward.png width:100 height:150 align:center}"]
 	quest.65E733AACBE62EDB.quest_subtitle: "Ancient Cities"
 	quest.65E733AACBE62EDB.title: "Ward Armor Trim"
-	quest.65FA86357BC60573.quest_desc: ["Час переміщати речі з одного місця в інше. Ось кроки:\\n\\n&l1.&r Розмістіть інтерфейс на сховищі (наприклад, на скрині або резервуарі)\\n\\n&l2.&r Встановіть Імпортер або Експортер на іншому сховищі, залежно від того, чи хочете ви забирати чи відправляти речі.\\n\\n&l3.&r З'єднайте їх кабелями, вставте Картку Змінної у Імпортер або Експортер — і готово!"]
-	quest.65FA86357BC60573.quest_subtitle: "Переміщення речей!"
 	quest.6601450C63FEEE61.quest_desc: ["&bРівень 3&r — це рівень залізного кайла, він дозволяє добувати більшість руд, як-от діаманти, смарагди та золото."]
 	quest.6601450C63FEEE61.title: "&bДоступ до руди 3 рівня"
 	quest.66039B738CF0718A.quest_desc: ["&3Вібраній&r у поєднанні з &6Усемодієм&r!"]
@@ -6393,7 +6351,6 @@
 	quest.683B58B699D4D381.quest_subtitle: "Spawns in a nest that has a Blue Banded Bee"
 	quest.683C260C854C5AA3.quest_desc: ["The &4Mechanical Fusion Anvil&r will be needed to make combinations of &4&lCataclysm&r Items. \\n\\nYou can place it down like a normal Anvil, but this one doesn't have Durability... thankfully! \\n\\nCheck JEI for Recipes, you place 1 Item in the Left Slot and the other in the Middle Slot to get the final product in the Right Slot."]
 	quest.683C260C854C5AA3.title: "&4Mechanical Fusion Anvil"
-	quest.68498ADEF9765F81.quest_desc: ["Щоб отримати шматки кристалізованого менрілу, спочатку покладіть кілька колод менрілу у прес. Пострибайте на пресі, щоб перетворити їх на смолу менрілу.\\n\\nВи можете відкатити прес, подавши на нього сигнал редстоуну."]
 	quest.684BB9D2F2AC87A6.quest_subtitle: "Wenge + Cocobolo"
 	quest.6852BEFDD4DE4E4B.quest_desc: ["&9Soul-Touched Deepshelves&r are an upgrade to &9Deepshelves&r. \\n\\nThey are Crafted with a &bSoul Lantern&r and 3 &3Sculk Blocks&r. You'll need &5Silk Touch&r to pick up &3Sculk Blocks&r. \\n\\nThen, we can Craft our &9Soul-Touched&r version. These will give a ton more &cQuanta&r at &c15%&r! \\n\\nIt also increases max &aEterna&r to &a75&r."]
 	quest.6852BEFDD4DE4E4B.title: "&9Soul-Touched Deepshelf"
@@ -6546,7 +6503,6 @@
 	]
 	quest.6A8E748B642DD16F.title: "&bSalt&r Vessel"
 	quest.6A962535CD68713E.quest_desc: ["&e&lPipez&r можуть переносити ще більше! \\n\\nУсі покращення збільшують кількість, яку &e&lPipez&r можуть переміщати, але кожне дає ще й додаткові опції для &e&lPipe&r. \\n\\nБазове покращення дозволяє активацію редстоуном.\\n\\nПокращене — змінювати розподіл: найближче, найдальше, по колу або випадково.\\n\\nПросунуте — дає змогу додавати фільтри.\\n\\nУльтимативне не дає нових функцій, просто дуже швидко переміщує!"]
-	quest.6ABDBE41880CFDA9.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
 	quest.6AC85C203E7C3482.quest_desc: ["You got one of everything from &b&lMacaw's Mods&r. I think you've earned it. \\n\\nAnd by it I mean you're own &bMacaw&r!"]
 	quest.6AC85C203E7C3482.title: "Completed &bMacaw&r"
 	quest.6ACEEF0B32C7770A.quest_desc: [
@@ -6635,7 +6591,6 @@
 	quest.6C5F9D0D447EFB9C.quest_subtitle: "24"
 	quest.6C5F9D0D447EFB9C.title: "&6Усемодієві обладунки"
 	quest.6C6F4EB5CBE2FBC2.quest_desc: ["The Iron Divination Rod is a slight bit higher, being able to find Ores that an Iron Pickaxe can mine! So Diamonds, Redstone, and Gold."]
-	quest.6C9191DA4B1039D6.quest_desc: ["Ягоди менрілу дають вам нічне бачення на короткий час після вживання."]
 	quest.6CA01DCE1F4A0EC3.quest_desc: ["The next stage of the mod requires the collection of &3Crude Oil&r. This Oil can be found naturally on the surface of the overworld."]
 	quest.6CA01DCE1F4A0EC3.quest_subtitle: "The Path to Plastic"
 	quest.6CA01DCE1F4A0EC3.title: "Crude Oil"
@@ -6700,8 +6655,6 @@
 	quest.6D6E07564D8FDD8D.title: "&9Extreme Reactors: &aРеактори"
 	quest.6D738730B371B152.quest_desc: ["&l&7Вимір добування&r — це суперплоский світ, на поверхні якого абсолютно нічого немає. \\n\\nПід поверхнею — майже всі руди. \\n\\nУ &7&lВимірі добування&r немає печер, спавнів мобів і нічого, що заважало б вам. Лише різні типи каменю та руди! \\n\\nРуди з'являються на різних рівнях Y та шарах у &7&lВимірі добування&r.\\n\\nРекомендую встановити кар'єр."]
 	quest.6D738730B371B152.title: "&l&7Вимір добування"
-	quest.6D75CF34957ECCD9.quest_desc: ["Енергетичний акумулятор дозволяє зберігати FE. Для передачі енергії вам знадобляться &6Енергетичні Інтерфейси&r."]
-	quest.6D75CF34957ECCD9.quest_subtitle: "Зберігання енергії"
 	quest.6D88C19F47D0D469.title: "Рівень: &7Малий"
 	quest.6D95CB7906C0DC84.quest_subtitle: "Beech + Cacao"
 	quest.6D9CFCD81A23BB3B.quest_desc: [
@@ -6738,14 +6691,6 @@
 	quest.6DFBF1E46E142EFB.quest_desc: ["This is the boiler. This will power the &lSteam Age&l."]
 	quest.6E04A314CD796254.quest_desc: ["What does every Magic Mod need? Did you say a gun! I hope you said a gun! \\n\\nThe Nobu is a gun, which of course has 3 different firing Modes."]
 	quest.6E04A314CD796254.title: "&5&lNobu"
-	quest.6E05B62A40D5A891.quest_desc: [
-		"&3&lIntegrated Dynamics&r — це все про &f&lЛогістику&r! Це буквально втілення &lЛогістики&r."
-		""
-		"Тут усе крутиться навколо переміщення, керування та зберігання предметів. Можливо, тобі навіть не знадобиться гайковий ключ — система настільки зручна! Але про всяк випадок візьми його."
-		""
-		"(Найменш лагуюче рішення для труб, дуже рекомендуємо)."
-	]
-	quest.6E05B62A40D5A891.title: "&3&lIntegrated Dynamics"
 	quest.6E0624750DF8CD18.quest_desc: ["Тепер їх не можна змайструвати — потрібно завжди покращувати &cНезерит&r до цього. \\nТак, зберігає зачарування і ремонтує!"]
 	quest.6E0624750DF8CD18.title: "&6Усемодієві інструменти"
 	quest.6E08D4E6BC3FB99F.quest_desc: ["The &5Deeplings&r are an ancient race of sea monsters who live and guard the &5Sunken City&r. They have their own rankings: Anglers, Brutes, Priests, and Warlocks. \\n\\n&5Deeplings&r are the most basic, only having 13 &4Hearts&r and a Coral Spear. \\n\\n&5Deepling Anglers&r are the next ones, they have 15 &4Hearts&r and hold a Fishing Rod with a &5Lionfish&r attached. The &5Lionfish&r will attack you and give you Poison, they have 6 &4Hearts&r. \\n\\n&5Deepling Brutes&r have 60 &4Hearts&r and hold a Coral Bardiche, which they will use to charge at you in the Water. \\n\\n&5Deepling Warlocks &fand &5Priests&r both have 45 &4Hearts&r and both hold Athame. The &5Priests&r have a ranged attack they can use, while &5Warlocks&r do not!"]
@@ -6806,11 +6751,6 @@
 	quest.6EFFF0DC80C1C8A3.quest_desc: ["To get the Allthemodium Bee, breed a Withered Bee with an Ancient Bee."]
 	quest.6EFFF0DC80C1C8A3.quest_subtitle: "Ancient + Withered"
 	quest.6EFFF0DC80C1C8A3.title: "Allthemodium Bee"
-	quest.6F152402756DA35E.quest_desc: [
-		"Щоб це працювало, встановіть Імпортер предметів на інвентар, з якого потрібно забирати предмети. Далі розмістіть Інтерфейс на другому інвентарі та з'єднайте їх Логічними кабелями. Потім вставте Картку змінної в Імпортер і налаштуйте її на свій розсуд. \\n\\nМожна змінити, щоб імпортувати предмети на межі цілого числа (понад 2 мільярди)."
-		"{image:atm:textures/questpics/logistics/id_item.png width:200 height:50 align:center}"
-	]
-	quest.6F152402756DA35E.title: "&fІмпорт предметів"
 	quest.6F335B4F3FD660E7.quest_desc: ["These are not a fun one to get. \\n\\nYou'll need &aKnightmetal Ingots&r which are obtained from Smelting &aArmor Shard Clusters&r. \\n\\nYou get &aArmor Shard Clusters&r from combining 9 &aArmor Shards&r. \\n\\n&aArmor Shards&r are dropped from the &l&9Twilight Forest&r Goblins and rarely from Helmet Crabs."]
 	quest.6F335B4F3FD660E7.quest_subtitle: "20"
 	quest.6F335B4F3FD660E7.title: "&aKnightmetal Armor"
@@ -7095,12 +7035,6 @@
 	quest.72E1C19156633391.quest_desc: ["Відра та резервуари — чудовий спосіб на початку гри переносити лаву."]
 	quest.72E1C19156633391.title: "Відро лави"
 	quest.72E7AE66F2A7C4C4.quest_subtitle: "Використовуйте рідину в машинах"
-	quest.72EA25D05C46D39A.quest_desc: ["&9Integrated Dynamics&r пропонує просту систему зберігання енергії. Батареї можна об'єднувати у сітці майстрування для збільшення загального обсягу зберігання!"]
-	quest.72EA25D05C46D39A.quest_subtitle: "Батареї в комплекті"
-	quest.72EA25D05C46D39A.title: "&9Integrated Dynamics: &bЕнергетична батарея"
-	quest.72F57D77C3FB366D.quest_desc: ["Блоки кристалізованого менрілу можна переробити на шматки кристалізованого менрілу. Ці шматки — основний інгредієнт майстрування у ID."]
-	quest.72F57D77C3FB366D.quest_subtitle: "Головний інгредієнт майстрування"
-	quest.72F57D77C3FB366D.title: "Шматки кристалізованого менрілу"
 	quest.72FADEAEE2DA03AF.quest_desc: [
 		"The third step is where the newly changed &eSulfur&r will go, Result Pedestal. Once it's reformed it will go here."
 		"{image:atm:textures/questpics/theurgy/theurgy_reform_3.png width:100 height:100 align:center}"
@@ -7165,13 +7099,6 @@
 	quest.73E6878553BA6908.quest_desc: ["Любите шухляди? &5&lMekanism&r дає нам свої! Тут вони називаються &eКошики&r. \\n\\n&eКошики&r зберігають лише один тип предмета, але дуже багато стосів! \\n\\nМожна використати &3Конфігуратор&r, щоб налаштувати авто-вивід у інвентар під кошиком. \\n\\nЯкщо у &eКошику&r є &eПредмет &f— Shift+ПКМ заблокує цей тип. \\n\\n&a&lБазовий&r: 64 стоси. \\n\\n&c&lРозширений&r: 128 стосів. \\n\\n&b&lЕлітний&r: 512 стосів. \\n\\n&d&lОстаточний&r: 4 096 стосів."]
 	quest.73E6878553BA6908.quest_subtitle: "Шухляди"
 	quest.73E6878553BA6908.title: "&eКошики"
-	quest.73EA326304C01C3B.quest_desc: [
-		"Встановіть Імпортер на інвентар, з якого потрібно забирати предмети. Далі розмістіть Інтерфейс на другому інвентарі та з'єднайте їх Логічними кабелями. Потім вставте Картку змінної в Імпортер і налаштуйте її на свій розсуд.\\n\\nМожна налаштувати імпорт предметів на межі цілого числа (понад 2 мільярди)."
-		"{image:atm:textures/questpics/logistics/id_item.png width:200 height:50 align:center}"
-		"{image:atm:textures/questpics/logistics/id_fluid.png width:200 height:50 align:center}"
-		"{image:atm:textures/questpics/logistics/id_energy.png width:200 height:50 align:center}"
-	]
-	quest.73EA326304C01C3B.quest_subtitle: "Імпорт"
 	quest.73FC51144FC2DA52.quest_desc: ["З цією &7Рукавицею&r ти висмоктуєш життя з ворогів, яких б'єш!\\n\\nОй, ледь не забув... бле бле блеее!"]
 	quest.73FC51144FC2DA52.quest_subtitle: "Руки"
 	quest.73FC51144FC2DA52.title: "&7Рукавиця вампіра&r"
@@ -7183,7 +7110,6 @@
 	quest.7408CCF998D9CD37.title: "Ancient Codex"
 	quest.74130EB1E4B8586D.quest_desc: ["Using &aIhagan's Enthrallment&r, you can sacrifice an Allay, Bat, Bee, or Parrot to summon a &6Possessed Bee&r. Upon defeating one, it will drop Cursed Honey, the main ingredient for making Orange Chalk!"]
 	quest.74130EB1E4B8586D.title: "&6Orange Chalk"
-	quest.7413BB136EF9D6C5.quest_desc: ["Механічний сушильний басейн використовує енергію для сушіння"]
 	quest.74200A48498DD7F8.quest_desc: ["&e&lСонячний генератор&r виробляє &aЕнергію&r, якщо має доступ до &bНеба&r вдень (&eDaytime&r). \\n\\nЦе дуже простий у використанні автоматичний &e&lГенератор&r, але майструвати його — морока! \\n\\nВін виробляє менше &aЕнергії&r, ніж &b&lВітряк&r (тільки вдень), але дає більше імпульсами та займає менше місця! \\n\\nЙого покращили, тепер він може зберігати близько 40kFE!"]
 	quest.74200A48498DD7F8.quest_subtitle: "Виробляє близько 60FE/т"
 	quest.74200A48498DD7F8.title: "&e&lСонячний генератор"
@@ -7341,11 +7267,6 @@
 	quest.76CDF08465700AA2.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_silent.png width:100 height:150 align:center}"]
 	quest.76CDF08465700AA2.quest_subtitle: "Ancient Cities"
 	quest.76CDF08465700AA2.title: "Silence Armor Trim"
-	quest.76CECFB244F39F18.quest_desc: [
-		"Просто встановіть &3Імпортер енергії&r на джерело живлення та під'єднайте його до &3Інтерфейсу енергії&r за допомогою логічних кабелів! Вставляйте й редагуйте картки змінних — і ви будете передавати енергію як професіонал! \\n\\nЗверніть увагу: іноді виникають проблеми з імпортом або експортом до Flux Plug та Flux Point, тож майте це на увазі."
-		"{image:atm:textures/questpics/logistics/id_energy.png width:200 height:50 align:center}"
-	]
-	quest.76CECFB244F39F18.title: "&3Імпорт енергії"
 	quest.76E94639E90FEB4E.quest_desc: ["Place some empty &eAdvanced Beehives&r in an unlit area. The bees will move in over time."]
 	quest.76E94639E90FEB4E.quest_subtitle: "Spawned with empty Beehives in the Dark"
 	quest.76E94639E90FEB4E.title: "Skeletal Bee"
@@ -7541,8 +7462,6 @@
 		"Allows the player to cheat death, has a very long cooldown. So otherwise a Totem of Undying with a cooldown that isn't consumed."
 	]
 	quest.79BEECD4E545793F.quest_desc: ["Razor Wire works like Cobwebs... just sharper! \\n\\nThe Razor Wire will Damage and Slow anything that tries to go through it, including us! \\n\\nWe can safely take it apart with our &6Engineer's Wirecutters&r. \\n\\nOr we can use &6LV &cWires&r to make it do more Damage and a Stun Effect!"]
-	quest.79C1105A84B8BF8F.quest_desc: ["Картки змінних необхідні для запуску взаємодій, таких як імпорт предметів. Ви вставляєте їх у один зі слотів Імпортера.\\n\\nПісля цього ви можете редагувати все через кнопку +. Можна змінити кількість, яку імпортує, слот предмета, канал — практично все лише цією карткою.\\n\\nЯкщо вам потрібно просто перемістити предмети, нічого складного — просто вставте картку і, можливо, змініть ліміт кількості."]
-	quest.79C1105A84B8BF8F.title: "Картки змінних"
 	quest.79C4CF8D7312FC28.quest_desc: ["The best Vanilla gets! &5Netherite&r! Don't worry you won't need Smithing Template for it, just a lotta &5Netherite&r. \\n \\nIt smelts an item every 5 Ticks which means 4 Items Smelted every Second. Yes it's no longer S.P.S. (Seconds per Smelt) it's now S.P.S. (Smelts per Seconds). \\n \\nCrafted from &dObsidian Furnace&r... wait this isn't the final Furnace?"]
 	quest.79C4CF8D7312FC28.title: "&5Netherite Furnace&r"
 	quest.79D2617E01481281.quest_desc: ["To get started with AE2, you will need to mine an important resource for the mod known as &bCertus Quartz&f. You will find Certus Quartz Crystals in Meteroites that you can mine for Certus Quartz &eDust&f and &eCrystals&f."]
@@ -8011,7 +7930,6 @@
 	task.15BD622D04888DD8.title: "Carts"
 	task.15C6E9C02D1FBEC0.title: "Tier 2 Glyphs"
 	task.15D2A03410859443.title: "AllRightsReserved"
-	task.166BA23E49F6DCD6.title: "Імпортери"
 	task.1693B07767081FB3.title: "Орнаменти обладунків"
 	task.16E5E87F1CAC042A.title: "Хімічні резервуари"
 	task.16EF7FF802D5A2BB.title: "Framed Blocks"
@@ -8038,8 +7956,6 @@
 	task.1AD43F80F89DF9D9.title: "Oh The Biomes We've Gone Stones"
 	task.1B916AE67F84E6D7.title: "Creating Your First Spell"
 	task.1BA8C5F08A824C08.title: "Macaw's Lights and Lamps"
-	task.1C045BB5FAFCF4D3.title: "Інтерфейси"
-	task.1C7C0F345759111C.title: "Експортери"
 	task.1CC0E97BB8DC4F35.title: "Kill 5 Necromancers"
 	task.1CC556A6921208B8.title: "Tier 1 Glyphs"
 	task.1D136D138EF82DA9.title: "Вбийте 2 лам крамаря"
@@ -8059,10 +7975,8 @@
 	task.21FBC4E0F668347C.title: "NBT і ВИ!"
 	task.224A2A7012749DFC.title: "Магічні залізні кайла (моди)"
 	task.225F53F8A0E9E822.title: "Cooking for Blockheads"
-	task.22CCBBC66D509404.title: "Мережі!"
 	task.2363F64BEC430933.title: "Кварцові мечі"
 	task.236DA60F43220525.title: "Магічні залізні мечі (моди)"
-	task.238B5BA2FAE9785B.title: "AllRightsReserved"
 	task.238F4D40E6D9238E.title: "Dyes"
 	task.23C7F92BD9D39E14.title: "AllRightsReserved"
 	task.23D186249A999B8C.title: "Quartz Cutting Knives"
@@ -8070,8 +7984,6 @@
 	task.25FF884779D98BAD.title: "Construction Bricks™"
 	task.2606DDF2AE263B42.title: "Track Kits"
 	task.263F0E416A8E1110.title: "Copper Comb"
-	task.2656ACB55A33D4FE.title: "Інтерфейс GUI"
-	task.267CE316E1F8FA83.title: "AllRightsReserved"
 	task.26A85DCA60F71DFF.title: "Рідинні шухляди"
 	task.26CDA4EADF919D5C.title: "Генератори"
 	task.2725700B5EA1CD75.title: "Shears"
@@ -8182,7 +8094,6 @@
 	task.41EEE559F6402D81.title: "Креативний модуль"
 	task.41FF171C7D97B574.title: "Chipped Gem Blocks"
 	task.4203F7ED807F3D30.title: "Skeletal Comb"
-	task.4209A06A392362DB.title: "GUI Імпортера  Експортера"
 	task.429FA8057B666565.title: "Lapis Comb"
 	task.42DA8E971B27ACED.title: "Tipped Out"
 	task.436475D6C527A458.title: "Macaw's Paths and Pavings"
@@ -8277,7 +8188,6 @@
 	task.5CEB2D56A9EA74D0.title: "Cold Items"
 	task.5D3CB6FE8F0ED9A5.title: "Гаджети для копання"
 	task.5DB7A437BEC3E2D4.title: "AllRightsReserved"
-	task.5DD862CF56AF7BF9.title: "Менрілові колоди"
 	task.5DD919AF75C92C8A.title: "Tools"
 	task.5DEABD15EDE5736F.title: "XyCraft Glass"
 	task.5DEBE38C614EFBB4.title: "AllRightsReserved"

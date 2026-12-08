@@ -2181,9 +2181,6 @@
 		{
 			dependencies: ["17419401147B5C02"]
 			hide_dependency_lines: true
-			icon: {
-				id: "integrateddynamics:crystalized_menril_chunk"
-			}
 			id: "7B40A9DAA119DE59"
 			rewards: [{
 				id: "1FD5CBE1FB0136F8"
@@ -4927,9 +4924,6 @@
 			dependencies: ["17419401147B5C02"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
-			icon: {
-				id: "integrateddynamics:crystalized_menril_chunk"
-			}
 			id: "516289A040EE9FDC"
 			rewards: [{
 				exclude_from_claim_all: true

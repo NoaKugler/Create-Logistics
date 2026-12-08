@@ -55,8 +55,6 @@
 	quest.228CB313BAB6406E.title: "&5&lCreative &8Locomotive"
 	quest.235273F7C9A9B0D0.quest_subtitle: "3/5"
 	quest.235273F7C9A9B0D0.title: "Bottom Right &6&lATM Star&r part"
-	quest.23DE60E57136C207.quest_desc: ["The easiest infinite Energy storage, only needing 4 &3Energy Batteries&r (from &3&lID&r) and a &6&lStar&r! \\n\\nYou'll need to energize them all with... well as much Energy as &2&lMinecraft&r can handle... Quite literally the integer limit!"]
-	quest.23DE60E57136C207.title: "&5&lCreative &3Energy Battery"
 	quest.360B150190A5C894.quest_desc: [
 		"One thing that bugs many Modded Players is that &5Enchanting&r can't be completely automated! And you can't choose which &5Enchants&r you want, you have to get Lucky! \\n\\nWell don't worry both those wishes have been fulfilled! With the &5&lRunic Enchanter&r. \\n\\nTo use it, you won't have to touch the &5Enchanting Table&r, just pipe in the right Items, &dSource&r, and &aXP Fluid&r. \\n\\n&aXP Fluid&r will need to be obtained by bottling some form of &aLiquid XP&r with the Bottling Machine from &8&lImmersive Engineering&r, then processing it through &7&lExtended Industrialization&r Canning Machine. \\n\\nYou'll need to make &dInfused Dragon's Breath&r and &5Mending Books&r to remake the &6&lATM Star&r!"
 		"{@pagebreak}"

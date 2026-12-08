@@ -1,10 +1,4 @@
 {
-	quest.034F2CDF0830254B.quest_desc: [
-		"Funciona exatamente como o Importador de Itens, coloque o &eImportador de Fluidos&r em um Tanque com Líquido. Em seguida, a &eInterface de Fluidos&r onde você quer que ele vá e conecte com Cabos Lógicos. Finalmente, Cartão Variável como antes!\\n\\nTambém pode puxar Líquidos no Limite de Inteiro.\\n\\nNão coloca ou retira Fontes de Fluido do mundo, ele apenas move Fluidos de um Tanque para outro."
-		"{image:atm:textures/questpics/logistics/id_fluid.png width:200 height:50 align:center}"
-	]
-	quest.034F2CDF0830254B.title: "&eImportação de Fluidos"
-	quest.03C40D6A5D722543.quest_desc: ["Cartões Variáveis são necessários para iniciar Interações como Importar Itens. Você os colocará em um dos slots do Importador para adicioná-los.\\n\\nA partir daí, você pode editar tudo através do botão +. Você pode alterar quanto é importado, qual Slot de Item, qual Canal, praticamente tudo com apenas esse Cartão.\\n\\nSe você for como eu, querendo apenas mover itens, nada muito extravagante, basta colocá-lo e talvez alterar o Limite de quanto é movido."]
 	quest.046C417B2ADF3AA7.quest_desc: ["Os cartões têm seus limites. A Extração de Itens só pode extrair 8 itens por Operação. A Extração de Fluidos apenas 5 Baldes. Deus sabe com Químicos e Energia.\\n\\nIsso é &2&lMinecraft&r Moddado, esses limites não serão suficientes, precisamos fazer Overclock neles.\\n\\nJogue alguns Overclockers no canto superior direito do Cartão e ele aumentará o limite que eles podem transferir!"]
 	quest.046C417B2ADF3AA7.quest_subtitle: "Máx: 4"
 	quest.06767BA0AFE8C1EE.quest_desc: ["1... 2... há um 4 em algum lugar também.\\n\\nPara definir um Número, coloque o Item e então você pode Clicar com o Esquerdo ou Direito para mudar a quantidade. Shift e faça o mesmo para ir de 10 em 10. Quando tiver um Número definido, jogue-o em um Cartão!\\n\\nEle então esperará até que o Número definido de Itens esteja lá para começar a pegar Itens. Ele também deixará essa quantidade no primeiro Inventário."]
@@ -103,7 +97,6 @@
 		"E tudo começa com o Chip Lógico."
 	]
 	quest.5F1218CF8EFC607B.title: "&c&lLaser IO"
-	quest.6112956E19017D2D.quest_desc: ["Cabos Lógicos são diferentes de outros &e&lPipez&r ou &5&lcanos Meka&r. Os outros Canos agem como funis, os itens se movem de 1 Inventário, para dentro do Cano, e então para o 2º Inventário. Cabos Lógicos simplesmente pulam o intermediário, o que também pula muito lag. \\n\\nEles são apenas para conectar Importadores e Interfaces."]
 	quest.617695A9CA45D88F.quest_desc: ["Ao usar o &c&lLaserIO&r para &lLogística&r, você pode acabar com MUITOS Cartões. Com cada um ocupando um espaço em seu Inventário, pode ficar bem apertado. Eu gostaria que eles tivessem um armazenamento para Cartões... ah, espere, eles têm, é o Porta-Cartões! \\n\\nVocê pode armazenar vários Cartões nele e quando abrir um Nó de Laser, o Porta-Cartões também se abrirá como um segundo Inventário. Muito útil!"]
 	quest.6718043D0F2D1830.quest_desc: ["DireWolf foi solicitado a fazer uma adição de seus Cartões para funcionar com o &5&lMekanism&r e seus... outros estados da matéria. Tudo o que os Tubos Pressurizados podem mover, esses cartões também podem. Gás, Tipos de Infusão e Pigmentos."]
 	quest.6718043D0F2D1830.title: "&5Cartão Químico"
@@ -113,24 +106,6 @@
 	quest.6CD60A9D88227005.title: "&3&lRótulos de Transferência"
 	quest.6CD7D99AA102A5C3.quest_desc: ["&n&f&lLogística&r: \\nUm sistema de mover, gerenciar e armazenar itens ou recursos. \\n\\nNo Minecraft Modificado é bem parecido, mover itens! Com Mods você precisará de itens e aos milhares, caramba, se você quiser a &6&lEstrela&r, chega aos milhões! Então você precisará mover itens de fábricas, máquinas, fazendas e, especialmente, baús. É para isso que serve a &l&fLogística&r."]
 	quest.6CD7D99AA102A5C3.title: "&lLogística"
-	quest.6E05B62A40D5A891.quest_desc: [
-		"&3&lIntegrated Dynamics&r é tudo sobre &f&lLogística&r! É praticamente a definição de &lLogística&r."
-		""
-		"É tudo sobre mover, gerenciar e armazenar itens. Caramba, você pode nem precisar da Chave Inglesa para isso, é tão bem projetado! Pegue uma por precaução, no entanto."
-		""
-		"(Solução de tubos menos lagada, estes são recomendados)."
-	]
-	quest.6E05B62A40D5A891.title: "&3&lIntegrated Dynamics"
-	quest.6F152402756DA35E.quest_desc: [
-		"Para fazer isso funcionar, coloque o Importador de Itens no Inventário de onde você quer que os Itens sejam retirados. Em seguida, coloque a Interface no segundo Inventário e conecte-os com Cabos Lógicos. Então, insira o Cartão Variável no Importador e mude-o como quiser. \\n\\nPode ser alterado para Importar Itens no Limite de Inteiro (Mais de 2 Bilhões)."
-		"{image:atm:textures/questpics/logistics/id_item.png width:200 height:50 align:center}"
-	]
-	quest.6F152402756DA35E.title: "Importando &fItens"
-	quest.76CECFB244F39F18.quest_desc: [
-		"Basta colocar um &3Importador de Energia&r em uma Fonte de Energia e conectá-lo a uma &3Interface de Energia&r com Cabos Lógicos! Coloque e edite os Cartões de Variáveis e você estará movendo Energia como um profissional! \\n\\nDevo dizer que encontrei problemas ao Importar ou Exportar para Flux Plugs e Points, então tenha isso em mente."
-		"{image:atm:textures/questpics/logistics/id_energy.png width:200 height:50 align:center}"
-	]
-	quest.76CECFB244F39F18.title: "&3Importação de Energia"
 	quest.7BC8F50A89A3BE1A.quest_desc: ["Estes são apenas usados para Conectar &cNós de Laser&r uns aos outros e a Conectores. Não são muito importantes, eu só queria manter o tema das Chaves Inglesas. \\n\\nFunciona como uma Chave Inglesa para outras Configurações!"]
 	quest.7EE27C3908008E20.quest_desc: ["Se precisar estender seus &cNós de Laser&r por uma longa distância, tente usar Conectores! Basta usar a Chave Inglesa como de costume."]
 	task.2BA7FC10243AA011.title: "Tubos Pressurizados"

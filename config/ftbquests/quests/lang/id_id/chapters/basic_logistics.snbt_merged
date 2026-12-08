@@ -1,10 +1,4 @@
 {
-	quest.034F2CDF0830254B.quest_desc: [
-		"Bekerja persis seperti Item Importer, pasang &eFluid Importer&r pada Tangki berisi Cairan. Kemudian pasang &eFluid Interface&r di tempat tujuan dan hubungkan dengan Logic Cable. Terakhir, pasang Variable Card seperti sebelumnya! \\n\\nAlat ini juga bisa menarik Cairan hingga batas Integer Limit. \\n\\nTidak meletakkan atau mengambil Fluid Source dari dunia luar, ia hanya memindahkan Cairan dari satu Tangki ke Tangki lainnya."
-		"{image:atm:textures/questpics/logistics/id_fluid.png width:200 height:50 align:center}"
-	]
-	quest.034F2CDF0830254B.title: "&eFluid Importing"
-	quest.03C40D6A5D722543.quest_desc: ["Variable Card sangat penting untuk memulai interaksi seperti Mengimpor Item. Kamu harus memasukkannya ke salah satu slot pada Importer untuk menambahkannya. \\n\\nDari sana kamu bisa mengedit semuanya melalui tombol +. Kamu bisa mengubah jumlah yang diimpor, slot item yang mana, channel yang mana, praktis semuanya hanya dengan kartu itu. \\n\\nJika kamu seperti aku yang cuma ingin memindahkan item tanpa ribet, cukup masukkan kartunya dan mungkin ubah Limit jumlah yang dipindahkan."]
 	quest.046C417B2ADF3AA7.quest_desc: ["Kartu memiliki batasnya sendiri. Item Extraction hanya bisa mengambil 8 item per Operasi. Fluid Extract hanya 5 Bucket. Entahlah kalau Chemical dan Energy. \\n\\nIni adalah &2&lMinecraft&r Modded, batas ini tidak akan cukup sehingga kita perlu melakukan Overclock. \\n\\nMasukkan beberapa Overclocker di pojok kanan atas Kartu dan itu akan meningkatkan kapasitas transfernya!"]
 	quest.046C417B2ADF3AA7.quest_subtitle: "Maks: 4"
 	quest.06767BA0AFE8C1EE.quest_desc: ["1... 2... ada angka 4 juga di suatu tempat. \\n\\nUntuk mengatur Angka, masukkan Item lalu kamu bisa Klik Kiri atau Kanan untuk mengubah jumlahnya. Tahan Shift dan lakukan hal yang sama untuk mengubah per 10 angka. Setelah angkanya pas, masukkan ke dalam Kartu! \\n\\nAlat ini akan menunggu sampai jumlah Item tersebut tercapai sebelum mulai mengambilnya. Ia juga akan menyisakan jumlah tersebut di Inventaris pertama."]
@@ -104,8 +98,6 @@
 		"Dan semuanya dimulai dengan Logic Chip."
 	]
 	quest.5F1218CF8EFC607B.title: "&c&lLaser IO"
-	quest.6112956E19017D2D.quest_desc: ["Logic Cable berbeda dari &e&lPipez&r atau &5&lPipa Meka&r lainnya. Pipa lainnya bekerja seperti Hopper, item berpindah dari inventaris 1, ke dalam pipa, baru ke inventaris 2. Logic Cable langsung melewati perantara tersebut yang juga menghilangkan banyak lag. \\n\\nKabel ini hanya digunakan untuk menghubungkan Importer dan Interface."]
-	quest.6112956E19017D2D.title: "Logic Cable"
 	quest.617695A9CA45D88F.quest_desc: ["Saat menggunakan &c&lLaserIO&r untuk &lLogistik&r, kamu mungkin akan berakhir dengan BANYAK Kartu. Karena setiap kartu memakan satu slot di inventarismu, itu bisa jadi sangat sempit. Seandainya ada tempat penyimpanan kartu... oh tunggu, ada kok, namanya Card Holder! \\n\\nKamu bisa menyimpan banyak Kartu di dalamnya dan saat kamu membuka Laser Node, Card Holder juga akan terbuka seperti inventaris kedua. Sangat membantu!"]
 	quest.617695A9CA45D88F.title: "Card Holder"
 	quest.6718043D0F2D1830.quest_desc: ["DireWolf diminta untuk membuat tambahan pada Kartu miliknya agar bisa bekerja dengan &5&lMekanism&r dan... wujud zat lainnya. Apa pun yang bisa dipindahkan oleh Pressurized Tube, kartu ini juga bisa. Gas, Infuse Type, dan Pigmen."]
@@ -117,24 +109,6 @@
 	quest.6CD60A9D88227005.title: "&3&lTransfer Label"
 	quest.6CD7D99AA102A5C3.quest_desc: ["&n&f&lLogistik&r: \\nSebuah sistem untuk memindahkan, mengelola, dan menyimpan item atau sumber daya. \\n\\nDi Minecraft Modded, konsepnya sama: memindahkan item! Di dunia modded kamu akan butuh item dalam jumlah ribuan, bahkan jika kamu ingin &6&lATM Star&r jumlahnya bisa jutaan! Jadi kamu perlu memindahkan item dari pabrik, mesin, kebun, dan terutama peti. Itulah gunanya &l&fLogistik&r."]
 	quest.6CD7D99AA102A5C3.title: "&lLogistik"
-	quest.6E05B62A40D5A891.quest_desc: [
-		"&3&lIntegrated Dynamics&r adalah inti dari &f&lLogistik&r! Ini praktis adalah definisi dari &lLogistik&r itu sendiri."
-		""
-		"Mod ini tentang memindahkan, mengelola, dan menyimpan item. Bahkan kamu mungkin tidak butuh Wrench untuk menggunakannya karena desainnya sangat bagus! Tapi siapkan satu buat jaga-jaga."
-		""
-		"(Solusi pipa paling tidak bikin lag, mod ini sangat direkomendasikan)."
-	]
-	quest.6E05B62A40D5A891.title: "&3&lIntegrated Dynamics"
-	quest.6F152402756DA35E.quest_desc: [
-		"Agar ini bekerja, pasang Item Importer pada Inventaris tempat Item ingin diambil. Selanjutnya, pasang Interface pada Inventaris kedua dan hubungkan keduanya dengan Logic Cable. Kemudian, masukkan Variable Card ke dalam Importer dan ubah sesuai keinginanmu. \\n\\nBisa diatur untuk Mengimpor Item hingga batas Integer Limit (Lebih dari 2 Miliar)."
-		"{image:atm:textures/questpics/logistics/id_item.png width:200 height:50 align:center}"
-	]
-	quest.6F152402756DA35E.title: "&fItem Importing"
-	quest.76CECFB244F39F18.quest_desc: [
-		"Cukup tempelkan &3Energy Importer&r pada Sumber Energi dan hubungkan ke &3Energy Interface&r dengan Logic Cable! Pasang dan edit Variable Card-nya, maka kamu akan memindahkan Listrik layaknya seorang profesional! \\n\\nAku harus jujur, terkadang ada masalah saat Mengimpor atau Mengekspor ke Flux Plug dan Point, jadi perhatikan hal tersebut."
-		"{image:atm:textures/questpics/logistics/id_energy.png width:200 height:50 align:center}"
-	]
-	quest.76CECFB244F39F18.title: "&3Energy Importing"
 	quest.7BC8F50A89A3BE1A.quest_desc: ["Ini hanya digunakan untuk Menghubungkan &cLaser Node&r satu sama lain dan ke Connector. Tidak terlalu penting, aku hanya ingin tetap memakai tema Kunci Inggris (Wrench). \\n\\nIni juga berfungsi sebagai Wrench untuk konfigurasi lainnya!"]
 	quest.7BC8F50A89A3BE1A.title: "Laser Wrench"
 	quest.7EE27C3908008E20.quest_desc: ["Jika kamu perlu merentangkan &cLaser Node&r dalam jarak jauh, cobalah gunakan Connector! Gunakan saja Wrench seperti biasa."]

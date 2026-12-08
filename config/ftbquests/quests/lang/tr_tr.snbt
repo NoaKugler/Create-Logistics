@@ -558,7 +558,6 @@
 	quest.23631A4A743D4F0C.title: "&l&bChipped&r Metalleri"
 	quest.23AE395433AED3C0.quest_desc: ["&6&lATM Star&r farklı Eşyaları bir arada tutmak ve yıldız şeklini oluşturmak için birkaç Bloğa ihtiyaç duyar! \\n\\nİlk Bloklar &5Unobtainium&r-&6AllTheModium&r &5Alaşımı&r &6Bloğu&r. Bunları yapmak için &d&lArs Nouveau&r'dan Büyüleme Aparatını kullanman gerekiyor! Tam olarak 28 tane yapmak için. \\n\\n17 X3 Nether Yıldızı Bloğu için 111,537 Nether Yıldızı'na ihtiyacın olacak. (Lütfen sana yalvarıyorum &l&bHNN&r kullan ama 111,537 tane Wither'ı ortaya çıkarıp öldürme, lütfen!)"]
 	quest.23AE395433AED3C0.title: "&6&lYıldız'ın&r Gövdesi"
-	quest.23DE60E57136C207.quest_desc: ["En kolay sınırsız Enerji deposu. Sadece 4 &3Energy Battery&r (&3&lID&r'den) ve bir &6&lYıldız&r'a ihtiyaç duyar! \\n\\nHepsini &2&lMinecraft&r'ın kaldırabileceği kadar Enerji ile enerjilendirmen gerekecek... Tam anlamıyla tam sayı (integer) sınırı!"]
 	quest.243008D4DCD789D0.quest_subtitle: "Orman Tapınakları"
 	quest.243008D4DCD789D0.title: "Yabani Zırh Süslemesi"
 	quest.24934231538B6492.quest_desc: [

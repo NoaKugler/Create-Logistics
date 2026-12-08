@@ -99,9 +99,6 @@
 	quest.6D6E07564D8FDD8D.quest_desc: ["&a极限反应堆&r 提供多方块反应堆，其大小、效率等完全可定制。\\n\\n要了解更多关于开始使用极限反应堆的信息，请查看该模组的任务章节！"]
 	quest.6D6E07564D8FDD8D.quest_subtitle: "可定制的反应堆！"
 	quest.6D6E07564D8FDD8D.title: "&9极限反应堆: &a反应堆"
-	quest.72EA25D05C46D39A.quest_desc: ["&9集成动力&r 提供了一个简单的能量存储系统。电池可以在合成网格中组合以增加总存储量！"]
-	quest.72EA25D05C46D39A.quest_subtitle: "包含电池"
-	quest.72EA25D05C46D39A.title: "&9集成动力: &b能量电池"
 	quest.76EA017B12E8F01B.quest_desc: ["本节向你展示了存储能量的不同方式！"]
 	quest.76EA017B12E8F01B.title: "&f&l存储能量"
 	quest.79AD74A863EA43CB.quest_desc: ["通量网络确实提供了一种为你网络产生的能量存储的方式！\\n\\n这些总体上存储大量的能量，并且可以升级以存储更多！"]

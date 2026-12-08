@@ -3320,9 +3320,6 @@
 	quest.72989212DD45DC10.quest_subtitle: "Scruff McGruff's Distant Cousin"
 	quest.72989212DD45DC10.title: "&aThe&r &5Sniffer&r"
 	quest.72DCE154E1714890.quest_desc: ["The &n&5Saw&r will harvest trees in front of it. It can also be used as a Sawmill. If it has a connected inventory, the items will be stored in it."]
-	quest.72EA25D05C46D39A.quest_desc: ["&9IntegratedDynamics&r provides a simple power storage system. The batteries can even be combined in a crafting grid to increase the overall storage!"]
-	quest.72EA25D05C46D39A.quest_subtitle: "Integrated Dynamics"
-	quest.72EA25D05C46D39A.title: "Energy Battery"
 	quest.730AF9210F00018E.quest_desc: ["This is a drop from the Minoshroom. It deals more damage when sprinting."]
 	quest.73350AD668200E99.quest_desc: ["This is the Tier 2 Essence, made by combining 4 Inferium together with an Inferium Infusion Crystal."]
 	quest.73350AD668200E99.quest_subtitle: "&bTier 2&r"

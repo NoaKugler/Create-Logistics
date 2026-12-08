@@ -55,8 +55,6 @@
 	quest.228CB313BAB6406E.title: "&5&lCreative &8Locomotive"
 	quest.235273F7C9A9B0D0.quest_subtitle: "3/5"
 	quest.235273F7C9A9B0D0.title: "Bagian Kanan Bawah &6&lATM Star&r"
-	quest.23DE60E57136C207.quest_desc: ["Penyimpanan energi tak terbatas paling gampang, cuma butuh 4 &3Energy Battery&r (dari &3&lID&r) dan sebuah &6&lStar&r! \\n\\nKamu harus isi energinya sebanyak yang &2&lMinecraft&r bisa tampung... beneran sampe batas limit integer!"]
-	quest.23DE60E57136C207.title: "&5&lCreative &3Energy Battery"
 	quest.360B150190A5C894.quest_desc: [
 		"Satu hal yang bikin kesel banyak pemain modded adalah &5Enchanting&r nggak bisa diotomatisasi penuh! Dan kamu nggak bisa milih &5Enchant&r mana yang dimau, harus hoki-hokian! \\n\\nNah, sekarang kedua masalah itu beres berkat &5&lRunic Enchanter&r. \\n\\nPakainya nggak usah nyentuh &5Enchanting Table&r lagi, tinggal salurin item yang bener, &dSource&r, dan &aXP Fluid&r. \\n\\n&aXP Fluid&r didapat dengan membotolkan &aLiquid XP&r pakai Bottling Machine dari &8&lImmersive Engineering&r, lalu diproses lewat Canning Machine &7&lExtended Industrialization&r. \\n\\nKamu butuh bikin &dInfused Dragon's Breath&r dan &5Mending Book&r buat bikin ulang &6&lATM Star&r!"
 		"{@pagebreak}"

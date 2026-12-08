@@ -1,10 +1,4 @@
 {
-	quest.034F2CDF0830254B.quest_desc: [
-		"Item Importer と同じように動作します。液体が入ったタンクに &eFluid Importer&r を設置し、移動先に &eFluid Interface&r を設置して Logic Cable で接続します。最後に Variable Card を前と同じように設定します！\n\nInteger Limit まで液体を引き出すことができます。\n\nワールド内の液体ソースの設置や取り出しはできず、タンク間の液体の移動のみ行えます"
-		"{image:atm:textures/questpics/logistics/id_fluid.png width:200 height:50 align:center}"
-	]
-	quest.034F2CDF0830254B.title: "&e液体のインポート"
-	quest.03C40D6A5D722543.quest_desc: ["Variable Cards はアイテムのインポートなどのインタラクションを開始するために必要です。インポーターのスロットの1つに入れて追加します。\n\n+ ボタンを使用してすべてを編集できます。インポートする量、アイテムスロット、チャンネルなど、そのカード1枚でほぼすべてを変更できます。\n\n私のように単にアイテムを移動したいだけなら、入れて移動する量の制限を変更するだけでOKです"]
 	quest.046C417B2ADF3AA7.quest_desc: ["カードには制限があります。アイテム抽出は1回の操作で8個のアイテムしか抽出できません。液体抽出は5バケツのみです。Chemical と Energy については神のみぞ知ります。\n\nこれは MOD化された&2&lMinecraft&r です。これらの制限では不十分で、オーバークロックする必要があります。\n\nカードの右上にオーバークロッカーを入れると、転送できる上限がアップグレードされます！"]
 	quest.046C417B2ADF3AA7.quest_subtitle: "最大: 4"
 	quest.06767BA0AFE8C1EE.quest_desc: ["1... 2... 4もどこかにあります。\n\nアイテムを入れて数値を設定し、左クリックまたは右クリックで数量を変更できます。Shiftを押しながらクリックすると10単位で変更できます。設定した数値をカードに入れましょう！\n\nその後、設定した数量のアイテムが存在するまで待ってからアイテムを取り出し始めます。また、最初のインベントリにはその数量を残します"]
@@ -105,31 +99,12 @@
 		"そしてそれは全て Logic Chip から始まります"
 	]
 	quest.5F1218CF8EFC607B.title: "&c&lLaser IO"
-	quest.6112956E19017D2D.quest_desc: ["Logic Cable は他の &e&lPipez&r や &5&lMeka パイプ&r とは異なります。他のパイプはホッパーのように動作し、アイテムは1つのインベントリからパイプを通って2つ目のインベントリへと移動します。Logic Cable は中間を省略することでラグも大幅に削減します。\n\nこれらは Importer と Interface を接続するためだけのものです"]
 	quest.617695A9CA45D88F.quest_desc: ["&c&lLaserIO&r を &lLogistics&r に使用する場合、多くの Card を持つことになるかもしれません。それぞれがインベントリのスロットを占めるため、かなり窮屈になる可能性があります。Card の保管場所があればいいのに...待てよ、あります。それが Card Holder です！\n\n複数の Card を保管でき、Laser Node を開くと Card Holder も第二のインベントリのように開きます。とても便利です！"]
 	quest.6718043D0F2D1830.quest_desc: ["DireWolf は彼のカードを &5&lMekanism&r とその...他の物質の状態で動作するように追加するよう依頼されました。Pressurized Tubes が移動できるものはすべて、これらのカードで移動できます。ガス、注入タイプ、顔料など"]
 	quest.6718043D0F2D1830.title: "&5Chemical Card"
 	quest.6A962535CD68713E.quest_desc: ["&e&lPipez&rはより多くを移動させます！\\n\\nすべてのアップグレードは&e&lPipez&rが移動する量を増加させますが、それぞれが&e&lパイプ&rで使用するためのより多くのオプションを提供します。\\n\\n基本アップグレードは&e&lPipez&rでレッドストーン起動を可能にします。\\n改良アップグレードでは配布方法を変更できます：最も近いものから、最も遠いものから、ラウンドロビン、またはランダム。\\n高度なアップグレードではフィルターを追加するオプションが提供されます。\\nアルティメットは新しいものを提供しませんが、とにかくたくさん移動します！"]
 	quest.6CD7D99AA102A5C3.quest_desc: ["&n&f&lロジスティクス (物流)&r: \nアイテムやリソースを移動、管理、保管するシステムです。\n\nMOD化されたMinecraft でも同じで、アイテムを移動させます！MOD環境ではアイテムが必要で、それも数千単位で、&6&lStar&r を目指すなら数百万単位になります！そのため、工場、機械、農場、特にチェストからアイテムを移動させる必要があります。それが &l&fロジスティクス&r の目的です"]
 	quest.6CD7D99AA102A5C3.title: "&lロジスティクス（物流）"
-	quest.6E05B62A40D5A891.quest_desc: [
-		"&3&lIntegrated Dynamics&r は &f&l物流&r に関するものです！これは文字通り &l物流&r の定義と言えます"
-		""
-		"アイテムの移動、管理、保管に関するすべてです。設計が非常に優れているため、レンチさえ必要ないかもしれません！念のため1つ用意しておきましょう"
-		""
-		"(最も遅延の少ないパイプソリューションで、これらが推奨されています)"
-	]
-	quest.6E05B62A40D5A891.title: "&3&lIntegrated Dynamics"
-	quest.6F152402756DA35E.quest_desc: [
-		"これを動作させるには、アイテムを取り出したいインベントリに Item Importer を設置します。次に、2つ目のインベントリに Interface を設置し、Logic Cables で接続します。そして、Importer に Variable Card を入れ、必要に応じて設定を変更します。\n\nInteger Limit（20億以上）でアイテムをインポートするように変更できます"
-		"{image:atm:textures/questpics/logistics/id_item.png width:200 height:50 align:center}"
-	]
-	quest.6F152402756DA35E.title: "アイテムのインポート"
-	quest.76CECFB244F39F18.quest_desc: [
-		"&3Energy Importer&r を電源に取り付け、Logic Cable で &3Energy Interface&r に接続するだけです！Variable Card を設置して編集すれば、プロのようにパワーを移動できます！\n\nFlux Plug と Point のインポートやエクスポートに問題があることがありますので、注意してください"
-		"{image:atm:textures/questpics/logistics/id_energy.png width:200 height:50 align:center}"
-	]
-	quest.76CECFB244F39F18.title: "&3Energy Importing"
 	quest.7BC8F50A89A3BE1A.quest_desc: ["これらは &cLaser Nodes&r を互いに、そしてコネクターに接続するためだけに使用されます。あまり重要ではありませんが、レンチのテーマを保ちたかっただけです。\n\n他の設定にもレンチとして機能します！"]
 	quest.7EE27C3908008E20.quest_desc: ["&cLaser Nodes&rを遠くまで繋げる必要がある場合は、Connectorsを使ってみてください！通常通りレンチを使用するだけです"]
 	task.2BA7FC10243AA011.title: "加圧チューブ"

@@ -63,12 +63,6 @@
 	quest.228CB313BAB6406E.title: "&5&lCreative &8Locomotive"
 	quest.235273F7C9A9B0D0.quest_subtitle: "3/5"
 	quest.235273F7C9A9B0D0.title: "右下の &6&lATM Star&r パーツ"
-	quest.23DE60E57136C207.quest_desc: [
-		"最も簡単な無限のエネルギー貯蔵は、&3Energy Batteries&r（&3&lID&rから）4つと&6&lStar&rだけで済みます！"
-		""
-		"これらすべてに...まあ、&2&lMinecraft&rが扱える限りのエネルギーを充電する必要があります...文字通り整数の限界値までです！"
-	]
-	quest.23DE60E57136C207.title: "&5&lCreative &3Energy Battery"
 	quest.360B150190A5C894.quest_desc: [
 		"多くのModプレイヤーを悩ませているのは、&5エンチャント&rを完全に自動化できないことです！そして、どの&5エンチャント&rが欲しいかを選べず、運任せなのです！\n\nでも心配いりません。その両方の願いが&5&lRunic Enchanter&rで叶えられます！\n\n使用するには、&5エンチャントテーブル&rに触れる必要はなく、適切なアイテム、&dSource&r、そして&a経験値液体&rを送り込むだけです。\n\n&a経験値液体&rは、&8&lImmersive Engineering&rのBottling Machineで何らかの&a液体経験値&rをボトル詰めし、その後&7&lExtended Industrialization&rのCanning Machineで処理する必要があります。\n\n&6&lATM Star&rを作り直すには、&dInfused Dragon's Breath&rと&5修繕エンチャント本&rが必要になります！"
 		"{@pagebreak}"

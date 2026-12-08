@@ -42,7 +42,6 @@
 	chapter.5C764279146E5E66.title: "Mystical Agriculture"
 	chapter.5D045EF1AB73DF70.title: "基本的なパワー"
 	chapter.5E31DF282998B992.title: "PneumaticCraft"
-	chapter.69299302373C4CBC.title: "Integrated Dynamics"
 	chapter.6AEC23C6D526F362.title: "エターナル・スターライト"
 	chapter.6AEDA2F9BEB57759.title: "アルス・ヌーヴォー"
 	chapter.6B13AF321AC831D1.title: "石油と耐爆プレート"
@@ -376,11 +375,6 @@
 	quest.034A9FBCA6D79BB6.quest_desc: ["Harvester Pylon は動作にクワが必要です。\n\n（壊れないクワは永久に使用でき、壊れるクワは交換が必要です）"]
 	quest.034DB3C64F24C7B7.quest_desc: ["&6&lAllTheOres&rは鉱石を統一するのに役立つ社内で作られたModです。\\n\\nそれに伴い、非常に有用な装飾ブロックがたくさん来ます！\\n\\n&dフッ化物&rと&9サファイア&rの両方が非常にクールに見えます！"]
 	quest.034DB3C64F24C7B7.title: "&l&6AllTheOres&r ブロック"
-	quest.034F2CDF0830254B.quest_desc: [
-		"Item Importer と同じように動作します。液体が入ったタンクに &eFluid Importer&r を設置し、移動先に &eFluid Interface&r を設置して Logic Cable で接続します。最後に Variable Card を前と同じように設定します！\n\nInteger Limit まで液体を引き出すことができます。\n\nワールド内の液体ソースの設置や取り出しはできず、タンク間の液体の移動のみ行えます"
-		"{image:atm:textures/questpics/logistics/id_fluid.png width:200 height:50 align:center}"
-	]
-	quest.034F2CDF0830254B.title: "&e液体のインポート"
 	quest.035495984F84FB44.quest_subtitle: "合金製錬炉で作成"
 	quest.03564837ECB5CC79.quest_desc: ["もちろん、別の儀式である &2イハガンの支配&r です。（ちなみに、馬を生贄にするには、儀式を行う際に近くにいる必要があります）\n\n完了すると、&2ドラゴン ファミリア&r のスポーンエッグが与えられます。これらは &6&lATM Star&r を作成するためのクラフトに使用するか、&2ファミリア&r をスポーンさせることができます。\n\nこのファミリアはあなたの周りを追従し、Shift 右クリックで撫でることができます"]
 	quest.03564837ECB5CC79.title: "&2ドラゴン ファミリア&r スポーンエッグ"
@@ -403,7 +397,6 @@
 		"{image:atm:textures/questpics/eternal/starlight_river.png width:200 height:100 align:center}"
 	]
 	quest.03B40AB768FC0161.title: "シマー川"
-	quest.03C40D6A5D722543.quest_desc: ["Variable Cards はアイテムのインポートなどのインタラクションを開始するために必要です。インポーターのスロットの1つに入れて追加します。\n\n+ ボタンを使用してすべてを編集できます。インポートする量、アイテムスロット、チャンネルなど、そのカード1枚でほぼすべてを変更できます。\n\n私のように単にアイテムを移動したいだけなら、入れて移動する量の制限を変更するだけでOKです"]
 	quest.03C54B07106091DD.quest_desc: ["&cSmelter Prism&r はこれらの儀式から得られるアイテムの中で最も使用されているものでしょう。&6&lATM Star&r に必要なように！\n\n作成には4つの &cブレイズパウダー&r、2つの &8石炭&r、そして &bアーケインクリスタル&r のブロックが必要です。そして &3Elementarium&r のレリックを忘れないでください！\n明らかに、そしてあなたが最も望んでいるであろう &cSmelter Prism&r の用途は &6&lATM Star&r です。また、ツールと組み合わせて破壊したアイテムを精錬することもできます：原石からインゴット、原木から木炭、砂からガラスへ。\n\n製錬の燃料としても使用できますが、あまり性能が良くありません。名前から考えると、もっと良い性能であるはずなのに残念です！"]
 	quest.03C54B07106091DD.title: "&cSmelter Prism"
 	quest.03DCDFB32CD4BD85.quest_desc: ["聖剣&e&lCaliburn&rを手にするには、いくつかの条件を満たさねばならぬ。既に語られしものもあれば、未だ明かされざるものもあり。\\n\\nまずは&3魔法の湖&rと5000の&4魔法力&rが必要なり。\\n\\n次に、&5アンデッド特効&rの呪文が刻まれし&bダイヤモンドの剣&rを用意せよ（レベルが高きほど良し）。\\n\\n最後に、その&b剣&rを&3湖&rに投げ入れよ。さすれば湖底にて&e&lCaliburn&rを見つけることができるであろう！"]
@@ -1740,7 +1733,6 @@
 	quest.155A843A562DB7C4.quest_subtitle: "ティア: &63"
 	quest.156605859D553276.quest_desc: ["窓、窓ガラス、窓シャッター、カーテン、ブラインド、さらには胸壁まで！\n\nそれが何なのかさえ分かりません！"]
 	quest.156605859D553276.title: "&l&bMacaw's Windows&r"
-	quest.1568CBFA09827137.quest_desc: ["Logic Programmer と同じですが、これはどこでも使用できます"]
 	quest.156FF8B7B724DC38.quest_desc: ["バックパックに出し入れされるアイテムのフィルターを追加します"]
 	quest.15849165CA8C00F9.quest_desc: [
 		"最も強力な &6&lForge&r なので、当然最も高価です！\n\n4つの &5Obsidiansteel&r とネザースターを組み合わせて作る &5Dark Nether Star&r が2つ必要です。\n\n&dエンダードラゴン&r が死亡時にドロップする &dドラゴンの鱗&r が2つ。\n\n&3ウォーデン&r がドロップする、または深い闇でシルクタッチで採取できる &3スカルクの触媒&r が4つ。\n\nそして &2Stellarite のかけら&r 9つで作る &2Stellarite Block&r が必要です！\n\nこれにより、さらに多くのエッセンスとエンドゲームレシピが解放されます"
@@ -2258,7 +2250,6 @@
 		"チョークを浄化するには、単にそれを&dスピリットファイア&rに投げ込んで浄化します。浄化されたチョークを地面に使用すると、地面に&mdemonic&rな美しいシンボルが描かれます。これらは除去が大変ですが、もちろん、&aチョークブラシ&rを作れば解決します。作る価値があります"
 	]
 	quest.1B5177A774FCEF64.title: "儀式の準備: &eチョーク&r"
-	quest.1B5C86AE05678420.quest_desc: ["インターフェースを右クリックすると、いくつかのオプションが表示されます。それぞれの機能を説明します:\n\n&lSet Side&r: 画面上部で、インターフェースが「作用する」側面を設定できます。特定の入出力面を持つ機械に便利です。\n\n&lTicks/Operation&r: インターフェースが10 ticks/operationに設定されている場合、10 tick（0.5秒）ごとにインポート/エクスポートを行います。\n\n&lPriority&r: より優先度の高いインターフェースを持つインベントリにアイテムを送信します。\n\n&lItem/Energy Channels&r: システムを複数のチャンネルに分割します。ネットワーク内の異なる場所からプッシュやプルを行うことができます"]
 	quest.1B686954D34A0F23.quest_desc: [
 		"&bQuartz Wrench&fは、他の通常の技術MODのレンチと同じ機能を持っています。右クリックするとブロックやデバイスを回転させ、スニークしながら右クリックすると分解します。 "
 		""
@@ -2823,8 +2814,6 @@
 		"(大量に使用すると重くなる可能性がありますが、&5&lMekanism&r のパイプほどは重くありません)"
 	]
 	quest.2329AA0AFBEF1E13.title: "&l&ePipez"
-	quest.232A06C9FF0EE7B2.quest_desc: ["Menril Seeds を使用して Menril Berries、Menril Logs、Menril Saplings を自動化できます"]
-	quest.232A06C9FF0EE7B2.quest_subtitle: "Menril の自動化"
 	quest.2338E5269CA23C91.quest_desc: ["&3Netherite Drill Bit&r は最高の Drill Bit です。Diamond Drill Bit よりも優れています"]
 	quest.2338E5269CA23C91.quest_subtitle: "これが最高の Bit です"
 	quest.233C7CAA573D6045.quest_desc: ["Modules は Router が実行するアクションを決定します。\n\nチェストからアイテムを引き出したり、チェストにアイテムを入れたり、両方同時に行うことができます！そしてもっと多くのことができます！\n\nModules は Router 自体に入れ、複数インストールできます。\n\nフィルタリングとアップグレードは Modules 自体に入れます"]
@@ -2865,12 +2854,6 @@
 	quest.23B68F19A04AF5D7.quest_subtitle: "パンツ"
 	quest.23B68F19A04AF5D7.title: "ジャイロスコープ安定化&7ユニット"
 	quest.23C36E4B5DCEBFDD.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
-	quest.23DE60E57136C207.quest_desc: [
-		"最も簡単な無限のエネルギー貯蔵は、&3Energy Batteries&r（&3&lID&rから）4つと&6&lStar&rだけで済みます！"
-		""
-		"これらすべてに...まあ、&2&lMinecraft&rが扱える限りのエネルギーを充電する必要があります...文字通り整数の限界値までです！"
-	]
-	quest.23DE60E57136C207.title: "&5&lCreative &3Energy Battery"
 	quest.23FDFA44A162023A.quest_desc: [
 		"&6Engineer's Workbench&rは多くのクラフトとアップグレードに必要なブロックです"
 		""
@@ -3698,7 +3681,6 @@
 	quest.2F19529214CA9559.quest_desc: ["棘の鎧 のようですが、ダメージを与えず、攻撃者を混乱させるだけです。\n\nモブを少しの間止めるだけですが、プレイヤーにはより効果的（そしてイライラさせる）です！"]
 	quest.2F19529214CA9559.quest_subtitle: "Blitz?"
 	quest.2F2597122C6202EF.quest_subtitle: "アトミック炉で作成"
-	quest.2F37E284BB83BFF6.quest_desc: ["レンチ は特定のブロックを回転または破壊するために使用され、空中でシフト右クリックするとモードを変更できます"]
 	quest.2F3E7233129F2B89.quest_desc: [
 		"Luminofish と全く同じように動作しますが、これらは頭に角があります！"
 		"{image:atm:textures/questpics/eternal/starlight_fish2.png width:100 height:100 align:center}"
@@ -4024,8 +4006,6 @@
 	quest.33C69B5934BE4D64.title: "&b機械パイプ"
 	quest.33D23C65E7274A8F.quest_desc: ["Supremium Essence を覚醒させるには、新しい祭壇と4つの新しい儀式の台座、そして&cEssence Vessel&rと呼ばれる新しいタイプの儀式の台座を作る必要があります。\n\nEssence Vessels には、火、水、土、空気の基本エレメントエッセンスが必要です"]
 	quest.33D23C65E7274A8F.title: "&d覚醒&r"
-	quest.33F4A7613764A016.quest_desc: ["Importer のように動作しますが、エクスポートする方向です"]
-	quest.33F4A7613764A016.quest_subtitle: "エクスポート"
 	quest.3403D7502F7BC897.quest_desc: ["文字通り無敵で、何もダメージを与えることができません。\n\n現在は&cネザライト防具&rを&eQuantum &bUpgrade&rでアップグレードする必要がありますが、&6&lATM Team&rの仲間たちはそのレシピをより難しくしようと取り組んでいます！\n\nそしてあなたには止めることはできません！&lブワハハハハ"]
 	quest.3403D7502F7BC897.quest_subtitle: "無敵"
 	quest.3403D7502F7BC897.title: "&eQuantum &b防具&r (&l&7MI&r)"
@@ -4624,7 +4604,6 @@
 		"何か質問や問題があれば、ご遠慮なくATMのDiscordに参加してください！"
 	]
 	quest.3BC0A50886A3222B.title: "&dAll The Mods 10へようこそ！"
-	quest.3BC94B0B922C0708.quest_desc: ["これらはアイテム、液体、またはエネルギーをインポートするものを作るためのクラフト材料です"]
 	quest.3BD304D851F49EC0.quest_subtitle: "Elderberry + Silver Fir"
 	quest.3BD73FEAE853D350.quest_desc: ["ボートを使用しない限り &b氷&r が遅いのが嫌ではありませんか？私にはまだ理解できませんが！&bIce Skates&r を装備すると &b氷&r の上で加速できるようになります。アップグレードしてより速く加速することもできます！\n\nアップグレード後は第二の能力を獲得し、&bIce Skates&r を装備した状態でモブに突っ込んでダメージを与えることができます"]
 	quest.3BD73FEAE853D350.quest_subtitle: "タイガや雪のタイガの村で見つかります"
@@ -4683,8 +4662,6 @@
 	quest.3C8C80345D3F5FE8.quest_desc: ["アイテムコレクターは、アイテムを収集して下のインベントリに格納します"]
 	quest.3C8D9278B81BB37A.quest_desc: ["時間は無限にあるわけではありません、もう少し&e速度&rを上げてみましょう！\\n\\n&2&l原子炉&rは永遠ではありません！"]
 	quest.3C8D9278B81BB37A.title: "&e速度&8アップグレード"
-	quest.3C9539083BCC145C.quest_desc: ["メンリル ミツバチは結晶化メンリルの欠片の自動化に使用できます"]
-	quest.3C9539083BCC145C.quest_subtitle: "メンリルの自動化"
 	quest.3C99017FD32B6DE2.quest_desc: ["&e真鍮ケーシング&rは&8安山岩&rや&c銅ケーシング&rと同じ方法で作られます。剥いた木材に&eアイテム&rを適用するだけです。\\n\\nしかし、&e真鍮ケーシング&rは最も強力な&6機械&rの一部を提供するため、&8安山岩&rや&c銅&rほど簡単には入手できません。\\n\\n幸いなことに、これは&6&lATM10&rなので、&e真鍮&rを作る方法はたくさんあります！\\n\\n&6&lCreate&rの方法では、&c銅インゴット&rと&7亜鉛インゴット&rを&6メカニカルミキサー&rの下にある&8ベイスン&rに投げ入れ、&8ベイスン&rを加熱します。"]
 	quest.3C99017FD32B6DE2.title: "&e真鍮ケーシング"
 	quest.3C9F5EB59D72AC90.quest_desc: ["覚醒スプレミウムインゴットブロックは &6ATM Star&r のクラフトに必要です"]
@@ -5337,7 +5314,6 @@
 	quest.436E4E3515BCCDE9.title: "&bCloud in a Bottle&r"
 	quest.437DB2CE10D33A08.quest_desc: ["グロウストーンネストを手に入れ、ネザーに行ってこのミツバチを捕まえる必要があります！"]
 	quest.437DB2CE10D33A08.title: "グローイングミツバチ"
-	quest.437F4945AFBE0825.quest_desc: ["Importer や Exporter を右クリックすると、メニューが表示されます。このメニューは主にフィルタリング用です。例えば、Variable Card を丸石に設定すると、Exporter は丸石のみを送信します。\n\n変数を挿入すると左側に小さな「+」が表示され、クリックすると別のGUIが開きます。ここで転送レートを変更して&dINFINITE&rのアイテム/液体/エネルギーを送信できるようになり、他のことも可能になります。\n\n左上には設定があり、これらはほとんどの場合、インターフェイスの設定と同じです"]
 	quest.438F734D16DA9638.quest_desc: ["&aポロニウム&rを手に入れ、残りは既に持っているはずです！ \\n\\n&2&lP.R.C.&r、&9水&r、&dフッ化物ダスト&r！ \\n\\n1,000mBの&9水&r、1,000mBの&aポロニウム&r、1つの&dフッ化物ダスト&rを組み合わせて1つの&aポロニウムペレット&rと1,000mBの&8使用済み核廃棄物&rを作ります。 \\n\\n&dフッ化物ダスト&rは他の金属ダストと同様に作ることができます：&4&l粉砕機&r、&d&l濃縮チャンバー&r、または鉱石ハンマーでも！"]
 	quest.438F734D16DA9638.title: "&aポロニウムペレット"
 	quest.43922DB543DC05C0.quest_desc: [
@@ -5409,7 +5385,6 @@
 	quest.44BD0B40EB5451AF.title: "チート"
 	quest.44D5EDB8711EC7A0.quest_desc: ["&2&lバニラ&rがメイスで楽しむことはできませんでした！もちろん&6オールザモディウム&rのアップグレードがあります！ \\n\\nメイスを&6オールザモディウムブロック&rでアップグレードして&6オールザモディウムメイス&rを入手します。 \\n\\nより多くの基本ダメージ、より多くの落下ダメージ、同じエンチャントを与えます！"]
 	quest.44D5EDB8711EC7A0.title: "&6オールザモディウム メイス"
-	quest.44DA091B53473723.quest_desc: ["Mechanical Squeezer はエネルギーを使用して搾取します"]
 	quest.44FEE957BD333241.quest_subtitle: "Silver Lime + Sour Cherry"
 	quest.45068FB6758D3BA1.quest_desc: [
 		"&b&lアイスドラゴンフォージ&rは&b&lアイスドラゴン&rのドロップと&bレンガ&rで作られた3x3x3のマルチブロックです！\\n\\n最初の層は&bアイスドラゴンフォージブリック&rで作られた十字から始まります。正方形を埋めるには&7ドラゴンボーンブロック&rが必要です。"
@@ -5424,8 +5399,6 @@
 	quest.45068FB6758D3BA1.title: "&b&lアイスドラゴンフォージ"
 	quest.45084D3A3E5DB63B.quest_desc: ["トロールは十数種類の異なるアイテムをドロップできます！これらは主にバイオームによって決まります。\\n\\nしかし、すべてのトロールは牙、革、持っている武器をドロップします。\\n\\n牙と革は両方ともトロールレザーアーマーに使用されます。"]
 	quest.45084D3A3E5DB63B.title: "&8トロールレザー&fと&8牙"
-	quest.450EDE68EC992A5A.quest_desc: ["Interface は見ているものを&c読み取り&rます。これは &bAE2&r Storage Bus のように考えることができます。\n\nそれが何かわからない？例を挙げましょう：100個の丸石が入ったチェストに Interface を設置すると、ID ネットワークのシステムに100個の丸石が存在することになります。簡単でしょう？"]
-	quest.450EDE68EC992A5A.quest_subtitle: "Interface には GUI があります！"
 	quest.4510FD92BACF00FF.quest_subtitle: "Plum + Sweet Chestnut"
 	quest.45161821C221EF0B.quest_desc: ["15個の&4ヘルシェルフ&rを&5エンチャントテーブル&rの周りに配置すると、&a45エテルナ&rと&c30%クオンタ&rが&5テーブル&rに得られます。\\n\\nこれは&4ヘルシェルフ&rを&d&l注入&rするのに最適な量です！\\n\\n&4注入されたヘルシェルフ&rは&a5エテルナ&rを提供し、最大&a60エテルナ&rまで上がり、&c5%クオンタ&rも提供します。\\n\\nこれらは他のアイテムとクラフトして異なる&7本棚&rを作ることができます。私たちが必要とするものには12個の&4注入されたヘルシェルフ&rが必要です！\\n\\nもちろん、私がとっても寛大なので、8個だけ集めれば十分です！"]
 	quest.45161821C221EF0B.title: "&4Infused Hellshelves"
@@ -5764,9 +5737,6 @@
 	quest.497AE687B7E95DE8.title: "&a森の儀式"
 	quest.497D222F74A52DF5.quest_desc: ["これは私の好みです！鉄は非常に一般的で、その防具は序盤には素晴らしいものです。\n\nゾンビやスケルトンはほとんど脅威ではありません！"]
 	quest.497D222F74A52DF5.quest_subtitle: "15"
-	quest.499CF9F39CED8899.quest_desc: ["&bIntegrated Dynamics&r (ID) は、ストレージ、アイテム/パワー/液体の転送などに使用できる物流MODです！\n\nMenril の木は Meneglin バイオームで見つけることができます。\n\nこれらのクエストではMODの基本的な概念をカバーします。さらに詳しく知りたい場合は、このクエストの報酬として与えられるガイドブックを読んでください"]
-	quest.499CF9F39CED8899.quest_subtitle: "Menril を育てる"
-	quest.499CF9F39CED8899.title: "&bIntegrated Dynamics"
 	quest.49D0B6D3ED3DCCCD.quest_desc: ["&bArcane Crystal Dust&r は非常にシンプルです。&bArcane Crystals&r を製錬するだけです！\n\nClibano マルチブロックを使用して&bArcane Crystals&r を少し取り戻すこともできます！"]
 	quest.49D0B6D3ED3DCCCD.title: "&bArcane Crystal Dust"
 	quest.49D1B01E07ABA471.quest_desc: [
@@ -5786,9 +5756,6 @@
 	quest.49FDD8666356A3E7.quest_desc: ["&2爆発耐性ケーシング&rまたは256Mポータブルアイテムセルのいずれかまたは両方を使用して&3&l非現実的確率装置&rをクラフトできます。 \\n\\n待って、いずれかまたは両方と言いましたか？ \\n\\nはい、そう言いました！2つの&2爆発耐性ケーシング&rまたは2つの256Mポータブルアイテムセルまたはそれぞれ1つずつ使用できます。"]
 	quest.49FDD8666356A3E7.title: "&2爆発耐性ケーシング&fと256Mポータブルアイテムセルのいずれかまたは両方"
 	quest.4A03A671757B2EBF.quest_desc: ["耐久値、液体レベル、エネルギーレベル、エンチャントレベル、そして食料値はすべて検査フィルターで使用できるカテゴリーです。\n\n数値と比較して、より大きい、より小さい、等しい、またはそれらを組み合わせて選択できます。\n\n次に数値を入力してプラスボタンを押すとフィルターに追加されます。\n\nこれを使用して、耐久値の高いツールや食料値の高い食べ物だけを保持することができます"]
-	quest.4A05C037C0EE40BD.quest_desc: ["Logic Cable は他のケーブルとは異なります。他のケーブルはホッパーのように動作し、アイテムは1つのインベントリからケーブルを通って2つ目のインベントリに移動します。Logic Cable は中間を省略することでラグも大幅に削減します。\n\nこれらは Importer と Interface を接続するためだけのものです"]
-	quest.4A05C037C0EE40BD.quest_subtitle: "ネットワークの構築"
-	quest.4A05C037C0EE40BD.title: "Logic Cable"
 	quest.4A076530297F4A97.quest_desc: [
 		"これら3つのコンポーネントで素晴らしい &3エレベーター&r を作ることができます。\n"
 		"{image:pneumaticcraft:textures/patchouli/elevator.png width:1 height:1 align:left fit:true}"
@@ -6090,16 +6057,12 @@
 	quest.4D3379D38237F830.quest_desc: ["&bこれら&r を足に装備すると奇跡を起こすことができます！&9水&r の上を歩けるのです！\n\n実際には &9水&r の上を走れます。&9水&r の上を走るにはダッシュする必要があります。ダッシュを止めると沈み始めます"]
 	quest.4D3379D38237F830.quest_subtitle: "足"
 	quest.4D3379D38237F830.title: "&bアクアダッシャー&r"
-	quest.4D4152032F0410D2.quest_desc: ["ロジックプログラマーを使うと変数の値を設定できます。これはフィルタリングのためのアイテムや液体、あるいは値に設定できます。\\n\\n簡単な例を挙げましょう：左側から&bアイテム&rを選択し、表示されるGUIの中央スロットに選択したアイテムを置き、右下のスロットに&b変数カード&rを置きます。その変数カードをインポーター/エクスポーターに入れると、そのブロックだけをインポート/エクスポートします！"]
-	quest.4D4152032F0410D2.quest_subtitle: "高度な使用法"
 	quest.4D4AB60B3B1CD437.quest_desc: ["ナーガの鱗から、いくらかのアーマーを作ることができます。非常に強力ではありませんが、見た目は良いです"]
 	quest.4D4AB60B3B1CD437.title: "ナーガスケールアーマー"
 	quest.4D4DE266A2A325B0.quest_desc: ["Redstone、Golem Steel、Oxidized Golem Steel は Golem Forge を見つけるために使用されるアイテムです。\n\nこれらのいずれか（おそらく Starlight の地下で生成される Redstone）をオフハンドに持ち、Seeking Eye を使用して地下にある Golem Forge を見つけてください！"]
 	quest.4D4DE266A2A325B0.title: "Golem アイテム"
 	quest.4D53D9BBD8279282.quest_desc: ["Lunar Tree は巨大な樹から小さな樹まで様々なサイズがあります。利用可能なスペースに合わせて成長します！（密集した森の説明になります）。\n\n通常の苗木のように植えることができ、葉から Lunar Berry が生成されることがあります！"]
 	quest.4D562F5D72038083.quest_subtitle: "Alder + European Larch"
-	quest.4D62C62B523C69EC.quest_desc: ["このジェネレーターは石炭のような燃料を使用して FE を生成します"]
-	quest.4D62C62B523C69EC.quest_subtitle: "エネルギーの供給！"
 	quest.4D644A9829C240CB.quest_desc: ["&bイグニス&rの盾が気に入りましたか？イグニティウムで自分の盾を作ることができます。炎の防壁は通常の盾のように使用できますが、特殊な効果もあります。右クリックとシフトを押しながら、離すと目の前にあるものに向かって突進できます。ヤギのように。当たったものはダメージを受け、壁に挟まれるとスタンします。持っていると便利です！"]
 	quest.4D644A9829C240CB.title: "炎の防壁"
 	quest.4D7B6842B9F53459.quest_desc: ["スピードブーストとステップ高さを提供します！"]
@@ -6840,8 +6803,6 @@
 	quest.56B6ABF3D6EA0D84.title: "ネットワークパワーにアクセスする"
 	quest.56B80A7EBFE21428.quest_subtitle: "より多くのフィルターオプション"
 	quest.56B80A7EBFE21428.title: "&eアドバンスドポンプアップグレード&r"
-	quest.56BF647EA84FFF7E.quest_desc: ["現在進行中のクラフトレシピを表示します"]
-	quest.56BF647EA84FFF7E.quest_subtitle: "レシピを表示"
 	quest.56CE6CF9C99FB522.quest_desc: ["&8ラジエーター&rには通常の&8鋼の薄板&r、新しい&9水入りバケツ&r、そして&6コンスタンタンプレート&rが必要です。\n\n&6コンスタンタン&rは&6銅&rと&7ニッケル&rを&l&6合金窯&rで組み合わせて作る合金です"]
 	quest.56CE6CF9C99FB522.title: "&8ラジエーターブロック"
 	quest.56DA46DC82F6665D.quest_desc: ["Wilden Chimeraは アルス・ヌーヴォー によって追加されたボスで、進行に必要です。\n\n儀式を通じて召喚し、戦う必要があります！"]
@@ -7653,7 +7614,6 @@
 	quest.60CECAAE2D43EC6E.quest_desc: ["&2エンダーハンド&rには2つの能力があります。パッシブ能力とアクティブ能力です。パッシブ能力は&5エンダーマン&rを見ても怒らなくなります。アクティブ能力は左Altキーで見ているモブと場所を交換できます"]
 	quest.60CECAAE2D43EC6E.quest_subtitle: "エンドシティとエンドシップで見つかります"
 	quest.60CECAAE2D43EC6E.title: "&2エンダーハンド"
-	quest.60D9F04E91171D16.quest_desc: ["これは変数用のチェストとして機能したり、高度なネットワークで実際に使用することができます。\n\n高度なネットワークについて知りたい場合は、&eDynamics of Integration&rで必ず読んでください"]
 	quest.60ECCCAB66AAC05D.quest_desc: ["&eロジスティカルトランスポーター&rは&eアイテム&fと&eブロック&rをあるインベントリから別のインベントリに移動します！ \\n\\nただし、&eアイテム&rを&5マシン&rに移動するには、&5マシン&r内の設定を変更する必要があります。これらは&5マシン&rのGUIの左上にあるサイド設定です。&eアイテム&rを出力するには自動排出に設定する必要があります。 \\n\\n&eロジスティカルトランスポーター&rは2つの&8鋼鉄インゴット&rと1つの&a基本制御回路&rでクラフトされます。その後、8つの&eロジスティカルトランスポーター&rを次の制御回路と組み合わせてアップグレードできます。 \\n\\n&a&l基本&r：毎秒1ブロックあたり2ブロック/アイテムを移動します。 \\n\\n&c&l上級&r：毎秒2ブロックあたり32ブロック/アイテムを移動します。 \\n\\n&b&lエリート&r：毎秒4ブロックあたり1スタックのアイテムまたはブロックを移動します。 \\n\\n&d&l究極&r：毎秒10ブロックあたり2スタックのアイテムまたはブロックを移動します。"]
 	quest.60ECCCAB66AAC05D.quest_subtitle: "アイテム"
 	quest.60ECCCAB66AAC05D.title: "&eロジスティカルトランスポーター"
@@ -7671,7 +7631,6 @@
 	quest.60FDCA2FDFE74056.title: "スカーレットの森"
 	quest.610F9E9D0B5131C7.quest_desc: ["このアイテムは、あなたが死んだときにメインハンドとオフハンドのアイテム、およびあなたの防具を失うのを防ぎます"]
 	quest.610F9E9D0B5131C7.title: "&6キーピングの魔除け I"
-	quest.6112956E19017D2D.quest_desc: ["Logic Cable は他の &e&lPipez&r や &5&lMeka パイプ&r とは異なります。他のパイプはホッパーのように動作し、アイテムは1つのインベントリからパイプを通って2つ目のインベントリへと移動します。Logic Cable は中間を省略することでラグも大幅に削減します。\n\nこれらは Importer と Interface を接続するためだけのものです"]
 	quest.61213012615619C5.quest_desc: [
 		"&l能力タイプ:&r パッシブ"
 		""
@@ -7791,7 +7750,6 @@
 	quest.62B29AEF8468750E.quest_desc: ["待って、&6熱源&rからのダメージを&aエネルギー&rで軽減し、それらから&aエネルギー&rを作るのですか？参加します！ \\n\\n&6マグマ&fの上を歩いたり、&6火&fを通り抜けたり、&6溶岩&rの中にいるとき、&a&lメカスーツパンツ&rで&aエネルギー&rを得ることができます。 \\n\\n&a&lメカスーツボディアーマー&rに&aチャージ分散&7ユニット&rがある場合、他の&a&lメカスーツパーツ&rもチャージします。"]
 	quest.62B29AEF8468750E.quest_subtitle: "パンツ"
 	quest.62B29AEF8468750E.title: "&6地熱発電機&7ユニット"
-	quest.62B4A37CFDECA679.quest_desc: ["Menril Resin は Squeezer の2面に流れます。Squeezer の隣に Drying Basin を置くと、Drying Basin が Menril Resin を受け取ります。\n\n7.5秒後に Menril Resin は Block of Crystallized Menril に変化します"]
 	quest.62B5A84753ADFC35.quest_subtitle: "8 Dry Dark Pink Blocks"
 	quest.62C32905C33E2D88.quest_desc: ["&d虚無の目&rは&dエンダーガーディアン&rと戦うために&d廃墟の城塞&rへあなたを連れて行きます"]
 	quest.62C32905C33E2D88.title: "&dヴォイドの目&r"
@@ -7978,8 +7936,6 @@
 	quest.6581D4AF1A6DE230.title: "儀式の準備: &aキャンドル&r"
 	quest.659A903F97F93BE2.quest_subtitle: "素早く簡単に"
 	quest.659A903F97F93BE2.title: "命のパン"
-	quest.65D89991A45BC042.quest_desc: ["作業台にクラフティングインターフェースを置いて右クリックすると、&b変数カード&r用のスロットが表示されます。\\n\\nロジックプログラマーを使用して、左上で&eレシピ&rを検索し、自動クラフト用のレシピを作成し、&b変数カード&rに保存します。レシピがクラフトする必要のあるアイテムを&c&l必要とする&r場合は、それぞれのレシピを作成し、すべてをクラフティングインターフェースに入れます。"]
-	quest.65D89991A45BC042.quest_subtitle: "&l&cA&6U&eT&aO &bC&dR&9A&3F&0T"
 	quest.65E2AF881709C896.quest_desc: ["必要となる最も重要な素材の1つは &3Reinforced Stone&r です。圧縮された鉄と通常の石を使って32個作るところから始めましょう"]
 	quest.65E2AF881709C896.quest_subtitle: "これはたくさん必要になります"
 	quest.65E2AF881709C896.title: "Reinforced Stone"
@@ -7988,8 +7944,6 @@
 	quest.65E733AACBE62EDB.title: "Ward アーマートリム"
 	quest.65E98FCE27B552F4.quest_desc: ["&aヒドラの歯&rは&a&lヒドラ&rからのよくあるドロップ。\\n\\n通常の矢を作る代わりに火打石の代わりに使って&aヒドラの矢&rを作ることができる。\\n\\n&aヒドラの矢&rは当たったモブに&a毒&rを与え、奪った&4体力&rの一部をあなたに返してくれる。"]
 	quest.65E98FCE27B552F4.title: "&aヒドラの矢"
-	quest.65FA86357BC60573.quest_desc: ["アイテムを移動させる時が来ました。手順は以下の通りです:\n\n&l1.&r Interface をインベントリ（チェストやタンクなど）に設置します\n\n&l2.&r 別のインベントリに Importer または Exporter を設置します。アイテムを引き出すか送るかによって選択してください。\n\n&l3.&r 両方を Cable で接続し、Variable Card を Importer または Exporter に入れれば完了です！"]
-	quest.65FA86357BC60573.quest_subtitle: "アイテムを移動させよう！"
 	quest.6601450C63FEEE61.quest_desc: ["&bティア 3&r は鉄のツルハシレベルで、ダイヤモンド、エメラルド、金などのほとんどの鉱石を採掘できます"]
 	quest.6601450C63FEEE61.title: "&b収穫レベル 3&r"
 	quest.66039B738CF0718A.quest_desc: ["&3ヴィブラニウム&r と &6オールザモディウム&r の組み合わせ！"]
@@ -8183,7 +8137,6 @@
 	quest.683B58B699D4D381.quest_subtitle: "ブルーバンデッドミツバチがいるネストでスポーン"
 	quest.683C260C854C5AA3.quest_desc: ["機械式融合金床は、虚無と融合した武器を作るために必要になります。通常の金床のように設置しますが、耐久性はありません。"]
 	quest.683C260C854C5AA3.title: "機械式融合金床"
-	quest.68498ADEF9765F81.quest_desc: ["結晶化した Menril のナゲットを作るには、まず Menril の原木を Squeezer に置く必要があります。Squeezer の上でジャンプして Menril の樹脂に変えましょう。\n\nSqueezer にレッドストーン信号を送ることで中身を空にできます"]
 	quest.684BB9D2F2AC87A6.quest_subtitle: "Wenge + Cocobolo"
 	quest.6852BEFDD4DE4E4B.quest_desc: ["&9ソウルタッチディープシェルフ&rは&9ディープシェルフ&rのアップグレード版です。\\n\\n&bソウルランタン&rと3つの&3スカルクブロック&rでクラフトされます。&3スカルクブロック&rを回収するには&5シルクタッチ&rが必要です。\\n\\nそして、&9ソウルタッチ&r版を作ることができます。これらは&c15%&rという大量の&cクオンタ&rを提供します！\\n\\nまた、最大&aエテルナ&rを&a75&rまで増加させます。"]
 	quest.6852BEFDD4DE4E4B.title: "&9Soul-Touched Deepshelf"
@@ -8390,7 +8343,6 @@
 	]
 	quest.6A8E748B642DD16F.title: "&b塩&r の容器"
 	quest.6A962535CD68713E.quest_desc: ["&e&lPipez&rはより多くを移動させます！\\n\\nすべてのアップグレードは&e&lPipez&rが移動する量を増加させますが、それぞれが&e&lパイプ&rで使用するためのより多くのオプションを提供します。\\n\\n基本アップグレードは&e&lPipez&rでレッドストーン起動を可能にします。\\n改良アップグレードでは配布方法を変更できます：最も近いものから、最も遠いものから、ラウンドロビン、またはランダム。\\n高度なアップグレードではフィルターを追加するオプションが提供されます。\\nアルティメットは新しいものを提供しませんが、とにかくたくさん移動します！"]
-	quest.6ABDBE41880CFDA9.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
 	quest.6AC85C203E7C3482.quest_desc: ["&b&lMacaw's Mods&r のすべてのアイテムを入手しました。あなたは報酬に値します。\n\nそしてその報酬とは、あなた自身の &bMacaw&r です！"]
 	quest.6AC85C203E7C3482.title: "&bMacaw&r コンプリート"
 	quest.6ACEEF0B32C7770A.quest_desc: [
@@ -8510,7 +8462,6 @@
 	quest.6C5F9D0D447EFB9C.quest_subtitle: "24"
 	quest.6C5F9D0D447EFB9C.title: "&6オールザモディウムアーマー"
 	quest.6C6F4EB5CBE2FBC2.quest_desc: ["Iron Divination Rod は少し上位で、鉄のツルハシで採掘できる鉱石を見つけることができます！ダイアモンド、レッドストーン、そして金です"]
-	quest.6C9191DA4B1039D6.quest_desc: ["Menril Berries を食べると短時間の暗視効果が得られます"]
 	quest.6CA01DCE1F4A0EC3.quest_desc: ["このmodの次の段階では &3原油&r の収集が必要です。この原油はオーバーワールドの地表で自然に見つけることができます"]
 	quest.6CA01DCE1F4A0EC3.quest_subtitle: "プラスチックへの道"
 	quest.6CA01DCE1F4A0EC3.title: "原油"
@@ -8604,8 +8555,6 @@
 	quest.6D6E07564D8FDD8D.title: "エクストリームリアクター"
 	quest.6D738730B371B152.quest_desc: ["&l&7マイニングディメンション&r は地表に何もないスーパーフラットのワールドです。\n\n地表の下にはほぼすべての鉱石があります。\n\n&7&lマイニングディメンション&r には洞窟もなく、モブのスポーンもなく、邪魔なものは何もありません。石の種類と鉱石だけです！\n\n&7&lマイニングディメンション&r では、Y座標とレイヤーによって鉱石の生成が異なります。\n\nクアーリーの設置をお勧めします"]
 	quest.6D738730B371B152.title: "&l&7マイニングディメンション"
-	quest.6D75CF34957ECCD9.quest_desc: ["Energy Battery では FE を貯蔵できます。転送するには &6Energy Interfaces&r が必要です"]
-	quest.6D75CF34957ECCD9.quest_subtitle: "エネルギーの貯蔵"
 	quest.6D7D0A5313284B53.quest_desc: ["おい、いいキックだ！&a&lメカスーツブーツ&rは&5アンオブタニウムブーツ&rのアップグレードです。 \\n\\nいや、&5アンオブタニウムブーツ&rだけではありません、&d反物質ペレット&r、&aポロニウムペレット&r、そして&d究極誘導セル&rも必要です！ \\n\\nブーツの統計を本当に気にしますか？誰があなたの足を攻撃するのですか！ああ、落下ダメージを忘れていました。 \\n\\nまあ、充電されていない場合は&cネザライトブーツ&rと同じ量を保護します...しかし充電されている場合は&aエネルギー&rを使用してあなたを保護します。 \\n\\n&7&l改造ステーション&rは&7モジュールユニット&rを追加して&a&lメカスーツパーツ&r（&a&lブーツ&rを含む）をアップグレードするために使用できる&5マシン&rです。これらのアップグレードは多くのエンチャントに似ています！"]
 	quest.6D7D0A5313284B53.title: "&a&lメカスーツブーツ"
 	quest.6D88C19F47D0D469.title: "ティア: タイニー"
@@ -8654,14 +8603,6 @@
 	quest.6DFBF1E46E142EFB.quest_desc: ["これはボイラーです。これが&l蒸気時代&lの動力源となります。"]
 	quest.6E04A314CD796254.quest_desc: ["魔術MODに必要なるものは何か？汝は銃と答えたか！そう、銃と答えることを我は望んでいた！\\n\\n&5Nobu&rは銃なり。当然のことながら、3つの異なる射撃モードを有している。"]
 	quest.6E04A314CD796254.title: "&5&lNobu"
-	quest.6E05B62A40D5A891.quest_desc: [
-		"&3&lIntegrated Dynamics&r は &f&l物流&r に関するものです！これは文字通り &l物流&r の定義と言えます"
-		""
-		"アイテムの移動、管理、保管に関するすべてです。設計が非常に優れているため、レンチさえ必要ないかもしれません！念のため1つ用意しておきましょう"
-		""
-		"(最も遅延の少ないパイプソリューションで、これらが推奨されています)"
-	]
-	quest.6E05B62A40D5A891.title: "&3&lIntegrated Dynamics"
 	quest.6E0624750DF8CD18.quest_desc: ["これらはもうクラフトできません。常に&cネザライト&rをアップグレードする必要があります。 \\nはい、エンチャントを保存し、修理します！"]
 	quest.6E0624750DF8CD18.title: "&6オールザモディウム ツール"
 	quest.6E08D4E6BC3FB99F.quest_desc: ["&5ディープリング&rは&5沈没都市&rに住み、守っている古代の海の怪物です。彼らには階級があります：アングラー、ブルート、プリースト、そしてウォーロック。それぞれが異なる武器を持ち、ドロップすることがあります。&5ディープリングプリースト&rは深淵の生贄に必要なアタメをドロップします。"]
@@ -8739,11 +8680,6 @@
 	quest.6EFFF0DC80C1C8A3.quest_desc: ["オールザモディウムミツバチを得るには、ウィザードミツバチと古代ミツバチを交配させます。"]
 	quest.6EFFF0DC80C1C8A3.quest_subtitle: "エンシェント + ウィザード"
 	quest.6EFFF0DC80C1C8A3.title: "オールザモディウムミツバチ"
-	quest.6F152402756DA35E.quest_desc: [
-		"これを動作させるには、アイテムを取り出したいインベントリに Item Importer を設置します。次に、2つ目のインベントリに Interface を設置し、Logic Cables で接続します。そして、Importer に Variable Card を入れ、必要に応じて設定を変更します。\n\nInteger Limit（20億以上）でアイテムをインポートするように変更できます"
-		"{image:atm:textures/questpics/logistics/id_item.png width:200 height:50 align:center}"
-	]
-	quest.6F152402756DA35E.title: "アイテムのインポート"
 	quest.6F335B4F3FD660E7.quest_desc: ["これらを入手するのは楽しくありません。\n\n&aKnightmetal Ingot&r が必要で、これは &aArmor Shard Cluster&r を製錬して入手できます。\n\n&aArmor Shard Cluster&r は9つの &aArmor Shard&r を組み合わせて作ります。\n\n&aArmor Shard&r は &l&9Twilight Forest&r のゴブリンやまれにヘルメットクラブからドロップします"]
 	quest.6F335B4F3FD660E7.quest_subtitle: "20"
 	quest.6F335B4F3FD660E7.title: "&aKnightmetal 防具"
@@ -9086,12 +9022,6 @@
 	quest.72DDA413D73E3235.title: "&3ヴィブラニウム防具"
 	quest.72E1C19156633391.quest_desc: ["バケツとタンクは初期の溶岩運搬手段として優れています"]
 	quest.72E1C19156633391.title: "溶岩バケツ"
-	quest.72EA25D05C46D39A.quest_desc: ["&9IntegratedDynamics&rはシンプルな電力貯蔵システムを提供します。バッテリーはクラフトグリッドで組み合わせて全体の貯蔵量を増やすこともできます！"]
-	quest.72EA25D05C46D39A.quest_subtitle: "Integrated Dynamics"
-	quest.72EA25D05C46D39A.title: "エネルギーバッテリー"
-	quest.72F57D77C3FB366D.quest_desc: ["Crystallized Menril ブロックは Crystallized Menril Chunks にクラフトできます。これらのチャンクは ID のメインクラフト材料です"]
-	quest.72F57D77C3FB366D.quest_subtitle: "メインクラフト材料"
-	quest.72F57D77C3FB366D.title: "Crystallized Menril Chunks"
 	quest.72FADEAEE2DA03AF.quest_desc: [
 		"3番目のステップでは、変化した &e硫黄&r が Result Pedestal に置かれます。再形成されると、ここに移動します"
 		"{image:atm:textures/questpics/theurgy/theurgy_reform_3.png width:100 height:100 align:center}"
@@ -9164,13 +9094,6 @@
 	quest.73E6878553BA6908.quest_desc: ["引き出しが好きですか？&5&lメカニズム&rが私たちにいくつか提供してくれます！ただし、これらは&eビン&rと呼ばれます。 \\n\\n&eビン&rは1種類のアイテムのみを保持できますが、その&eアイテム&rの大量のスタックを保持します！ \\n\\n&3コンフィギュレーター&rを&eビン&rに使用して、下のインベントリに自動的に出力するように設定できます。 \\n\\n&eビン&rに&eアイテム&fがある場合、シフト右クリックでその&eアイテム&rをロックできます。 \\n\\n&a&l基本&r：64スタックを保持します。 \\n\\n&c&l上級&r：128スタックを保持します。 \\n\\n&b&lエリート&r：512スタックを保持します。 \\n\\n&d&l究極&r：4,096スタックを保持します。"]
 	quest.73E6878553BA6908.quest_subtitle: "引き出し"
 	quest.73E6878553BA6908.title: "&eビン"
-	quest.73EA326304C01C3B.quest_desc: [
-		"アイテムを取り出したいインベントリに Importer を設置します。次に、2つ目のインベントリに Interface を設置し、Logic Cables で接続します。そして、Importer に Variable Card を入れ、好きなように設定を変更します。\n\n整数の上限（20億以上）までインポートするように変更することもできます"
-		"{image:atm:textures/questpics/logistics/id_item.png width:200 height:50 align:center}"
-		"{image:atm:textures/questpics/logistics/id_fluid.png width:200 height:50 align:center}"
-		"{image:atm:textures/questpics/logistics/id_energy.png width:200 height:50 align:center}"
-	]
-	quest.73EA326304C01C3B.quest_subtitle: "インポート"
 	quest.73FC51144FC2DA52.quest_desc: ["この &7Glove&r を使うと、攻撃した敵の生命力を奪うことができます！\n\nああそうだ、忘れてた... ブレブレブレー！"]
 	quest.73FC51144FC2DA52.quest_subtitle: "手"
 	quest.73FC51144FC2DA52.title: "&7Vampiric Glove&r"
@@ -9182,7 +9105,6 @@
 	quest.7408CCF998D9CD37.title: "Ancient Codex"
 	quest.74130EB1E4B8586D.quest_desc: ["&aIhagan's Enthrallment&r を使用することで、アレイ、コウモリ、ミツバチ、またはオウムを生贄にして &6Possessed Bee&r を召喚することができます。これを倒すと、Orange Chalk を作るための主な材料である Cursed Honey をドロップします！"]
 	quest.74130EB1E4B8586D.title: "&6Orange Chalk"
-	quest.7413BB136EF9D6C5.quest_desc: ["Mechanical Drying Basin はエネルギーを使用して乾燥させます"]
 	quest.74200A48498DD7F8.quest_desc: ["&e&lソーラージェネレーター&rは&e昼間&rに&b空&rに露出することに基づいて&aエネルギー&rを生成します。 \\n\\nこれは使用が非常に簡単な自動&e&lジェネレーター&rですが、クラフトが面倒です！ \\n\\n&b&l風力発電機&rほど&aエネルギー&rを生成しません（昼間のみ）が、バーストでより多く生成し、スペースを取りません！ \\n\\nバフされ、現在約40kFEを保持できます！"]
 	quest.74200A48498DD7F8.quest_subtitle: "約60FE/t生成"
 	quest.74200A48498DD7F8.title: "&e&l太陽光発電機"
@@ -9373,11 +9295,6 @@
 	quest.76CDF08465700AA2.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_silent.png width:100 height:150 align:center}"]
 	quest.76CDF08465700AA2.quest_subtitle: "古代都市"
 	quest.76CDF08465700AA2.title: "Silence アーマートリム"
-	quest.76CECFB244F39F18.quest_desc: [
-		"&3Energy Importer&r を電源に取り付け、Logic Cable で &3Energy Interface&r に接続するだけです！Variable Card を設置して編集すれば、プロのようにパワーを移動できます！\n\nFlux Plug と Point のインポートやエクスポートに問題があることがありますので、注意してください"
-		"{image:atm:textures/questpics/logistics/id_energy.png width:200 height:50 align:center}"
-	]
-	quest.76CECFB244F39F18.title: "&3Energy Importing"
 	quest.76E94639E90FEB4E.quest_desc: ["暗い場所に空のアドバンスドミツバチハイブを置いてください。時間が経つとハチが移動してきます"]
 	quest.76E94639E90FEB4E.quest_subtitle: "暗闇で空のミツバチハイブでスポーン"
 	quest.76E94639E90FEB4E.title: "スケルタルミツバチ"
@@ -9624,8 +9541,6 @@
 		"プレイヤーが死を免れることを可能にします。クールダウンが非常に長いです。つまり、消費されない不死のトーテムのようなものです"
 	]
 	quest.79BEECD4E545793F.quest_desc: ["Razor Wire はクモの巣のように機能します...ただし、より鋭いです！\n\nRazor Wire は通過しようとするものすべてにダメージを与え、速度を低下させます。これは私たちも例外ではありません！\n\n&6Engineer's Wirecutters&r を使えば安全に解体できます。\n\nまたは &6LV &cWires&r を使用して、より多くのダメージとスタン効果を与えることができます！"]
-	quest.79C1105A84B8BF8F.quest_desc: ["Variable Cards はアイテムのインポートなどのインタラクションを開始するために必要です。これらを Importer のスロットの1つに入れて追加します。\n\nそこから + ボタンですべてを編集できます。インポートする量、アイテムスロット、チャンネルなど、そのカード1枚でほぼすべてを変更できます。\n\nアイテムを移動させるだけの場合は、特に凝ったことをする必要はなく、カードを入れて移動量の制限を変更するだけです"]
-	quest.79C1105A84B8BF8F.title: "Variable Cards"
 	quest.79C4CF8D7312FC28.quest_desc: ["バニラの最高峰！&5Netherite&r！心配いりません、鍛冶型は必要ありません。ただたくさんの &5Netherite&r が必要です。\n\n5 Ticksごとに1アイテムを精錬し、つまり1秒間に4アイテムを精錬します。はい、もはや S.P.S.（Seconds per Smelt）ではなく、S.P.S.（Smelts per Seconds）になりました。\n\n&dObsidian Furnace&r からクラフトします...待って、これが最後の かまど ではないんですか？"]
 	quest.79C4CF8D7312FC28.title: "&5Netherite Furnace&r"
 	quest.79CA2F401982C04F.quest_subtitle: "アルカヌス・ビーにルーンブロックを与える"
@@ -10245,7 +10160,6 @@
 	task.15BD622D04888DD8.title: "カート"
 	task.15C6E9C02D1FBEC0.title: "Tier 2 グリフ"
 	task.15D2A03410859443.title: "AllRightsReserved"
-	task.166BA23E49F6DCD6.title: "インポーター"
 	task.1693B07767081FB3.title: "防具トリム"
 	task.16E5E87F1CAC042A.title: "化学タンク"
 	task.16EF7FF802D5A2BB.title: "フレームブロック"
@@ -10272,8 +10186,6 @@
 	task.1AD43F80F89DF9D9.title: "Oh The Biomes We've Gone の石"
 	task.1B916AE67F84E6D7.title: "最初のスペルを作成する"
 	task.1BA8C5F08A824C08.title: "Macaw's Lights and Lamps"
-	task.1C045BB5FAFCF4D3.title: "インターフェース"
-	task.1C7C0F345759111C.title: "エクスポーター"
 	task.1CC0E97BB8DC4F35.title: "ネクロマンサーを5体倒す"
 	task.1CC556A6921208B8.title: "Tier 1 グリフ"
 	task.1D136D138EF82DA9.title: "行商人のラマを2体倒す"
@@ -10293,10 +10205,8 @@
 	task.21FBC4E0F668347C.title: "NBT と あなた!"
 	task.224A2A7012749DFC.title: "魔法 Mod の鉄のツルハシ"
 	task.225F53F8A0E9E822.title: "Cooking for Blockheads"
-	task.22CCBBC66D509404.title: "ネットワーク!"
 	task.2363F64BEC430933.title: "クォーツの剣"
 	task.236DA60F43220525.title: "魔法 Mod の鉄の剣"
-	task.238B5BA2FAE9785B.title: "AllRightsReserved"
 	task.238F4D40E6D9238E.title: "染料"
 	task.23C7F92BD9D39E14.title: "AllRightsReserved"
 	task.23D186249A999B8C.title: "クォーツのカッティングナイフ"
@@ -10304,8 +10214,6 @@
 	task.25FF884779D98BAD.title: "建築用レンガ™"
 	task.2606DDF2AE263B42.title: "トラックキット"
 	task.263F0E416A8E1110.title: "銅 ハニカム"
-	task.2656ACB55A33D4FE.title: "インターフェース GUI"
-	task.267CE316E1F8FA83.title: "AllRightsReserved"
 	task.26A85DCA60F71DFF.title: "液体ドロワー"
 	task.26CDA4EADF919D5C.title: "発電機"
 	task.2725700B5EA1CD75.title: "はさみ"
@@ -10416,7 +10324,6 @@
 	task.41EEE559F6402D81.title: "クリエイティブモジュール"
 	task.41FF171C7D97B574.title: "安価な宝石ブロック"
 	task.4203F7ED807F3D30.title: "スケルタルハニカム"
-	task.4209A06A392362DB.title: "インポーター & エクスポーター GUI"
 	task.429FA8057B666565.title: "ラピスハニカム"
 	task.42DA8E971B27ACED.title: "Tipped Out"
 	task.436475D6C527A458.title: "Macaw's 道と舗装"
@@ -10512,7 +10419,6 @@
 	task.5CEB2D56A9EA74D0.title: "冷たいアイテム"
 	task.5D3CB6FE8F0ED9A5.title: "Mining Gadgets"
 	task.5DB7A437BEC3E2D4.title: "AllRightsReserved"
-	task.5DD862CF56AF7BF9.title: "メンリルの原木"
 	task.5DD919AF75C92C8A.title: "道具"
 	task.5DEABD15EDE5736F.title: "XyCraft のガラス"
 	task.5DEBE38C614EFBB4.title: "AllRightsReserved"

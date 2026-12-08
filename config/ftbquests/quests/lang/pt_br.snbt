@@ -49,7 +49,6 @@
 	chapter.5C764279146E5E66.title: "Mystical Agriculture"
 	chapter.5D045EF1AB73DF70.title: "Energia Básica"
 	chapter.5E31DF282998B992.title: "PneumaticCraft"
-	chapter.69299302373C4CBC.title: "Integrated Dynamics"
 	chapter.6AEC23C6D526F362.title: "Eternal Starlight"
 	chapter.6AEDA2F9BEB57759.title: "Ars Nouveau"
 	chapter.73180B829B960E63.title: "Geradores e Fornalhas"
@@ -380,11 +379,6 @@
 	quest.034AB493E1EC2E63.title: "Núcleos da Matriz Montadora"
 	quest.034DB3C64F24C7B7.quest_desc: ["&6&lAllTheOres&r é um mod feito internamente para ajudar a unificar minérios.\\n\\nCom isso, vêm muitos blocos decorativos muito úteis!\\n\\n&dFluorita&r e &9Safira&r ambos parecem muito legais!"]
 	quest.034DB3C64F24C7B7.title: "&fBlocos de &l&6AllTheOres"
-	quest.034F2CDF0830254B.quest_desc: [
-		"Funciona exatamente como o Importador de Itens, coloque o &eImportador de Fluidos&r em um Tanque com Líquido. Em seguida, a &eInterface de Fluidos&r onde você quer que ele vá e conecte com Cabos Lógicos. Finalmente, Cartão Variável como antes!\\n\\nTambém pode puxar Líquidos no Limite de Inteiro.\\n\\nNão coloca ou retira Fontes de Fluido do mundo, ele apenas move Fluidos de um Tanque para outro."
-		"{image:atm:textures/questpics/logistics/id_fluid.png width:200 height:50 align:center}"
-	]
-	quest.034F2CDF0830254B.title: "&eImportação de Fluidos"
 	quest.035495984F84FB44.quest_subtitle: "Feito na Fundição de Ligas"
 	quest.035495984F84FB44.title: "&fAbelha de Liga Pulsante"
 	quest.03564837ECB5CC79.quest_desc: ["Outro Ritual, é claro, sendo este o &2Encantamento de Ihagan&r. (A propósito, para sacrificar um Cavalo você precisa dele por perto enquanto faz o ritual) \\n\\nUma vez feito, você receberá um &2Familiar Dragão&r. Você terá que jogar um Capturador de Criaturas nele para usá-lo para a &6&lEstrela ATM&r.\\n\\nEste irá te seguir por aí e pode receber carinho ao usar Shift + Clique Direito nele."]
@@ -407,7 +401,6 @@
 		"{image:atm:textures/questpics/eternal/starlight_river.png width:200 height:100 align:center}"
 	]
 	quest.03B40AB768FC0161.title: "Rio Cintilante"
-	quest.03C40D6A5D722543.quest_desc: ["Cartões Variáveis são necessários para iniciar Interações como Importar Itens. Você os colocará em um dos slots do Importador para adicioná-los.\\n\\nA partir daí, você pode editar tudo através do botão +. Você pode alterar quanto é importado, qual Slot de Item, qual Canal, praticamente tudo com apenas esse Cartão.\\n\\nSe você for como eu, querendo apenas mover itens, nada muito extravagante, basta colocá-lo e talvez alterar o Limite de quanto é movido."]
 	quest.03C54B07106091DD.quest_desc: ["O &cPrisma de Fundição&r é provavelmente o Item mais usado desses Rituais, assim como é necessário para a &6&lEstrela ATM&r!\\n\\nVocê precisará de 4 &cPós de Blaze&r, 2 &8Carvões&r e um bloco de &bCristal Arcano&r para fazê-lo. E não se esqueça da Relíquia de &3Elementarium&r!\\nObviamente, e o que você provavelmente mais quer do &cPrisma de Fundição&r, é a &6&lEstrela ATM&r. Ele também pode ser usado com Ferramentas para Fundir os Itens que elas quebram: Minério Bruto em Barras, Troncos em Carvão Vegetal, Areia em Vidro.\\n\\nVocê também pode usá-lo como Combustível de Fornalha, mas é meio ruim. O que é bobo, porque o nome sugere que seria melhor!"]
 	quest.03C54B07106091DD.title: "&cPrisma de Fundição"
 	quest.03C78165C5CBD9E1.title: "&aParte de Armazenamento de 16k"
@@ -1831,7 +1824,6 @@
 	quest.155A843A562DB7C4.quest_subtitle: "Tier: &63"
 	quest.156605859D553276.quest_desc: ["Janelas, Painéis de Janela, Venezianas de Janela, Cortinas, Persianas, até mesmo Parapeitos! \\n\\nEu nem sei o que é isso!"]
 	quest.156605859D553276.title: "&l&bMacaw's Windows&r"
-	quest.1568CBFA09827137.quest_desc: ["A mesma coisa que o Programador Lógico, só que este pode ser usado em qualquer lugar."]
 	quest.156FF8B7B724DC38.quest_desc: ["Adiciona um filtro para itens sendo bombeados para dentro ou para fora da Mochila."]
 	quest.15849165CA8C00F9.quest_desc: [
 		"A última e mais poderosa &6&lForja&r, claro que isso significa que é a mais cara! \\n\\nVocê precisará de 2 &5Estrelas do Nether Escuras&r, que são feitas combinando 4 &5Obsidiansteel&r e uma Estrela do Nether. \\n\\n2 &dEscamas de Dragão&r que são dropadas quando o &dDragão do End&r morre. \\n\\n4 &3Catalisadores de Sculk&r que são dropados do &3Warden&r, ou podem ser obtidos com Toque Suave no Deep Dark. \\n\\nE um &2Bloco de Estelarita&r que são apenas 9 &2Fragmento de Stellarita&r! \\n\\nIsso permite ainda mais Essências e Receitas de Fim de Jogo."
@@ -2363,7 +2355,6 @@
 	quest.1B4ED65C614B102F.title: "&bRevenant Aceso&r"
 	quest.1B5177A774FCEF64.quest_desc: ["Antes de começarmos a recrutar a ajuda de nossos amigos Demônios, precisaremos criar o item mais importante para os Rituais: &aGiz&r.\\n\\nHá várias cores de giz necessárias, com Rituais de nível mais alto exigindo várias para serem ativados. Para começar, o &bGiz Branco&r é o mais fácil de obter.\\n\\nComece jogando Pedra do Outro em uma fornalha e jogando Troncos do Outro Mundo no &dFogo Espiritual&r. Com os itens que você criar, poderá fazer o Giz Branco Impuro.\\n\\nPara purificar qualquer pedaço de Giz, simplesmente jogue-o no &dFogo Espiritual&r para limpá-lo. Usar o Giz Purificado no chão desenhará &mdemoníacos&r símbolos bonitos no chão. Estes são difíceis de remover, a menos, é claro, que você faça para si mesmo o &aPincel de Giz&r. Faça-o, vale a pena."]
 	quest.1B5177A774FCEF64.title: "Preparando para um Ritual: &eGiz"
-	quest.1B5C86AE05678420.quest_desc: ["Quando você clica com o botão direito em uma interface, ela exibe várias opções, eis o que todas elas fazem:\\n\\n&lDefinir Lado&r: Na parte superior da tela, você pode definir o lado em que a interface \"age\" como se estivesse. Pode ser útil para máquinas com lados de entrada/saída específicos.\\n\\n&lTiques/Operação&r: Se uma interface estiver definida para 10 tiques/operação, ela importará/exportará uma vez a cada 10 tiques (0,5 segundos).\\n\\n&lPrioridade&r: Envia itens para o inventário com a interface de maior prioridade.\\n\\n&lCanais de Item/Energia&r: Isso dividirá seu sistema em vários canais. Você pode empurrar e puxar de diferentes lugares em sua rede."]
 	quest.1B686954D34A0F23.quest_desc: ["A &bChave de Quartzo&f faz o que qualquer chave de mod de tecnologia comum faria. Ela gira blocos e dispositivos na face em que você clica com o botão direito e os desmonta quando clicado com o botão direito enquanto se agacha.\\n\\nEsta Chave vem nas variedades de Quartzo Certus e Quartzo do Nether."]
 	quest.1B686954D34A0F23.quest_subtitle: "Faz exatamente o que você esperaria"
 	quest.1B686954D34A0F23.title: "Chave de Quartzo"
@@ -2975,8 +2966,6 @@
 		"(Pode causar lag quando usado em massa, mas ainda não tanto quanto os canos do &5&lMekanism&r)."
 	]
 	quest.2329AA0AFBEF1E13.title: "&l&ePipez"
-	quest.232A06C9FF0EE7B2.quest_desc: ["Sementes de Menril podem ser usadas para automatizar Bagas de Menril, Troncos de Menril e Mudas de Menril."]
-	quest.232A06C9FF0EE7B2.quest_subtitle: "Automatizando Menril"
 	quest.2338E5269CA23C91.quest_desc: ["A &3Netherite Drill Bit&r é a melhor ponta de broca, é ainda melhor que a Ponta de Broca de Diamante."]
 	quest.2338E5269CA23C91.quest_subtitle: "Esta é a Melhor Ponta"
 	quest.233C7CAA573D6045.quest_desc: ["Os módulos determinam a ação que o Roteador executa.\\n\\nEles podem fazer com que seu Roteador puxe itens de Baús, ou coloque itens em baús, ou até mesmo ambos! E muito mais!\\n\\nOs módulos vão para o próprio Roteador e múltiplos podem ser instalados.\\n\\nFiltros e Melhorias vão para os próprios Módulos."]
@@ -3037,8 +3026,6 @@
 		""
 		"O &#EB5266Trítio&r é usado para componentes avançados, enquanto o &#C09EDEVapor de Água Pesada&r pode ser reciclado em &#8C47C9Água Pesada&r em um &#DEAB47Trocador de Calor&r."
 	]
-	quest.23DE60E57136C207.quest_desc: ["O armazenamento de Energia infinito mais fácil, precisando apenas de 4 &3Baterias de Energia&r (de &3&lID&r) e uma &6&lEstrela&r! \\n\\nVocê precisará energizar todas elas com... bem, tanta Energia quanto o &2&lMinecraft&r pode suportar... Literalmente o limite de inteiros!"]
-	quest.23DE60E57136C207.title: "&5&lBateria de Energia &3Criativa"
 	quest.23F691FC053F2319.quest_desc: ["A Interface de Disco permite que você pegue itens e fluidos de um disco e os coloque nos discos de outra Grade."]
 	quest.23F691FC053F2319.quest_subtitle: "Chega de Manipulação!"
 	quest.23FDFA44A162023A.quest_desc: ["A &6Bancada de Trabalho do Engenheiro&r é um Bloco necessário para muitas Criações e Melhorias. \\n\\nPodemos usá-la com &9Plantas&r para Criar Itens especiais que não podemos Criar em outro lugar. Coloque as &9Plantas&r no Slot Esquerdo, e nossos &eItens de Criação&r nos Slots Direitos.\\n\\nOu podemos jogar nossas Ferramentas nela, para adicionar Melhorias a elas, como o Revólver ou a Broca de Mineração! \\n\\nAlém disso, quando você adiciona &eItens&r e &9Plantas&r, pode vê-los no próprio &6Bloco&r, bem legal!"]
@@ -3858,7 +3845,6 @@
 	quest.2F19529214CA9559.quest_subtitle: "Blitz?"
 	quest.2F2597122C6202EF.quest_subtitle: "Feito na Forja Atômica"
 	quest.2F2597122C6202EF.title: "&fAbelha de Prometheum"
-	quest.2F37E284BB83BFF6.quest_desc: ["A Chave Inglesa é usada para girar ou destruir certos blocos, segure shift e clique com o botão direito no ar para mudar os modos."]
 	quest.2F3E7233129F2B89.quest_desc: [
 		"Age exatamente como um Luminofish, só que estes têm um chifre na cabeça!"
 		"{image:atm:textures/questpics/eternal/starlight_fish2.png width:100 height:100 align:center}"
@@ -4189,8 +4175,6 @@
 	quest.33D23C65E7274A8F.quest_desc: ["Para despertar sua Essência de Supremium, você precisará criar um novo Altar e 4 novos Pedestais, bem como 4 &cVasos de Essência&r.\\n\\nOs Vasos de Essência exigirão as Essências Elementares iniciais para serem preenchidos: Fogo, Água, Terra e Ar."]
 	quest.33D23C65E7274A8F.title: "&dO Despertar&r"
 	quest.33D2901594655A77.title: "Módulo de Área de Efeito Caótico"
-	quest.33F4A7613764A016.quest_desc: ["Funciona como os Importadores, só que eles exportam."]
-	quest.33F4A7613764A016.quest_subtitle: "Exportando"
 	quest.3403D7502F7BC897.quest_desc: ["Literalmente invencível, nada pode te atingir e causar dano. \\n\\nAtualmente você precisa melhorar a &cArmadura de Netherita&r com uma &eMelhoria &bQuântica&r, mas seus amigos da &6&lEquipe ATM&r estão trabalhando para tornar essa receita mais difícil! \\n\\nE você não pode fazer nada para impedir! &lBWAHAHAHAHA"]
 	quest.3403D7502F7BC897.quest_subtitle: "Invencível"
 	quest.3403D7502F7BC897.title: "&eArmadura &bQuântica&r (&l&7MI&r)"
@@ -4903,7 +4887,6 @@
 	quest.3BB3AA6C29285837.title: "&2Maçã de Prudentium"
 	quest.3BC0A50886A3222B.quest_desc: ["ATM10 é um modpack com uma grande variedade de mods, permitindo que você explore o Minecraft modificado da maneira que preferir!\\n\\nSe você tiver alguma dúvida ou problema, sinta-se à vontade para entrar no discord do ATM!"]
 	quest.3BC0A50886A3222B.title: "&dBem-vindo ao All The Mods 10!"
-	quest.3BC94B0B922C0708.quest_desc: ["Estes são ingredientes de criação para coisas que fazem importação, seja de itens, fluidos ou energia."]
 	quest.3BD304D851F49EC0.quest_subtitle: "Baga de Sabugueiro + Abeto Prateado"
 	quest.3BD73FEAE853D350.quest_desc: ["Já odiou como o &bGelo&r é lento, a menos que se use um Barco? O que ainda não faz sentido para mim! Os &bPatins de Gelo&r mudam isso, agora você acelera no &bGelo&r usando &bPatins de Gelo&r. Você pode aprimorá-los para acelerar mais rápido! \\n \\nDepois de aprimorá-los, você pode obter uma Segunda Habilidade que permite danificar Mobs ao colidir com eles enquanto usa &bPatins de Gelo&r."]
 	quest.3BD73FEAE853D350.quest_subtitle: "Encontrado em Vilas em Taigas ou Taigas Nevadas"
@@ -4954,8 +4937,6 @@
 	quest.3C8C80345D3F5FE8.quest_desc: ["O coletor de itens coleta itens e os deposita no inventário abaixo dele."]
 	quest.3C8D9278B81BB37A.quest_desc: ["Não temos todo o tempo do Mundo, vamos &eAcelerar&r um pouco! \\n\\nOs &2&lReatores&r não vão esperar para sempre!"]
 	quest.3C8D9278B81BB37A.title: "&eAprimoramento de &8Velocidade"
-	quest.3C9539083BCC145C.quest_desc: ["As Abelhas de Menril podem ser usadas para automatizar Pedaços de Menril Cristalizado."]
-	quest.3C9539083BCC145C.quest_subtitle: "Automatizando Menril"
 	quest.3C99017FD32B6DE2.quest_desc: ["Os &eInvólucros de Latão&r são feitos da mesma forma que os &8de Andesito&r e os &cde Cobre&r. Basta aplicar o &eItem&r em Madeira Descascada. \\n\\nMas como os &eInvólucros de Latão&r nos dão algumas das &6Máquinas&r mais poderosas, não será tão fácil de obter quanto os &8de Andesito&r ou os &cde Cobre&r. \\n\\nFelizmente, este é o &6&lATM10&r, então você pode fazer &eLatão&r de várias maneiras diferentes! \\n\\nMas a maneira do &6&lCreate&r seria jogar um &cLingote de Cobre&r e um &7Lingote de Zinco&r em uma &8Bacia&r abaixo de um &6Misturador Mecânico&r, enquanto a &8Bacia&r está aquecida."]
 	quest.3C99017FD32B6DE2.title: "&eInvólucro de Latão"
 	quest.3C9F5EB59D72AC90.quest_desc: ["Um Bloco de Lingote de Supremium Despertado é necessário para criar a &6Estrela ATM&r."]
@@ -5601,7 +5582,6 @@
 	quest.436E4E3515BCCDE9.title: "&bCloud in a Bottle&r"
 	quest.437DB2CE10D33A08.quest_desc: ["Você precisará pegar um &6Colmeia de Pedra Luminosa&r e ir para o &cNether&r para capturar esta abelha!"]
 	quest.437DB2CE10D33A08.title: "&fAbelha &6Luminosa"
-	quest.437F4945AFBE0825.quest_desc: ["Quando você clica com o botão direito em um Importer ou Exporter, um menu aparece. O menu é principalmente para filtragem, digamos que você tenha um Variable Card configurado para Cobblestone, seu Exporter enviará apenas Cobblestone.\\n\\nHá um pequeno \"+\" à esquerda das variáveis quando você as insere, clicar nele abre outra GUI. Aqui você pode alterar as taxas de transferência para poder enviar itens/fluidos/energia &dINFINITOS&r, além de poder fazer outras coisas.\\n\\nNo canto superior esquerdo temos as configurações, que são, na maior parte, a mesma coisa que as configurações da interface."]
 	quest.438F734D16DA9638.quest_desc: ["Nós temos nosso &aPolônio&r e o resto é o que já devemos ter! \\n\\nUma &2&lP.R.C.&r, &9Água&r e &dPó de Fluorita&r! \\n\\nCombine 1.000mB de &9Água&r com 1.000mB de &aPolônio&r e 1 &dPó de Fluorita&r para fazer 1 &aPastilha de Polônio&r e 1.000mB de &8Rejeito Nuclear&r. \\n\\nO &dPó de Fluorita&r pode ser feito como qualquer Pó de Metal: no &4&lTriturador&r, na &d&lCâmara de Enriquecimento&r ou até mesmo com um Martelo de Minério!"]
 	quest.438F734D16DA9638.title: "&aPastilhas de Polônio!"
 	quest.43922DB543DC05C0.quest_desc: [
@@ -5677,7 +5657,6 @@
 	quest.44BD0B40EB5451AF.title: "Trapaceando"
 	quest.44D5EDB8711EC7A0.quest_desc: ["O &2&lVanilla&r não poderia ter toda a diversão com Maças! Então é claro que existe uma melhoria de &6Allthemodium&r para elas! \\n\\nMelhore uma Maça com um &6Bloco de Allthemodium&r para obter a &6Maça de Allthemodium&r. \\n\\nEla causa mais dano base, mais dano de queda e tem os mesmos Encantamentos!"]
 	quest.44D5EDB8711EC7A0.title: "&6Maça de Allthemodium"
-	quest.44DA091B53473723.quest_desc: ["O Mechanical Squeezer usa energia para espremer."]
 	quest.44E8D5DAD7E22724.quest_desc: ["Curiosamente, isso não melhora muito. \\n\\n&3Poder de Feitiço&r continua o mesmo, Mana continua a mesma, até os Pontos de Armadura continuam os mesmos. A única mudança é a adição de Resistência de Armadura. \\n\\nIsso faz sentido, afinal, é apenas uma &5Melhoria de Netherite&r para o &bEquipamento de Mago&r!"]
 	quest.44E8D5DAD7E22724.title: "&cArmadura de Mago de Netherite"
 	quest.44F9B8F285546B2C.quest_desc: ["O &bMusgo Florido&r vem das... você adivinhou! Das &bCavernas Floridas&r! \\n\\nEle aparecerá no chão apenas esperando que você o colete. \\n\\nEles não se espalham como &2Musgo&r normal nem têm nenhuma Receita."]
@@ -5696,8 +5675,6 @@
 	quest.45068FB6758D3BA1.title: "&b&lForja do Dragão de Gelo"
 	quest.45084D3A3E5DB63B.quest_desc: ["Trolls can Drop a dozen different Items! These are mostly determined by their Biome. \\n\\nBut all Trolls will Drop Tusks, their Leather, and their Weapons they hold. \\n\\nThe Tusks and Leather are both used for Troll Leather Armor."]
 	quest.45084D3A3E5DB63B.title: "&8Troll Leather &fand &8Tusks"
-	quest.450EDE68EC992A5A.quest_desc: ["Interfaces &cleem&r o que quer que estejam olhando. Você pode pensar nisso como uma &bAE2&r Storage Bus.\\n\\nNão sabe o que é isso? Aqui vai um exemplo: Um baú com 100 Cobblestones tem uma interface conectada a ele, isso significa que sua rede ID tem 100 Cobblestones no sistema, bem simples, certo?"]
-	quest.450EDE68EC992A5A.quest_subtitle: "Interfaces Têm GUIs!"
 	quest.4510FD92BACF00FF.quest_subtitle: "Ameixa + Castanha-doce"
 	quest.45161821C221EF0B.quest_desc: ["Assim que tivermos essas 15 &4Estante de Livro Infernais&r ao redor da nossa &5Mesa de Encantamento&r, teremos &a45 Eterna&r e &c30% Quanta&r na nossa &5Mesa&r. \\n\\nEsta é a quantidade perfeita para &d&lInfundir&r nossas &4Estante de Livro Infernais&r! \\n\\nAs &4Estantes Infernais Infundidas&r dão &a5 Eterna&r com um máximo de &a60 Eterna&r, junto com &c5% Quanta&r. \\n\\nElas podem ser Fabricadas com outros Itens para fazer diferentes &7Estantes de Livros&r, para as que queremos, precisaremos de 12 &4Estantes Infernais Infundidas&r! \\n\\nClaro, como sou muuuito generoso, você só precisará coletar 8!"]
 	quest.45161821C221EF0B.title: "&4Estantes Infernais Infundidas"
@@ -6051,9 +6028,6 @@
 		""
 		"Previne os efeitos de lentidão e velocidade de serem aplicados enquanto você tiver Cristais do Tempo no seu inventário."
 	]
-	quest.499CF9F39CED8899.quest_desc: ["&bIntegrated Dynamics&r (ID) é um mod de logística que pode ser usado para armazenamento, transferência de itens/energia/fluidos e mais!\\n\\nÁrvores de Menril podem ser encontradas em biomas de Meneglin.\\n\\nEstas missões cobrirão alguns dos conceitos básicos do mod, leia o guia dado como recompensa por esta missão se quiser se aprofundar mais."]
-	quest.499CF9F39CED8899.quest_subtitle: "Cultivando Menril"
-	quest.499CF9F39CED8899.title: "&bIntegrated Dynamics"
 	quest.49D03933633D6A45.quest_subtitle: "É IA"
 	quest.49D0B6D3ED3DCCCD.quest_desc: ["&bPó de Cristal Arcano&r é bem simples, basta Fundir &bCristais Arcanos&r e pronto! \\n\\nVocê também pode usar o Multibloco &bClibano&r para recuperar alguns pedaços de &bCristais Arcanos&r!"]
 	quest.49D0B6D3ED3DCCCD.title: "&bPó de Cristal Arcano"
@@ -6076,9 +6050,6 @@
 	quest.4A01C5F5DCF32C19.quest_desc: ["A &3Élitros das Almas&r funciona como uma &8Élitra&r normal, só que agora com mais Durabilidade e Pontos de Armadura! \\n\\nElas não podem ser reparadas com &7Membranas de Phantom&r como as &8Élitras&r normais... mas os Encantamentos ainda podem repará-las! \\n\\nPara criar uma, você precisará de uma &8Élitra&r, 4 &3Ossos de Sculk&r que dropam dos &3Estilhaçado&r, 2 &3Pós de Alma&r que dropam dos &3Agarrador de Sculk &fou &3Sanguessugas de Sculk&r, e um &3Cristal de Alma&r que dropa do &3&lPerseguidor&r."]
 	quest.4A01C5F5DCF32C19.title: "&3Élitros das Almas"
 	quest.4A03A671757B2EBF.quest_desc: ["Durabilidade, Nível de Fluido, Nível de Energia, Nível de Encantamento e Valor Alimentar são todas categorias que podemos usar com o Filtro de Inspeção.\\n\\nEntão selecionamos se queremos Maior que, Menor que, Igual a, ou uma mistura desses com a Quantidade Numérica.\\n\\nEm seguida, damos uma Quantidade Numérica e apertamos o Botão Mais para adicioná-lo ao Filtro.\\n\\nIsso pode ser usado para manter apenas Ferramentas com alta Durabilidade ou Comida com alto Valor Alimentar."]
-	quest.4A05C037C0EE40BD.quest_desc: ["Cabos Lógicos são diferentes de outros cabos. Outros Cabos agem como Funis, os itens se movem de 1 Inventário, para o cabo, e depois para o 2º inventário. Cabos Lógicos simplesmente pulam o intermediário, o que também pula muito lag.\\n\\nEles são apenas para conectar Importadores e Interfaces."]
-	quest.4A05C037C0EE40BD.quest_subtitle: "Criando Redes"
-	quest.4A05C037C0EE40BD.title: "Cabos Lógicos"
 	quest.4A06CCE1FE0F333C.quest_desc: ["A &#74C3DBEntrada de Ar&r, quando colocado em um &#46CAF2Freezer a Vácuo&r, lhe dará &#B5E7F7Ar Líquido&r."]
 	quest.4A076530297F4A97.quest_desc: [
 		"Com estes 3 componentes, você pode criar &3Elevadores&r incríveis.\\n"
@@ -6383,8 +6354,6 @@
 	quest.4D3379D38237F830.quest_desc: ["Enquanto estiver usando &bestas&r nos seus Pés, você pode realizar um milagre! Andar sobre a &9Água&r! \\n\\nBem, na verdade, correr sobre a &9Água&r, você tem que estar Correndo para conseguir correr sobre a &9Água&r. Quando você parar de Correr, começará a Afundar."]
 	quest.4D3379D38237F830.quest_subtitle: "Pés"
 	quest.4D3379D38237F830.title: "&bAqua-Dashers&r"
-	quest.4D4152032F0410D2.quest_desc: ["O Programador Lógico permite que você defina o valor de variáveis. Isso pode ser definido para itens e fluidos para filtragem, ou até mesmo valores. \\n\\nDeixe-me dar um exemplo simples: Selecione &bItem&r do lado esquerdo, coloque um item de sua escolha no slot central da INTERFACE que aparece e coloque um &bCartão de Variável&r no slot inferior direito. Se você então colocar esse cartão de variável em um importador/exportador, ele só importará/exportará aquele bloco!"]
-	quest.4D4152032F0410D2.quest_subtitle: "Ficando Avançado"
 	quest.4D4AB60B3B1CD437.quest_desc: ["Das escamas da &2Naga&r, você pode criar alguma armadura.\\n\\nA armadura não é muito forte, mas é bonita."]
 	quest.4D4AB60B3B1CD437.title: "Armadura de Escamas de &2Naga"
 	quest.4D4DE266A2A325B0.quest_desc: ["Redstone, Aço de Golem e Aço de Golem Oxidado são Itens usados para encontrar a Forja de Golem. \\n\\nSegure um desses (mais provavelmente Redstone que aparece no subterrâneo de Starlight) em sua mão secundária e use o Olho Inquieto para encontrar a Forja de Golem que, a propósito, é subterrânea!"]
@@ -6396,8 +6365,6 @@
 		"{image:atm:textures/questpics/deepndark/dnd_stalker.png width:100 height:200 align:center}"
 	]
 	quest.4D57A07592AED307.title: "&3&lPerseguidor"
-	quest.4D62C62B523C69EC.quest_desc: ["O Gerador gera FE usando combustíveis queimáveis como Carvão."]
-	quest.4D62C62B523C69EC.quest_subtitle: "Fornecendo Energia!"
 	quest.4D644A9829C240CB.quest_desc: ["Você gosta do escudo do &b&lIgnis'&r? Bem, você pode fazer um para si mesmo com &bIgnitium&r. \\n\\nO &bBaluarte da Chama&r pode ser usado como um Escudo normal, mas também tem um efeito especial. \\n\\nAo Segurar o Clique Direito e Shift, soltar permitirá que você avance contra o que estiver à sua frente, como as cabras fazem. \\n\\nO que for atingido sofrerá Dano e, se for pressionado contra uma parede, também ficará atordoado. \\n\\nDefinitivamente bom ter por perto!"]
 	quest.4D644A9829C240CB.title: "&bBaluarte da Chama"
 	quest.4D7B6842B9F53459.quest_desc: ["O Anel do Esforço Mínimo lhe dá um aumento de velocidade e altura de passo!"]
@@ -7157,8 +7124,6 @@
 	quest.56B6ABF3D6EA0D84.title: "Acessando a Energia da Rede"
 	quest.56B80A7EBFE21428.quest_subtitle: "Mais Opções de Filtragem"
 	quest.56B80A7EBFE21428.title: "&eMelhoria de Bomba Avançada"
-	quest.56BF647EA84FFF7E.quest_desc: ["Mostra quais receitas de criação estão acontecendo a qualquer momento."]
-	quest.56BF647EA84FFF7E.quest_subtitle: "Mostra Receitas"
 	quest.56CE6CF9C99FB522.quest_desc: ["Para os &8Radiadores&r, precisaremos da habitual &8Chapa de Aço&r, um &9Balde de Água&r que é uma novidade! E &6Chapas de Constantan&r. \\n\\n&6Constantan&r é uma Liga feita combinando &6Cobre&r e &7Níquel&r em uma &l&6Fundição de Ligas&r."]
 	quest.56CE6CF9C99FB522.title: "&8Bloco de Radiador"
 	quest.56D41A4605C42EB5.quest_desc: ["O &6Âmbar Cristalizado&r aparece nas &cColunas Nubladas&r. \\n\\nVocê precisará de Toque Suave para pegá-los. \\n\\nEles não fazem muito, mas são bonitos!"]
@@ -7956,7 +7921,6 @@
 	quest.60CECAAE2D43EC6E.quest_desc: ["A &2Mão do End&r faz duas coisas: uma Habilidade Passiva e uma Habilidade Ativa. A Passiva faz com que os &5Endermen&r não fiquem bravos quando você olha para eles. A Ativa permite que você troque de lugar com um mob que você está olhando com Alt Esquerdo."]
 	quest.60CECAAE2D43EC6E.quest_subtitle: "Encontrado em Cidades do End e Navios do End"
 	quest.60CECAAE2D43EC6E.title: "&2Mão do End"
-	quest.60D9F04E91171D16.quest_desc: ["Isso pode atuar como um Baú para suas Variáveis, ou pode ser realmente usado em uma rede avançada.\\n\\nSe você quiser redes avançadas, certifique-se de ler sobre elas na &eDinâmica da Integração&r."]
 	quest.60ECCCAB66AAC05D.quest_desc: ["Os &eTransportadores Logísticos&r moverão &eItens&f e &eBlocos&r de um Inventário para outro! \\n\\nPara mover &eItens&r para &5Máquinas&r, no entanto, precisaremos alterar as Configurações dentro da &5Máquina&r. Elas estão no canto superior esquerdo da INTERFACE da &5Máquina&r, em Configurações de Lado. Elas precisarão ser configuradas para Ejeção Automática para Saída de &eItens&r. \\n\\nOs &eTransportadores Logísticos&r são criados com 2 &8Barras de Aço&r e 1 &aCircuito de Controle Básico&r. Você pode então combinar 8 &eTransportadores Logísticos&r com o próximo Circuito de Controle para atualizá-los. \\n\\n&a&lBásico&r: moverá 2 Blocos/Itens por 1 Bloco a cada Segundo. \\n\\n&c&lAvançado&r: moverá 32 Blocos/Itens por 2 Blocos a cada Segundo. \\n\\n&b&lElite&r: moverá uma pilha de Itens ou Blocos por 4 Blocos a cada Segundo. \\n\\n&d&lUltimate&r: moverá 2 pilhas de Itens ou Blocos por 10 Blocos a cada Segundo."]
 	quest.60ECCCAB66AAC05D.quest_subtitle: "Itens"
 	quest.60ECCCAB66AAC05D.title: "&eTransportadores Logísticos"
@@ -7970,7 +7934,6 @@
 	quest.60FDCA2FDFE74056.title: "Floresta Escarlate"
 	quest.610F9E9D0B5131C7.quest_desc: ["O &6Amuleto da Manutenção I&r impedirá que você perca os itens em sua mão principal e secundária, bem como qualquer armadura que esteja usando quando morrer."]
 	quest.610F9E9D0B5131C7.title: "&6Amuleto da Manutenção I"
-	quest.6112956E19017D2D.quest_desc: ["Cabos Lógicos são diferentes de outros &e&lPipez&r ou &5&lcanos Meka&r. Os outros Canos agem como funis, os itens se movem de 1 Inventário, para dentro do Cano, e então para o 2º Inventário. Cabos Lógicos simplesmente pulam o intermediário, o que também pula muito lag. \\n\\nEles são apenas para conectar Importadores e Interfaces."]
 	quest.61213012615619C5.quest_desc: [
 		"&lTipo de Habilidade:&r Passiva"
 		""
@@ -8094,7 +8057,6 @@
 	quest.62B29AEF8468750E.quest_desc: ["Espere, então nós recebemos menos &mDano&r &aEnergia&r de &6Fontes de Calor&r e ainda criamos &aEnergia&r com elas? Tô dentro! \\n\\nQuando você andar sobre &6Blocos de Magma&f, através do &6Fogo&f, ou na &6Lava&r, você ganhará &aEnergia&r em suas &a&lCalças do Meka-Traje&r. \\n\\nSe você tiver a &aUnidade de Distribuição de Carga&r em seu &a&lPeitoral do Meka-Traje&r, ela também Carregará as outras &a&lPeças do Meka-Traje&r."]
 	quest.62B29AEF8468750E.quest_subtitle: "Calças"
 	quest.62B29AEF8468750E.title: "&6Unidade de Gerador Geotérmico"
-	quest.62B4A37CFDECA679.quest_desc: ["A Resina de Menril irá para 2 lados do Espremedor. Colocar uma Bacia de Secagem ao lado do Espremedor fará com que a Bacia de Secagem colete a Resina de Menril.\\n\\nApós 7,5 segundos, a Resina de Menril se transformará em um Bloco de Menril Cristalizado."]
 	quest.62B5A84753ADFC35.quest_subtitle: "8 Blocos Rosa Escuro Secos"
 	quest.62C32905C33E2D88.quest_desc: ["O &dOlho do Vazio&r levará você para a &dCidadela em Ruínas&r para lutar contra o &d&lGuardião do End&r."]
 	quest.62C32905C33E2D88.title: "&dOlho do Vazio&r"
@@ -8261,8 +8223,6 @@
 	quest.65C147F5282E8FCD.quest_desc: ["O Carregador do Infinito é sua melhor opção para carregar Ferramentas do Infinito. Ele comporta &lluita&r FE, perfeito para as Ferramentas do Infinito.\\n\\nEle pode carregar outras coisas, também."]
 	quest.65C8A43FEDBA3835.quest_desc: ["A &3Grade de Padrões&r permite que você imprima receitas em Padrões para sua rede.\\n\\nA maneira mais fácil de criar uma receita para um Padrão é procurar o item no JEI e clicar no botão '+' no canto inferior direito da receita. Isso colocará a receita na Grade.\\n\\nNo lado direito, o espaço superior é usado para armazenar Padrões em branco. Com um Padrão em branco dentro, você deve ser capaz de clicar na Seta abaixo para imprimir a receita no Padrão.\\n\\nVocê então vai querer colocar o Padrão em um &3Auto-fabricador&r!"]
 	quest.65C8A43FEDBA3835.title: "&3Grade de Padrões"
-	quest.65D89991A45BC042.quest_desc: ["Coloque uma Interface de Criação em uma mesa de trabalho e clique com o botão direito nela, isso lhe dará alguns slots para &bCartões de Variáveis&r. \\n\\nUsando o Programador Lógico, procure por &eReceita&r no canto superior esquerdo e crie uma para autocriação, depois salve-a em um &bCartão de Variável&r. Se uma receita &c&lexigir&r itens que precisam ser criados, crie uma receita para cada um deles e coloque tudo na Interface de Criação."]
-	quest.65D89991A45BC042.quest_subtitle: "&l&cA&6U&eT&aO&bC&dR&9A&3F&0T"
 	quest.65E2AF881709C896.quest_desc: ["Um dos materiais mais importantes que você precisará é a &3Pedra Reforçada&r, comece fazendo 32 usando Ferro Comprimido e um pouco de pedra normal."]
 	quest.65E2AF881709C896.quest_subtitle: "Você vai precisar de muito disso"
 	quest.65E2AF881709C896.title: "Pedra Reforçada"
@@ -8271,8 +8231,6 @@
 	quest.65E733AACBE62EDB.title: "Ornamento de Armadura Ward"
 	quest.65E98FCE27B552F4.quest_desc: ["&aDentes de Hidra&r são um Drop comum de &a&lHidras&r. \\n\\nPodemos usá-los no lugar do Sílex para, ao invés de fazer Flechas normais, criar &aFlechas de Hidra&r. \\n\\n&aFlechas de Hidra&r vão aplicar &aVeneno&r no Mob atingido e vão te devolver um pouco da &4Vida&r que tiraram."]
 	quest.65E98FCE27B552F4.title: "&aFlechas de Hidra"
-	quest.65FA86357BC60573.quest_desc: ["É hora de mover coisas de um lugar para outro. Aqui estão os passos:\\n\\n&l1.&r Coloque uma interface em um inventário (como um Baú ou um Tanque)\\n\\n&l2.&r Coloque um Importador ou um Exportador em outro inventário, dependendo se você quer puxar ou enviar coisas para ele.\\n\\n&l3.&r Conecte ambos com Cabos, coloque um Cartão Variável no Importador ou Exportador, e pronto!"]
-	quest.65FA86357BC60573.quest_subtitle: "Movendo Coisas!"
 	quest.6601450C63FEEE61.quest_desc: ["&bNível 3&r é o nível da Picareta de Ferro, ela minera a maioria dos minérios como Diamante, Esmeralda e Ouro."]
 	quest.6601450C63FEEE61.title: "&bNível de Coleta 3"
 	quest.6601ACCDDF6CA5FF.quest_desc: ["O Reator só pode conter 1 Bilhão de OP e, embora isso possa parecer um número distante, não será por muito tempo. Quando a Saturação de Energia atingir 100%%, aumentará muito o Calor, o que pode levar a um Colapso. Ele precisará de 500.000.000 OP para ativar e uma Válvula de Fluxo ajudará a limitar quanto OP entra e sai. (A propósito, 1 RF = 1 OP) Eles precisam de Redstone para ativar e podem ser usados tanto para adicionar OP quanto para retirar OP. Você precisará de saída de Energia para não entrar em Colapso, tente colocá-la em um Núcleo de Energia!"]
@@ -8508,7 +8466,6 @@
 		"{image:atm:textures/questpics/deepndark/dnd_cave.png width:200 height:100 align:center}"
 	]
 	quest.68446510A1B0D9B8.title: "&bCavernas Floridas"
-	quest.68498ADEF9765F81.quest_desc: ["Para fazer Pedaços de Menril Cristalizado, você primeiro precisa colocar algumas Troncos de Menril em um Espremedor. Pule no Espremedor para transformá-las em Resina de Menril.\\n\\nVocê pode esvaziar o Espremedor dando-lhe um sinal de Redstone."]
 	quest.684BB9D2F2AC87A6.quest_subtitle: "Wenge + Cocobolo"
 	quest.6852BEFDD4DE4E4B.quest_desc: ["&9Estantes Profundas Tocadas pela Alma&r são uma melhoria para as &9Estantes Profundas&r. \\n\\nElas são Criadas com uma &bLanterna de Alma&r e 3 &3Blocos de Sculk&r. Você precisará de &5Toque Suave&r para pegar os &3Blocos de Sculk&r. \\n\\nEntão, podemos Criar nossa versão &9Tocada pela Alma&r. Elas darão muito mais &cQuanta&r, com &c15%&r! \\n\\nTambém aumenta a &aEterna&r máxima para &a75&r."]
 	quest.6852BEFDD4DE4E4B.title: "&9Estante Profunda Tocada pela Alma"
@@ -8706,7 +8663,6 @@
 	quest.6A8E748B642DD16F.title: "Recipiente de &bSal&r"
 	quest.6A962535CD68713E.quest_desc: ["&e&lPipez&r se movem mais! \\n\\nTodas as Melhorias aumentam a quantidade que os &e&lPipez&r se movem e também oferecem mais opções para usar com o &e&lPipe&r. \\n\\nA Melhoria Básica permite a Ativação por Redstone com os &e&lPipez&r, para mudar a distribuição para: Mais Próximo Primeiro, Mais Distante Primeiro, Round-Robin, ou Aleatório, e adicionar Filtros.\\n\\nAs melhorias Melhorada, Avançada e Ultimate não oferecem nada novo, elas apenas movem mais!"]
 	quest.6A9AE3514B5151C9.quest_desc: ["As &#CFB951Bobinas de Kanthal&r nos permitirão processar &#C356C4Titânio Bruto&r em &#DF9DE0Barras Quentes de Titânio&r. Este processo requer &#D49B70Solução Sulfúrica de Manganês&r."]
-	quest.6ABDBE41880CFDA9.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods.\\n\\nComo todos os packs &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pack público não lançado pela &6Equipe AllTheMods&r sem permissão explícita.\\n\\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição."]
 	quest.6AC85C203E7C3482.quest_desc: ["Você conseguiu um de tudo dos &b&lMods do Macaw&r. Acho que você mereceu. \\n\\nE com isso quero dizer sua própria &bArara&r!"]
 	quest.6AC85C203E7C3482.title: "&bMacaw&r Completo"
 	quest.6AD061C4331BE1F8.quest_desc: ["&4Mahou&r é a fonte de vida de tudo em &4&lMahou Tsukai&r. Você precisará aumentá-lo e ter toneladas para usar &eFeitiços&r e fazer Armas. \\n\\nQuando você usa &4Mahou&r, seu limite aumenta. \\nUma maneira fácil de gastar &4Mahou&r é usando &aEsmeralda&r ou &bDiamante&r Sintonizados para armazenar mais &4Mahou&r. \\n\\nUma vez que você tenha &4Mahou&r suficiente, pode tentar estes &eFeitiços&r..."]
@@ -8838,7 +8794,6 @@
 	quest.6C5F9D0D447EFB9C.quest_subtitle: "24"
 	quest.6C5F9D0D447EFB9C.title: "Armadura de &6Allthemodium"
 	quest.6C6F4EB5CBE2FBC2.quest_desc: ["A Vara de Adivinhação de Ferro é um pouco superior, sendo capaz de encontrar Minérios que uma Picareta de Ferro pode minerar! Então Diamantes, Redstone e Ouro."]
-	quest.6C9191DA4B1039D6.quest_desc: ["Bagas de Menril dão a você Visão Noturna por um curto período de tempo quando comidas."]
 	quest.6CA01DCE1F4A0EC3.quest_desc: ["O próximo estágio do mod requer a coleta de &3Óleo Cru&r. Este Óleo pode ser encontrado naturalmente na superfície do Mundo Superior."]
 	quest.6CA01DCE1F4A0EC3.quest_subtitle: "O Caminho para o Plástico"
 	quest.6CA01DCE1F4A0EC3.title: "Óleo Cru"
@@ -8926,8 +8881,6 @@
 	quest.6D6E07564D8FDD8D.title: "&9Extreme Reactors: &aReatores"
 	quest.6D738730B371B152.quest_desc: ["A &l&7Dimensão de Mineração&r é um mundo Superplano com absolutamente nada na superfície. \\n\\nAbaixo da superfície está quase todo tipo de Minério. \\n\\nA &7&lDimensão de Mineração&r não tem Cavernas, nem Geração de Mobs, e nada para atrapalhar seu caminho. É apenas tipos de Pedra e Minérios! \\n\\nA geração de minério difere pelo Nível Y e camada na &7&lDimensão de Mineração&r.\\n\\nEu recomendo montar uma Pedreira."]
 	quest.6D738730B371B152.title: "&l&7Dimensão de Mineração"
-	quest.6D75CF34957ECCD9.quest_desc: ["A Bateria de Energia permite que você armazene FE. Para transferi-la, você precisará de &6Interfaces de Energia&r."]
-	quest.6D75CF34957ECCD9.quest_subtitle: "Armazenando Energia"
 	quest.6D7D0A5313284B53.quest_desc: ["Ei, belas Botas! As &a&lBotas do Meka-Traje&r são um aprimoramento para as &5Botas de Unobtainium&r. \\n\\nNão, não apenas &5Botas de Unobtainium&r, você também precisará de uma &dPastilha de Antimatéria&r, &aPastilhas de Polônio&r e uma &dCélula de Indução Suprema&r! \\n\\nVocê realmente se importa com os atributos das Botas? Quem vai acertar seus Pés! Ah, sim, esqueci do Dano de Queda. \\n\\nBem, se não estiverem carregadas, elas protegerão o mesmo tanto que as &cBotas de Netherita&r... mas se estiverem Carregadas, usarão &aEnergia&r para proteger você. \\n\\nA &7&lEstação de Modificação&r é uma &5Máquina&r que podemos usar para adicionar &7Unidades de Módulo&r para aprimorar nossas &a&lPeças do Meka-Traje&r, incluindo as &a&lBotas&r. Estes aprimoramentos são similares a muitos Encantamentos!"]
 	quest.6D7D0A5313284B53.title: "&a&lBotas do Meka-Traje"
 	quest.6D81DF90E9C2C049.quest_desc: ["O Destruidor Elite tem 18 espaços para filtros e funciona 2x mais rápido."]
@@ -8969,14 +8922,6 @@
 	quest.6DF215923418F56F.title: "&fAbelha de Super Experiência"
 	quest.6E04A314CD796254.quest_desc: ["O que todo Mod de Magia precisa? Você disse uma arma! Espero que tenha dito uma arma! \\n\\nA Nobu é uma arma, que claro tem 3 modos de disparo diferentes."]
 	quest.6E04A314CD796254.title: "&5&lNobu"
-	quest.6E05B62A40D5A891.quest_desc: [
-		"&3&lIntegrated Dynamics&r é tudo sobre &f&lLogística&r! É praticamente a definição de &lLogística&r."
-		""
-		"É tudo sobre mover, gerenciar e armazenar itens. Caramba, você pode nem precisar da Chave Inglesa para isso, é tão bem projetado! Pegue uma por precaução, no entanto."
-		""
-		"(Solução de tubos menos lagada, estes são recomendados)."
-	]
-	quest.6E05B62A40D5A891.title: "&3&lIntegrated Dynamics"
 	quest.6E0624750DF8CD18.quest_desc: ["Não é mais possível criá-las, agora você precisa sempre aprimorar a &cNetherita&r para elas. \\nSim, isso salva Encantamentos e as repara!"]
 	quest.6E0624750DF8CD18.title: "Ferramentas de &6Allthemodium"
 	quest.6E08D4E6BC3FB99F.quest_desc: ["Os &5Deeplings&r são uma antiga raça de monstros marinhos que vivem e guardam a &5Cidade Submersa&r. Eles têm suas próprias classificações: Pescadores, Brutos, Sacerdotes e Feiticeiros. \\n\\nOs &5Deeplings&r são os mais básicos, tendo apenas 13 &4Corações&r e uma Lança de Coral. \\n\\nOs &5Pescadores Deepling&r são os próximos, eles têm 15 &4Corações&r e seguram uma Vara de Pescar com um &5Peixe-leão&r anexado. O &5Peixe-leão&r irá atacá-lo e dar-lhe Veneno, eles têm 6 &4Corações&r. \\n\\nOs &5Brutos Deepling&r têm 60 &4Corações&r e seguram uma Bardiche de Coral, que usarão para avançar em você na Água. \\n\\nOs &5Feiticeiros &fe &5Sacerdotes Deepling&r ambos têm 45 &4Corações&r e ambos seguram um Athame. Os &5Sacerdotes&r têm um ataque à distância que podem usar, enquanto os &5Feiticeiros&r não!"]
@@ -9049,11 +8994,6 @@
 	quest.6EFFF0DC80C1C8A3.quest_desc: ["Usando uma fundição, despeje &#F2EB2EAllthemodium Derretido&r sobre um &#944A12Ovo de Geração de Abelha Ancestral&r."]
 	quest.6EFFF0DC80C1C8A3.quest_subtitle: "Assim que nasce os bebês?"
 	quest.6EFFF0DC80C1C8A3.title: "&fAbelha de &eAllthemodium"
-	quest.6F152402756DA35E.quest_desc: [
-		"Para fazer isso funcionar, coloque o Importador de Itens no Inventário de onde você quer que os Itens sejam retirados. Em seguida, coloque a Interface no segundo Inventário e conecte-os com Cabos Lógicos. Então, insira o Cartão Variável no Importador e mude-o como quiser. \\n\\nPode ser alterado para Importar Itens no Limite de Inteiro (Mais de 2 Bilhões)."
-		"{image:atm:textures/questpics/logistics/id_item.png width:200 height:50 align:center}"
-	]
-	quest.6F152402756DA35E.title: "Importando &fItens"
 	quest.6F183B06683D1213.quest_desc: ["A &#EBA844Barra Quente de Kanthal&r pode ser resfriado usando o &#6DC0F7Freezer à Vácuo&r."]
 	quest.6F335B4F3FD660E7.quest_desc: ["Estes não são fáceis de conseguir. \\n\\nVocê precisará de &aBarras de Knightmetal&r, que são obtidos ao Fundir &aAglomerados de Fragmentos de Armadura&r. \\n\\nVocê obtém &aAglomerados de Fragmentos de Armadura&r combinando 9 &aFragmentos de Armadura&r. \\n\\n&aFragmentos de Armadura&r são dropados pelos Goblins da &l&9Twilight Forest&r e raramente por Caranguejos-elmo."]
 	quest.6F335B4F3FD660E7.quest_subtitle: "20"
@@ -9442,14 +9382,8 @@
 	quest.72E1C19156633391.quest_desc: ["Baldes e Tanques são uma ótima maneira inicial de mover lava."]
 	quest.72E1C19156633391.title: "Balde de Lava"
 	quest.72E7AE66F2A7C4C4.quest_subtitle: "Use fluido em máquinas"
-	quest.72EA25D05C46D39A.quest_desc: ["&9Integrated Dynamics&r fornece um sistema simples de armazenamento de energia. As Baterias podem ser combinadas em uma grade de criação para aumentar o armazenamento geral!"]
-	quest.72EA25D05C46D39A.quest_subtitle: "Baterias Incluídas"
-	quest.72EA25D05C46D39A.title: "&9Integrated Dynamics: &bBateria de Energia"
 	quest.72EC845C19645AFC.quest_desc: ["Os &3Trepadeiras de Sculk&r são a versão de &3Sculk&r das &4Vines Choronas&r. \\n\\nEles podem aparecer nas &bCavernas Floridas&r e &9Terras Profundas&r."]
 	quest.72EC845C19645AFC.title: "&3Trepadeiras de Sculk"
-	quest.72F57D77C3FB366D.quest_desc: ["Blocos de Menril Cristalizado podem ser transformados em Pedaços de Menril Cristalizado. Esses pedaços são o principal ingrediente de criação do ID."]
-	quest.72F57D77C3FB366D.quest_subtitle: "O Principal Ingrediente de Criação"
-	quest.72F57D77C3FB366D.title: "Pedaços de Menril Cristalizado"
 	quest.72FADEAEE2DA03AF.quest_desc: [
 		"O terceiro passo é para onde o &eEnxofre&r recém-modificado irá, o Pedestal de Resultado. Uma vez reformado, ele irá para cá."
 		"{image:atm:textures/questpics/theurgy/theurgy_reform_3.png width:100 height:100 align:center}"
@@ -9529,13 +9463,6 @@
 	quest.73E6878553BA6908.quest_desc: ["Gosta de Caixas? O &5&lMekanism&r nos dá algumas! Só que estas são chamadas de &eCompartimentos (Caixas)&r. \\n\\nOs &eCompartimentos&r podem conter apenas um tipo de Item, mas armazenarão toneladas de Pilhas desse &eItem&r! \\n\\nVocê pode usar um &3Configurador&r na &eCaixa&r para configurá-la para Saída automática para o Inventário abaixo dela. \\n\\nSe houver um &eItem &fna &eCaixa&r, você pode clicar com Shift + Botão Direito para Travar aquele &eItem&r. \\n\\n&a&lBásica&r: comporta 64 Pilhas. \\n\\n&c&lAvançada&r: comporta 128 Pilhas. \\n\\n&b&lElite&r: comporta 512 Pilhas. \\n\\n&d&lUltimate&r: comporta 4.096 Pilhas."]
 	quest.73E6878553BA6908.quest_subtitle: "Caixas"
 	quest.73E6878553BA6908.title: "&eCompartimentos"
-	quest.73EA326304C01C3B.quest_desc: [
-		"Coloque um Importador no inventário do qual você quer que as coisas sejam puxadas. Em seguida, coloque a Interface no segundo inventário e conecte-os com Cabos Lógicos. Depois, insira o Cartão de Variável no Importador e altere-o como quiser.\\n\\nPode ser alterado para importar coisas no Limite de Inteiro (Mais de 2 bilhões)."
-		"{image:atm:textures/questpics/logistics/id_item.png width:200 height:50 align:center}"
-		"{image:atm:textures/questpics/logistics/id_fluid.png width:200 height:50 align:center}"
-		"{image:atm:textures/questpics/logistics/id_energy.png width:200 height:50 align:center}"
-	]
-	quest.73EA326304C01C3B.quest_subtitle: "Importando"
 	quest.73FC51144FC2DA52.quest_desc: ["Com esta &7Luva&r você roubará a vida de quaisquer inimigos que acertar!\\n\\nAh sim, desculpe, esqueci... bleh bleh blehhh!"]
 	quest.73FC51144FC2DA52.quest_subtitle: "Mãos"
 	quest.73FC51144FC2DA52.title: "&7Luva Vampírica&r"
@@ -9547,7 +9474,6 @@
 	quest.7408CCF998D9CD37.title: "Códice Ancestral"
 	quest.74130EB1E4B8586D.quest_desc: ["Usando o &aIhagan's Enthrallment&r, você pode sacrificar um Allay, Morcego, Abelha ou Papagaio para invocar uma &6Abelha Possuída&r. Ao derrotá-la, ela dropará Mel Amaldiçoado, o ingrediente principal para fazer Giz Laranja!"]
 	quest.74130EB1E4B8586D.title: "&6Giz Laranja"
-	quest.7413BB136EF9D6C5.quest_desc: ["A Bacia de Secagem Mecânica usa energia para secar"]
 	quest.74200A48498DD7F8.quest_desc: ["O &e&lGerador a Energia Solar&r gerará &aEnergia&r ao ser exposto ao &bCéu&r durante o &eDia&r. \\n\\nÉ um &e&lGerador&r automático muito simples de usar, só a Criação deles que é chata! \\n\\nEles não gerarão tanta &aEnergia&r quanto os &b&lGeradores Eólicos&r (apenas durante o Dia), mas produzem mais em Rajadas e ocupam menos Espaço! \\n\\nEles foram melhorados e agora podem armazenar cerca de 40kFE!"]
 	quest.74200A48498DD7F8.quest_subtitle: "Gera cerca de 60FE/t"
 	quest.74200A48498DD7F8.title: "&e&lGerador Solar"
@@ -9730,11 +9656,6 @@
 	quest.76CDF08465700AA2.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_silent.png width:100 height:150 align:center}"]
 	quest.76CDF08465700AA2.quest_subtitle: "Cidades Ancestrais"
 	quest.76CDF08465700AA2.title: "Ornamento de Armadura do Silêncio"
-	quest.76CECFB244F39F18.quest_desc: [
-		"Basta colocar um &3Importador de Energia&r em uma Fonte de Energia e conectá-lo a uma &3Interface de Energia&r com Cabos Lógicos! Coloque e edite os Cartões de Variáveis e você estará movendo Energia como um profissional! \\n\\nDevo dizer que encontrei problemas ao Importar ou Exportar para Flux Plugs e Points, então tenha isso em mente."
-		"{image:atm:textures/questpics/logistics/id_energy.png width:200 height:50 align:center}"
-	]
-	quest.76CECFB244F39F18.title: "&3Importação de Energia"
 	quest.76E94639E90FEB4E.quest_desc: [
 		"Coloque algumas &eColmeias Avançadas&r vazias em uma área não iluminada. \\n"
 		"As abelhas aparecerão com o tempo á noite."
@@ -9999,8 +9920,6 @@
 		"Permite ao jogador enganar a morte, tem um tempo de recarga muito longo. Basicamente, um Totem da Imortalidade com tempo de recarga que não é consumido."
 	]
 	quest.79BEECD4E545793F.quest_desc: ["Fio Laminado funciona como Teias de Aranha... só que mais afiado! \\n\\nO Fio Laminado causará Dano e Lentidão a tudo que tentar passar por ele, incluindo nós! \\n\\nPodemos desmontá-lo com segurança com nossos &6Corta-fios de Engenheiro&r. \\n\\nOu podemos usar &6Fios&r &cLV&r para fazê-lo causar mais Dano e um Efeito de Atordoamento!"]
-	quest.79C1105A84B8BF8F.quest_desc: ["Cartões Variáveis são necessários para iniciar Interações como Importar Itens. Você os colocará em um dos slots do Importador para adicioná-los.\\n\\nA partir daí, você pode editar tudo através do Botão +. Você pode alterar o quanto é Importado, qual Slot de Item, qual Canal, praticamente tudo com apenas esse Cartão.\\n\\nSe você está apenas querendo mover itens, nada muito extravagante, apenas coloque-o e talvez mude o Limite de quanto é movido."]
-	quest.79C1105A84B8BF8F.title: "Cartões Variáveis"
 	quest.79C4CF8D7312FC28.quest_desc: ["O melhor que o Vanilla tem! &5Netherita&r! Não se preocupe, você não precisará do Modelo de Ferraria para isso, apenas de muita &5Netherita&r. \\n \\nEla derrete um item a cada 5 Ticks, o que significa 4 Itens Derretidos por Segundo. Sim, não é mais T.F.S. (Segundos por Derretimento), agora é D.P.S. (Derretimentos por Segundo). \\n \\nCriada a partir da &dObsidian Furnace&r... espere, esta não é a Fornalha final?"]
 	quest.79C4CF8D7312FC28.title: "&5Fornalha de Netherita&r"
 	quest.79CA2F401982C04F.quest_subtitle: "Alimente uma Abelha Arcanus com um Bloco de Runas"
@@ -10654,7 +10573,6 @@
 	task.15BD622D04888DD8.title: "Carrinhos"
 	task.15C6E9C02D1FBEC0.title: "Glifos de Nível 2"
 	task.15D2A03410859443.title: "TodosOsDireitosReservados"
-	task.166BA23E49F6DCD6.title: "Importadores"
 	task.1693B07767081FB3.title: "Acabamentos de Armadura"
 	task.16E5E87F1CAC042A.title: "Tanques Químicos"
 	task.16EF7FF802D5A2BB.title: "Blocos com Moldura"
@@ -10686,9 +10604,7 @@
 	task.1B916AE67F84E6D7.title: "Criando Seu Primeiro Feitiço"
 	task.1B927BD83D40F37D.title: "Coisas Não-Entro"
 	task.1BA8C5F08A824C08.title: "Luzes e Lâmpadas do Macaw"
-	task.1C045BB5FAFCF4D3.title: "Interfaces"
 	task.1C677CD515E8862B.title: "&fPegue uma &6Guloseimas de Mel"
-	task.1C7C0F345759111C.title: "Exportadores"
 	task.1CC0E97BB8DC4F35.title: "&fMate 5 &eNecromantes"
 	task.1CC556A6921208B8.title: "Glifos de Nível 1"
 	task.1D136D138EF82DA9.title: "Matar 2 Lhamas de Vendedor"
@@ -10712,10 +10628,8 @@
 	task.21FBC4E0F668347C.title: "NBT e VOCÊ!"
 	task.224A2A7012749DFC.title: "Picaretas de Ferro de Mods de Magia"
 	task.225F53F8A0E9E822.title: "Cozinhando para Blockheads"
-	task.22CCBBC66D509404.title: "Redes!"
 	task.2363F64BEC430933.title: "Espadas de Quartzo"
 	task.236DA60F43220525.title: "Espadas de Ferro de Mods de Magia"
-	task.238B5BA2FAE9785B.title: "TodosOsDireitosReservados"
 	task.238F4D40E6D9238E.title: "Corantes"
 	task.23A45F19E1E556BB.title: "&fNinho de &ePedra do End"
 	task.23C7F92BD9D39E14.title: "TodosOsDireitosReservados"
@@ -10727,8 +10641,6 @@
 	task.25FF884779D98BAD.title: "Tijolos de Construção™"
 	task.2606DDF2AE263B42.title: "Kits de Trilhos"
 	task.263F0E416A8E1110.title: "Favo de Cobre"
-	task.2656ACB55A33D4FE.title: "GUI da Interface"
-	task.267CE316E1F8FA83.title: "TodosOsDireitosReservados"
 	task.2687A493F6A78164.title: "Gemas"
 	task.26A85DCA60F71DFF.title: "Gaveta de Fluido"
 	task.26CDA4EADF919D5C.title: "Geradores"
@@ -10864,7 +10776,6 @@
 	task.41EEE559F6402D81.title: "Creative Module"
 	task.41FF171C7D97B574.title: "Blocos de Gemas Lascadas"
 	task.4203F7ED807F3D30.title: "&6Favo de Mel &fEsquelético"
-	task.4209A06A392362DB.title: "GUI de Importador \\& Exportador"
 	task.429FA8057B666565.title: "&6Favo de &9Lápis"
 	task.42DA8E971B27ACED.title: "Cheio de Dicas"
 	task.4324462D1A98B672.title: "Genes de Temperamento"
@@ -10989,7 +10900,6 @@
 	task.5D3CB6FE8F0ED9A5.title: "Mining Gadgets"
 	task.5D77A872C811C243.title: "&6Favo do &eEnd"
 	task.5DB7A437BEC3E2D4.title: "TodosOsDireitosReservados"
-	task.5DD862CF56AF7BF9.title: "Troncos de Menril"
 	task.5DD919AF75C92C8A.title: "Ferramentas"
 	task.5DEABD15EDE5736F.title: "Vidro do XyCraft"
 	task.5DEBE38C614EFBB4.title: "TodosOsDireitosReservados"

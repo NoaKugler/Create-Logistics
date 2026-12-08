@@ -53,8 +53,6 @@
 	quest.228CB313BAB6406E.title: "&5&lLocomotora &8Creativa"
 	quest.235273F7C9A9B0D0.quest_subtitle: "3/5"
 	quest.235273F7C9A9B0D0.title: "Parte Inferior Derecha de la &6&lEstrella ATM&r"
-	quest.23DE60E57136C207.quest_desc: ["¡El almacenamiento de Energía infinito más fácil, solo necesitando 4 &3Baterías de Energía&r (de &3&lID&r) y una &6&lEstrella&r! \\n\\nNecesitarás energizarlas todas con... bueno tanta Energía como &2&lMinecraft&r pueda manejar... ¡Literalmente el límite entero!"]
-	quest.23DE60E57136C207.title: "&5&lBatería de Energía &3Creativa"
 	quest.360B150190A5C894.quest_desc: [
 		"Una cosa que molesta a muchos Jugadores Moddeados es que ¡el &5Encantamiento&r no puede automatizarse completamente! ¡Y no puedes elegir qué &5Encantamientos&r quieres, tienes que tener Suerte! \\n\\n¡Bueno no te preocupes ambas deseos han sido cumplidos! Con el &5&lEncantador Rúnico&r. \\n\\nPara usarlo, no tendrás que tocar la &5Mesa de Encantamientos&r, solo transporta los Objetos correctos, &dSource&r, y &aXP Fluido&r. \\n\\nEl &aXP Fluido&r necesitará obtenerse embotellando alguna forma de &aXP Líquido&r con la Máquina Embotelladora de &8&lImmersive Engineering&r, luego procesándolo a través de la Máquina Enlatadora de &7&lExtended Industrialization&r. \\n\\n¡Necesitarás hacer &dAliento de Dragón Infundido&r y &5Libros de Reparación&r para rehacer la &6&lEstrella ATM&r!"
 		"{@pagebreak}"

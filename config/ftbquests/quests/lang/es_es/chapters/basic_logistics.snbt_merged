@@ -1,10 +1,4 @@
 {
-	quest.034F2CDF0830254B.quest_desc: [
-		"Funciona igual que el Importador de Objetos, coloca el &eImportador de Fluidos&r en un Tanque con Líquido. Luego la &eInterfaz de Fluidos&r donde quieras que vaya y conéctalo con Cables Lógicos. ¡Finalmente la Tarjeta Variable como antes! \\n\\nTambién puede extraer Líquidos al Límite de Enteros. \\n\\nNo coloca ni toma Fuentes de Fluidos del mundo, solo mueve Fluidos de un Tanque a otro."
-		"{image:atm:textures/questpics/logistics/id_fluid.png width:200 height:50 align:center}"
-	]
-	quest.034F2CDF0830254B.title: "&eImportación de Fluidos"
-	quest.03C40D6A5D722543.quest_desc: ["Las Tarjetas Variables son necesarias para iniciar Interacciones como Importar Objetos. Las pondrás en una de las ranuras del Importador para añadirlas. \\n\\nDesde ahí puedes editar todo mediante el Botón +. Puedes cambiar cuánto se Importa, qué Ranura de Objeto, qué Canal, prácticamente todo con solo esa Tarjeta. \\n\\nSi eres como yo y solo quieres mover objetos, nada demasiado elegante, simplemente ponla y quizás cambia el Límite de cuánto se mueve."]
 	quest.046C417B2ADF3AA7.quest_desc: ["Las Tarjetas tienen sus límites. La Extracción de Objetos solo puede extraer 8 objetos por Operación. La Extracción de Fluidos solo 5 Cubos. Dios sabe con Químicos y Energía. \\n\\nEsto es &2&lMinecraft&r Moddeado, estos límites no serán suficientes, necesitamos Hacerles Overclock. \\n\\n¡Lanza algunos Overclockers en la parte superior derecha de la Tarjeta y mejorará el límite que pueden transferir!"]
 	quest.046C417B2ADF3AA7.quest_subtitle: "Máx: 4"
 	quest.06767BA0AFE8C1EE.quest_desc: ["1... 2... también hay un 4 en alguna parte. \\n\\nPara establecer un Número, pon el Objeto y luego puedes hacer Click Izquierdo o Derecho para cambiar la cantidad. Shift y haz lo mismo para ir de 10 en 10. ¡Una vez que tengas un Número establecido, mételo en una Tarjeta! \\n\\nLuego esperará hasta que haya esa cantidad establecida de Objetos para empezar a tomar Objetos. También dejará esa cantidad en el primer Inventario."]
@@ -103,31 +97,12 @@
 		"Y todo comienza con el Chip Lógico."
 	]
 	quest.5F1218CF8EFC607B.title: "&c&lLaser IO"
-	quest.6112956E19017D2D.quest_desc: ["Los Cables Lógicos son diferentes de otras &e&lTuberías&r o &5&ltuberías Meka&r. Las otras Tuberías actúan como tolvas, los objetos se mueven de 1 Inventario, a la Tubería, luego al 2do Inventario. Los Cables Lógicos simplemente se saltan el intermediario, lo que también evita mucho lag. \\n\\nSolo sirven para conectar Importadores e Interfaces."]
 	quest.617695A9CA45D88F.quest_desc: ["Cuando usas &c&lLaserIO&r para &lLogística&r puedes terminar con MUCHAS Tarjetas. Con cada una ocupando una ranura en tu Inventario puede volverse bastante apretado. Ojalá tuvieran un almacenamiento para Tarjetas... oh espera, ¡lo tienen, es el Portatarjetas! \\n\\nPuedes almacenar múltiples Tarjetas en él y cuando abres un Nodo Láser, el Portatarjetas también se abrirá como un segundo Inventario. ¡Muy útil!"]
 	quest.6718043D0F2D1830.quest_desc: ["Se le pidió a DireWolf que hiciera una adición de sus Tarjetas para que funcionaran con &5&lMekanism&r y sus... otros estados de la materia. Todo lo que los Tubos Presurizados pueden mover, estas tarjetas pueden. Gas, Tipos de Infusión y Pigmentos."]
 	quest.6718043D0F2D1830.title: "&5Tarjeta Química"
 	quest.6A962535CD68713E.quest_desc: ["¡&e&lPipez&r mueve más! \\n\\nTodas las Mejoras aumentan la cantidad que mueven los &e&lPipez&r pero cada una otorga más opciones para usar con el &e&lTubo&r. \\n\\nLa Mejora Básica permite la Activación por Redstone con &e&lPipez&r.\\n\\nLa Mejora Mejorada te permite cambiar la distribución ya sea: Más Cercano Primero, Más Lejano Primero, Round-Robin o Aleatorio.\\n\\nLa Mejora Avanzada te da la opción de agregar Filtros.\\n\\n¡La Ultimate no otorga nada nuevo, simplemente mueve mucho!"]
 	quest.6CD7D99AA102A5C3.quest_desc: ["&n&f&lLogística&r: \\nUn sistema de movimiento, gestión y almacenamiento de objetos o recursos. \\n\\nEn Minecraft Modeado es prácticamente lo mismo, ¡mover objetos! Con Mods necesitarás objetos y por miles, ¡demonios, si quieres la &6&lEstrella&r se cuentan por millones! Así que necesitarás mover objetos de fábricas, máquinas, granjas y especialmente cofres. Para eso está la &l&fLogística&r."]
 	quest.6CD7D99AA102A5C3.title: "&lLogística"
-	quest.6E05B62A40D5A891.quest_desc: [
-		"¡&3&lIntegrated Dynamics&r trata sobre &f&lLogística&r! Es prácticamente la definición de &lLogística&r."
-		""
-		"Se trata de mover, gestionar y almacenar objetos. ¡Demonios, puede que ni siquiera necesites la Llave Inglesa para ello, está tan bien diseñado! Consigue una por si acaso, de todos modos."
-		""
-		"(La solución de tuberías menos lag, estas son recomendadas)."
-	]
-	quest.6E05B62A40D5A891.title: "&3&lIntegrated Dynamics"
-	quest.6F152402756DA35E.quest_desc: [
-		"Para que esto funcione, coloca el Importador de Objetos en el Inventario del que quieres extraer Objetos. Luego, coloca la Interfaz en el segundo Inventario y conéctalos con Cables Lógicos. Después, introduce la Tarjeta Variable en el Importador y cámbiala como desees. \\n\\nSe puede cambiar para Importar Objetos al Límite Entero (Más de 2 Mil Millones)."
-		"{image:atm:textures/questpics/logistics/id_item.png width:200 height:50 align:center}"
-	]
-	quest.6F152402756DA35E.title: "&fImportando Objetos"
-	quest.76CECFB244F39F18.quest_desc: [
-		"¡Simplemente golpea un &3Importador de Energía&r en una Fuente de Poder y conéctalo a una &3Interfaz de Energía&r con Cables Lógicos! ¡Coloca y edita las Tarjetas Variables y estarás moviendo Poder como un profesional! \\n\\nTengo que decir que encontré problemas al Importar o Exportar a Enchufes y Puntos de Flujo, así que tenlo en cuenta."
-		"{image:atm:textures/questpics/logistics/id_energy.png width:200 height:50 align:center}"
-	]
-	quest.76CECFB244F39F18.title: "&3Importación de Energía"
 	quest.7BC8F50A89A3BE1A.quest_desc: ["Estos solo se usan para Conectar &cNodos Láser&r entre sí y a Conectores. No es muy importante, solo quería seguir con el tema de las Llaves Inglesas. \\n\\n¡Sí funciona como una Llave Inglesa para otras Configuraciones!"]
 	quest.7EE27C3908008E20.quest_desc: ["¡Si necesitas tender tus &cNodos Láser&r a gran distancia, prueba usando Conectores! Simplemente usa la Llave Inglesa como de costumbre."]
 	task.2BA7FC10243AA011.title: "Tubos Presurizados"

@@ -72,9 +72,6 @@
 	quest.6D6E07564D8FDD8D.quest_desc: ["&aExtreme Reactors&r ofrece Reactores multibloque que son completamente personalizables en tamaño, eficiencia y más.\\n\\nPara aprender más sobre cómo empezar con Extreme Reactors, ¡consulta el capítulo de misiones del mod!"]
 	quest.6D6E07564D8FDD8D.quest_subtitle: "¡Reactores Personalizables!"
 	quest.6D6E07564D8FDD8D.title: "&9Extreme Reactors: &aReactores"
-	quest.72EA25D05C46D39A.quest_desc: ["&9Integrated Dynamics&r proporciona un sistema simple de almacenamiento de energía. ¡Las Baterías se pueden combinar en una cuadrícula de fabricación para aumentar el almacenamiento general!"]
-	quest.72EA25D05C46D39A.quest_subtitle: "Baterías Incluidas"
-	quest.72EA25D05C46D39A.title: "&9Integrated Dynamics: &bBatería de Energía"
 	quest.76EA017B12E8F01B.quest_desc: ["¡Esta sección te muestra diferentes formas de almacenar tu energía!"]
 	quest.76EA017B12E8F01B.title: "&f&lAlmacenando Energía"
 	quest.79AD74A863EA43CB.quest_desc: ["¡Flux Networks proporciona una forma de almacenar la energía que generas para tu red!\\n\\nEstos almacenan cantidades masivas de energía en general, ¡y pueden mejorarse para almacenar aún más!"]

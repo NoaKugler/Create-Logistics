@@ -73,14 +73,6 @@
 			y: -7.0d
 		}
 		{
-			height: 3.0d
-			image: "integrateddynamics:aspect/read/boolean/inventory/full"
-			rotation: 0.0d
-			width: 3.0d
-			x: 0.0d
-			y: 7.0d
-		}
-		{
 			height: 1.0d
 			image: "sophisticatedstorage:item/packing_tape"
 			rotation: 0.0d
@@ -367,9 +359,6 @@
 		}
 		{
 			hide_dependency_lines: false
-			icon: {
-				id: "integratedterminals:terminal_storage_portable"
-			}
 			id: "5A94A2664BFDD7B9"
 			rewards: [{
 				id: "570FFAC4E65BBF46"

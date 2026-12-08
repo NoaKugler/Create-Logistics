@@ -72,9 +72,6 @@
 	quest.6D6E07564D8FDD8D.quest_desc: ["&a익스트림 리액터&r는 크기, 효율 등에서 완전히 사용자 지정 가능한 멀티 블록 원자로를 제공합니다.\\n\\n익스트림 리액터 시작에 대해 더 자세히 알아보려면 해당 모드의 퀘스트 챕터를 확인하세요!"]
 	quest.6D6E07564D8FDD8D.quest_subtitle: "사용자 지정이 가능한 원자로!"
 	quest.6D6E07564D8FDD8D.title: "&9익스트림 리액터: &a원자로"
-	quest.72EA25D05C46D39A.quest_desc: ["&9Integerated Dynamics&r는 단순한 전력 저장 시스템을 제공합니다. 배터리는 제작대에서 결합하여 전체 저장 용량을 늘릴 수 있습니다!"]
-	quest.72EA25D05C46D39A.quest_subtitle: "배터리 포함"
-	quest.72EA25D05C46D39A.title: "&9Integerated Dynamics: &b에너지 배터리"
 	quest.76EA017B12E8F01B.quest_desc: ["이 섹션에서는 다양한 방법으로 힘을 저장하는 방법을 보여줍니다!"]
 	quest.76EA017B12E8F01B.title: "&f&l힘 저장 중"
 	quest.79AD74A863EA43CB.quest_desc: ["플럭스 네트워크는 네트워크를 위해 생성하는 힘을 저장하는 방법을 제공합니다!\\n\\n이것들은 전체적으로 거대한 양의 힘을 홀드하며, 훨씬 더 많이 저장하도록 상위 버전으로 변환할 수 있습니다!"]
