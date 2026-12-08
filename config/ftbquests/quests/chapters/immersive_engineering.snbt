@@ -4050,14 +4050,6 @@
 			id: "0AE6AD813928DE4F"
 			rewards: [
 				{
-					id: "34ED818EA7393227"
-					item: {
-						count: 1
-						id: "ironfurnaces:iron_furnace"
-					}
-					type: "item"
-				}
-				{
 					id: "4130E2C22D5A62FF"
 					type: "xp"
 					xp: 200

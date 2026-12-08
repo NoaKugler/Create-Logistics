@@ -33,14 +33,6 @@
 	quest.1E1EB7DC19DDCFB7.title: "&6Netherite Template&r"
 	quest.282CE3A088AE5CFB.quest_desc: ["Sure, you could craft in your inventory using the 2x2 crafting grid, but that won't get you far. We need to upgrade by making a Crafting Table!"]
 	quest.282CE3A088AE5CFB.title: "Putting the Craft in Minecraft"
-	quest.2AEBE3F28996A6ED.quest_desc: [
-		"With our new metals, we can upgrade our Furnace using the mod &aIron Furnaces&r! "
-		""
-		"Iron Furnaces (furnaces from the mod itself, not just the Iron version) allow you to add &aAugments&r to upgrade its speed, change the function of the furnace, and more! "
-		""
-		"These furnaces make automation easier by allowing you to auto-pull or push from the sides using the config on the left of the interface."
-	]
-	quest.2AEBE3F28996A6ED.title: "&aFurnace Upgrade&r!"
 	quest.2EC9668ED4EA47CB.quest_desc: [
 		"This quest only requires you to make one Diamond tool or armor piece, but it's probably good to get a full set! "
 		""
@@ -205,18 +197,4 @@
 		""
 	]
 	quest.7D38BC3DB3406F51.title: "Stone Age"
-	quest.7EC01E7DB045DB05.quest_desc: [
-		"&aAugments&r are furnace upgrades that can either change or upgrade the function of a furnace. "
-		""
-		"- Blasting: Converts the furnace to only allow for Blasting recipes "
-		""
-		"- Smoking: Converts the furnace to only allow for Smoking recipes "
-		""
-		"- Factory: Converts the furnace to use power instead of fuel, and upgrades it to a factory, allowing it to smelt multiple items at once. This increases depending on the tier of furnace."
-		""
-		"- Speed: Doubles the speed of the furnace at the cost of double the fuel. "
-		""
-		"- Fuel Efficiency: Doubles the amount of items smelted per fuel, but reduces the speed by 25%."
-	]
-	quest.7EC01E7DB045DB05.title: "Furnace &aAugments&r"
 }

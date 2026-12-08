@@ -175,8 +175,6 @@
 	quest.67C76EDD4BCCFF3F.quest_desc: ["A través de la &bAtadura Superior de Strigeor&r podemos hacer una &bGema de Alma Vacía&r. \\n\\nEstas se pueden usar para transportar Monstruos de forma segura, o hacer el &d&lAlma de Dragón&r. \\n\\n¡Personalmente creo que deberíamos hacer ambas cosas!"]
 	quest.67C76EDD4BCCFF3F.title: "&bGema de Alma Vacía"
 	quest.6877F33323910716.quest_desc: ["El Almacenamiento de Bolsillo de Nivel 4 tiene 64 Ranuras para Objetos y cada una contiene 1,048,575 Objetos. Eso es un total de 67,108,800 Objetos. ¡Apartaos Mochilas, habéis sido reemplazadas! \\n\\n¡Solo cuesta unas pocas Estrellas del Nether que en Modded honestamente no es caro para lo que obtienes!"]
-	quest.6A12188E50EAEB78.quest_desc: ["¡El &cHorno &6A&er&2c&3o&9í&5r&ci&rs&r fundirá una pila de Objetos a la vez! \\n\\nPara craftearlo necesitarás un &cNúcleo &6A&er&2c&3o&9í&5r&ci&rs&r que necesita 2 &cHornos de Netherita&r ¡y todos los colores del &ca&6r&ec&2o&3í&9r&5i&cs&r en Vidrio! \\n\\nLuego, necesitarás &cRevestimiento &6A&er&2c&3o&9í&5r&ci&rs&r que obtienes combinando casi todos los demás Hornos del mod. Necesitarás 2 de ellos para craftear el &3&lDispositivo de Probabilidad Improbable&r."]
-	quest.6A12188E50EAEB78.title: "2 &cHornos &6A&er&2c&3o&9í&5r&ci&rs&r"
 	quest.6A46A9F04D2A0748.quest_desc: ["Direwolf es un nombre sinónimo de Minecraft Modeado y &3&lJust Dire Things&r es uno de sus bebés. \\n\\n¡Gira en torno a la Baba, sí, sé que suena tentador!"]
 	quest.6A46A9F04D2A0748.title: "&3&lJust Dire Things"
 	quest.6CAD67D21E1EA861.quest_desc: [""]
@@ -224,8 +222,6 @@
 	quest.73E2A53A088AD29A.quest_subtitle: "11 Bloques Rosas Mojados"
 	quest.750B6316267CF574.quest_desc: ["Cuando tus Colmenas estén vacías y en la oscuridad, puedes encontrar un pequeño visitante Abeja, la Abeja Esquelética. \\n\\nPuedes alimentar a tu nuevo visitante con una &8Rosa Wither&r para convertirla en una &8Abeja Marchita&r. "]
 	quest.750B6316267CF574.title: "&8Bloque de Panal Marchito"
-	quest.752DD0BF36B70D88.quest_desc: ["Los Hornos simplemente no son lo suficientemente rápidos en &2&lMinecraft&r normal, así que ¿cómo crees que les irá en Modificado!?\\n\\n¡Afortunadamente &7&lHornos de Hierro&r ayuda a acelerarlos mucho! \\n\\nTambién tiene una página de Misiones, solo que está compartiendo habitación con &c&lGenerador en Abundancia&r."]
-	quest.752DD0BF36B70D88.title: "&7&lHornos de Hierro"
 	quest.75EE965CBA598FEA.quest_desc: ["La receta puede parecer confusa, pero créeme, es bastante fácil. Fabrica cualquier &dTerminal Inalámbrica&r y luego fabrícalas juntas para hacer la &dTerminal Inalámbrica Universal&r. \\n\\nTambién conservará todo lo que tenías en la &dTerminal&r como Patrones Extendidos, ¡eso es muy útil para usar &b&lAE2&r pero no importa para la &6&lEstrella ATM&r!"]
 	quest.75EE965CBA598FEA.title: "&dTerminal Inalámbrica Universal"
 	quest.764609E41957DA69.quest_subtitle: "6,561 Bloques de Esmeralda"
@@ -243,8 +239,6 @@
 	quest.7BC616DDB5933479.title: "&4Pergamino de Cráneo de Wither"
 	quest.7D359283625C1869.quest_desc: ["¡&4&lCataclismo&r es un Mod de aventura que trata sobre añadir nuevos Jefes! ¡Y todo lo relacionado con ellos! \\n\\nEncontrarás las Estructuras por todo el &2&lMundo Principal&r, &4&lEl Nether&r, y &5&lEl End&r. \\n\\nDentro habrá nuevos Mobs, Minijefes, y Jefes muy difíciles. ¡Puedes matarlos a todos para conseguir nuevas Armas, Armaduras y Objetos!"]
 	quest.7D359283625C1869.title: "&4&lCataclismo"
-	quest.7D972A3C4211EB26.quest_desc: ["El &cC&6a&er&2b&3ó&9n &5A&cr&ec&eo&3í&5r&di&cs se obtiene haciendo explotar un &cH&6o&er&2n&3o &9A&5r&cc&eo&3í&5r&di&cs."]
-	quest.7D972A3C4211EB26.title: "&cC&6a&er&2b&3ó&9n &5A&cr&ec&eo&3í&5r&di&cs"
 	quest.7E4367252A39BE6C.quest_desc: ["¡&c&lPowah&r trata sobre poder! ¡Generar Poder como FE para usar Máquinas de otros Mods como &5&lMekanism&r o &lIndustrial Foregoing&r! \\n\\n¡Hay diferentes Niveles que tendrás que fabricar y por supuesto necesitaremos el último para la &6&lEstrella&r!"]
 	quest.7E4367252A39BE6C.title: "&c&lPowah"
 	task.644EBD9EBC93EB3C.title: "TodosLosDerechosReservados"

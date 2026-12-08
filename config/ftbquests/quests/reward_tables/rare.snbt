@@ -16,15 +16,6 @@
 		}
 		{ id: "189AF1BF79BA5C16", item: { count: 1, id: "minecraft:dragon_head" } }
 		{
-			id: "7E1FD09EE185BD57"
-			item: {
-				count: 1
-				id: "ironfurnaces:diamond_furnace"
-			}
-			weight: 3.0f
-		}
-		{ id: "7F582A749B4585E9", item: { count: 1, id: "ironfurnaces:emerald_furnace" } }
-		{
 			id: "6B68007C4918C54D"
 			item: {
 				count: 1

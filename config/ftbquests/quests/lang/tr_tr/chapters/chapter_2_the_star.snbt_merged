@@ -123,8 +123,6 @@
 	quest.62DDE5B1287BEB36.title: "&6Awakened &5Unobtainium&f-&3Vibranium&r Alaşımı Bloğu"
 	quest.67C76EDD4BCCFF3F.quest_desc: ["&bStrigeor's Higher Binding&r sayesinde &bEmpty Soul Gem&r yapabiliriz. \\n\\nBunlar, Yaratıkları güvenli bir şekilde taşımak veya &d&lEjderha Ruhu&r yapmak için kullanılabilir. \\n\\nBence ikisini de yapmalıyız!"]
 	quest.6877F33323910716.quest_desc: ["Tier 4 Pocket Storage'da Eşyalar için 64 Yuva bulunur ve her biri 1.048.575 Eşya alır. Bu da toplam 67.108.800 Eşya eder. Kenara çekilin Sırt Çantaları, yerinizi daha iyisi aldı! \\n\\nSadece birkaç Nether Yıldızına karşılık geliyor ki bu da Modlanmış Minecraft'ta elde ettiğin şey için pahalı değil!"]
-	quest.6A12188E50EAEB78.quest_desc: ["&cR&6a&ei&2n&3b&9o&5w &cF&6u&er&2n&3a&9c&5e&r tek seferde bir istif Eşyayı eritir! \\n\\nBunu üretmek için &cR&6a&ei&2n&3b&9o&5w&r &cC&eo&ar&9e&r ve onun içinde 2 &cNetherite Furnace&r'a ve Camdaki &cg&6ö&ek&2k&3u&9ş&5a&cğ&6ı&r'nın tüm renklerine ihtiyacın olacak! \\n\\nArdından, moddaki neredeyse tüm diğer Ocakları birleştirerek elde edeceğin &cR&6a&ei&2n&3b&9o&5w&r &cP&6l&ea&at&3i&9n&5g&r'e ihtiyacın olacak. &3&lİhtimal Dışı Olasılık Cihazı&r üretmek için bunlardan 2 tanesine ihtiyacın olacak."]
-	quest.6A12188E50EAEB78.title: "2 &cR&6a&ei&2n&3b&9o&5w &cF&6u&er&2n&3a&9c&5e"
 	quest.6A46A9F04D2A0748.quest_desc: ["Direwolf, Modlu Minecraft ile özdeşleşen bir ad ve &3&lJust Dire Things&r onun çocuklarından biri. \\n\\nMod, Goo'nun etrafında dönüyor. Evet biliyorum, kulağa cazip geliyor!"]
 	quest.6CAD67D21E1EA861.quest_subtitle: "&oEvrensel uzaktan erişim."
 	quest.6CAD67D21E1EA861.title: "&7&lNexium Vericisi"
@@ -165,7 +163,6 @@
 	quest.73E2A53A088AD29A.quest_subtitle: "11 Islak Pembe Blok"
 	quest.750B6316267CF574.quest_desc: ["Kovanların boşken ve karanlıktayken küçük bir misafir olan, İskelet Gibi Arıyı bulabilirsin. \\n\\nDaha sonra bu küçük misafirini &8Wither Gülü&r ile besleyerek onu &8Solmuş Arı&r'ya dönüştürebilirsin. "]
 	quest.750B6316267CF574.title: "&8Solmuş Arı Peteği Bloğu"
-	quest.752DD0BF36B70D88.quest_desc: ["Ocaklar normal &2&lMinecraft&r'da yeterince hızlı değil, peki Modlu'da nasıl olacaklarını düşünüyorsun?!\\n\\nNeyse ki &7&lIron Furnaces&r onları çok hızlandırmaya yardımcı oluyor! \\n\\nAyrıca &c&lGenerator Galore&r ile birlikte yer aldığı Görev sayfası da var."]
 	quest.75EE965CBA598FEA.quest_desc: ["Tarif kafa karıştırıcı görünebilir ama inan bana oldukça kolay. Herhangi türden &dKablosuz Terminal&r'ler üret, ardından &dUniversal Wireless Terminal&r yapmak için bunları birlikte üret. \\n\\nAyrıca &dTerminal&r'de Genişletilmiş Şablonlar gibi her ne varsa saklayacaktır. Bu &b&lAE2&r'yi kullanmak için çok kullanışlıdır, ancak &6&lATM Yıldızı&r için önemli değil!"]
 	quest.764609E41957DA69.quest_subtitle: "6,561 Zümrüt Bloğu"
 	quest.76C63670624C3C56.quest_desc: ["&c&lGenerator Galore&r bize tonlarca yararlı ve basit Güç Jeneratörleri sunuyor!  \\n\\nHatta bazıları daha güçlü olmak için birbirleriyle birleştirilebilir. \\n\\nOnlar için bir Görev sayfası var. Sadece &7&lIron Furnaces&r ile oda arkadaşları."]
@@ -176,6 +173,5 @@
 	quest.792990DC06DB98F9.quest_desc: ["&2&lAna Dünya&r'da &5&lEternal Starlight&r Portal Ruin'leri bulabilirsin. Orada Gatekeeper'a meydan okuyabilirsin! \\n\\nKazanırsan sana bazı Eşyalar verecek ve onlarla keşfedilecek yepyeni bir dünyaya açılan Portala girebileceksin!"]
 	quest.7A579E233C69871F.quest_desc: ["&b&lHostile Neural Networks&r tamamen Yaratıkların ganimetlerini toplamak için simüle etmekle ilgili bir mod! \\n\\nBaşka bir şey yok."]
 	quest.7BC616DDB5933479.quest_desc: ["Bu, bir &5Blood Vial&r ve Scroll'lar için normal malzemelerle oluşturulabilir. \\nSeviye 10 ve &6Legendary&r olduğundan emin olman gerekecek, bu da onu yükseltebileceğin anlamına gelir."]
-	quest.7D972A3C4211EB26.quest_desc: ["&cR&6a&ei&2n&3b&9o&5w &cC&eo&3a&5l&r, &cR&6a&ei&2n&3b&9o&5w &cF&6u&er&2n&3a&9c&5e&r'ın patlatılmasıyla elde edilir."]
 	quest.7E4367252A39BE6C.quest_desc: ["&c&lPowah&r güçle ilgili bir moddur! FE gibi Güç üreterek &5&lMekanism&r ya da &lIndustrial Foregoing&r gibi diğer Modlardaki Makineleri kullanmak için onları enerjilendirir! \\n\\nYapman gereken farklı Kademeler var ve tabii ki &6&lYıldız&r için sonuncu kademesine ihtiyacımız olacak!"]
 }

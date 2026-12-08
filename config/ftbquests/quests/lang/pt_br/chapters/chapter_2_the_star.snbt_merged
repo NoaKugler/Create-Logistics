@@ -184,8 +184,6 @@
 	quest.67C76EDD4BCCFF3F.quest_desc: ["Através do &bVínculo Superior de Strigeor&r podemos fazer uma &bGema de Alma Vazia&r. \\n\\nElas podem ser usadas para transportar Mobs com segurança, ou para fazer a &d&lAlma de Dragão&r. \\n\\nPessoalmente, acho que deveríamos fazer ambos!"]
 	quest.67C76EDD4BCCFF3F.title: "&bGema de Alma Vazia"
 	quest.6877F33323910716.quest_desc: ["O Armazenamento de Bolso Tier 4 tem 64 Slots para Itens e cada um comporta 1.048.575 Itens. Isso dá um total de 67.108.800 Itens. Saiam da frente, Mochilas, vocês foram substituídas! \\n\\nCusta apenas algumas Estrelas do Nether, o que em Modded, honestamente, não é caro pelo que você recebe!"]
-	quest.6A12188E50EAEB78.quest_desc: ["As &zFornalhas de Arco-íris&r irão fundir uma pilha de Itens de cada vez! \\n\\nPara fazê-lo, você precisará de um &zNúcleo de Arco-íris&r, que necessita de 2 &cFornalhas de Netherita&r e todas as cores do &zarco-íris&r em Vidro! \\n\\nDepois, você precisará de &zRevestimento de Arco-íris&r, que você obtém combinando quase todas as outras fornalhas do mod. Você precisará de 2 deles para fabricar o &3&lDispositivo de Probabilidade Improvável&r."]
-	quest.6A12188E50EAEB78.title: "2 &zFornalhas de Arco-íris"
 	quest.6A46A9F04D2A0748.quest_desc: ["Direwolf é um nome sinônimo de Minecraft Modificado e &3&lJust Dire Things&r é uma de suas criações. \\n\\nEle gira em torno de Gosma, sim, eu sei, parece tentador!"]
 	quest.6A46A9F04D2A0748.title: "&3&lJust Dire Things"
 	quest.6CAD67D21E1EA861.quest_desc: [""]
@@ -234,8 +232,6 @@
 	quest.73E2A53A088AD29A.quest_subtitle: "11 Blocos Rosas Molhados"
 	quest.750B6316267CF574.quest_desc: ["Quando suas Colmeias estiverem vagas e no escuro, você pode encontrar uma pequena abelha visitante, a Abelha Esquelética. \\n\\nVocê pode então alimentar sua nova visitante com uma &8Rosa de Wither&r para torná-la uma &8Abelha Withered&r."]
 	quest.750B6316267CF574.title: "&8Bloco de Favo Withered"
-	quest.752DD0BF36B70D88.quest_desc: ["As Fornalhas simplesmente não são rápidas o suficiente no &2&lMinecraft&r normal, então como você acha que elas vão se sair no Modded!?\\n\\nFelizmente, o &7&lFornalha de Ferros&r ajuda a acelerá-las bastante! \\n\\nEle também tem uma página de Missões, só está dividindo o espaço com o &c&lGenerator Galore&r."]
-	quest.752DD0BF36B70D88.title: "&7&lFornalha de Ferros"
 	quest.75EE965CBA598FEA.quest_desc: ["A receita pode parecer confusa, mas confie em mim, é bem fácil. Crie qualquer &dTerminal Sem Fio&r e depois crie-os juntos para fazer o &dTerminal Sem Fio Universal&r. \\n\\nEle também manterá tudo o que você tinha no &dTerminal&r, como Padrões Estendidos, o que é muito útil para usar o &b&lAE2&r, mas não importa para a &6&lEstrela ATM&r!"]
 	quest.75EE965CBA598FEA.title: "&dTerminal Sem Fio Universal"
 	quest.764609E41957DA69.quest_subtitle: "6.561 Blocos de Esmeralda"
@@ -255,8 +251,6 @@
 	quest.7BC616DDB5933479.title: "&4Pergaminho de Caveira de Wither"
 	quest.7D359283625C1869.quest_desc: ["&4&lCataclysm&r é um Mod de aventura que se concentra em adicionar novos Chefes! E tudo que vem deles e ao redor deles! \\n\\nVocê encontrará as Estruturas por todo o &2&lMundo Superior&r, &4&lO Nether&r e &5&lO End&r. \\n\\nDentro haverá novos Mobs, Minichefes e Chefes muito difíceis. Você pode matá-los todos para obter novas Armas, Armaduras e Itens!"]
 	quest.7D359283625C1869.title: "&4&lCataclysm"
-	quest.7D972A3C4211EB26.quest_desc: ["&zCarvão de Arco-íris&r é obtido ao explodir uma &zFornalha de Arco-íris&r."]
-	quest.7D972A3C4211EB26.title: "&zCarvão de Arco-íris"
 	quest.7E4367252A39BE6C.quest_desc: ["&c&lPowah&r é sobre poder! Gerar Energia como FE para usar Máquinas de outros Mods como &5&lMekanism&r ou &lIndustrial Foregoing&r! \\n\\nExistem diferentes Níveis que você terá que criar e, claro, precisaremos do último para a &6&lEstrela&r!"]
 	quest.7E4367252A39BE6C.title: "&c&lPowah"
 	task.644EBD9EBC93EB3C.title: "TodosOsDireitosReservados"

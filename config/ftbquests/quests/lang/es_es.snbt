@@ -42,7 +42,6 @@
 	chapter.6AEC23C6D526F362.title: "Eternal Starlight"
 	chapter.6AEDA2F9BEB57759.title: "Ars Nouveau"
 	chapter.6B13AF321AC831D1.title: "Era del Petróleo y Placas Antiexplosiones"
-	chapter.73180B829B960E63.title: "Generadores y Hornos"
 	chapter.732824E03978A934.title: "&aCapítulo 1&r: &bEl Comienzo"
 	chapter.76DF5FAA7961E5E7.title: "Iron's Spells 'n Spellbooks"
 	chapter.792AD692F1468B1F.chapter_subtitle: ["¡Además de Automatización de Estrellas!"]
@@ -406,8 +405,6 @@
 	quest.06044B4452A6B720.quest_desc: ["Cuando se coloca en un bioma Desértico, el Nido de Arena atraerá a la Abeja Minera de Chocolate o Cenicienta."]
 	quest.06044B4452A6B720.quest_subtitle: "Atrae abejas en Biomas Desérticos"
 	quest.06094615950AC062.title: "Otras Mejoras de Cinta Transportadora"
-	quest.062AA943A1629A86.quest_desc: ["¡¿Explotaste el &cF&6u&er&2n&3a&9c&5e&r &cA&6r&ei&2n&3b&9o&5w&r?! ¿Simplemente encendiste TNT justo al lado? ¿Estás loco? ¡Eso llevó tantos Hornos y recursos y simplemente lo explotaste! ¿Al menos obtuviste algo bueno de ello? ¿&cC&eo&3a&5l&r &cA&6r&ei&2n&3b&9o&5w&r? ¿Carbón que dura para siempre? En realidad, eso vale bastante la pena."]
-	quest.062AA943A1629A86.title: "&cC&eo&3a&5l &cA&6r&ei&2n&3b&9o&5w"
 	quest.063241B72BB3403E.quest_desc: ["El &0&lEscudo Pesado Chapado&r se usa igual que un Escudo normal, sostenlo en tu Mano Secundaria y úsalo para defenderte. \\nEl &0&lEscudo Pesado Chapado&r tiene mucha más Durabilidad y protege de más Daño. \\n¡Oh sí, también tiene Mejoras! Estas mejoras pueden añadirse con el &6Banco de Trabajo del Ingeniero&r. \\n\\nEl Escudo puede contener 2 Mejoras."]
 	quest.063241B72BB3403E.title: "&8&lEscudo Pesado Chapado"
 	quest.064BBCC379A69748.quest_desc: ["Este es aproximadamente el doble de bueno que un horno de vainilla, ¡y es más eficiente para arrancar! Aunque es superado por otros mods de hornos, para una partida estrictamente de MI, ¡este horno es increíblemente fuerte!"]
@@ -479,12 +476,6 @@
 	quest.076A648E3E3245C9.quest_desc: ["Tasa muy rápida de generación de Energía a partir de Combustible, lo que lo hace muy eficiente. El único problema es que ya no se puede mejorar más. Sigue usando Combustible de Horno normal."]
 	quest.076A648E3E3245C9.title: "&aGenerador de Esmeralda"
 	quest.07751E1BE48C6024.quest_subtitle: "Tier: &b4"
-	quest.07753C5D94312A50.quest_desc: [
-		"&3Aumento&r: Generador es lo opuesto a &3Aumento&r: Fábrica, en lugar de usar Energía para Fundir, Funde para obtener Energía. ¡Ya no fundirás objetos en él, todo el Combustible usado se convertirá en Energía!"
-		""
-		"(Me pregunto si es mejor conectar un Generador y Hornos de Fábrica en lugar de solo usar Combustible en uno)"
-	]
-	quest.07753C5D94312A50.title: "&3Aumento&r: Generador"
 	quest.077A214422FEFF02.quest_subtitle: "&f6.5 &cDaño de Ataque"
 	quest.077B2D62FA7650FB.quest_subtitle: "Rango: &627&r Bloques"
 	quest.077B2D62FA7650FB.title: "&cAcelerador de Crecimiento de Tertium"
@@ -666,10 +657,6 @@
 	quest.0AC8FE3B59D1B09D.quest_desc: ["El Atrapador Cuántico es una Herramienta muy útil para mover Mobs. \\n\\nSimplemente Haz Click Derecho en un Mob para \"atraparlo\", luego Haz Click Derecho de nuevo para soltarlo. \\n\\nNecesitarás una cantidad determinada de &bAureal&r encima para usarlo, esto depende de la Salud del Mob. ¡Más Salud, más &bAureal&r necesario! Sin embargo, no costará nada soltar Mobs, eso es gratis. \\n\\n¡Oh espera, probablemente debería decirte cómo Fabricarlo! ¡Necesitarás un &7Núcleo Cuántico&r que se fabrica con &7Runas&r, &cPolvo de Mundabitur&r, y &8Pedernal&r! \\n\\nLos Restos de Generador son drops de Minar un Generador sin Toque de Seda, así que romperá el Generador."]
 	quest.0ACC0092A8F722C6.quest_desc: ["¡La mayoría de las Máquinas en &8&lIE&r necesitarán &cEnergía&r para funcionar, y los &cCables&r son cómo la movemos! \\n\\nLos &cCables&r se conectan Haciendo Click Derecho en una parte con la &cBobina de Cable&r, luego Haciendo Click Derecho en la segunda parte con la misma &cBobina&r. Su camino no puede estar obstruido o no se conectará. \\n\\n¡Para recoger &cCables&r podemos romper a lo que están conectados, o usar nuestras confiables &6Cortadoras de Alambre&r! \\n\\nLos diferentes Tiers de &cCables&r afectan cuánto transfieren, siendo &5AT&r los que más mueven."]
 	quest.0ACC0092A8F722C6.title: "&cBobinas de Cable"
-	quest.0AD2B11565B484E7.quest_desc: ["Necesitarás todos los Hornos antes del de &5Netherita&r para estos. ¡Sí todos, incluso el de &6Cobre&r! ¡Incluso el de &7Plata&r! ¡Incluso el de &3Cristal&r!"]
-	quest.0AD2B11565B484E7.title: "&Chapado &cA&6r&ei&2n&3b&9o&5w&r"
-	quest.0ADBE90B33ACC9FB.quest_desc: ["El &cG&6e&en&2e&3r&9a&5d&co&6r&r &cA&6r&ei&2n&3b&9o&5w&r es un impulso para el &cF&6u&er&2n&3a&9c&5e&r &cA&6r&ei&2n&3b&9o&5w&r mientras se usa el &3Aumento&r: Generador. Si los otros 9 Hornos (sin contar los Hornos de AllTheModium y superiores) están alrededor del &cF&6u&er&2n&3a&9c&5e&r &cA&6r&ei&2n&3b&9o&5w&r, tienen el &3Aumento&r: Generador, y están generando Energía activamente (con combustible y no llenos) darán un impulso a un &cF&6u&er&2n&3a&9c&5e&r &cA&6r&ei&2n&3b&9o&5w&r que tenga el &3Aumento&r: Generador y esté funcionando. ¡Hará 2kFE más por tick!"]
-	quest.0ADBE90B33ACC9FB.title: "&cG&6e&en&2e&3r&9a&5d&co&6r &cA&6r&ei&2n&3b&9o&5w&r"
 	quest.0AE28C998A3BF136.quest_subtitle: "531,441 Netherrack"
 	quest.0AE6AD813928DE4F.quest_desc: ["El Calentador Externo puede usarse con Hornos, como los de &2&lVainilla&r, ¡no el &c&lAlto Horno Primitivo&r! \\n\\nToma &cEnergía&r por la Parte Inferior y la usa para Calor. \\n\\nEl Calor sale por los otros lados, a los Bloques adyacentes. \\n\\n¡Técnicamente se usa para el &4&lAlto Horno Mejorado&r, fabricando los Precalentadores pero yo no cuento eso!"]
 	quest.0AEAEA976ED0C470.quest_desc: ["La &3Estación de Carga&r se usa para cargar varias herramientas y artilugios en &aPneumaticCraft&r usando presión."]
@@ -1904,7 +1891,6 @@
 	quest.20C3AADEE2D4800D.title: "Movimiento de Fluidos"
 	quest.20D4568857887D38.quest_desc: ["A veces un Router podría estar en una situación peligrosa, como generando un Wither. \\n\\nPara protegerlo necesitarás una Mejora Antiexplosiones. \\n\\nEl TNT no lo romperá, el Wither no lo romperá, solo tú."]
 	quest.20DDAC076A2479A8.quest_subtitle: "Espiral Morada + Cereza Chispeante"
-	quest.20EC8001A05CE2C8.quest_desc: ["El Calor Inalámbrico es una forma divertida y fácil de alimentar Hornos. Primero coloca el Transmisor de Calor Inalámbrico y ponle Energía. Luego pon el Receptor en el Transmisor para vincularlo. ¡Finalmente pon el Receptor en la sección de Combustible del Horno para empezar a alimentarlo!"]
 	quest.20F9EF925DB1CE05.quest_desc: ["El &2Altar Natural&r es una estructura multiblock hecha de 1 &2Altar Natural&r, 20 Tablones, 16 Ladrillos de Piedra, 8 &eLadrillos de Piedra Dorada&r y 4 Ladrillos de Piedra Cincelada.\\n\\nEl Altar Natural usará aura para cada receta y es necesario para seguir progresando en el mod.\\n\\nLa imagen a la derecha de esta misión muestra la configuración multiblock."]
 	quest.20F9EF925DB1CE05.title: "&2Altar Natural"
 	quest.21147C8CBF98AEB4.quest_desc: [
@@ -1973,8 +1959,6 @@
 	quest.21BEE9867796933A.title: "&9Manoplas de Lana"
 	quest.21D323D95F5A7DB3.quest_desc: ["Sostén un Palo en tu mano secundaria y el &7Pergamino de Fortalecimiento&r en tu mano principal y mantén presionado el Click Derecho."]
 	quest.21D323D95F5A7DB3.title: "Palo Fuerte"
-	quest.21EA29A8C7F950CE.quest_desc: ["Los &bDiamantes&r el pilar de &2Minecraft&r, y de los Hornos mejorados aparentemente...\\n \\nEstos funcionan aún más rápido solo tardando 80 Ticks o 4 Segundos en fundir objetos. ¡Eso es incluso más rápido que un Alto Horno! \\n \\nEstos solo se fabrican con &eHornos de Oro&r y pueden fabricarse en &3Hornos de Cristal&r o &aEsmeralda&r."]
-	quest.21EA29A8C7F950CE.title: "&bHorno de Diamante"
 	quest.21F4CFF171246537.quest_subtitle: "Tier: &b4"
 	quest.21F654C968722841.quest_subtitle: "Tier: &b4"
 	quest.22151D56616559CB.quest_desc: ["Estos pueden encontrarse en cofres dentro de Naufragios."]
@@ -2055,8 +2039,6 @@
 	quest.234DC1702333EB18.title: "Potenciador Infinito"
 	quest.235273F7C9A9B0D0.quest_subtitle: "3/5"
 	quest.235273F7C9A9B0D0.title: "Parte Inferior Derecha de la &6&lEstrella ATM&r"
-	quest.2354BC5330350DF6.quest_desc: ["Si las &aEsmeraldas&r no son lo tuyo, ¡el &3Horno de Cristal&r podría ser lo que quieres! \\n \\nFunciona igual que un &aHorno de Esmeralda&r a 40 Ticks. \\n \\nHecho con un &bHorno de Diamante&r y puede convertirse en un &dHorno de Obsidiana&r. \\n \\n(No, no puedes ver los Objetos fundiéndose dentro, simplemente es transparente)"]
-	quest.2354BC5330350DF6.title: "&3Horno de Cristal"
 	quest.235E3C386E8D36A3.quest_desc: [
 		"¡Aquí es donde termina la separación de las &4Hellshelves&r y las &bSeashelves&r! \\n\\nPrimero, necesitaremos Fabricar una &9Estantería Profunda Durmiente&r. Estas son solo 6 &8Ladrillos de Pizarra Profunda Agrietados&r y 3 &7Libros&r. \\n\\nLuego, necesitaremos &a60 Eterna&r, &c40% Quanta&r, y &540% Arcana&r. ¡Podemos conseguir eso con 12 &bEstanterías Marinas Cristalinas&r o 12 &4Hellshelves Brillantes&r! \\n\\n¡Finalmente, podemos &d&lInfundir&r nuestras &9Estanterías Profundas Durmientes&r en &9Estanterías Profundas&r normales!"
 		"{image:atm:textures/questpics/apothic/enchant_deepshelf.png width:100 height:100 align:center}"
@@ -2137,8 +2119,6 @@
 	quest.24FDA15A7ACDF021.quest_desc: ["¡&5Armadura de Unobtainium&r pero con buffs para Hechizos de &e&lIron's Spells&r!"]
 	quest.24FDA15A7ACDF021.quest_subtitle: "40"
 	quest.24FDA15A7ACDF021.title: "&5Atuendo de Mago de Unobtainium"
-	quest.25080E3295B1DF01.quest_desc: ["¡El &5Horno de Unobtainium&r funde objetos más rápido que cualquier otro Horno en el pack!"]
-	quest.25080E3295B1DF01.title: "&5Horno de Unobtainium"
 	quest.251464B43353D4C6.quest_desc: ["¡Nuestra amada Campana de Jardín! Es una Granja automática, ¡y con esta Misión es simple de usar! \\n\\n¡Para empezar necesitará &cEntrada de Energía&r desde la Izquierda, Derecha o Arriba! \\n\\nLuego necesitará &9Agua&r desde el Puerto Trasero, (intenta usar un &9Fregadero&r). \\n\\n¡A continuación, necesitaremos Introducir nuestras Semillas, Tierra de Cultivo y Fertilizante opcional por la &eEntrada de Objetos&r en la Parte Inferior! \\n\\nNecesitará la Tierra de Cultivo correcta para las Semillas, ¡puedes comprobar todo esto Haciendo Click Derecho en la Campana para ver su GUI POR CIERTO! \\n\\nUna vez que tenga todo eso, crecerá rápidamente y cosechará tus Cultivos y los &6Expulsará&r por el Frente de la Cúpula. \\n\\nÚltimas notas: mantendrá la Semilla y Tierra de Cultivo originales y no las usará, la Tierra se convertirá en Tierra de Cultivo, y los Fertilizantes son Azufre, Escoria, Nitrato y Fertilizante Industrial."]
 	quest.25213DBA6E6CEDD2.quest_desc: [
 		"Shadowpulse Goo es el cuarto y último tier de goo añadido por JDT y requiere materiales de Ciudad Antigua y Warden para fabricar."
@@ -2228,8 +2208,6 @@
 	quest.2745297337E13E9E.quest_subtitle: "¡Ya no se necesitan viejos y aburridos Compresores de Aire!"
 	quest.2746575C929B6C50.quest_desc: ["Los Cajones pueden ser 1x1, 2x1 o 2x2. Los Cajones pueden contener un montón de stacks de 1/2/4 objetos dependiendo del tipo de Cajón."]
 	quest.2746575C929B6C50.quest_subtitle: "Stacks sobre Stacks"
-	quest.2748ACEAB96A5F60.quest_desc: ["Los Hornos de Hierro (No confundas cada uno de los títulos con &lIron Furnaces&r siendo el nombre del mod y un nombre de Objeto) funcionan incluso más rápido que los Hornos Normales y de Cobre. Tardan 160 Ticks en funcionar, u 8 segundos.\\n\\n¡Estos pueden fabricarse a partir de un Horno normal o un &6Horno de Cobre&r! Y pueden convertirse ya sea en un &7Horno de Plata&r o un &eHorno de Oro&r."]
-	quest.2748ACEAB96A5F60.title: "&fHorno de Hierro"
 	quest.275D97BF0CE9DCD4.quest_subtitle: "Tier: &b3"
 	quest.276863E70FBE7139.quest_desc: ["Felicidades, has logrado llegar más lejos que la mayoría de la gente con Modern Industrialization. Pero esto es solo el comienzo de tu viaje. Prepárate para abrazar la era de la electricidad temprana."]
 	quest.2777FEB022346947.quest_subtitle: "Tier: &a2"
@@ -2451,8 +2429,6 @@
 	quest.2ADA491A2485061C.title: "&aExperiencia"
 	quest.2AEA51044AD44BE8.quest_desc: ["Los &eDepósitos&r contendrán &eObjetos&r. ¡Pueden contenerlos para procesar los &eObjetos&r, o depositarlos en una &eCanaleta&r, o incluso solo para decoración! \\n\\nPuedes colocar una &eCanaleta&r cerca del final de una &eCinta&r para llevar &eObjetos&f de la &eCinta &f al &eDepósito&r. \\n\\nEl &eDepósito&r también puede colocarse debajo de una &6Máquina&r para procesar &eObjetos&r dentro de él. "]
 	quest.2AEA51044AD44BE8.title: "&eDepósito"
-	quest.2AEBE3F28996A6ED.quest_desc: ["Con nuestros nuevos metales, ¡podemos mejorar nuestro Horno usando el mod &aIron Furnaces&r!\\n\\nLos Hornos de Hierro (hornos del propio mod, no solo la versión de Hierro) te permiten añadir &aAumentos&r para mejorar su velocidad, cambiar la función del horno, ¡y más!\\n\\nEstos hornos facilitan la automatización permitiéndote tirar o empujar automáticamente desde los lados usando la configuración a la izquierda de la interfaz."]
-	quest.2AEBE3F28996A6ED.title: "¡&aMejoras de Horno&r!"
 	quest.2AECDD9E2DEA708C.quest_subtitle: "Tier: &a2"
 	quest.2AED15E3AC0346FE.quest_desc: [
 		"A continuación se muestran algunas &3Mejoras&r que puedes usar al principio en este mod. Mantén Shift mientras pasas el ratón sobre una &3Mejora&r para ver en qué puede usarse, o mantén shift mientras pasas el ratón sobre algo para ver qué mejoras puede usar."
@@ -2632,8 +2608,6 @@
 	quest.2E6D11A5F5626A6C.quest_subtitle: "Tier: &f2"
 	quest.2E6F1C8718EB8C66.title: "Orbe de Mejora de &4Sangre&r"
 	quest.2E6F761585C1FB4D.quest_subtitle: "Ceniza + Tilo Plateado"
-	quest.2E85D6E2CFCC356E.quest_desc: ["¡El &3Horno de Vibranium&r es incluso mejor que el &6Horno de Allthemodium&r!"]
-	quest.2E85D6E2CFCC356E.title: "&3Horno de Vibranium"
 	quest.2E88CCBC7B97A1F0.quest_desc: ["¡Si tan solo ese portal gigante en la Ciudad Antigua hiciera algo! ¡Oh espera, con &9&lDeeper and Darker&r puede! \\n\\nSolo necesitas un..."]
 	quest.2E88CCBC7B97A1F0.title: "&9&lDeeper and Darker"
 	quest.2E89A03BA809634E.quest_desc: ["Estos solo pueden Intercambiarse con Armeros. \\n\\n¡Los Proyectiles Especializados son los que hacen cosas únicas! \\n\\nHoming, Explosivos y Bengalas necesitan Fabricarse con estos &9Planos&r."]
@@ -2671,12 +2645,6 @@
 	quest.2EDE91023F7924FB.quest_desc: ["Coloca la Plataforma de Teletransporte en el &d&lEnd&r para ir a &5&lEl Más Allá&r."]
 	quest.2EDE91023F7924FB.title: "&d&lEl End"
 	quest.2EE4E88FC814AFA4.quest_subtitle: "Tier: &91"
-	quest.2EE8FCB63A338BC4.quest_desc: [
-		"El &cF&6u&er&2n&3a&9c&5e&r &cA&6r&ei&2n&3b&9o&5w&r necesita literalmente todos los demás Hornos para Fabricarse. ¡8 &cR&6a&ei&2n&3b&9o&5w &cP&6l&ea&2t&3i&9n&5g&r y 1 &cR&6a&ei&2n&3b&9o&5w &cC&eo&3r&5e&r nos dan el mejor Horno que podríamos imaginar!"
-		""
-		"Sí, tarda 20 Ticks en fundir o 1 Segundo en fundir, pero no funde 1 objeto. ¿Cuántos objetos preguntas? ¿Cuántos hay en un stack de objetos?"
-	]
-	quest.2EE8FCB63A338BC4.title: "&cF&6u&er&2n&3a&9c&5e &cA&6r&ei&2n&3b&9o&5w"
 	quest.2F0D6267569F740B.quest_desc: ["Los Materiales Comunes son un paso más alto y más raros que los Abundantes. Estos son principalmente Lingotes y Drops de Mob más raros como Perlas de Ender o Piel de Conejo. \\n\\nNuevamente puedes ver la lista completa en Etiquetas."]
 	quest.2F16B6A173525277.quest_desc: [
 		"La última pieza del rompecabezas para cualquier red ME grande es el &bControlador ME&f. "
@@ -2859,14 +2827,6 @@
 	quest.32B01BD789F0B037.title: "Automatizando Supremium Despertado"
 	quest.32C3E14578D48E6C.quest_desc: ["¡Igual que los &3Tubos de Presión&r normales solo que estos pueden contener 10 bares de presión."]
 	quest.32C3E14578D48E6C.quest_subtitle: "Tubos de Presión Mejorados"
-	quest.32C7D8AE859BF89E.quest_desc: [
-		"Puede que sea &dObsidiana&r pero no te preocupes no necesitas un &bPico de Diamante&r para recogerlo, solo para fabricarlo."
-		""
-		"Funciona cada 20 Ticks o cada Segundo. Sí, no Segundos solo Segundo."
-		""
-		"¡Puede fabricarse con un &3Horno de Cristal&r o &aHorno de Esmeralda&r, y puede convertirse en un &5Horno de Netherita&r!"
-	]
-	quest.32C7D8AE859BF89E.title: "&dHorno de Obsidiana"
 	quest.32D2CE292E088939.title: "Orbe de Mejora de &cFuego&r"
 	quest.32E52AD6EF194A60.quest_desc: ["El Pylon de Expulsión funciona como una forma de mantener a la gente fuera de tu césped. \\n\\nCuando se coloca, mantendrá a cualquier Jugador que no esté en la lista blanca fuera de una cantidad establecida de Chunks a su alrededor. \\n\\nLos Chunks se establecen en su GUI en la esquina superior izquierda desde 1x1, 3x3 o 5x5 Chunks. \\n\\nAdemás no puede establecerse demasiado cerca del Spawn. ¡Sabemos lo que quieren los trolls y no se lo vamos a dar! \\n\\n¡Para incluir jugadores en la lista blanca revisa la Misión del Filtro de Jugador!"]
 	quest.32E52AD6EF194A60.quest_subtitle: "¡Fuera de mi césped!"
@@ -2903,8 +2863,6 @@
 		"{image:atm:textures/questpics/logistics/pipez_fluid.png width:200 height:50 align:center}"
 	]
 	quest.33433A443B65D252.title: "&bFluid Pipez"
-	quest.33436ED0D9F128BD.quest_desc: ["El &4Aumento&r: Ahumado transforma tu Horno de Hierro en un Ahumador de Hierro. ¡Ahora solo ahumará objetos de Comida pero el doble de rápido! ¡Como el &4Aumento&r: Fundición este también se acumula con otras mejoras!"]
-	quest.33436ED0D9F128BD.title: "&4Aumento&r: Ahumado"
 	quest.33532408B21A5378.quest_desc: ["El Generador Penoso genera una pequeña cantidad de FE usando combustibles quemables como Carbón."]
 	quest.33682F4B44950123.quest_desc: ["Para obtener más conocimiento de hechizos, ¡necesitaremos un tipo específico de madera mágica! \\n\\nLos árboles de Archwood pueden encontrarse en el overworld."]
 	quest.3371F9248D403664.title: "&l&cRecompensa del Nether:&r&e Esqueletos Wither"
@@ -3234,8 +3192,6 @@
 	]
 	quest.395A33977B18B9AD.title: "&5&lCaballero Antiguo"
 	quest.395E27E7DCE7AE6E.quest_desc: ["El último paso que necesitamos antes de alejarnos completamente del bronce es el laminador de alambre de acero. Esto te permitirá crear diferentes tipos de alambre y te moverá hacia &lLa Era Eléctrica"]
-	quest.39605F1FEB1A5A1C.quest_desc: ["Esta Misión ha sido creada por el &6Personal de AllTheMods&r, o un &2contribuidor de la Comunidad&r para su uso en los Modpacks de AllTheMods. \\n\\nComo todos los packs de &6AllTheMods&r están licenciados bajo &eTodos los Derechos Reservados&r, esta Misión no puede ser utilizada en ningún pack público no lanzado por el &6Equipo de AllTheMods&r sin permiso explícito. \\n\\nEsta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición."]
-	quest.39605F1FEB1A5A1C.title: "TodosLosDerechosReservados"
 	quest.39647A2473F6F7D7.quest_desc: [
 		"Nuestro siguiente paso es una incursión en los &6Rituales de Infusión&r. Estos rituales se usan para imbuir objetos con la magia de los demonios."
 		""
@@ -3302,8 +3258,6 @@
 		"Proporciona al jugador unas Élitros, nota que las Élitros proporcionadas por esta mejora son afectadas por las mejoras de Velocidad al Caminar y Correr."
 	]
 	quest.3A4A8EAA3022C7BA.quest_desc: ["Las Ruedas Hidráulicas son una de las Máquinas que podemos usar para la Dinamo Cinética. \\n\\nEstas son mucho más compactas pero también caras, comparadas con el Molino de Viento. \\n\\nPara usarlas necesitarás &9Agua&r fluyendo sobre la Rueda Hidráulica. Cuanta más &9Agua&r alrededor, más rápido irá. ¡Solo asegúrate de que el &9Agua&r no esté fluyendo en 2 direcciones diferentes! \\n\\nAl ser más compactas significa que podemos colocar 3 Ruedas Hidráulicas en 1 Dinamo Cinética para obtener aún más Energía."]
-	quest.3A4C17878FC8315B.quest_desc: ["El &6Horno de Allthemodium&r es prácticamente lo mismo que el Horno de Netherita. Necesitarás este para fabricar el &3Horno de Vibranium&r."]
-	quest.3A4C17878FC8315B.title: "&6Horno de Allthemodium"
 	quest.3A4C62865C7CC862.quest_desc: ["Los &bTanques de Fluido&r pueden contener &bFluidos&r. ¡Como Cofres, pero para &9Agua&r y tal! \\n\\nPuedes solo Introducir &bFluidos&r con Cubos pero con &bTuberías&r puedes Introducir y Extraer &bFluidos&r de ellos. \\n\\nCada &bTanque de Fluido&r puede contener 8 Cubos u 8000mB de &bFluido&r. ¡Pero ese número aumentará cuando los combinemos! \\n\\n¡Sí, me oíste bien! Podemos colocar múltiples &bTanques de Fluido&r uno al lado del otro para conectar sus Inventarios. Se apilarán cuando se coloquen uno encima del otro hasta 32, o por 2x2 o 3x3."]
 	quest.3A4C62865C7CC862.title: "&bTanques de Fluido"
 	quest.3A79E24283523E58.quest_subtitle: "Pícea + Abedul"
@@ -3761,8 +3715,6 @@
 	quest.41D246E896BD791F.quest_subtitle: "Nivel: &63"
 	quest.41DBE44D7AA0B623.quest_desc: ["¡La Tinkering Table es cómo añades estos aumentos a tu equipo de esencia!"]
 	quest.41E8550FC36ABCA5.title: "Herramientas Infinitas"
-	quest.420FE84DEE12CCE0.quest_desc: ["El &eHorno de Oro&r es mejor que los de Hierro con un Tiempo de Cocción de 120 Ticks.\\n\\n¡Se puede craftear con un Horno de &7Plata&r o Hierro y se craftea en uno de &bDiamante&r!"]
-	quest.420FE84DEE12CCE0.title: "&eHorno Dorado"
 	quest.4221D6CDDF90DACB.quest_subtitle: "Nivel: &b4"
 	quest.423B8DA485C1308C.quest_desc: ["La &3Gasolina&r se puede usar para hacer GLP."]
 	quest.423B8DA485C1308C.quest_subtitle: "Gas, gas, gas"
@@ -4046,9 +3998,6 @@
 		"- Sin Pisotear"
 		"- Crecimiento Acelerado de Cultivos I"
 	]
-	quest.47750F3CB020104C.quest_desc: ["&lGenerator's Galore&r y &lHornos de Hierro&r son dos mods diferentes pero también similares. ¡Ambos comienzan con el legendario Horno!"]
-	quest.47750F3CB020104C.quest_subtitle: "Todo comienza aquí"
-	quest.47750F3CB020104C.title: "El Horno"
 	quest.47764EFC822E462A.quest_desc: ["Este bloque produce leche con el tiempo y habilita recetas de leche para el multible de cocina.\\n\\nPara meter una vaca en el frasco, coloca el frasco en un agujero. Atrae a la vaca para que caiga en dicho agujero sobre el frasco, luego deja caer un yunque sobre ella.\\n\\nNo tengo ni idea de qué está hecho este vidrio, pero es más fuerte que mi relación con el Pollo."]
 	quest.47764EFC822E462A.quest_subtitle: "Poderes de Ordeño Fenomenales....Espacio Vital Diminuto"
 	quest.47764EFC822E462A.title: "Una Vaca en un Frasco"
@@ -4152,8 +4101,6 @@
 	quest.49DC0BD7DC1B893C.title: "El Abismo"
 	quest.49EDAA2F57D3BF1D.quest_desc: ["Esta Misión ha sido creada por el &6Personal de AllTheMods&r, o un &2contribuidor de la Comunidad&r para su uso en los Modpacks de AllTheMods. \\n\\nComo todos los packs de &6AllTheMods&r están licenciados bajo &eTodos los Derechos Reservados&r, esta Misión no puede ser utilizada en ningún pack público no lanzado por el &6Equipo de AllTheMods&r sin permiso explícito. \\n\\nEsta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición."]
 	quest.49EF8A4346AEF582.quest_desc: ["Dejar caer Ascuas de Eclipse en Combustible de Llamas del Vacío creará Combustible de Ascuas de Eclipse Sin Refinar. Realizar Propagación de Goo con goo de Nivel Cuatro convertirá el Combustible de Ascuas de Eclipse Sin Refinar en Combustible de Ascuas de Eclipse."]
-	quest.49F08DE190AAD0D8.quest_desc: ["&3Mejora&r: Fábrica hace que tu Horno se parezca más a la Fábrica de Fundición de Mekanism. ¡En lugar de usar Combustible, ahora usará Energía! ¡Conecta algo de Energía y comenzará a Fundir."]
-	quest.49F08DE190AAD0D8.title: "&3Mejora&r: Fábrica"
 	quest.4A03A671757B2EBF.quest_desc: ["Durabilidad, Nivel de Fluido, Nivel de Energía, Nivel de Encantamiento y Valor Alimenticio son todas categorías que podemos usar con el Filtro de Inspección.\\n\\nLuego seleccionamos si queremos que sea Mayor que, Menor que, Igual a, o una mezcla de esos con la Cantidad Numerada.\\n\\nA continuación le damos una Cantidad Numerada y presionamos el Botón Más para añadirlo al Filtro.\\n\\nEsto se puede usar para conservar solo Herramientas con alta Durabilidad o Alimentos con alto Valor Alimenticio."]
 	quest.4A076530297F4A97.quest_desc: [
 		"Con estos 3 componentes puedes crear unos &3Ascensores&r increíbles.\\n"
@@ -4759,8 +4706,6 @@
 	quest.537B39B42C7D21ED.title: "Piedras de &l&aOh The Biomes We've Gone&r"
 	quest.53829B3E51936ACD.quest_desc: ["Sostén una &bEspada de Diamante&r en tu mano secundaria y el &7Pergamino de Fortalecimiento&r en tu mano principal y mantén presionado clic derecho."]
 	quest.53829B3E51936ACD.title: "Espada Fuerte"
-	quest.538821E23E39BE97.quest_desc: ["&2Mejora&r: Eficiencia de Combustible es para todos ustedes, amantes de la Tierra, Abrazadores de Árboles, seguidores del Capitán Planeta, Hippies.\nEl Horno consume la mitad de la cantidad de Combustible a costa de la mitad del tiempo.\n¡El Carbón no Fundirá 8 objetos sino 16!"]
-	quest.538821E23E39BE97.title: "&2Mejora&r: Eficiencia de Combustible"
 	quest.5391385A75535EC8.quest_desc: ["¡&e&lHechizos de Hierro&r &2Armadura de Naturaleza&r!"]
 	quest.5391385A75535EC8.quest_subtitle: "20"
 	quest.5391385A75535EC8.title: "&2Atuendo Asolado"
@@ -4867,8 +4812,6 @@
 	quest.552CA2ABE659A507.quest_desc: ["Entra &cLava&r. Sale energía."]
 	quest.552CA2ABE659A507.title: "&cGenerador Magmático"
 	quest.552F0B9B00F4F914.quest_desc: ["Esta Misión ha sido creada por el &6Personal de AllTheMods&r, o un &2contribuidor de la Comunidad&r para su uso en los Modpacks de AllTheMods. \\n\\nComo todos los packs de &6AllTheMods&r están licenciados bajo &eTodos los Derechos Reservados&r, esta Misión no puede ser utilizada en ningún pack público no lanzado por el &6Equipo de AllTheMods&r sin permiso explícito. \\n\\nEsta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición."]
-	quest.553220A2CD7CAFE4.quest_desc: ["Durante Navidad, todos los Cofres parecen Regalos... ¡pero los Hornos simplemente destacan como un pulgar dolorido! ¡Ahora eso se puede cambiar con el Papel de Regalo! ¡Puedes hacer clic derecho sobre cualquier &lHorno de Hierro&r y estará listo para la temporada navideña! ¡Y después de que termine la temporada puedes hacer Shift + Clic Derecho para desenvolverlo!"]
-	quest.553220A2CD7CAFE4.quest_subtitle: "Todo Envuelto"
 	quest.553ADA7040B652CD.quest_desc: ["El &4&lTaladro Minero&r, la &2&lSierra Circular&r y el &b&lLanzador Químico&r normalmente contienen 1,000mB o 1 Cubo de &bFluido&r. \\n\\n¡Normalmente no significa siempre! Con el Tanque Grande ahora pueden contener 2,000mB o 2 Cubos. \\n\\nNo parece mucho pero créeme que lo es."]
 	quest.553C44F85E508DE3.quest_desc: ["Este es único ya que no se usa solo para 1 Enrutador sino para múltiples. \\n\\nSi quieres que múltiples Enrutadores funcionen al mismo tiempo, entonces cada uno necesita una Mejora de Sincronización. \\n\\nNecesitará ser ajustado en su propia GUI."]
 	quest.554F47A0AF7506EC.quest_subtitle: "59,049 Piedra del Fin"
@@ -5518,8 +5461,6 @@
 	quest.616ED6C49C37EB91.title: "&b&lCaminos y Pavimentos de Macaw"
 	quest.616F9B78B16B42A5.quest_desc: ["La receta de la &6Bobina de Tesla&r puede parecer complicada, especialmente en un árbol de recetas, ¡pero podemos simplificarla!\\n\\nLas &7Placas de Aluminio&r son muy simples, solo necesitan usar un Martillo en Lingotes o el Multibloque de Prensa de Metal.\\n\\nEl &8Componente Mecánico de Hierro&r también es simple, solo unas pocas Placas de Hierro y un &6Lingote de Cobre&r.\\n\\nEl &eBloque de Bobina de Electrum&r necesitará un montón de &eLingotes de Electrum&r cortados en Alambres. El &eElectrum&r es una aleación de &eOro&r y Plata.\\n\\nEl &6Componente Electrónico Avanzado&r es toda una serie de usos del Banco de Trabajo del Ingeniero y &9Planos&r. ¡Su Lámina de Duroplast requiere mucho refinado y fermentación con Máquinas Multibloque!\\n\\nEl último objeto, el &cAcumulador de AT&r necesita algunos Objetos simples como &8Acero&r, &7Placa de Aluminio&r, &cÁcido de Redstone&r y &4Madera Tratada&r. También necesita un Objeto más complicado llamado &8Lingote de Grafito HOP&r."]
 	quest.616F9B78B16B42A5.title: "&6Bobina de Tesla"
-	quest.61847F47CCA225D9.quest_desc: ["Siguiendo el mismo patrón, estos se funden en 140 Ticks o 7 Segundos.\\n\\nPueden craftearse con &6Cobre&r o Hornos de Hierro y pueden usarse para craftear un &eHorno de Oro&r."]
-	quest.61847F47CCA225D9.title: "Horno de Plata"
 	quest.618F1434757C8E69.quest_desc: ["&lGenerator's Galore&r añade Generadores muy simples. Los más básicos actúan como Hornos con &3Aumento&r: Generador. ¡Tomarán Combustible y lo convertirán en Energía! \\n \\nSí, tienes que empezar con el &6Generador de Cobre&r."]
 	quest.618F1434757C8E69.title: "&6Generador de Cobre&r"
 	quest.61999669BDE127F9.quest_desc: [
@@ -5732,14 +5673,6 @@
 	quest.66039B738CF0718A.title: "Lingote de Aleación de &3Vibranium&r - &6Allthemodium&r"
 	quest.6607E5CDB3D17D67.quest_desc: ["¡No te preocupes, estos no se incendiarán!"]
 	quest.6607E5CDB3D17D67.title: "&l&bLana&r Desbastada"
-	quest.661C072E48F8D41F.quest_desc: [
-		"¡El &6Cobre&r es uno de los Minerales más comunes que puedes encontrar, si no el que más, así que por qué no usar un montón de &6Cobre&r de sobra para mejorar tu horno!"
-		""
-		"Los Hornos normales tardan 200 Ticks en fundir 1 Objeto, (20 Ticks = 1 Segundo) mientras que los &6Hornos de Cobre&r tardan 180 Ticks."
-		""
-		"Se pueden craftear en &7Hornos de Plata&r o &fHornos de Hierro&r."
-	]
-	quest.661C072E48F8D41F.title: "&6Horno de Cobre"
 	quest.662DD269B027B6C8.quest_desc: ["No puedes cargar inalámbricamente tu &c&lMochila Acumuladora&r... ¡pero puedes cargarla &cconectada&r! \\n\\nSimplemente conecta tu Antena de Carga a tu &c&lMochila Acumuladora&r y acércate a cualquier &cCable&r que transporte &cEnergía&r y parte de ella irá a tu &c&lMochila&r."]
 	quest.66324D7D0C51AEAC.quest_desc: ["La Base de Mejora se usa para craftear las diversas Mejoras en Productive Bees."]
 	quest.6648BC7D14233006.quest_desc: ["¡Los Aumentos son similares a las Mejoras pero para los Módulos individuales!"]
@@ -5868,8 +5801,6 @@
 	quest.6852BEFDD4DE4E4B.quest_desc: ["Las &9Estanterías Profundas Tocadas por el Alma&r son una mejora de las &9Estanterías Profundas&r. \\n\\nSe Craftean con una &bLinterna de Alma&r y 3 &3Bloques de Sculk&r. Necesitarás &5Toque de Seda&r para recoger &3Bloques de Sculk&r. \\n\\nLuego, podemos Craftear nuestra versión &9Tocada por el Alma&r. ¡Estas darán mucho más &cQuanta&r, un &c15%&r! \\n\\nTambién aumenta el máximo de &aEterna&r a &a75&r."]
 	quest.6852BEFDD4DE4E4B.title: "&9Estantería Profunda Tocada por el Alma"
 	quest.685C4A646E092A82.title: "&6Armadura de Supremium Despertado"
-	quest.686B25F2E9D8CC97.quest_desc: ["En el momento de escribir esto es finales de julio, así que me quedan unos 3 meses para Halloween. ¡Pero nunca es demasiado pronto para empezar a ponerse Espeluznante! Al igual que Spirit Halloween, podemos ponernos Espeluznantes 3 meses antes de que realmente comience. ¡Esta vez Haciendo Clic Derecho en un Horno con el Espeluznador! ¡Una vez que sea hora de empezar a prepararse para Acción de Gracias, Haz Shift + Clic Derecho en ellos para Des-Espeluznar!"]
-	quest.686B25F2E9D8CC97.quest_subtitle: "\"Esto es Halloween\""
 	quest.686EB173C94301C0.quest_desc: ["¡Armadura de Hielo de &e&lIron's Spells&r &b!"]
 	quest.686EB173C94301C0.quest_subtitle: "20"
 	quest.686EB173C94301C0.title: "&bAtuendo de Criomante"
@@ -5959,8 +5890,6 @@
 	quest.6A07D09831428CB9.title: "&bEstanterías Marinas"
 	quest.6A1145678E80FB8E.quest_desc: ["Hay tantos &5Encantamientos&r inútiles por ahí, ¡por qué no sacarles algo de Energía! El &bGenerador de Encantamientos&r usa &5Libros Encantados&r para generar Energía. El Nivel y la Rareza de los &5Libros Encantados&r cambian la cantidad de Energía que obtienes de ellos."]
 	quest.6A1145678E80FB8E.title: "&bGenerador de Encantamientos"
-	quest.6A12188E50EAEB78.quest_desc: ["¡El &cHorno &6A&er&2c&3o&9í&5r&ci&rs&r fundirá una pila de Objetos a la vez! \\n\\nPara craftearlo necesitarás un &cNúcleo &6A&er&2c&3o&9í&5r&ci&rs&r que necesita 2 &cHornos de Netherita&r ¡y todos los colores del &ca&6r&ec&2o&3í&9r&5i&cs&r en Vidrio! \\n\\nLuego, necesitarás &cRevestimiento &6A&er&2c&3o&9í&5r&ci&rs&r que obtienes combinando casi todos los demás Hornos del mod. Necesitarás 2 de ellos para craftear el &3&lDispositivo de Probabilidad Improbable&r."]
-	quest.6A12188E50EAEB78.title: "2 &cHornos &6A&er&2c&3o&9í&5r&ci&rs&r"
 	quest.6A18B971C3DB83AE.quest_subtitle: "Nivel: &63"
 	quest.6A1C0B17B22CE50F.quest_desc: ["El &9Amuleto de Aumento de Maná&r da un impulso al maná máximo. \\n\\nEl &6Amuleto de Regeneración de Maná&r da un impulso a tu regeneración de maná."]
 	quest.6A1C0B17B22CE50F.title: "Los Amuletos"
@@ -6371,8 +6300,6 @@
 	]
 	quest.71055E7BBB337C4D.title: "&3&lMaledictus"
 	quest.7119F8C352D057BC.quest_desc: ["¡Ahora estamos llegando a lo divertido! ¡Los objetos Raros incluso superan a los Élitros! Sí, pensaría que es mejor que Raro pero yo no hice esta clasificación."]
-	quest.711DDD55CEC439E5.quest_desc: ["El &aHorno de Esmeralda&r, me pregunto si los Aldeanos comerciarán por él? \\n \\n¡Funciona a 40 Ticks o solo 2 Segundos para fundir! Parpadea y podrías perdértelo. \\n \\nEstos se fabrican con un &bHorno de Diamante&r y se pueden convertir en un &dHorno de Obsidiana&r."]
-	quest.711DDD55CEC439E5.title: "&aHorno de Esmeralda"
 	quest.712EB19B26D405DD.quest_subtitle: "Nivel: &e1"
 	quest.713548E540B18E07.quest_desc: ["El Arco Anillo Lunar solo puede ser soltado por la Monstruosidad Lunar. \\n\\n¡Dispara Flechas como un Arco normal pero Púas de Tierra saldrán en la misma dirección en la que fue la Flecha!"]
 	quest.713EF442D59501BA.quest_desc: ["La Cadena de Almas solo se puede fabricar con objetos soltados por el Odio Enredado y la Monstruosidad Lunar. \\n\\n¡Es un gancho de agarre! Toca Clic Derecho para enviarlo y una vez que golpee algo comenzará a atraerte. Luego, tienes que hacer Clic Derecho nuevamente para soltarlo. \\n\\n¡También necesario para la Estrella ATM!"]
@@ -6554,8 +6481,6 @@
 	quest.73FC51144FC2DA52.quest_desc: ["¡Con este &7Guante&r robarás la vida de cualquier enemigo que golpees!\\n\\nOh sí, lo siento, lo olvidé... ¡bleh bleh blehhh!"]
 	quest.73FC51144FC2DA52.quest_subtitle: "Manos"
 	quest.73FC51144FC2DA52.title: "&7Guante Vampírico&r"
-	quest.73FF01D830A669AA.quest_desc: ["&4Aumento&r: ¡Voladura transforma tu Horno de Hierro en un Alto Horno de Hierro! ¡Ahora solo fundirá Menas pero al doble de velocidad! Sí, esto se acumula con los efectos de otros Aumentos y diferentes Niveles de Horno."]
-	quest.73FF01D830A669AA.title: "&4Aumento&r: Voladura"
 	quest.74015945716FD10A.quest_desc: ["Esta &3Tolva Omnidireccional&r puede ingresar objetos desde cualquier lado, ¡además se puede mejorar para ser mucho más rápida que una Tolva normal! Ideal para cuando no se necesitan Tuberías."]
 	quest.74015945716FD10A.quest_subtitle: "Una tolva configurable"
 	quest.7408CCF998D9CD37.quest_desc: ["Un &eLibro de Hechizos&r Fabricable... sí, no es fácil de fabricar. \\n\\nLo más difícil de conseguir sería el Libro Arruinado, que puedes encontrar en Cofres de &9Ciudad Antigua&r. Las &4Ampollas de Sangre&r se pueden obtener poniendo un Mob (o incluso a ti mismo) en un Caldero sobre una Fogata o un Caldero Alquímico. La &5Botella de Rayo&r proviene de usar una Botella en un Creeper Cargado. \\n\\nUna vez que hagas todo eso, puedes fabricar el Códice Antiguo. ¡Sus 12 Ranuras de &3Hechizo&r son muy útiles!"]
@@ -6603,8 +6528,6 @@
 	quest.7503823ACDDB0491.title: "&2Bufanda de la Suerte&r"
 	quest.750B6316267CF574.quest_desc: ["Cuando tus Colmenas estén vacías y en la oscuridad, puedes encontrar un pequeño visitante Abeja, la Abeja Esquelética. \\n\\nPuedes alimentar a tu nuevo visitante con una &8Rosa Wither&r para convertirla en una &8Abeja Marchita&r. "]
 	quest.750B6316267CF574.title: "&8Bloque de Panal Marchito"
-	quest.752DD0BF36B70D88.quest_desc: ["Los Hornos simplemente no son lo suficientemente rápidos en &2&lMinecraft&r normal, así que ¿cómo crees que les irá en Modificado!?\\n\\n¡Afortunadamente &7&lHornos de Hierro&r ayuda a acelerarlos mucho! \\n\\nTambién tiene una página de Misiones, solo que está compartiendo habitación con &c&lGenerador en Abundancia&r."]
-	quest.752DD0BF36B70D88.title: "&7&lHornos de Hierro"
 	quest.753B3EF7CC94A6DD.quest_desc: ["¡Este es un botín único de &aJugadores&r, incluso cuando mueres!\\n\\nPuedes &oobtenerlo&r muriendo una y otra vez, o participando en PvP."]
 	quest.754500BB7FD8C413.quest_subtitle: "Nivel: &b4"
 	quest.754B8F1FBCD983C5.quest_desc: ["Los &eMarcadores de Cotizaciones&r pueden configurarse en la &eRed&r haciendo Clic Derecho en el &eEnlace de Cotizaciones &fcon el &eMarcador de Cotizaciones&r en la Mano. \\n\\nLuego, coloca el &eMarcador de Cotizaciones&r y asígnale un &eGuardián de Cotizaciones&r colocando un &cQuemador de Blaze&r o un Mob en un Asiento cercano. \\n\\nSabrás que son un &eGuardián de Cotizaciones&r por su estereotipada Visera &aVerde&r. Ahora podemos hacer Clic Derecho en el &eGuardián de Cotizaciones&r para ver y pedir &eObjetos&r de nuestra &eRed&r. \\n\\nCuando pidas &eObjetos&r, se colocarán en un &ePaquete &fdesde un &eEmpaquetador &fdebajo del &eEnlace de Cotizaciones&r."]
@@ -6622,8 +6545,6 @@
 	quest.7574A782DCFB87CE.quest_desc: ["El Kivi se puede usar para un par de cosas, principalmente para decoraciones y máquinas.\\n\\nNecesitarás Kivi para Marcos de Máquinas y otras máquinas en XyCraft. Se puede usar con Gemas de Xychorium en un Cortapiedras para bloques decorativos."]
 	quest.7574A782DCFB87CE.title: "&l&7Kivi"
 	quest.7578ED590C84EA3A.quest_desc: ["Ahora con los lingotes calientes necesitas usar un congelador para convertirlos en un lingote utilizable."]
-	quest.757B14D08A9A03C4.quest_desc: [" Como la mayoría de las máquinas Modificadas, los Hornos de Hierro tienen Configuraciones. Las Configs se pueden encontrar haciendo clic en la Esquina Superior Izquierda. Allí estarán las Entradas, Salidas y activación por Redstone. La activación por Redstone cambia cuándo el Horno fundirá. Los botones superiores determinan si automáticamente Entra o Sale, lo que significa que se moverá automáticamente hacia y desde los Inventarios conectados. Las casillas son cada lado del Horno y determinan si Entra, Sale, hace ambas cosas, Entra Combustible o no hace nada. Esto importa para los Objetos que se introducen o extraen por Tuberías. ¡El Vinculador de Ajustes de Horno copiará todos estos ajustes a otros Hornos!"]
-	quest.757B14D08A9A03C4.title: "Configuraciones"
 	quest.7580037DB8ADEB3C.quest_desc: ["Miau miau soy una Vaca..."]
 	quest.7580037DB8ADEB3C.quest_subtitle: "Nivel: &a2"
 	quest.75B14A09FE39EDDA.quest_desc: ["¿Te gustan tus &aArtilugios&r yendo solo en línea recta? ¡Entonces, el &aCarro de Pórtico&r es perfecto para ti! \\n\\nColoca los &aEjes de Pórtico&r en la línea por la que deseas que vaya tu &aArtilugio&r y dale &dEnergía Rotacional&r. \\n\\nLuego, coloca tu &aCarro de Pórtico&r encima del &aEje de Pórtico&r y se moverá junto con él. \\n\\n¡Puedes &aPegar&r Bloques y &6Máquinas&r encima del &aCarro de Pórtico&r para que también se muevan con él! \\n\\nLos &aEjes de Pórtico&r pueden detenerse dándoles una &4Señal de Redstone&r. ¿También notas cómo se parecen a esos postes que tienen las barberías?"]
@@ -6784,12 +6705,6 @@
 		""
 		"Ahora puedes usar un EBF de cuproníquel para fundir esto en lingotes calientes de acero inoxidable."
 	]
-	quest.78D1C97A542133D8.quest_desc: [
-		"¡Los Aumentos son Mejoras para los Hornos de Hierro!"
-		""
-		"En la Esquina Superior Derecha de la GUI del Horno estará el botón para ver la Sección de Aumentos. Habrá un lugar Rojo, Verde y Azul, cada uno puede contener 1 de sus Aumentos de color. "
-	]
-	quest.78D1C97A542133D8.title: "&lAumentos"
 	quest.78D8F40AA9568511.quest_desc: ["La Laminadora Motorizada es una versión mucho mejor de la Laminadora Manual. \\n\\nNo tienes que seguir mirando en la máquina para fabricar cosas y fabricará automáticamente todas ellas. \\n\\n¡El único problema es que necesita energía!"]
 	quest.78DA970F97002975.quest_desc: ["Los Barriles son formas simples de contener &bFluidos&r. \\n\\nHay Barriles de Madera y Barriles de Metal. Los de madera solo pueden contener &bFluidos&r fríos y a temperatura ambiente, no &bFluidos&r calientes o Gases. Mientras que los Barriles de Metal pueden contener todo tipo de &bFluidos&r y Gases. \\n\\nAmbos Barriles pueden contener 12 Cubos de &bFluido&r. Automáticamente &9Entran&r por el lado Superior y &6Salen&r por el Inferior, pero esto se puede cambiar."]
 	quest.78DA970F97002975.title: "Almacenando &bFluidos"
@@ -6858,8 +6773,6 @@
 		"Permite al jugador engañar a la muerte, tiene un tiempo de reutilización muy largo. Así que, de lo contrario, un Tótem de Inmortalidad con un tiempo de reutilización que no se consume."
 	]
 	quest.79BEECD4E545793F.quest_desc: ["¡El Alambre de Púas funciona como Telarañas... solo que más afilado! \\n\\nEl Alambre de Púas Dañará y Ralentizará cualquier cosa que intente atravesarlo, ¡incluyéndonos a nosotros! \\n\\nPodemos desarmarlo de forma segura con nuestros &6Cortadores de Alambre de Ingeniero&r. \\n\\n¡O podemos usar &6Cables LV &rc&r para que haga más Daño y un Efecto de Aturdimiento!"]
-	quest.79C4CF8D7312FC28.quest_desc: ["¡Lo mejor que Vanilla puede ofrecer! ¡&5Netherita&r! No te preocupes, no necesitarás una Plantilla de Herrería para ello, solo mucha &5Netherita&r. \\n \\nFunde un objeto cada 5 Ticks, lo que significa 4 Objetos Fundidos cada Segundo. Sí, ya no es S.P.S. (Segundos por Fundición) ahora es S.P.S. (Fundiciones por Segundo). \\n \\nFabricado con &dHorno de Obsidiana&r... espera ¿este no es el Horno final?"]
-	quest.79C4CF8D7312FC28.title: "&5Horno de Netherita&r"
 	quest.79D2617E01481281.quest_desc: ["Para comenzar con AE2, necesitarás extraer un recurso importante para el mod conocido como &bCuarzo Certus&f. Encontrarás Cristales de Cuarzo Certus en Meteoritos que puedes extraer para obtener &ePolvo&f y &eCristales&f de Cuarzo Certus."]
 	quest.79D2617E01481281.title: "Cuarzo Certus"
 	quest.79D3055DE0EEA6B0.quest_desc: ["¡&d&lArs Elemental&r &cArmadura de Fuego&r!"]
@@ -6892,8 +6805,6 @@
 	quest.7A514E27E1A7FE32.title: "&l&cArtilugios de Construcción&r"
 	quest.7A579E233C69871F.quest_desc: ["¡&b&lRedes Neuronales Hostiles&r trata sobre simular Mobs para farmear su Botín! \\n\\nNo hay mucho más que eso."]
 	quest.7A579E233C69871F.title: "&b&lRedes Neuronales Hostiles"
-	quest.7A615E2A152917AD.quest_desc: ["Para esto necesitas 2 &5Hornos de Netherita&r y 7 piezas de vidrio que son cada una del color del Arcoíris. &cRojo&r, &6Naranja&r, &eAmarillo&r, &2Verde&r, &3Azul&r, &9Índi&r- &5Morado&r, y &5Vi&r-&dMagenta&r. ¡Sí! ¡Todo el Roy G. Bpm!"]
-	quest.7A615E2A152917AD.title: "&cN&6ú&ec&2l&3e&9o &5A&cr&ec&eo&3í&5r&di&cs"
 	quest.7A89560F303A8BE6.quest_subtitle: "Nivel: &63"
 	quest.7A93F07BE2E6EC97.quest_desc: ["Cuando llueve, arrojar un &aContenedor Climático&r aprovechará el poder de la lluvia.\\n\\nCon esto, puedes crear un &9Cubo de Agua Infinita&r, o un &9Bloque de Fuente de Agua Infinita&r. ¡Ambos son objetos increíblemente útiles!\\n\\n¡También puedes hacer esto para deshacerte de la lluvia!"]
 	quest.7A93F07BE2E6EC97.title: "¡&aDetén la &9Lluvia!"
@@ -7043,8 +6954,6 @@
 	quest.7D7DC3C695CD7236.quest_subtitle: "Tilo Plateado + Pícea"
 	quest.7D81F2381516204D.quest_subtitle: "Necesario para PCBs Terminados"
 	quest.7D81F2381516204D.title: "Transistores"
-	quest.7D972A3C4211EB26.quest_desc: ["El &cC&6a&er&2b&3ó&9n &5A&cr&ec&eo&3í&5r&di&cs se obtiene haciendo explotar un &cH&6o&er&2n&3o &9A&5r&cc&eo&3í&5r&di&cs."]
-	quest.7D972A3C4211EB26.title: "&cC&6a&er&2b&3ó&9n &5A&cr&ec&eo&3í&5r&di&cs"
 	quest.7DA48EDCF28DBE03.quest_subtitle: "Ginkgo + Avellano"
 	quest.7DA8ACE06DE8097F.quest_desc: ["El &6Cobre&r es el Mineral más abundante en &2&lMinecraft&r y su uso principal es para decoración. \\n\\nYa hay muchas variantes diferentes añadidas por &2&lMinecraft&r pero &l&bChipped&r ¡no pensó que fuera suficiente! ¡Así que tenemos más! \\n\\nIncluso variantes para las versiones oxidadas. \\n\\nPuedes hacer &aBloques de Esmeralda&r falsos."]
 	quest.7DA8ACE06DE8097F.title: "&l&bCobre Tallado &6Cobre"
@@ -7076,8 +6985,6 @@
 	quest.7E9E03274A88347D.title: "&fMejora de Pila Nivel 1"
 	quest.7EAFF64FFE8B5378.quest_subtitle: "Hierro + Sudor"
 	quest.7EAFF64FFE8B5378.title: "Abeja de Zinc"
-	quest.7EC01E7DB045DB05.quest_desc: ["Los &aAumentos&r son mejoras de Horno que pueden cambiar o mejorar la función de un Horno.\\n\\n - Voladura: Convierte el Horno para permitir solo recetas de Voladura.\\n\\n - Ahumado: Convierte el Horno para permitir solo recetas de Ahumado.\\n\\n - Fábrica: Convierte el Horno para usar energía en lugar de combustible, y lo mejora a una fábrica, permitiéndole fundir múltiples objetos a la vez. Esto aumenta dependiendo del nivel del Horno.\\n\\n - Velocidad: Duplica la velocidad del horno a costa del doble de combustible.\\n\\n - Eficiencia de Combustible: Duplica la cantidad de objetos fundidos por combustible, pero reduce la velocidad en un 25%"]
-	quest.7EC01E7DB045DB05.title: "&aAumentos de Horno"
 	quest.7EC7E12C0880F8F5.quest_subtitle: "Nivel: &e5"
 	quest.7EC8814940C4C3D7.quest_desc: ["Usa este objeto para encogerte. Útil para trabajar en automatización y también simplemente divertido en general."]
 	quest.7EC8814940C4C3D7.quest_subtitle: "Cariño, me encogí"
@@ -7127,8 +7034,6 @@
 		"¡También hay formas de invocar amigos geniales conocidos como &dFamiliares&r que dan mejoras especiales e incluso luchan por ti! ¡Asegúrate de revisar los &dRituales Familiares&r en tu libro guía!"
 	]
 	quest.7F59941D62E672B0.title: "&dFamiliares"
-	quest.7F67849DE9F700D8.quest_desc: ["&2Aumento&r: ¡Velocidad hace que tu Horno sea más rápido! El &bHorno de Diamante&r en su lugar fundirá cada 40 Ticks en lugar de 80 Ticks. A costa del doble de uso de Combustible."]
-	quest.7F67849DE9F700D8.title: "&2Aumento&r: Velocidad"
 	quest.7F6B66566C211735.quest_desc: ["La Piedra de Goteo usada en el generador reducirá la salud máxima del mob generado. Esto puede disminuir su salud hasta un 20%"]
 	quest.7F6B66566C211735.title: "Salud"
 	quest.7F7ED94590B5B857.quest_desc: ["Algunos &eHechizos&r pueden ponerse en &7Pergaminos&r para ser usados donde se necesiten. \\n\\nPrimero, necesitarás un &7Paño de Hechizo&r y colocarlo. Luego, haz el mismo ritual pero sobre el &7Paño de Hechizo&r. \\n\\nUna vez que toda la &4Sangre&r y el &bPolvo&r estén listos, ¡haz Clic Derecho en el &7Paño de Hechizo&r y BOOM &7Pergamino&r! \\n\\nAlgunos &eHechizos&r no pueden convertirse en &7Pergaminos&r, así que no me hago responsable por los materiales desperdiciados por eso."]
@@ -7388,7 +7293,6 @@
 	task.382933BEE2BCBD64.title: "Cabezales de Perforación de Túneles"
 	task.388545A0E3B4930D.title: "TodosLosDerechosReservados"
 	task.389B5B0F35B89FC8.title: "Hormigón Tallado"
-	task.38B6F45109CB033A.title: "TodosLosDerechosReservados"
 	task.38E166AC8F55D42E.title: "Mejoras"
 	task.38E290AC5E011888.title: "Cables Inteligentes Densos ME"
 	task.391AB5CA0E5C35FD.title: "Entendiendo el Látex y el Plástico"
@@ -7513,7 +7417,6 @@
 	task.5C358DFF9CD0D1D9.title: "Panal Radioactivo"
 	task.5CEB2D56A9EA74D0.title: "Objetos Fríos"
 	task.5D3CB6FE8F0ED9A5.title: "Artilugios de Minería"
-	task.5DB7A437BEC3E2D4.title: "TodosLosDerechosReservados"
 	task.5DD919AF75C92C8A.title: "Herramientas"
 	task.5DEABD15EDE5736F.title: "Vidrio de XyCraft"
 	task.5DEBE38C614EFBB4.title: "TodosLosDerechosReservados"

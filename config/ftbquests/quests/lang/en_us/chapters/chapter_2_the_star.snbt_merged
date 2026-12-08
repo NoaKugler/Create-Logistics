@@ -186,8 +186,8 @@
 	quest.67C76EDD4BCCFF3F.quest_desc: ["Through &bStrigeor's Higher Binding&r we can make an &bEmpty Soul Gem&r. \\n\\nThese can be used to transport Mobs safely, or make the &d&lDragon Soul&r. \\n\\nPersonally I think we should do both!"]
 	quest.67C76EDD4BCCFF3F.title: "&bEmpty Soul Gem"
 	quest.6877F33323910716.quest_desc: ["Tier 4 Pocket Storage has 64 Slots for Items and each hold 1,048,575 Items. That's 67,108,800 Items total. Move over Backpacks you've been replaced! \\n\\nIt only costs a few Nether Stars which in Modded honestly isn't expensive for what you get!"]
-	quest.6A12188E50EAEB78.quest_desc: ["The &zRainbow Furnaces&r will smelt a stack of Items at a time! \\n\\nTo craft it you will need a &zRainbow Core&r which needs 2 &cNetherite Furnaces&r and all the colors of the &zrainbow&r in Glass! \\n\\nThen, you'll need &zRainbow Plating&r which you get from combining almost every other Furnace in the mod. You'll need 2 of them to craft the &3&lImprobable Probablility Device&r."]
-	quest.6A12188E50EAEB78.title: "2 &zRainbow Furnaces"
+	quest.6A12188E50EAEB78.quest_desc: ["The &6Large Engine&r is the biggest engine in &6&lCreate: The Factory Must Grow&r. It is made in a &6Mechanical Crafter&r from &7Steel Mechanisms&r, &7Heavy Plates&r, a &7Steel Fluid Tank&r, &7Heavy Machinery Casing&r and &7Aluminum&r.\\n\\nYou need 2 of them for the &3&lImprobable Probability Device&r."]
+	quest.6A12188E50EAEB78.title: "2 &6Large Engines"
 	quest.6A46A9F04D2A0748.quest_desc: ["Direwolf is a name synonymous with Modded Minecraft and &3&lJust Dire Things&r is one of his babies. \\n\\nIt revolves around Goo, yeah I know sounds enticing!"]
 	quest.6A46A9F04D2A0748.title: "&3&lJust Dire Things"
 	quest.6CAD67D21E1EA861.quest_desc: [""]
@@ -236,8 +236,6 @@
 	quest.73E2A53A088AD29A.quest_subtitle: "11 Wet Pink Blocks"
 	quest.750B6316267CF574.quest_desc: ["When your Hives are vacant and in the dark you may find a little Bee visitor, the Skeletal Bee. \\n\\nYou can then feed your new visitor a &8Wither Rose&r to make them a &8Withered Bee&r. "]
 	quest.750B6316267CF574.title: "&8Withered Comb Block"
-	quest.752DD0BF36B70D88.quest_desc: ["Furnaces just aren't fast enough in normal &2&lMinecraft&r, so how do you think they're going to fair in Modded!?\\n\\nThankfully &7&lIron Furnaces&r helps speed them up by a lot! \\n\\nIt also has a Quest page it is just rooming together with &c&lGenerator Galore&r."]
-	quest.752DD0BF36B70D88.title: "&7&lIron Furnaces"
 	quest.75EE965CBA598FEA.quest_desc: ["The recipe may look confusing but trust me it is pretty easy. Craft any &dWireless Terminals&r then craft them together to make the &dUniversal Wireless Terminal&r. \\n\\nIt will also keep whatever you had on the &dTerminal&r like Extended Patterns, that is very helpful for using &b&lAE2&r but doesn't matter for the &6&lATM Star&r!"]
 	quest.75EE965CBA598FEA.title: "&dUniversal Wireless Terminal"
 	quest.764609E41957DA69.quest_subtitle: "6,561 Emerald Blocks"
@@ -259,8 +257,8 @@
 	quest.7D1A27CBF1508712.title: "&6Remnant's &eSkull"
 	quest.7D359283625C1869.quest_desc: ["&4&lCataclysm&r is an adventure Mod that is all about adding new Bosses! And everything from and around them! \\n\\nYou'll find the Structures all around the &2&lOverworld&r, &4&lThe Nether&r, and &5&lThe End&r. \\n\\nWithin will be new Mobs, Minibosses, and very difficult Bosses. You can kill them all to get new Weapons, Armor, and Items!"]
 	quest.7D359283625C1869.title: "&4&lCataclysm"
-	quest.7D972A3C4211EB26.quest_desc: ["&zRainbow Coal&r is obtained by blowing up a &zRainbow Furnace&r."]
-	quest.7D972A3C4211EB26.title: "&zRainbow Coal"
+	quest.7D972A3C4211EB26.quest_desc: ["A &8Block of Coal 5x&r is 59,049 pieces of &8Coal&r compressed five times over.\\n\\nBetter get your coal mining and compressing automated!"]
+	quest.7D972A3C4211EB26.title: "&8Block of Coal 5x"
 	quest.7E4367252A39BE6C.quest_desc: ["&c&lPowah&r is about power! Generating Power like FE to use Machines from other Mods like &5&lMekanism&r or &lIndustrial Foregoing&r! \\n\\nThere's different Tiers you'll have to craft up to and of course we'll need the last one for the &6&lStar&r!"]
 	quest.7E4367252A39BE6C.title: "&c&lPowah"
 	task.644EBD9EBC93EB3C.title: "AllRightsReserved"

@@ -15,8 +15,6 @@
 	quest.24C9BA6DC32CFAD9.quest_subtitle: "Fais cuire tes bûches"
 	quest.282CE3A088AE5CFB.quest_desc: ["Je vais partir du principe que tu as déjà crafté, non ? Après tout, c'est MineCRAFT.\\n\\nBien sûr, tu peux fabriquer des objets dans ton inventaire avec la grille 2x2, mais ça ne t'emmènera pas bien loin. Il faut passer à l'étape supérieure en fabriquant une table de craft !"]
 	quest.282CE3A088AE5CFB.title: "Mettre le Craft dans Minecraft"
-	quest.2AEBE3F28996A6ED.quest_desc: ["Avec nos nouveaux métaux, on peut améliorer notre four grâce au mod &aIron Furnaces&r !\\n\\nLes fours du mod Iron Furnaces te permettent d'ajouter des &aAugments&r pour améliorer la vitesse d'un four, changer sa fonction et bien plus encore !\\n\\nCes fours facilitent l’automatisation en permettant d’extraire ou d’insérer automatiquement des objets sur les côtés via la configuration située à gauche de l’interface."]
-	quest.2AEBE3F28996A6ED.title: "&aAméliorations de four&r !"
 	quest.2CCAA7C0FEDEB573.quest_desc: ["Si tu es comme la plupart des joueurs, c'est ce type d'énergie que tu recherches. Il suffit de le placer le plus haut possible et tu obtiens de l'énergie gratuite."]
 	quest.2CCAA7C0FEDEB573.title: "Énergie du vent"
 	quest.2EC9668ED4EA47CB.quest_desc: ["Cette quête te demande seulement de fabriquer un outil ou une pièce d'armure en diamant, mais c'est probablement une bonne idée de te faire un équipement complet !\\n\\nLes outils en diamant ont une grande durabilité, et l'armure offre globalement une excellente protection.\\n\\nPour fabriquer les meilleurs outils et armures du jeu, tu auras besoin d'équipement en diamant comme base !"]
@@ -93,8 +91,6 @@
 	quest.7975C7145572C438.title: "Notre première pioche"
 	quest.7D38BC3DB3406F51.quest_desc: ["Avec notre pioche en bois, la pierre ne devrait plus être un problème à casser !\\n\\nLa &3pierre&r débloque la suite de la progression en te permettant de fabriquer un four pour fondre nos minerais.\\n\\nTu voudras aussi améliorer ta pioche en pierre pour miner de meilleurs minerais comme le &bfer&r !"]
 	quest.7D38BC3DB3406F51.title: "Âge de pierre"
-	quest.7EC01E7DB045DB05.quest_desc: ["Les &aAugments&r sont des améliorations de four qui peuvent soit changer soit améliorer la fonction d'un four.\\n\\n - Blasting : convertit le four pour n'autoriser que les recettes de haut fourneau.\\n\\n - Smoking : convertit le four pour n'autoriser que les recettes de fumoir.\\n\\n - Factory : convertit le four pour utiliser de l'énergie au lieu du combustible, et l'améliore en usine, lui permettant de faire cuire plusieurs objets à la fois. Cela augmente selon le palier du four.\\n\\n - Speed : double la vitesse du four au prix d'une consommation de combustible doublée.\\n\\n - Fuel Efficiency : double le nombre d'objets cuits par combustible, mais réduit la vitesse de 25 %"]
-	quest.7EC01E7DB045DB05.title: "&aAugments&r des fours"
 	task.0AFA64F1025569A2.title: "Équipement en Netherite"
 	task.1693B07767081FB3.title: "Modèle de forge"
 	task.173044E1C1134A80.title: "Pierre"

@@ -1090,14 +1090,6 @@
 		"This gear can be upgraded to higher tiers, just like the Essences. You can also &9Augment&r them with the &bTinkering Table&r!"
 	]
 	quest.2A7E3F2CD335EAD0.title: "&aEssence Gear&r"
-	quest.2AEBE3F28996A6ED.quest_desc: [
-		"With our new metals, we can upgrade our Furnace using the mod &aIron Furnaces&r! "
-		""
-		"Iron Furnaces (furnaces from the mod itself, not just the Iron version) allow you to add &aAugments&r to upgrade its speed, change the function of the furnace, and more! "
-		""
-		"These furnaces make automation easier by allowing you to auto-pull or push from the sides using the config on the left of the interface."
-	]
-	quest.2AEBE3F28996A6ED.title: "&aFurnace Upgrade&r!"
 	quest.2AECDD9E2DEA708C.title: "Squid Seeds"
 	quest.2B0553F307A024F7.title: "Platinum Seeds"
 	quest.2B05A29C62676EB2.quest_subtitle: "Drep 5 zombier."
@@ -3171,20 +3163,6 @@
 	quest.7E9E03274A88347D.title: "Stack Upgrade Tier 1"
 	quest.7EAFF64FFE8B5378.quest_subtitle: "Iron + Sweat"
 	quest.7EAFF64FFE8B5378.title: "Zinc Bees"
-	quest.7EC01E7DB045DB05.quest_desc: [
-		"&aAugments&r are furnace upgrades that can either change or upgrade the function of a furnace. "
-		""
-		"- Blasting: Converts the furnace to only allow for Blasting recipes "
-		""
-		"- Smoking: Converts the furnace to only allow for Smoking recipes "
-		""
-		"- Factory: Converts the furnace to use power instead of fuel, and upgrades it to a factory, allowing it to smelt multiple items at once. This increases depending on the tier of furnace."
-		""
-		"- Speed: Doubles the speed of the furnace at the cost of double the fuel. "
-		""
-		"- Fuel Efficiency: Doubles the amount of items smelted per fuel, but reduces the speed by 25%."
-	]
-	quest.7EC01E7DB045DB05.title: "Furnace &aAugments&r"
 	quest.7EC8814940C4C3D7.quest_desc: ["Use this item to shrink. Helpful for working on automation and also just overall fun."]
 	quest.7EC8814940C4C3D7.quest_subtitle: "Honey I Shrunk Myself"
 	quest.7EC8814940C4C3D7.title: "Personal Shrinking Device"

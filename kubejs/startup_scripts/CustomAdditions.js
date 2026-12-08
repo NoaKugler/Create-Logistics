@@ -152,15 +152,6 @@ StartupEvents.registry('fluid', allthemods => {
         .noBlock()
 })
 
-StartupEvents.modifyCreativeTab('ironfurnaces:ironfurnaces_tab', allthemods => {
-    allthemods.add('ironfurnaces:allthemodium_furnace')
-    allthemods.add('ironfurnaces:vibranium_furnace')
-    allthemods.add('ironfurnaces:unobtainium_furnace')
-    allthemods.add('ironfurnaces:upgrade_allthemodium')
-    allthemods.add('ironfurnaces:upgrade_vibranium')
-    allthemods.add('ironfurnaces:upgrade_unobtainium')
-})
-
 StartupEvents.postInit((allthemods) => {
   $BuiltInRegistries.BLOCK.addAlias("kubejs:blaze_block", "allthecompressed:blaze_rod_block")
   $BuiltInRegistries.ITEM.addAlias("kubejs:blaze_block", "allthecompressed:blaze_rod_block")

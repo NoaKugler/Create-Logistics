@@ -15,8 +15,6 @@
 	quest.24C9BA6DC32CFAD9.quest_subtitle: "Funde tus troncos"
 	quest.282CE3A088AE5CFB.quest_desc: ["Voy a asumir que has estado fabricando, ¿verdad? Después de todo, es MineCRAFT.\\n\\nClaro, podrías fabricar en tu inventario usando la cuadrícula de fabricación de 2x2, pero eso no te llevará lejos. ¡Necesitamos mejorar haciendo una Mesa de Fabricación!"]
 	quest.282CE3A088AE5CFB.title: "Poniendo el Craft en Minecraft"
-	quest.2AEBE3F28996A6ED.quest_desc: ["Con nuestros nuevos metales, ¡podemos mejorar nuestro Horno usando el mod &aIron Furnaces&r!\\n\\nLos Hornos de Hierro (hornos del propio mod, no solo la versión de Hierro) te permiten añadir &aAumentos&r para mejorar su velocidad, cambiar la función del horno, ¡y más!\\n\\nEstos hornos facilitan la automatización permitiéndote tirar o empujar automáticamente desde los lados usando la configuración a la izquierda de la interfaz."]
-	quest.2AEBE3F28996A6ED.title: "¡&aMejoras de Horno&r!"
 	quest.2CCAA7C0FEDEB573.quest_desc: ["Si eres como la mayoría, esta es la energía que buscas. Todo lo que haces es colocarla lo más alto posible y obtener energía gratis. "]
 	quest.2CCAA7C0FEDEB573.title: "Energía Eólica"
 	quest.2EC9668ED4EA47CB.quest_desc: ["Esta misión solo requiere que hagas una herramienta o pieza de armadura de Diamante, ¡pero probablemente sea bueno conseguir un conjunto completo!\\n\\nLas herramientas de Diamante presumen de alta durabilidad, y la armadura ofrece una gran protección en general.\\n\\nPara hacer las mejores herramientas y armaduras del juego, ¡necesitarás cosas de Diamante como base!"]
@@ -93,8 +91,6 @@
 	quest.7975C7145572C438.title: "Nuestro Primer Pico"
 	quest.7D38BC3DB3406F51.quest_desc: ["¡Con nuestro Pico de Madera, la piedra no debería ser un problema para romper!\\n\\nEl &3Adoquín&r desbloquea la siguiente parte de la progresión al usarlo para fabricar un Horno para fundir nuestros minerales.\\n\\n¡También querrás mejorar tu pico a piedra para extraer mejores minerales como el &bHierro&r!"]
 	quest.7D38BC3DB3406F51.title: "Edad de Piedra"
-	quest.7EC01E7DB045DB05.quest_desc: ["Los &aAumentos&r son mejoras de Horno que pueden cambiar o mejorar la función de un Horno.\\n\\n - Voladura: Convierte el Horno para permitir solo recetas de Voladura.\\n\\n - Ahumado: Convierte el Horno para permitir solo recetas de Ahumado.\\n\\n - Fábrica: Convierte el Horno para usar energía en lugar de combustible, y lo mejora a una fábrica, permitiéndole fundir múltiples objetos a la vez. Esto aumenta dependiendo del nivel del Horno.\\n\\n - Velocidad: Duplica la velocidad del horno a costa del doble de combustible.\\n\\n - Eficiencia de Combustible: Duplica la cantidad de objetos fundidos por combustible, pero reduce la velocidad en un 25%"]
-	quest.7EC01E7DB045DB05.title: "&aAumentos de Horno"
 	task.0AFA64F1025569A2.title: "Equipo de Netherita"
 	task.1693B07767081FB3.title: "Diseños de Armadura"
 	task.173044E1C1134A80.title: "Adoquín"

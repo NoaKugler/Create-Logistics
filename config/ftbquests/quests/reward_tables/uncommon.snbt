@@ -281,14 +281,6 @@
 			weight: 5.0f
 		}
 		{
-			id: "7EBF160D6C65FE08"
-			item: {
-				count: 1
-				id: "ironfurnaces:gold_furnace"
-			}
-			weight: 3.0f
-		}
-		{
 			id: "06EA012FC8782A4A"
 			item: {
 				count: 1

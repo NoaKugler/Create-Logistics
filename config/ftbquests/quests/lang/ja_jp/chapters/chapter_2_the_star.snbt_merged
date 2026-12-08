@@ -188,8 +188,6 @@
 	quest.67C76EDD4BCCFF3F.quest_desc: ["&bStrigeor's Higher Binding&r を通じて &b空のソウルジェム&r を作ることができます。\n\nこれらはモブを安全に運ぶため、または &d&lドラゴンソウル&r を作るために使用できます。\n\n個人的には両方やるべきだと思います！"]
 	quest.67C76EDD4BCCFF3F.title: "&b空のソウルジェム"
 	quest.6877F33323910716.quest_desc: ["Tier 4 のポケットストレージには64スロットのアイテム収納があり、各スロットには1,048,575個のアイテムを収納できます。合計67,108,800個のアイテムです。バックパックよ、お前は用済みだ！\n\nネザースターが少し必要なだけで、MOD環境では得られる物に比べて高価ではありません！"]
-	quest.6A12188E50EAEB78.quest_desc: ["&cレ&6イ&eン&2ボ&3ー&9か&5ま&cど&rは一度に1スタックのアイテムを精錬できます！\n\nクラフトするには&cレ&6イ&eン&2ボ&3ー&9コ&5ア&rが必要で、それには2つの&cネザライトかまど&rと&cレ&6イ&eン&2ボ&3ー&rのすべての色のガラスが必要です！\n\nそして、&cレ&6イ&eン&2ボ&3ー&r &cメ&6ッ&eキ&rが必要で、これはMOD内のほぼすべての他のかまどを組み合わせて入手します。&3&l不可確率装置(Improbable Probability Device)&rをクラフトするには2つ必要です"]
-	quest.6A12188E50EAEB78.title: "2つの&cレ&6イ&eン&2ボ&3ー&9か&5ま&cど"
 	quest.6A46A9F04D2A0748.quest_desc: ["Direwolf は Modded Minecraft （MOD化されたMinecraft） の代名詞であり、&3&lJust Dire Things&r は彼の作品の一つです。\n\nGoo を中心としたmodです。はい、魅力的に聞こえますよね！"]
 	quest.6A46A9F04D2A0748.title: "&3&lJust Dire Things"
 	quest.6CAD67D21E1EA861.quest_desc: [""]
@@ -237,8 +235,6 @@
 	quest.73E2A53A088AD29A.quest_subtitle: "11個のピンク色の濡れたブロック"
 	quest.750B6316267CF574.quest_desc: ["巣箱が空で暗闇にある時、小さなミツバチの訪問者、スケルトンミツバチが現れるかもしれません。\n\nその新しい訪問者に&8ウィザーローズ&rを与えると、&8ウィザードミツバチ&rになります"]
 	quest.750B6316267CF574.title: "&8Withered Comb Block"
-	quest.752DD0BF36B70D88.quest_desc: ["通常の &2&lMinecraft&r では、かまどの処理速度が十分ではありません。MOD入りではどうなると思いますか！？\n\nありがたいことに &7&lIron Furnaces&r が大幅な速度アップを実現してくれます！\n\nまた、&c&lGenerator Galore&r と一緒にクエストページもあります"]
-	quest.752DD0BF36B70D88.title: "&7&lIron Furnaces"
 	quest.75EE965CBA598FEA.quest_desc: ["レシピは複雑に見えるかもしれませんが、信じてください、とても簡単です。任意の &dWireless Terminals&r を作成し、それらを組み合わせて &dUniversal Wireless Terminal&r を作ります。\n\nExtended Patterns のような &dTerminal&r にあったものも保持されます。これは &b&lAE2&r の使用に非常に役立ちますが、&6&lATM Star&r には関係ありません！"]
 	quest.75EE965CBA598FEA.title: "&dUniversal Wireless Terminal"
 	quest.764609E41957DA69.quest_subtitle: "6,561個のエメラルドブロック"
@@ -258,8 +254,6 @@
 	quest.7BC616DDB5933479.title: "&4Wither Skull 巻物"
 	quest.7D359283625C1869.quest_desc: ["&4&lCataclysm&r はボスを追加することに特化したアドベンチャー Mod です！そしてボスに関連するすべてのものも追加します！\n\n構造物は &2&lオーバーワールド&r、&4&lネザー&r、そして &5&lエンド&r のあらゆる場所で見つけることができます。\n\nその中には新しいモブ、ミニボス、そして非常に難しいボスがいます。これらをすべて倒して新しい武器、防具、アイテムを手に入れましょう！"]
 	quest.7D359283625C1869.title: "&4&lCataclysm"
-	quest.7D972A3C4211EB26.quest_desc: ["&cレ&6イ&eン&2ボ&3ー&9石&5炭&rは&cレ&6イ&eン&2ボ&3ー&9か&5まど&rを爆発させることで入手できます"]
-	quest.7D972A3C4211EB26.title: "&cレ&6イ&eン&2ボ&3ー&9石&5炭"
 	quest.7E4367252A39BE6C.quest_desc: ["&c&lPowah&r はパワーに関する Mod です！&5&lMekanism&r や &lIndustrial Foregoing&r のような他の Mod のマシンを使用するための FE のような電力を生成します！\n\n作成しなければならない異なるティアがあり、もちろん&6&lStar&r のために最後のティアが必要になります！"]
 	quest.7E4367252A39BE6C.title: "&c&lPowah"
 	task.644EBD9EBC93EB3C.title: "AllRightsReserved"

@@ -15,8 +15,6 @@
 	quest.24C9BA6DC32CFAD9.quest_subtitle: "Smelt your logs"
 	quest.282CE3A088AE5CFB.quest_desc: ["I'm going to assume you've been crafting, right? It is MineCRAFT after all.\\n\\nSure, you could craft in your inventory using the 2x2 crafting grid, but that won't get you far. We need to upgrade by making a Crafting Table!"]
 	quest.282CE3A088AE5CFB.title: "Putting the Craft in Minecraft"
-	quest.2AEBE3F28996A6ED.quest_desc: ["With our new metals, we can upgrade our Furnace using the mod &aIron Furnaces&r!\\n\\nIron Furnaces (Furnaces from the mod itself, not just the Iron version) allow you to add &aAugments&r to upgrade a Furnace's speed, change its function, and much more!\\n\\nThese Furnaces make automation easier by allowing you to auto-pull or push from the sides using the config on the left of the interface."]
-	quest.2AEBE3F28996A6ED.title: "&aFurnace Upgrades&r!"
 	quest.2CCAA7C0FEDEB573.quest_desc: ["If you are like most this is the power you are after. All you do is place it as high as you can and get free power. "]
 	quest.2CCAA7C0FEDEB573.title: "Wind Power"
 	quest.2EC9668ED4EA47CB.quest_desc: ["This quest only requires you to make one Diamond tool or armor piece, but it's probably good to get a full set!\\n\\nDiamond tools boast high durability, and the armor offers great protection overall.\\n\\nTo make the better tools and armor in the game, you'll need Diamond stuff as a base!"]
@@ -93,8 +91,6 @@
 	quest.7975C7145572C438.title: "Our First Pick"
 	quest.7D38BC3DB3406F51.quest_desc: ["With our Wooden Pickaxe, stone shouldn't be a problem to break!\\n\\n&3Cobblestone&r unlocks the next part of progression by allowing you to craft a Furnace to smelt our ores.\\n\\nYou'll also want to upgrade your pickaxe to stone to mine better ores like &bIron&r!"]
 	quest.7D38BC3DB3406F51.title: "Stone Age"
-	quest.7EC01E7DB045DB05.quest_desc: ["&aAugments&r are Furnace upgrades that can either change or upgrade the function of a Furnace.\\n\\n - Blasting: Converts the Furnace to only allow for Blasting recipes.\\n\\n - Smoking: Converts the Furnace to only allow for Smoking recipes.\\n\\n - Factory: Converts the Furnace to use power instead of fuel, and upgrades it to a factory, allowing it to smelt multiple items at once. This increases depending on the tier of Furnace.\\n\\n - Speed: Doubles the speed of the furnace at the cost of double the fuel.\\n\\n - Fuel Efficiency: Doubles the amount of items smelted per fuel, but reduces the speed by 25%"]
-	quest.7EC01E7DB045DB05.title: "Furnace &aAugments"
 	task.0AFA64F1025569A2.title: "Netherite Gear"
 	task.1693B07767081FB3.title: "Armor Trims"
 	task.173044E1C1134A80.title: "Cobblestone"

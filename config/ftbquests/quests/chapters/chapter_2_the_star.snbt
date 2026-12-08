@@ -138,14 +138,6 @@
 		}
 		{
 			height: 2.0d
-			image: "ironfurnaces:block/iron_furnace_front_on_smoke"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: 12.0d
-		}
-		{
-			height: 2.0d
 			image: "atm:textures/questpics/iron_spells/spells_anvil.png"
 			rotation: 0.0d
 			width: 1.9232409381663114d
@@ -1600,7 +1592,6 @@
 			y: 12.0d
 		}
 		{
-			dependencies: ["752DD0BF36B70D88"]
 			hide_dependent_lines: true
 			id: "6A12188E50EAEB78"
 			rewards: [
@@ -1623,7 +1614,7 @@
 			tasks: [{
 				count: 2L
 				id: "35506B0CD08BC722"
-				item: { components: { "minecraft:custom_name": "{\"extra\":[{\"color\":\"light_purple\",\"text\":\"R\"},{\"color\":\"red\",\"text\":\"a\"},{\"color\":\"light_purple\",\"text\":\"i\"},{\"color\":\"light_purple\",\"text\":\"n\"},{\"color\":\"aqua\",\"text\":\"b\"},{\"color\":\"green\",\"text\":\"o\"},{\"color\":\"yellow\",\"text\":\"w\"},{\"color\":\"green\",\"text\":\" \"},{\"color\":\"light_purple\",\"text\":\"F\"},{\"color\":\"light_purple\",\"text\":\"u\"},{\"color\":\"red\",\"text\":\"r\"},{\"color\":\"green\",\"text\":\"n\"},{\"color\":\"light_purple\",\"text\":\"a\"},{\"color\":\"green\",\"text\":\"c\"},{\"color\":\"blue\",\"text\":\"e\"}],\"text\":\"\"}" }, count: 1, id: "ironfurnaces:million_furnace" }
+				item: { count: 1, id: "tfmg:large_engine" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -2114,7 +2105,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["752DD0BF36B70D88"]
 			hide_dependent_lines: true
 			id: "7D972A3C4211EB26"
 			rewards: [
@@ -2136,7 +2126,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "5F21D5BF403BDCEF"
-				item: { count: 1, id: "ironfurnaces:rainbow_coal" }
+				item: { count: 1, id: "allthecompressed:coal_block_5x" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -2979,37 +2969,6 @@
 			}]
 			x: 4.5d
 			y: 13.5d
-		}
-		{
-			icon: {
-				id: "ironfurnaces:iron_furnace"
-			}
-			id: "752DD0BF36B70D88"
-			rewards: [
-				{
-					count: 2
-					id: "6A795EF7CBA25DF7"
-					item: {
-						count: 1
-						id: "minecraft:coal_block"
-					}
-					type: "item"
-				}
-				{
-					id: "2C2A7012D1F87F52"
-					type: "xp"
-					xp: 100
-				}
-			]
-			shape: "rsquare"
-			size: 2.0d
-			tasks: [{
-				id: "6627658A032CDC95"
-				item: { count: 1, id: "minecraft:furnace" }
-				type: "item"
-			}]
-			x: 2.0d
-			y: 10.0d
 		}
 		{
 			id: "7377C657CED885AC"

@@ -14,8 +14,6 @@
 	quest.24C9BA6DC32CFAD9.quest_subtitle: "Kütüklerini erit"
 	quest.282CE3A088AE5CFB.quest_desc: ["Üretim yaptığını varsayıyorum, değil mi? Ne de olsa bu MineCRAFT.\\n\\nElbette, 2x2 üretim ızgarasını kullanarak envanterinde üretim yapabilirsin, ancak bu seni fazla ileri götürmez. Çalışma Masası yaparak yükseltmemiz gerekiyor!"]
 	quest.282CE3A088AE5CFB.title: "Üretimi Minecraft'a Yerleştirmek"
-	quest.2AEBE3F28996A6ED.quest_desc: ["Yeni metallerimizle, &aIron Furnaces&r modunu kullanarak Ocağımızı yükseltebiliriz!\\n\\nIron Furnaces (sadece Demir versiyonunu değil, modun kendisindeki ocaklar) hızını yükseltmek, ocağın işlevini değiştirmek ve daha fazlası için &aAugment&r'ler eklemene olanak tanır!\\n\\nBu ocaklar, arayüzün solundaki yapılandırmayı kullanarak yanlardan otomatik çekme veya itme yapmana olanak tanıyarak otomasyonu kolaylaştırır."]
-	quest.2AEBE3F28996A6ED.title: "&aOcak Yükseltmeleri&r!"
 	quest.2CCAA7C0FEDEB573.quest_desc: ["Eğer sen de çoğu kişi gibiysen, peşinde olduğun güç budur. Tek yapman gereken onu olabildiğince yükseğe yerleştirmek ve bedava güç elde etmek. "]
 	quest.2CCAA7C0FEDEB573.title: "Rüzgar Gücü"
 	quest.2EC9668ED4EA47CB.quest_desc: ["Bu görev sadece bir Elmas alet veya zırh parçası yapmanı gerektiriyor, ancak tam bir takım almak muhtemelen iyi olacaktır!\\n\\nElmas aletler yüksek dayanıklılığa sahiptir ve zırhlar genel olarak mükemmel koruma sağlar.\\n\\nOyunda daha iyi aletler ve zırhlar yapmak için temel olarak Elmas malzemeye ihtiyacın olacak!"]
@@ -90,8 +88,6 @@
 	quest.7975C7145572C438.title: "İlk Kazmamız"
 	quest.7D38BC3DB3406F51.quest_desc: ["Tahta Kazmamız ile taş kırmak sorun olmamalı!\\n\\n&3Kırık Taş&r, cevherlerimizi eritebileceğimiz Ocak üretmek için kullanarak ilerlemenin bir sonraki bölümünü açar.\\n\\nAyrıca &bDemir&r gibi daha iyi cevherleri çıkarmak için kazmanı taşa yükseltmek isteyeceksin!"]
 	quest.7D38BC3DB3406F51.title: "Taş Çağı"
-	quest.7EC01E7DB045DB05.quest_desc: ["&aAugment&r'ler, bir Ocağın işlevini değiştirebilen veya yükseltebilen Ocak yükseltmeleridir.\\n\\n - Blasting: Ocağı sadece Maden Ateşleme tariflerine izin verecek şekilde dönüştürür.\\n\\n - Smoking: Ocağı sadece Tütsüleme tariflerine izin verecek şekilde dönüştürür.\\n\\n - Factory: Ocağı yakıt yerine güç kullanacak şekilde dönüştürür ve bir fabrikaya yükselterek aynı anda birden fazla eşya eritmesini sağlar. Bu özellik Ocağın kademesine bağlı olarak artar.\\n\\n - Speed: İki kat yakıt karşılığında ocağın hızını iki katına çıkarır.\\n\\n - Fuel Efficiency: Yakıt başına eritilen eşya miktarını iki katına çıkarır, ancak hızı %25 azaltır"]
-	quest.7EC01E7DB045DB05.title: "Ocak &aEklentileri"
 	task.0AFA64F1025569A2.title: "Netherit Ekipman"
 	task.1693B07767081FB3.title: "Zırh Süslemeleri"
 	task.173044E1C1134A80.title: "Kırık Taş"

@@ -632,8 +632,6 @@
 	quest.2A72B262AF4F11C9.quest_desc: ["&6Socotra Dragon&r Sapling elde etmek için &7Wenge&r ile &4Cocobolo&r'u melezlemen gerekiyor. \\n\\n&7Wenge&r elde etmek için &4Cocobolo&r ile &fBalsa&r'yı melezlemen gerekiyor. \\n\\n&4Cocobolo&r elde etmek için Balsa ile &8Koyu Meşe&r'yi melezlemen gerekiyor. \\n\\n&fBalsa&r elde etmek için &cAkasya&r ile &eTeak&r'i melezlemen gerekiyor. \\n\\n&fTeak&r elde etmek için &2Orman Ağacı&r ile &8Koyu Meşe&r'yi melezlemen gerekiyor."]
 	quest.2AD78E22988A92D3.quest_desc: ["Seni görüyorum! \\n\\n&2Night Vision Goggles&r taktığında, karanlıkta görme yeteneğine sahip olursun! Başka bir şeye değil..."]
 	quest.2AD78E22988A92D3.quest_subtitle: "Kafa"
-	quest.2AEBE3F28996A6ED.quest_desc: ["Yeni metallerimizle, &aIron Furnaces&r modunu kullanarak Ocağımızı yükseltebiliriz!\\n\\nIron Furnaces (sadece Demir versiyonunu değil, modun kendisindeki ocaklar) hızını yükseltmek, ocağın işlevini değiştirmek ve daha fazlası için &aAugment&r'ler eklemene olanak tanır!\\n\\nBu ocaklar, arayüzün solundaki yapılandırmayı kullanarak yanlardan otomatik çekme veya itme yapmana olanak tanıyarak otomasyonu kolaylaştırır."]
-	quest.2AEBE3F28996A6ED.title: "&aOcak Yükseltmeleri&r!"
 	quest.2B05A29C62676EB2.title: "&l&9Ana Dünya Ödülü:&r&e Zombiler"
 	quest.2B08B19B35EEBCBA.quest_desc: ["Bu Relic'ler, &cNether&r'da bulunabilir!"]
 	quest.2B08B19B35EEBCBA.title: "&cNether"
@@ -1473,8 +1471,6 @@
 	quest.69A517AB8A801939.title: "&5Wither'ı &6 Öldür"
 	quest.69B7DE2283B4EE6C.quest_desc: ["&bÜretim Eş İşlem Birimi&f, şablon sağlayıcıların eşyaları bağlı cihazlarına daha hızlı göndermelerine veya birden fazla gerekli malzemeyi yapmak için eşzamanlı olarak çalışmalarına olanak tanıyarak üretim işlerini hızlandırmaya yardımcı olur.\\n\\nTemel AE2 eş işlemcisi buna yardımcı olmak için eş işlemci 'iş parçacığı' sağlarken, &dMEGA Cells&f eş işlem birimi böyle tek bir blokta 4 iş parçacığı sağlar."]
 	quest.69B7DE2283B4EE6C.quest_subtitle: "Daha fazla CPU çekirdeği indir"
-	quest.6A12188E50EAEB78.quest_desc: ["&cR&6a&ei&2n&3b&9o&5w &cF&6u&er&2n&3a&9c&5e&r tek seferde bir istif Eşyayı eritir! \\n\\nBunu üretmek için &cR&6a&ei&2n&3b&9o&5w&r &cC&eo&ar&9e&r ve onun içinde 2 &cNetherite Furnace&r'a ve Camdaki &cg&6ö&ek&2k&3u&9ş&5a&cğ&6ı&r'nın tüm renklerine ihtiyacın olacak! \\n\\nArdından, moddaki neredeyse tüm diğer Ocakları birleştirerek elde edeceğin &cR&6a&ei&2n&3b&9o&5w&r &cP&6l&ea&at&3i&9n&5g&r'e ihtiyacın olacak. &3&lİhtimal Dışı Olasılık Cihazı&r üretmek için bunlardan 2 tanesine ihtiyacın olacak."]
-	quest.6A12188E50EAEB78.title: "2 &cR&6a&ei&2n&3b&9o&5w &cF&6u&er&2n&3a&9c&5e"
 	quest.6A2B2C5E2ADCE366.quest_desc: ["Sophisticated Backpacks, şık özellikler eklemek için filtreler kullanabilen, yükseltilebilir Sırt Çantaları sunuyor!\\n\\nSırt çantaları Curios Sırt yuvana yerleştirilebilir ve boyanabilir."]
 	quest.6A2B2C5E2ADCE366.quest_subtitle: "Envanterler çok Küçük"
 	quest.6A393C7A24899E3E.quest_desc: ["Bir külçeyi Grader Catalyst ile Grader'a yerleştirmek, malzemeye derece verecektir.\\n\\nDerece ne kadar iyi olursa, malzemeyle ilgili istatistikler de o kadar iyi olur.\\n\\nEn iyi derece \"MAX\"tır."]
@@ -1667,7 +1663,6 @@
 	quest.7503823ACDDB0491.quest_subtitle: "Atkı (Kolye)"
 	quest.750B6316267CF574.quest_desc: ["Kovanların boşken ve karanlıktayken küçük bir misafir olan, İskelet Gibi Arıyı bulabilirsin. \\n\\nDaha sonra bu küçük misafirini &8Wither Gülü&r ile besleyerek onu &8Solmuş Arı&r'ya dönüştürebilirsin. "]
 	quest.750B6316267CF574.title: "&8Solmuş Arı Peteği Bloğu"
-	quest.752DD0BF36B70D88.quest_desc: ["Ocaklar normal &2&lMinecraft&r'da yeterince hızlı değil, peki Modlu'da nasıl olacaklarını düşünüyorsun?!\\n\\nNeyse ki &7&lIron Furnaces&r onları çok hızlandırmaya yardımcı oluyor! \\n\\nAyrıca &c&lGenerator Galore&r ile birlikte yer aldığı Görev sayfası da var."]
 	quest.75EE965CBA598FEA.quest_desc: ["Tarif kafa karıştırıcı görünebilir ama inan bana oldukça kolay. Herhangi türden &dKablosuz Terminal&r'ler üret, ardından &dUniversal Wireless Terminal&r yapmak için bunları birlikte üret. \\n\\nAyrıca &dTerminal&r'de Genişletilmiş Şablonlar gibi her ne varsa saklayacaktır. Bu &b&lAE2&r'yi kullanmak için çok kullanışlıdır, ancak &6&lATM Yıldızı&r için önemli değil!"]
 	quest.762581CAE5F5DDC1.quest_desc: [
 		"Bir Sihirli Modu ne kadar hoş! &d&lArs Nouveau&r, &5Unobtainium&r ve &6Allthemodium&r'u birlikte üretmek için kullanacağımız Mod! \\n\\nBüyüleyici Aparat, şu anda burada birçok tarif için kullanılan çoklu bloktur. Esrarengiz Çekirdek ile başla, ardından Büyüleyici Aparat'ı onun üzerine koy. Ardından, Büyüleyici Aparatının etrafına aynı Y Seviyesinde Kaideler yerleştir. \\n\\nDaha sonra Eşyaları Kaidelere istediğin sırayla yerleştir, Kaynak'ı yakınında bulundur ardından Kaynak Cevherini Aparata yerleştir sonrasında üretmeye başlayacak! Ardından &5Unobtainium&r-&6Allthemodium&r Alaşım Külçeni üretmiş olacaksın!\\n"
@@ -1785,7 +1780,6 @@
 	quest.7D38BC3DB3406F51.title: "Taş Çağı"
 	quest.7D52DD751DDADA1B.quest_desc: ["Güç aktarımı için temel kablolar."]
 	quest.7D7983F39E6E818D.title: "Kademe: &9Niotik"
-	quest.7D972A3C4211EB26.quest_desc: ["&cR&6a&ei&2n&3b&9o&5w &cC&eo&3a&5l&r, &cR&6a&ei&2n&3b&9o&5w &cF&6u&er&2n&3a&9c&5e&r'ın patlatılmasıyla elde edilir."]
 	quest.7DA8ACE06DE8097F.quest_desc: ["&6Bakır&r, &2&lMinecraft&r'da en bol bulunan cevherdir ve ana kullanımı dekorasyondur. \\n\\nZaten &2&lMinecraft&r tarafından eklenen birçok farklı varyant var ama &l&bChipped&r bunun yeterince iyi olmadığını düşündü! Bu yüzden daha fazlasını aldık! \\n\\nHatta oksitlenmiş versiyonlar için bile varyantlar var. \\n\\nSahte &aZümrüt Bloklar&r yapabilirsin."]
 	quest.7DA8ACE06DE8097F.title: "&l&bChipped &6Bakır"
 	quest.7DABD82393713B5A.quest_desc: ["&c&lAntiblocks&r çok basit bir moddur. Renkli Işıkları sever misin? Renkli Işıklara sahip olabilirsin. \\n\\nDokusuz tek renktirler ve Merdivenler veya Basamaklar ve hatta Basınç Plakaları gibi farklı Şekillerde olabilirler! "]
@@ -1802,8 +1796,6 @@
 	quest.7E92ED270C67FDE5.title: "Dielektrik Matlarla Başlamak"
 	quest.7E9E03274A88347D.quest_desc: ["Sırt Çantasındaki istif boyutunu 2 artırır."]
 	quest.7E9E03274A88347D.title: "&fİstif Yükseltmesi Kademe 1"
-	quest.7EC01E7DB045DB05.quest_desc: ["&aAugment&r'ler, bir Ocağın işlevini değiştirebilen veya yükseltebilen Ocak yükseltmeleridir.\\n\\n - Blasting: Ocağı sadece Maden Ateşleme tariflerine izin verecek şekilde dönüştürür.\\n\\n - Smoking: Ocağı sadece Tütsüleme tariflerine izin verecek şekilde dönüştürür.\\n\\n - Factory: Ocağı yakıt yerine güç kullanacak şekilde dönüştürür ve bir fabrikaya yükselterek aynı anda birden fazla eşya eritmesini sağlar. Bu özellik Ocağın kademesine bağlı olarak artar.\\n\\n - Speed: İki kat yakıt karşılığında ocağın hızını iki katına çıkarır.\\n\\n - Fuel Efficiency: Yakıt başına eritilen eşya miktarını iki katına çıkarır, ancak hızı %25 azaltır"]
-	quest.7EC01E7DB045DB05.title: "Ocak &aEklentileri"
 	quest.7EC7E12C0880F8F5.quest_subtitle: "Kademe: &e5"
 	quest.7EC8814940C4C3D7.quest_desc: ["Küçülmek için bu eşyayı kullan. Otomasyon üzerinde çalışmak için yararlı ve aynı zamanda genel olarak eğlenceli."]
 	quest.7EC8814940C4C3D7.quest_subtitle: "Tatlım, Kendimi Küçülttüm"

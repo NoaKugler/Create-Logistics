@@ -49,7 +49,6 @@
 	chapter.5E31DF282998B992.title: "PneumaticCraft"
 	chapter.6AEC23C6D526F362.title: "Eternal Starlight"
 	chapter.6AEDA2F9BEB57759.title: "Ars Nouveau"
-	chapter.73180B829B960E63.title: "Generator dan Tungku"
 	chapter.732824E03978A934.title: "&aBab 1&r: &bPermulaan"
 	chapter.76DF5FAA7961E5E7.title: "Iron's Spells 'n Spellbooks"
 	chapter.792AD692F1468B1F.chapter_subtitle: ["Plus Otomatisasi Star!"]
@@ -564,8 +563,6 @@
 	quest.061A51A0EC13CA0F.title: "Membangun &c&lFoundry&r"
 	quest.06210B6FD0F9989B.quest_desc: ["&d&lUltimate Tier&r adalah yang paling bagus yang bisa kita dapat dari &5&lMekanism&r! Ya setidaknya di Survival. \\n\\nIni bakal kasih slot paling banyak, nampung paling banyak &eItem&r, dan mindahin paling banyak &eItem&r! \\n\\nSetiap &d&lUltimate Tier&r butuh &dAtomic Alloy&f, &dUltimate Control Circuit&f, dan &bDiamond&r. \\n\\n&dAtomic Alloy&r butuh &5Refined Obsidian&r buat bikinnya, ikuti &7Quest Osmium Compressor&r buat dapat itu. Tapi intinya kita perlu Infuse &bReinforced Alloy&r pakai 20mb &5Refined Obsidian&r. \\n\\nTerus, gabungin 2 &dAtomic Alloy&r sama 1 &bElite Control Circuit&r buat bikin &dUltimate Control Circuit&r!"]
 	quest.06210B6FD0F9989B.title: "&d&lUltimate Tier"
-	quest.062AA943A1629A86.quest_desc: ["Kamu meledakkan &zRainbow Furnace&r?!?! Langsung pasang TNT di sebelahnya? Gila ya? Itu butuh banyak Furnace dan resources terus kamu ledakkan aja!!! Setidaknya dapat yang bagus kan? &zRainbow Coal&r? Batu bara yang tahan lama banget? Oke sih sebenernya worth it juga."]
-	quest.062AA943A1629A86.title: "&zRainbow Coal"
 	quest.063241B72BB3403E.quest_desc: ["&0&lPerisai Berlapis Berat&r digunakan seperti Perisai normal, pegang di Tangan Kedua dan gunakan untuk bertahan. \\n&0&lPerisai Berlapis Berat&r memiliki Daya Tahan lebih banyak dan melindungi dari Kerusakan lebih besar. \\n\\nYa, dia juga punya Upgrade! Upgrade ini bisa ditambahkan dengan &6Meja Kerja Insinyur&r. \\n\\nPerisai bisa menampung 2 Upgrade."]
 	quest.063241B72BB3403E.title: "&8&lPerisai Berlapis Berat"
 	quest.0650996C7818ADB5.quest_desc: ["&6&lHeat Generator&r punya 2 mode buat hasilkan &aEnergi&r. \\n\\nPasif: Kelilingi &6&lGenerator&r pakai &cLava Source&r atau blok lava mengalir biar dapat &aEnergi&r pasif lewat &6Panas&r. \\n\\nTaruh satu &cLava Source Block&r di atas, terus biarin ngalir ke samping. \\n\\nPastikan sambungin &bPipes&r dulu ya!\\n\\nAktif: Masukin bahan bakar kayak &0Coal&r atau &6Kayu&r ke dalam &6&lGenerator&r nanti dia bakal bakar bahan bakarnya buat bikin &cEnergi&r. \\n\\nSekarang ini bisa hasilkan 320FE/t."]
@@ -654,12 +651,6 @@
 	quest.076A648E3E3245C9.quest_desc: ["Kecepatan produksi Energi dari Fuel sangat cepat jadi efisien banget. Masalahnya cuma ga bisa di-upgrade lagi. Masih pakai Fuel Furnace biasa kok."]
 	quest.076A648E3E3245C9.title: "&aEmerald Generator"
 	quest.07751E1BE48C6024.quest_subtitle: "Tingkat: &b4"
-	quest.07753C5D94312A50.quest_desc: [
-		"&3Augment&r: Generator adalah kebalikan dari &3Augment&r: Factory, daripada pakai Energi buat Smelt, ini Smelt buat Energi. Kamu ga akan smelt item lagi di dalamnya, setiap Fuel yang dipakai akan jadi Energi!"
-		""
-		"(Kayaknya lebih bagus konek-in Generator sama Factory Furnace daripada cuma pakai Fuel di satu aja ya)"
-	]
-	quest.07753C5D94312A50.title: "&3Augment&r: Generator"
 	quest.077A214422FEFF02.quest_subtitle: "&f6.5 &cAttack Damage"
 	quest.077B2D62FA7650FB.quest_subtitle: "Jangkauan: &627&r Blok"
 	quest.077B2D62FA7650FB.title: "&cTertium Pemacu Pertumbuhan"
@@ -892,10 +883,6 @@
 	quest.0ACC0092A8F722C6.title: "&cGulungan Kabel"
 	quest.0ACE573560A19309.quest_desc: ["Hampir tiap &5Mesin&r butuh &aEnergi&r, dan pas kita punya puluhan mesin... pasti bakal berat banget buat jaringan listrik kita. \\n\\nKalau kita pasang &aEnergy &8Upgrades&r, &5Mesin&r bakal lakuin tugas yang sama tapi pakai &aEnergi&r yang lebih dikit! \\nCoba aja kita bisa pasang ini di &d&lS.P.S.&r!"]
 	quest.0ACE573560A19309.title: "&aEnergy &8Upgrade"
-	quest.0AD2B11565B484E7.quest_desc: ["Kamu butuh semua Furnace sebelum &5Netherite&r buat ini. Iya semua, bahkan &6Copper&r! Bahkan &7Silver&r! Bahkan &3Crystal&r!"]
-	quest.0AD2B11565B484E7.title: "&zRainbow Plating"
-	quest.0ADBE90B33ACC9FB.quest_desc: ["&zRainbow Generator&r adalah boost buat &zRainbow Furnace&r pas pakai &3Augment&r: Generator. Kalau semua 9 Furnace lainnya (ga termasuk AllTheModium Furnace ke atas) ada di sekitar &zRainbow Furnace&r, punya &3Augment&r: Generator, dan lagi aktif bikin Energi (ada fuel-nya dan belum penuh) bakal kasih boost ke &zRainbow Furnace&r yang punya &3Augment&r: Generator dan lagi kerja. Bakal bikin 2kFE per tick lebih banyak!"]
-	quest.0ADBE90B33ACC9FB.title: "&zRainbow Generator"
 	quest.0AE28C998A3BF136.quest_subtitle: "531,441 Netherrack"
 	quest.0AE6AD813928DE4F.quest_desc: ["Pemanas Eksternal bisa digunakan dengan Tungku, seperti yang &2&lVanilla&r, bukan &c&lTungku Blast Sederhana&r! \\n\\nMengambil &cEnergi&r dari Bawah dan menggunakannya untuk Panas. \\n\\nPanas keluar dari sisi lainnya, ke Blok yang berdekatan. \\n\\nSecara teknis digunakan untuk &4&lTungku Blast yang Ditingkatkan&r, dengan Crafting Pemanas Awal tetapi aku tidak menghitungnya!"]
 	quest.0AE83A6CC21F96D4.quest_desc: ["Melakukan elektrolisis pada sebuah &#3127F5Singularity&r akan menghasilkan &#DA27F5UU Matter&r. Dalam proses ini, &#3127F5Singularity&r &n&atidak&r akan terkonsumsi."]
@@ -2570,7 +2557,6 @@
 	quest.20D8DA523E900A52.quest_desc: ["Wireless Energy Links membantu membuat Wireless Crystals bisa mengisi item-mu. Semakin banyak module, semakin banyak OP yang bisa diambil dengan rate lebih baik."]
 	quest.20D8DA523E900A52.title: "Wireless Energy Link"
 	quest.20DDAC076A2479A8.quest_subtitle: "Purple Spiral + Sparkle Cherry"
-	quest.20EC8001A05CE2C8.quest_desc: ["Wireless Heat adalah cara yang seru dan gampang buat ngasih power ke Furnace. Pertama taro Wireless Heat Transmitter dan masukin Energi ke dalamnya. Terus masukin Receiver ke Transmitter buat nge-bind. Terakhir taro Receiver ke bagian Fuel Furnace buat mulai ngasih power!"]
 	quest.20F9EF925DB1CE05.quest_desc: ["&2Natural Altar&r adalah struktur multiblock yang terbuat dari 1 blok Natural Altar, 20 Papan Kayu (Plank), 16 Stone Brick, 8 &eGolden Stone Brick&r, dan 4 Chiseled Stone Brick.\\n\\nNatural Altar akan mengonsumsi aura untuk setiap resep dan dibutuhkan untuk melanjutkan progres di mod ini.\\n\\nGambar di sebelah kanan quest ini menunjukkan cara menyusun multiblock-nya."]
 	quest.20F9EF925DB1CE05.title: "&2Natural Altar"
 	quest.210542B036255FBF.quest_desc: [
@@ -2671,8 +2657,6 @@
 		"Beberapa &5Mesin&r juga bisa pakai &8Upgrade&r! Ini ada di pojok kanan atas GUI. \\n\\nDi sini kamu bisa lihat &8Upgrade&r apa yang bisa dipakai mesin itu. Pas dipasang, dia bakal kasih tahu berapa banyak yang bisa ditampung. &8Upgrade &eSpeed&r bisa dipasang banyak, sedangkan Muffling nggak perlu banyak-banyak!"
 	]
 	quest.21D8B88155648EA6.title: "&l&5Mesin"
-	quest.21EA29A8C7F950CE.quest_desc: ["&bDiamond&r andalannya &2Minecraft&r, dan upgrade Furnace juga kayaknya...\\n \\nIni kerja lebih cepat cuma butuh 80 Tick atau 4 Detik buat smelt item. Lebih cepat dari Blast Furnace! \\n \\nIni cuma bisa di-craft dari &eGold Furnace&r dan bisa di-craft jadi &3Crystal&r atau &aEmerald Furnace&r."]
-	quest.21EA29A8C7F950CE.title: "&bDiamond Furnace"
 	quest.21F3379C904BFD50.quest_desc: ["&6Resistive Heater&r juga bakal hasilkan &6Panas&r, tapi bukannya pakai bahan bakar tungku, dia pakai &aEnergi&r! \\n\\nDengan kasih dia &aEnergi&r, kita bisa pilih seberapa banyak &6Panas&r yang bakal dia buat. \\n\\nMakin banyak &6Panas&r yang dibuat, makin banyak &aEnergi&r yang dipakai! \\n\\nPanas maksimalnya sekitar 9,999,999 gitu."]
 	quest.21F3379C904BFD50.title: "&6Resistive Heater"
 	quest.21F4CFF171246537.quest_subtitle: "Tingkat: &b4"
@@ -2775,8 +2759,6 @@
 	quest.234DC1702333EB18.title: "Infinity Booster"
 	quest.235273F7C9A9B0D0.quest_subtitle: "3/5"
 	quest.235273F7C9A9B0D0.title: "Bagian Kanan Bawah &6&lATM Star&r"
-	quest.2354BC5330350DF6.quest_desc: ["Kalau &aEmerald&r bukan seleramu, &3Crystal Furnace&r mungkin yang kamu mau! \\n \\nKerja sama kayak &aEmerald Furnace&r di 40 Tick. \\n \\nDibuat dari &bDiamond Furnace&r dan bisa dibuat jadi &dObsidian Furnace&r. \\n \\n(Ga, kamu ga bisa liat Item yang lagi di-smelt di dalamnya, emang transparan aja)"]
-	quest.2354BC5330350DF6.title: "&3Crystal Furnace"
 	quest.235E3C386E8D36A3.quest_desc: [
 		"Di sinilah pemisahan antara &4Hellshelf&r dan &bSeashelf&r berakhir! \\n\\nPertama, kita perlu membuat &9Dormant Deepshelf&r. Bahannya cuma 6 &8Cracked Deepslate Tile&r dan 3 &7Book&r. \\n\\nLalu, kita butuh &a60 Eterna&r, &c40% Quanta&r, dan &540% Arcana&r. Kita bisa mendapatkannya dengan 12 &bCrystalline Seashelves&r atau 12 &4Glowing Hellshelves&r! \\n\\nAkhirnya, kita bisa melakukan &d&lInfuse&r pada &9Dormant Deepshelf&r kita menjadi &9Deepshelf&r biasa!"
 		"{image:atm:textures/questpics/apothic/enchant_deepshelf.png width:100 height:100 align:center}"
@@ -2888,8 +2870,6 @@
 	quest.24FDA15A7ACDF021.quest_desc: ["&5Unobtainium Armor&r tapi dengan buff untuk mantra dari mod &e&lIron's Spells&r!"]
 	quest.24FDA15A7ACDF021.quest_subtitle: "40"
 	quest.24FDA15A7ACDF021.title: "&5Unobtainium Mage Outfit"
-	quest.25080E3295B1DF01.quest_desc: ["&5Unobtainium Furnace&r smelt item lebih cepat dari Furnace manapun di pack ini!"]
-	quest.25080E3295B1DF01.title: "&5Unobtainium Furnace"
 	quest.251464B43353D4C6.quest_desc: ["Garden Cloche kesayangan kita! Ini adalah Pertanian otomatis, dan dengan Quest ini sederhana untuk digunakan! \\n\\nUntuk memulai, diperlukan &cEnergi &6Input&r dari Kiri, Kanan, atau Atas! \\n\\nKemudian memerlukan &9Air&r dari Port Belakang, (coba gunakan &9Wastafel&r). \\n\\nSelanjutnya, perlu Memasukkan Biji, Tanah Pertanian, dan Pupuk opsional dengan &eBarang &6Input&r di Bawah! \\n\\nDiperlukan Tanah Pertanian yang benar untuk Biji, bisa memeriksa ini semua dengan Klik Kanan Cloche untuk melihat GUI-nya! \\n\\nSetelah memiliki semua itu, akan dengan cepat tumbuh dan memanen Tanaman dan &6Mengeluarkan&r mereka di Depan Kubah. \\n\\nCatatan terakhir: akan menyimpan Biji dan Tanah Pertanian asli dan tidak akan menggunakannya, Tanah akan dibuat menjadi Tanah Pertanian, dan Pupuk adalah Belerang, Terak, Nitrat, dan Pupuk Industri."]
 	quest.25213DBA6E6CEDD2.quest_desc: [
 		"Lendir Shadowpulse adalah tingkat keempat dan terakhir dari lendir yang ditambahkan oleh JDT dan membutuhkan material Kota Kuno dan Warden untuk kerajinan."
@@ -2994,8 +2974,6 @@
 	quest.2747AEE1F7F97848.quest_desc: ["Potion bagus tapi lo gak benci mereka punya batas waktu? \\n\\nGak, diem dulu soal Infusion Pylon! \\n\\nPake &7Unit&r ini lo bakal lari lebih cepet dan lompat lebih tinggi! (Tapi lo masih gak jago main Basket). \\n\\nMakin banyak yang lo punya, makin cepet dan tinggi lo!"]
 	quest.2747AEE1F7F97848.quest_subtitle: "Celana"
 	quest.2747AEE1F7F97848.title: "&eLocomotive Boosting &7Unit"
-	quest.2748ACEAB96A5F60.quest_desc: ["Iron Furnace (Jangan bingung antara judul dengan &lIron Furnaces&r yang merupakan nama mod dan nama Item) kerja lebih cepat dari Normal dan Copper Furnace. Butuh 160 Tick buat kerja, atau 8 detik.\\n\\nIni bisa di-craft dari Furnace biasa atau &6Copper Furnace&r! Dan bisa dibuat jadi &7Silver Furnace&r atau &eGold Furnace&r."]
-	quest.2748ACEAB96A5F60.title: "&fIron Furnace"
 	quest.27512B0434531195.quest_desc: ["&c&lChemical Injection Chamber&r itu &5Mesin&r lain yang kerjanya gabungin &eItem &fsama &cChemical&r, tapi kali ini cuma 1 &eItem&r plus 1 &cChemical&r buat bikin 1 &eItem&r baru! \\n\\nKamu bisa dapat &bWater Vapor&r dari masukin &9Air&r ke &c&lRotary &bCondensator&r, terus suntikkan (&cInject&r) &bWater Vapor&r itu ke Dead Coral buat hidupin lagi. \\n\\nKamu bisa dapat &bOxygen&r dari &9&lElectrolytic Separator&r terus suntikkan &bOxygen&f itu ke &6Copper&r buat bikin karatan (Oxidize). \\n\\nDan yang paling penting, pakai &3Hydrogen Chloride&r ke Ore Block buat dapat Ore Shard buat pengolahan lanjut!"]
 	quest.27512B0434531195.title: "&c&lChemical Injection Chamber"
 	quest.275D97BF0CE9DCD4.quest_subtitle: "Tingkat: &b3"
@@ -3269,8 +3247,6 @@
 	quest.2ADA491A2485061C.title: "&aExperience"
 	quest.2AEA51044AD44BE8.quest_desc: ["&ePenampang&r akan menampung &eItem&r. Bisa menampung untuk diproses, diteruskan ke &eSelokan&r, atau bahkan sekadar dekorasi! \\n\\nKamu bisa pasang &eSelokan&r di dekat ujung &eSabuk&r untuk membawa &eItem&f dari &eSabuk&f ke &ePenampang&r. \\n\\n&ePenampang&r juga bisa diletakkan di bawah &6Mesin&r untuk memproses &eItem&r di dalamnya. "]
 	quest.2AEA51044AD44BE8.title: "&ePenampang"
-	quest.2AEBE3F28996A6ED.quest_desc: ["Dengan metal baru, bisa upgrade Furnace menggunakan mod &aIron Furnaces&r!\\n\\nIron Furnaces (Furnace dari mod itu sendiri, bukan hanya versi Iron) memungkinkan menambahkan &aAugment&r untuk upgrade kecepatan Furnace, mengubah fungsinya, dan banyak lagi!\\n\\nFurnace ini membuat otomasi lebih mudah dengan memungkinkan auto-pull atau push dari samping menggunakan config di sebelah kiri interface."]
-	quest.2AEBE3F28996A6ED.title: "&aUpgrade Furnace&r!"
 	quest.2AEC294578952BFD.quest_subtitle: "Lapis + Skeletal"
 	quest.2AEC294578952BFD.title: "Dye Bee"
 	quest.2AECDD9E2DEA708C.quest_subtitle: "Tingkat: &a2"
@@ -3510,8 +3486,6 @@
 	quest.2E74B5149D4BD0A0.title: "Basic Energy Relay Crystal"
 	quest.2E7D6A54B361B727.quest_desc: ["Dengan 2 &8Bulu Stymphalian&r (dan Stick) kita bisa Craft &8Belati Stymphalian&r! \\n\\nDamage-nya cuma sebanyak Pedang Besi tapi Attack Speed-nya jauh lebih cepat. \\n\\nHampir dua kali lebih cepat dari Pedang normal, dan tiga kali lebih cepat dari Kapak!"]
 	quest.2E7D6A54B361B727.title: "&8Belati Stymphalian"
-	quest.2E85D6E2CFCC356E.quest_desc: ["&3Vibranium Furnace&r lebih bagus dari &6Allthemodium Furnace&r!"]
-	quest.2E85D6E2CFCC356E.title: "&3Vibranium Furnace"
 	quest.2E88CCBC7B97A1F0.quest_desc: ["Andai aja portal gede di Ancient City bisa ngelakuin sesuatu! Oh tunggu sama &9&lDeeper and Darker&r bisa! \\n\\nKamu cuma butuh..."]
 	quest.2E88CCBC7B97A1F0.title: "&9&lDeeper and Darker"
 	quest.2E89A03BA809634E.quest_desc: ["Ini hanya bisa Diperdagangkan dengan Gunsmith. \\n\\nProyektil Khusus adalah yang melakukan hal unik! \\n\\nHoming, Explosive, dan Flares perlu dibuat dengan &9Cetak Biru&r ini."]
@@ -3550,12 +3524,6 @@
 	quest.2EDE91023F7924FB.quest_desc: ["Letakkan Teleport Pad di &d&lThe End&r untuk pergi ke &5&lThe Beyond&r."]
 	quest.2EDE91023F7924FB.title: "&d&lThe End"
 	quest.2EE4E88FC814AFA4.quest_subtitle: "Tingkat: &91"
-	quest.2EE8FCB63A338BC4.quest_desc: [
-		"&zRainbow Furnace&r butuh literally semua Furnace lain buat Craft. 8 &zRainbow Plating&r dan 1 &zRainbow Core&r kasih kita Furnace terbaik yang bisa kita bayangkan!"
-		""
-		"Iya emang butuh 20 Tick buat smelt atau 1 Detik buat smelt, tapi ini ga smelt 1 item. Berapa item? Berapa jumlah item dalam satu stack?"
-	]
-	quest.2EE8FCB63A338BC4.title: "&zRainbow Furnace"
 	quest.2EF0C033C540A7B1.title: "Pengolahan Ruby"
 	quest.2F0D6267569F740B.quest_desc: ["Material Umum (Common) setingkat lebih tinggi dan lebih jarang dibanding Abundant. Ini biasanya berupa Ingot dan drop mob yang lebih langka seperti Ender Pearl atau Kulit Kelinci. \\n\\nSekali lagi, kamu bisa melihat daftar lengkapnya di bagian Tag."]
 	quest.2F0D6267569F740B.title: "Material Umum"
@@ -3787,14 +3755,6 @@
 	quest.32C3E14578D48E6C.quest_subtitle: "Pipa Tekanan Upgrade"
 	quest.32C45C6C811FB5F9.quest_desc: ["Ternyata &dPixie&r suka Kue. Kalo kamu kasih ke mereka dengan Drop tepat di mereka, mereka bakal jadi Teman kamu! \\n\\nPas mereka jadi Teman kamu, mereka bakal Ikutin kamu, kecuali disuruh Duduk dan diam. \\n\\nIni saat Warna mereka jadi penting, karena setiap Warna bakal kasih Efek berbeda ke kamu pas deket dan berteman! \\n\\n&bBiru&r: kasih Speed. \\n\\n&dPink&r: kasih Strength. \\n\\n&eKuning&r: kasih Haste. \\n\\n&aHijau&r: kasih Luck. \\n\\n&5Ungu&r: kasih Jump Boost."]
 	quest.32C45C6C811FB5F9.title: "Berteman sama &dPixie"
-	quest.32C7D8AE859BF89E.quest_desc: [
-		"Mungkin &dObsidian&r tapi tenang aja ga perlu &bDiamond Pickaxe&r buat ambilnya, cuma buat craft-nya."
-		""
-		"Kerja tiap 20 Tick atau tiap Detik. Iya bukan Detik-Detik tapi Detik aja."
-		""
-		"Bisa di-craft dari &3Crystal Furnace&r atau &aEmerald Furnace&r, dan bisa di-craft jadi &5Netherite Furnace&r!"
-	]
-	quest.32C7D8AE859BF89E.title: "&dObsidian Furnace"
 	quest.32D2CE292E088939.title: "&cFire&r Upgrade Orb"
 	quest.32D585D9F73CD9FD.quest_desc: ["&#EDDF55Electric Blast Furnace&r akan memungkinkanmu membakar beberapa sumber daya yang berbeda. Resep-resepnya membutuhkan &#B8ED55coil spesifik&r untuk digunakan di dalam strukturnya."]
 	quest.32E52AD6EF194A60.quest_desc: ["Expulsion Pylon berfungsi untuk menjaga agar orang lain tidak sembarangan masuk ke wilayahmu. \\n\\nSaat diletakkan, ia akan mengusir pemain mana pun yang tidak terdaftar di whitelist dari area Chunk di sekitarnya. \\n\\nJumlah Chunk bisa diatur melalui GUI di pojok kiri atas, mulai dari 1x1, 3x3, hingga 5x5 Chunk. \\n\\nDan tidak, alat ini tidak bisa dipasang terlalu dekat dengan titik Spawn. Kami tahu apa yang kalian para troll inginkan dan kami tidak akan memberikannya! \\n\\nUntuk memasukkan pemain ke Whitelist, cek Quest Player Filter!"]
@@ -3838,8 +3798,6 @@
 		"{image:atm:textures/questpics/logistics/pipez_fluid.png width:200 height:50 align:center}"
 	]
 	quest.33433A443B65D252.title: "&bFluid Pipez"
-	quest.33436ED0D9F128BD.quest_desc: ["&4Augment&r: Smoking ngubah Iron Furnace-mu jadi Iron Smoker. Sekarang cuma bakal smoke item Makanan tapi dua kali lebih cepat! Kayak &4Augment&r: Blasting yang satu ini juga nge-stack sama upgrade lain!"]
-	quest.33436ED0D9F128BD.title: "&4Augment&r: Smoking"
 	quest.3347CB6478F486C6.quest_subtitle: "Cell Workbench Kemana-mana"
 	quest.33532408B21A5378.quest_desc: ["Pitiful Generator menghasilkan sedikit FE menggunakan fuel yang bisa dibakar seperti Coal."]
 	quest.33682F4B44950123.quest_desc: ["Untuk memperdalam pengetahuan tentang mantra, kita butuh jenis kayu ajaib tertentu! \\n\\nPohon Archwood dapat ditemukan di Overworld."]
@@ -4326,8 +4284,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_knight.png width:100 height:150 align:center}"
 	]
 	quest.395A33977B18B9AD.title: "&5&lAncient Knight"
-	quest.39605F1FEB1A5A1C.quest_desc: ["Quest ini dibuat oleh &6AllTheMods Staff&r, atau &2Community contributor&r untuk dipakai di AllTheMods Modpack. \\n\\nKarena semua pack &6AllTheMods&r dilisensikan dengan &eAll Rights Reserved&r, Quest ini ga boleh dipakai di pack publik manapun yang ga dirilis oleh &6AllTheMods Team&r tanpa izin eksplisit. \\n\\nQuest ini sengaja disembunyikan, kalau kamu lihat ini, berarti kamu lagi di editing mode."]
-	quest.39605F1FEB1A5A1C.title: "AllRightsReserved"
 	quest.39647A2473F6F7D7.quest_desc: [
 		"Langkah kita selanjutnya adalah mencoba &6Ritual Infusi&r. Ritual ini digunakan untuk menyuntikkan sihir setan ke dalam sebuah item."
 		""
@@ -4405,8 +4361,6 @@
 		"Memberikan Elytra kepada pemain, perlu dicatat Elytra yang diberikan oleh upgrade ini dipengaruhi oleh upgrade Kecepatan Jalan dan Kecepatan Lari."
 	]
 	quest.3A4A8EAA3022C7BA.quest_desc: ["Kincir Air adalah salah satu Mesin yang bisa kita gunakan untuk Dinamo Kinetik. \\n\\nIni jauh lebih kompak tetapi juga mahal, dibandingkan dengan Kincir Angin. \\n\\nUntuk menggunakannya, diperlukan &9Air&r mengalir di atas Kincir Air. Semakin banyak &9Air&r di sekitarnya, semakin cepat! Pastikan &9Air&r tidak mengalir di 2 arah berbeda! \\n\\nLebih kompak berarti kita bisa menempatkan 3 Kincir Air pada 1 Dinamo Kinetik untuk mendapatkan lebih banyak Energi."]
-	quest.3A4C17878FC8315B.quest_desc: ["&6Allthemodium Furnace&r hampir sama kayak Netherite Furnace. Kamu butuh ini buat craft &3Vibranium Furnace&r."]
-	quest.3A4C17878FC8315B.title: "&6Allthemodium Furnace"
 	quest.3A4C62865C7CC862.quest_desc: ["&bTangki Cairan&r bisa menampung &bCairan&r. Seperti Peti, tapi untuk &9Air&r dan sejenisnya! \\n\\nKamu hanya bisa memasukkan &bCairan&r dengan Ember, tapi dengan &bPipa&r kamu bisa memasukkan dan mengeluarkan &bCairan&r dari mereka. \\n\\nSetiap &bTangki Cairan&r bisa menampung 8 Ember atau 8000mB &bCairan&r. Tapi angka itu akan bertambah saat digabungkan! \\n\\nYa, kamu dengar benar! Kita bisa menaruh beberapa &bTangki Cairan&r bersebelahan untuk menggabungkan Inventaris. Bisa ditumpuk vertikal hingga 32, atau dibuat 2x2 maupun 3x3."]
 	quest.3A4C62865C7CC862.title: "&bTangki Cairan"
 	quest.3A79E24283523E58.quest_subtitle: "Spruce + Birch"
@@ -5048,8 +5002,6 @@
 	quest.41FD145B911BD625.title: "Iesnium Bee"
 	quest.420CB9502DF8E1BC.quest_desc: ["&b&lIce Spider&r. \\n\\nIni adalah Musuh dengan 50 &4Heart&r dan 20 Armor Point. \\n\\nJika kamu mendekat mereka akan Menggigitmu atau Memukulmu dengan salah satu dari banyak Lengan mereka! \\nJika kamu menjauh mereka akan Menembak semacam &bkepompong Es&r? Sepertinya? Apa pun itu, ini memberikan Damage padamu dan &bMembekukan&r mu di tempat. Atau mereka mungkin mengirim barisan &bBatu Es&r ke arahmu dari tanah untuk memberikan Damage. \\n\\nSaat Mati mereka akan Menjatuhkan String, &5Arcane Essence&r, dan kadang-kadang &bIcy Fang&r."]
 	quest.420CB9502DF8E1BC.title: "&b&lIce Spider"
-	quest.420FE84DEE12CCE0.quest_desc: ["&eGold Furnace&r lebih bagus dari yang Iron dengan Cooktime 120 Tick.\\n\\nBisa di-craft dari &7Silver&r atau Iron Furnace dan di-craft jadi yang &bDiamond&r!"]
-	quest.420FE84DEE12CCE0.title: "&eGolden Furnace"
 	quest.4211F29561F21643.quest_desc: ["Cara kerja &9&lTurbine&r adalah dengan ngambil Steam lewat &9Port&r dan Steam itu bakal gerakin &9Blade&r di &9Rotor&r. \\n\\nOh tunggu gue harusnya jelasin dulu cara bikin bagian dalam &9&lTurbine&r! \\n\\n&9Rotor&r bakal ditaro dari lantai ke atas di tengah persis &9&lTurbine&r. Tiap &9Rotor&r bisa nyimpen 2 &9Blade&r. \\n\\nMakin banyak &9Blade &fdan &9Rotor&r makin lebar. Kita gak bisa pake Base 5x5 dengan bagian dalam yang lebih gede. \\n\\nDi atas &9Rotor&r paling tinggi kita taro &9Rotational Complex&r. Percaya deh ini penting!"]
 	quest.4211F29561F21643.title: "Bagian yang bergerak"
 	quest.421851D4D39910DB.quest_desc: ["Mempengaruhi kemungkinan lebah kehilangan sengatnya saat menyerang. Ada 4 tingkat: &aWeak&r, &9Normal&r, &dMedium&r, &cStrong&r. Kita mengincar &cStrong&r. Lebah tertentu seperti Draconic dan Obsidian secara alami memiliki daya tahan tinggi, sehingga mereka tidak mati setelah menyengat."]
@@ -5424,9 +5376,6 @@
 		"- Tidak Menginjak Tanaman"
 		"- Pertumbuhan Tanaman Dipercepat I"
 	]
-	quest.47750F3CB020104C.quest_desc: ["&lGenerator's Galore&r dan &lIron Furnaces&r adalah dua mod yang beda tapi juga mirip. Keduanya dimulai dengan Furnace legendaris!"]
-	quest.47750F3CB020104C.quest_subtitle: "Semuanya dimulai dari sini"
-	quest.47750F3CB020104C.title: "The Furnace"
 	quest.47764EFC822E462A.quest_desc: ["Blok ini produksi susu seiring waktu, dan aktifkan resep susu untuk multi-block kitchen.\\n\\nUntuk dapetin sapi di jar, taruh jar di lubang. Pancing sapi untuk jatuh di lubang di atas jar, lalu jatuhkan anvil ke atasnya.\\n\\nGak tau kaca ini dibuat dari apa, tapi lebih kuat dari hubungan gue dengan Ayam."]
 	quest.47764EFC822E462A.quest_subtitle: "Kekuatan Perah Fenomenal....Ruang hidup super kecil"
 	quest.47764EFC822E462A.title: "Sapi di Jar"
@@ -5581,8 +5530,6 @@
 	quest.49DC0BD7DC1B893C.title: "The Abyss"
 	quest.49EDAA2F57D3BF1D.quest_desc: ["Quest ini ditulis oleh &6Staf AllTheMods&r, atau &2Kontributor Komunitas&r untuk digunakan dalam Modpack AllTheMods. \\n\\nKarena semua pack &6AllTheMods&r dilisensikan di bawah &eAll Rights Reserved&r, quest ini tidak diperbolehkan untuk digunakan dalam pack publik mana pun yang tidak dirilis oleh &6Tim AllTheMods&r tanpa izin eksplisit. \\n\\nQuest ini sengaja disembunyikan; jika kamu melihat ini, kamu sedang dalam mode pengeditan."]
 	quest.49EF8A4346AEF582.quest_desc: ["Menjatuhkan Bara Gerhana ke dalam Bahan Bakar Apikegelapan akan membuat Bahan Bakar Bara Gerhana Mentah. Melakukan Penyebaran Lendir dengan lendir Tingkat Empat akan mengubah Bahan Bakar Bara Gerhana Mentah menjadi Bahan Bakar Bara Gerhana."]
-	quest.49F08DE190AAD0D8.quest_desc: ["&3Augment&r: Factory bikin Furnace-mu lebih mirip Smelting Factory dari Mekanism. Daripada pakai Fuel sekarang bakal pakai Energi! Pipe-in Energi dan bakal mulai Smelting."]
-	quest.49F08DE190AAD0D8.title: "&3Augment&r: Factory"
 	quest.49FDD8666356A3E7.quest_desc: ["Kita bisa pake antara atau keduanya &2Blastproof Casing&r atau 256M Portable Item Cell buat Craft &3&lImprobable Probability Device&r. \\n\\nTunggu gue bilang antara atau keduanya? \\n\\nIya gue bilang! Kita bisa pake 2 &2Blastproof Casing&r atau 2 256M Portable Item Cell atau satu dari masing-masing."]
 	quest.49FDD8666356A3E7.title: "Antara atau &2Blastproof Casing&f dan 256M Portable Item Cell"
 	quest.4A01C5F5DCF32C19.quest_desc: ["&3Soul Elytra&r bekerja seperti &8Elytra&r normal, cuma sekarang dengan lebih banyak Durability dan Armor Points! \\n\\nMereka tidak bisa diperbaiki dengan &7Phantom Membranes&r seperti &8Elytras&r normal... tapi Enchantment masih bisa memperbaikinya! \\n\\nUntuk Craft-nya kamu butuh &8Elytra&r, 4 &3Sculk Bones&r yang drop dari &3Shattered&r, 2 &3Soul Dust&r yang drop dari &3Sculk Snappers &fatau &3Sculk Leeches&r, dan &3Soul Crystal&r yang drop dari &3&lStalker&r."]
@@ -6345,8 +6292,6 @@
 	quest.537B39B42C7D21ED.title: "Batu &l&aOh The Biomes We've Gone&r"
 	quest.53829B3E51936ACD.quest_desc: ["Pegang &bDiamond Sword&r di off hand dan &7Scroll of Strengthening&r di main hand lalu tahan Right Click."]
 	quest.53829B3E51936ACD.title: "Strong Sword"
-	quest.538821E23E39BE97.quest_desc: ["&2Augment&r: Fuel Efficiency buat kalian semua yang cinta Bumi, peluk Pohon, fans Captain Planet, Hippies. Furnace consume setengah jumlah Fuel dengan cost setengah waktu. Coal ga akan Smelt 8 item tapi 16!"]
-	quest.538821E23E39BE97.title: "&2Augment&r: Fuel Efficiency"
 	quest.5391385A75535EC8.quest_desc: ["&2Nature Armor&r dari mod &e&lIron's Spells&r!"]
 	quest.5391385A75535EC8.quest_subtitle: "20"
 	quest.5391385A75535EC8.title: "&2Plagued Outfit"
@@ -6488,8 +6433,6 @@
 	quest.552CA2ABE659A507.quest_desc: ["&cLava&r masuk. Energi keluar."]
 	quest.552CA2ABE659A507.title: "&cMagmatic Generator"
 	quest.552F0B9B00F4F914.quest_desc: ["Quest ini ditulis oleh staf &6AllTheMods&r, atau &2Kontributor Komunitas&r untuk digunakan dalam Modpack AllTheMods. \\n\\nKarena semua pack &6AllTheMods&r dilisensikan di bawah &eAll Rights Reserved&r, quest ini tidak diperbolehkan digunakan dalam pack publik mana pun yang tidak dirilis oleh &6Tim AllTheMods&r tanpa izin eksplisit. \\n\\nQuest ini sengaja disembunyikan; jika kamu melihat ini, kamu sedang dalam mode pengeditan."]
-	quest.553220A2CD7CAFE4.quest_desc: ["Pas Natal semua Chest kelihatan kayak Hadiah... tapi Furnace aja yang menonjol! Sekarang bisa diubah pakai Wrapping Paper! Kamu bisa Right Click ke &lIron Furnace&r manapun dan bakal siap buat musim liburan! Dan setelah musimnya lewat kamu bisa Shift Right Click buat unwrap!"]
-	quest.553220A2CD7CAFE4.quest_subtitle: "Dibungkus rapi"
 	quest.553ADA7040B652CD.quest_desc: ["&4&lBor Pertambangan&r, &2&lGergaji&r, dan &b&lPelempar Kimia&r biasanya menampung 1.000mB atau 1 Ember &bCairan&r. \\n\\nBiasanya tidak berarti selalu! Dengan Tangki Besar sekarang bisa menampung 2.000mB atau 2 Ember. \\n\\nKedengarannya tidak banyak tetapi percaya itu banyak."]
 	quest.553C44F85E508DE3.quest_desc: ["Yang satu ini unik karena tidak digunakan untuk 1 Router saja, tapi untuk banyak Router sekaligus. \\n\\nJika ingin banyak Router bekerja di waktu yang bersamaan (sinkron), masing-masing butuh Sync Upgrade. \\n\\nHarus diselaraskan di GUI-nya sendiri."]
 	quest.554F47A0AF7506EC.quest_subtitle: "59,049 End Stone"
@@ -7365,8 +7308,6 @@
 	quest.617C6D6C35B4917D.title: "&dPixie"
 	quest.618411DCC5C1A13C.quest_subtitle: "Berikan debu Plutonium ke Radioactive Bee"
 	quest.618411DCC5C1A13C.title: "Uranite Bee"
-	quest.61847F47CCA225D9.quest_desc: ["Ikutin pola yang sama, yang ini smelt di 140 Tick atau 7 Detik.\\n\\nBisa di-craft dari &6Copper&r atau Iron Furnace dan bisa dipake buat craft &eGold Furnace&r."]
-	quest.61847F47CCA225D9.title: "Silver Furnace"
 	quest.6187837A51BA09DC.quest_desc: ["&cCitadel&r adalah Struktur terbesar yang diberikan &lIron's Spells&r kepada kita. Ini hampir seluruhnya terbuat dari &0Blackstone&r. \\n\\nIni punya Tembok dan Menara besar yang mengelilingi dan menghubungkan ke bangunan utama. Ini punya &5Ancient Knight&r Spawner dan Barrel Loot. \\n\\nBangunan utama punya Library/Research Room di lantai pertama. Yang satu ini punya miliaran Buku serta Chest dan lebih banyak &5Ancient Knight&r! \\n\\nLantai di atas akan punya Citadel Vault serta &5Cursed Armor Stand&r. Hati-hati mencoba mengambil Loot mereka, mereka mungkin akan membela properti mereka! \\n\\nLantai paling atas adalah arena..."]
 	quest.6187837A51BA09DC.title: "&cCitadel"
 	quest.618F1434757C8E69.quest_desc: ["&lGenerator's Galore&r nambahin Generator yang simpel banget. Yang paling basic kerjanya kayak Furnace dengan &3Augment&r: Generator. Bakal ambil Fuel dan bikin jadi Energi! \\n \\nIya kamu harus mulai dari &6Copper Generator&r."]
@@ -7634,14 +7575,6 @@
 	quest.661114AFCBBD5F28.title: "&aKuburan"
 	quest.6616A62426ED4D15.quest_desc: ["Injector perlu di sisi berbeda dari semua Stabilizer dan harus berbagi Axis yang sama dengan Core. Di sinilah OP perlu dipompa masuk! Untuk activate dan membuat OP Energy Saturation perlu dinaikkan sedikit. Energy Saturation adalah Energy yang disimpan dan segera dibuat Energy."]
 	quest.6616A62426ED4D15.title: "Reactor Energy Injector"
-	quest.661C072E48F8D41F.quest_desc: [
-		"&6Copper&r salah satu atau bahkan Ore paling umum yang bisa kamu temuin, jadi kenapa ga pakai banyak &6Copper&r sisa buat upgrade furnace kamu!"
-		""
-		"Furnace biasa butuh 200 Tick buat smelt 1 Item, (20 Tick = 1 Detik) sementara &6Copper Furnace&r butuh 180 Tick."
-		""
-		"Bisa di-craft jadi &7Silver&r atau &fIron Furnace&r."
-	]
-	quest.661C072E48F8D41F.title: "&6Copper Furnace"
 	quest.662DD269B027B6C8.quest_desc: ["Tidak bisa mengisi &c&lRansel Akumulator&r secara nirkabel... tetapi bisa mengisinya &ckabel&r! \\n\\nCukup pasang Antena Pengisian ke &c&lRansel Akumulator&r dan berjalan ke &cKabel&r apa pun yang mentransportasi &cEnergi&r dan sebagian akan datang ke &c&lRansel&r."]
 	quest.66324D7D0C51AEAC.quest_desc: ["Upgrade Base digunakan untuk men-craft berbagai jenis Upgrade di mod Productive Bees."]
 	quest.6647A9652EFDDCDF.quest_desc: ["Untuk mendinginkan &#ADF0EEHot Stainless Steel Ingot&r, cukup masukkan ke dalam &#56E3DFVacuum Freezer&r untuk mengubahnya menjadi &#ADF0EEStainless Steel Ingot&r yang siap pakai."]
@@ -7848,8 +7781,6 @@
 	quest.6852BEFDD4DE4E4B.quest_desc: ["&9Soul-Touched Deepshelf&r adalah upgrade dari &9Deepshelf&r. \\n\\nRak ini dibuat dengan sebuah &bSoul Lantern&r dan 3 &3Sculk Block&r. Kamu butuh &5Silk Touch&r untuk mengambil &3Sculk Block&r. \\n\\nLalu, kita bisa men-craft versi &9Soul-Touched&r ini. Rak ini memberikan &cQuanta&r jauh lebih banyak yaitu sebesar &c15%&r! \\n\\nIa juga meningkatkan batas maksimal &aEterna&r menjadi &a75&r."]
 	quest.6852BEFDD4DE4E4B.title: "&9Soul-Touched Deepshelf"
 	quest.685C4A646E092A82.title: "&6Armor Awakened Supremium"
-	quest.686B25F2E9D8CC97.quest_desc: ["Pas nulis ini udah akhir Juli jadi masih sekitar 3 bulan lagi sampe Halloween. Tapi ga pernah terlalu awal buat mulai Spooky! Kayak Spirit Halloween kita bisa Spooky 3 bulan sebelum dimulai. Kali ini dengan Right Click Furnace pakai Spook-alator! Pas udah waktunya bersiap buat Thanksgiving Shift Right Click buat Un-Spook-Alate!"]
-	quest.686B25F2E9D8CC97.quest_subtitle: "\"This is Halloween\""
 	quest.686EB173C94301C0.quest_desc: ["&bIce Armor&r dari mod &e&lIron's Spells&r!"]
 	quest.686EB173C94301C0.quest_subtitle: "20"
 	quest.686EB173C94301C0.title: "&bCryomancer Outfit"
@@ -7973,8 +7904,6 @@
 	quest.6A1145678E80FB8E.title: "&bEnchantment Generator"
 	quest.6A1174845810C7A1.quest_desc: ["&7&lModification Station&r adalah cara kita masukin &7Module Unit&r ke Tool sama Armor. \\n\\nButuh &aEnergi&r buat operasi, karena tentu saja. \\n\\nPas lo Klik Kanan &7&lModification Station&r (yang powered) bakal buka GUI-nya. Di sini kita bisa liat seluruh Inventory termasuk Armor sama Offhand. Kita juga punya Layar sama 2 Slot tambahan. \\n\\n2 Slot tambahan adalah tempat &7Module Unit&r (Slot Kiri) sama Armor atau Tool yang mau ditambahin &7Module Unit&r (Slot Kanan). \\n\\nBegitu keduanya ditambahin ke Slot, otomatis bakal taro &7Module Unit&r ke &eItem&r. Kalo mereka tetep di Slot, kita bisa liat &7Module Unit&r yang di-install di &eItem&r di Layar. \\n\\nKalo lo mau keluarin &7Module Unit&r, klik di Layar, terus pencet tombol Remove. \\n\\nPas kita punya &7Module Unit&r yang di-install kita bisa pencet (\\\\) buat munculin Config mereka. Di sini kita bisa Enable atau Disable, dan lebih! "]
 	quest.6A1174845810C7A1.title: "&l&7Modification Station"
-	quest.6A12188E50EAEB78.quest_desc: ["&zRainbow Furnace&r bakal smelt satu stack Item sekaligus! \\n\\nBuat craft kamu butuh &zRainbow Core&r yang butuh 2 &cNetherite Furnace&r dan semua warna &zpelangi&r dalam Glass! \\n\\nTerus, kamu butuh &zRainbow Plating&r yang kamu dapetin dari gabungin hampir semua Furnace lain di mod. Kamu butuh 2 dari mereka buat craft &3&lImprobable Probability Device&r."]
-	quest.6A12188E50EAEB78.title: "2 &zRainbow Furnace"
 	quest.6A18B971C3DB83AE.quest_subtitle: "Tingkat: &63"
 	quest.6A1C0B17B22CE50F.quest_desc: ["&9Amulet of Mana Boost&r memberikan peningkatan pada mana maksimal. \\n\\n&6Amulet of Mana Regen&r memberikan peningkatan pada regenerasi mana kamu."]
 	quest.6A1C0B17B22CE50F.title: "Amulet"
@@ -8502,8 +8431,6 @@
 	quest.711826BBCA832EE2.title: "&8Cetakan (Casts)"
 	quest.7119F8C352D057BC.quest_desc: ["Sekarang kita masuk ke bagian yang seru! Item Langka (Rare) bahkan mencakup sampai ke Elytra! Ya, aku juga merasa itu lebih dari sekadar 'Rare', tapi bukan aku yang membuat kategorinya."]
 	quest.7119F8C352D057BC.title: "Material Langka"
-	quest.711DDD55CEC439E5.quest_desc: ["&aEmerald Furnace&r, kira-kira Villager mau trade buat ini ga ya? \\n \\nKerja di 40 Tick atau cuma 2 Detik buat smelt! Kedip mata bisa kelewat. \\n \\nDi-craft dari &bDiamond Furnace&r dan bisa dibuat jadi &dObsidian Furnace&r."]
-	quest.711DDD55CEC439E5.title: "&aEmerald Furnace"
 	quest.712EB19B26D405DD.quest_subtitle: "Tingkat: &e1"
 	quest.713006AB89E43C6D.quest_desc: [
 		"Di puncak tertinggi &9Acropolis&r yang masif adalah tempat &9&lScylla&r muncul. Sama seperti &d&lEnder Guardian&r, kamu hanya perlu berada di dekat sini untuk memunculkannya. \\n\\nIa adalah salah satu bos terkecil di mod &4&lCataclysm&r, tingginya hanya sekitar 3 blok. Saat ini ia punya 390 &4HP&r dan 12 Poin Armor. Tenang, ia akan segera diperkuat (Buff)! \\n\\nJangan biarkan ukuran atau statistik awalnya membuatmu meremehkannya, ia punya variasi serangan terbanyak di antara semua bos di sini. \\n\\nIa bisa menggunakan jangkarnya, &9Ceraunus&r, untuk menarikmu dari jauh, atau sekadar mengayunkannya untuk damage besar! \\n\\nIa bisa melemparkan &9Tombak Petir&r dari punggungnya atau dari awan. Bahkan melompat tinggi ke udara lalu turun menghujamkan &9Sambaran Petir&r di area hantamannya. \\n\\nBahkan belum selesai! Ia punya kendali atas &9Air&r yang memungkinkannya mengirim &9Gelombang&r atau memanggil &9Ular Air&r untuk menggigitmu! \\n\\nSaat dikalahkan, ia akan menjatuhkan perlengkapan Bos biasa, serta &9Lacrima&r dan &9Essence of the Storm&r."
@@ -8747,8 +8674,6 @@
 	quest.73FC51144FC2DA52.quest_desc: ["Dengan &7Glove&r ini, kamu bakal nyolong darah/nyawa dari setiap musuh yang kamu pukul!\\n\\nOh iya maaf lupa... bleh bleh blehhh! (suara vampir)."]
 	quest.73FC51144FC2DA52.quest_subtitle: "Tangan"
 	quest.73FC51144FC2DA52.title: "&7Vampiric Glove&r"
-	quest.73FF01D830A669AA.quest_desc: ["&4Augment&r: Blasting ngubah Iron Furnace-mu jadi Iron Blast Furnace! Sekarang cuma bakal smelt Ore tapi dengan kecepatan dua kali lipat! Iya ini nge-stack dengan efek Augment lain dan Tier Furnace yang beda."]
-	quest.73FF01D830A669AA.title: "&4Augment&r: Blasting"
 	quest.74015945716FD10A.quest_desc: ["&3Omnidirectional Hopper&r dapat mengambil item dari sisi mana pun, plus bisa di-upgrade agar jauh lebih cepat dari Hopper biasa! Bagus digunakan saat Pipa tidak terlalu dibutuhkan."]
 	quest.74015945716FD10A.quest_subtitle: "Hopper yang bisa dikonfigurasi"
 	quest.7408CCF998D9CD37.quest_desc: ["&eSpell Book&r yang bisa di-Craft... ya tidak mudah di-craft. \\n\\nTersulit untuk didapat adalah Ruined Book, yang bisa kamu temukan di Chest &9Ancient City&r. &4Blood Vial&r bisa didapat dari menaruh Mob (atau bahkan dirimu sendiri) ke Cauldron di atas Campfire atau Alchemical Cauldron. &5Bottle O' Lightning&r datang dari menggunakan Bottle pada Charged Creeper. \\n\\nSetelah kamu melakukan semua itu kamu bisa craft Ancient Codex. 12 &3Spell&r Slot-nya sangat membantu!"]
@@ -8818,8 +8743,6 @@
 	quest.7503823ACDDB0491.title: "&2Lucky Scarf&r"
 	quest.750B6316267CF574.quest_desc: ["Waktu Hive kamu kosong dan gelap kamu mungkin nemuin pengunjung Lebah kecil, Skeletal Bee. \\n\\nKamu bisa kasih makan pengunjung baru kamu &8Wither Rose&r buat bikin mereka jadi &8Withered Bee&r. "]
 	quest.750B6316267CF574.title: "&8Withered Comb Block"
-	quest.752DD0BF36B70D88.quest_desc: ["Furnace gak cukup cepat di &2&lMinecraft&r biasa, jadi gimana kamu pikir mereka bakal fair di Modded!?\\n\\nUntungnya &7&lIron Furnaces&r bantu percepat banyak banget! \\n\\nIni juga punya Quest page cuma sekamar sama &c&lGenerator Galore&r."]
-	quest.752DD0BF36B70D88.title: "&7&lIron Furnaces"
 	quest.753B3EF7CC94A6DD.quest_desc: ["Ini drop unik dari &aPlayer&r, termasuk kalau kamu mati!\\n\\nKamu &obisa&r dapet ini dengan mati berulang kali, atau dengan ikutan PvP."]
 	quest.754500BB7FD8C413.quest_subtitle: "Tingkat: &b4"
 	quest.754B8F1FBCD983C5.quest_desc: ["&eStock Ticker&r bisa diatur ke &eJaringan&r dengan Klik Kanan &eStock Link&f menggunakan &eStock Ticker&r di tangan. \\n\\nKemudian, letakkan &eStock Ticker&r dan beri &eStock Keeper&r dengan menaruh &cPembakar Blaze&r atau Mob di Kursi di dekatnya. \\n\\nKamu akan tahu mereka adalah &eStock Keeper&r dari Pelindung kepala &aHijau&r khas mereka. Kini kita bisa Klik Kanan &eStock Keeper&r untuk melihat dan memesan &eItem&r dari &eJaringan&r kita. \\n\\nKetika kamu memesan &eItem&r, mereka akan dimasukkan ke &ePaket&f dari &ePackager&f di bawah &eStock Link&r."]
@@ -8838,8 +8761,6 @@
 	quest.756628F4B7F79446.title: "&cAmaramber&r"
 	quest.7574A782DCFB87CE.quest_desc: ["Kivi bisa digunakan untuk beberapa hal, terutama dekorasi dan mesin.\\n\\nKamu butuh Kivi untuk Machine Frame dan mesin XyCraft lainnya. Kivi juga bisa digunakan bersama Xychorium Gem di Stonecutter untuk membuat blok dekoratif."]
 	quest.7574A782DCFB87CE.title: "&l&7Kivi"
-	quest.757B14D08A9A03C4.quest_desc: [" Kayak kebanyakan mesin Modded, Iron Furnace punya Configuration. Config bisa ditemuin dengan klik Kiri Atas. Bakal ada Input, Output, dan aktivasi Redstone. Aktivasi Redstone ngubah kapan Furnace bakal smelt. Tombol atas nentuin apakah auto Input atau Output, yang berarti bakal otomatis pindah ke dan dari Inventory yang terkoneksi. Kotak-kotaknya adalah tiap sisi Furnace dan nentuin apakah Input, Output, keduanya, Input Fuel, atau ga ngapa-ngapain. Ini penting buat Item yang di-Pipe masuk atau keluar. Furnace Settings Linker bakal copy semua setting ini ke Furnace lain!"]
-	quest.757B14D08A9A03C4.title: "Configuration"
 	quest.7580037DB8ADEB3C.quest_desc: ["Meong meong aku Sapi..."]
 	quest.7580037DB8ADEB3C.quest_subtitle: "Tingkat: &a2"
 	quest.75B14A09FE39EDDA.quest_desc: ["Sukamu &aKontraption&r bergerak hanya dalam garis lurus? Kalau begitu, &aGerbong Gantry&r cocok untukmu! \\n\\nLetakkan &aPoros Gantry&r di jalur yang kamu inginkan untuk &aKontraption&r bergerak dan beri &dTenaga Rotasi&r. \\n\\nKemudian, letakkan &aGerbong Gantry&r di atas &aGantry&f dan &aPoros&r — ia akan bergerak mengikutinya. \\n\\nKamu bisa men-&aGlue&r Blok dan &6Mesin&r di atas &aGerbong Gantry&r agar ikut bergerak! \\n\\n&aPoros Gantry&r bisa dihentikan dengan memberinya &4Sinyal Redstone&r. Eh, kamu juga perhatikan nggak kalau mereka mirip tiang-tiang yang ada di barbershop?"]
@@ -9070,12 +8991,6 @@
 	quest.78BFDD3A9B996655.title: "Tali Ender"
 	quest.78CCD8075249E2B7.quest_subtitle: "Magmatic + Water"
 	quest.78CCD8075249E2B7.title: "BreezBee"
-	quest.78D1C97A542133D8.quest_desc: [
-		"Augment adalah Upgrade buat Iron Furnace Furnace!"
-		""
-		"Di Kanan Atas Furnace GUI bakal ada tombol buat liat bagian Augment. Bakal ada spot Merah, Hijau, dan Biru, masing-masing bisa nampung 1 Augment warna mereka. "
-	]
-	quest.78D1C97A542133D8.title: "&lAugment"
 	quest.78D8F40AA9568511.quest_desc: ["Powered Rolling Machine adalah versi yang jauh lebih baik dari Manual Rolling Machine. \\n\\nKamu tidak perlu terus melihat ke dalam mesin saat crafting dan ia akan bekerja secara otomatis. \\n\\nSatu-satunya masalah adalah mesin ini butuh energi listrik!"]
 	quest.78DA970F97002975.quest_desc: ["Tong adalah cara sederhana menampung &bCairan&r. \\n\\nAda Tong Kayu dan Tong Logam. Kayu hanya bisa menampung &bCairan&r dingin dan suhu kamar, bukan &bCairan&r hangat atau Gas. Sedangkan Tong Logam bisa menampung semua jenis &bCairan&r dan Gas. \\n\\nKedua Tong bisa menampung 12 Ember &bCairan&r. Secara otomatis &9Memasukkan&r dari sisi Atas dan &6Mengeluarkan&r ke Bawah tetapi ini bisa diubah."]
 	quest.78DA970F97002975.title: "Menyimpan &bCairan"
@@ -9186,8 +9101,6 @@
 		"Memungkinkan pemain untuk menghindari kematian, punya cooldown sangat panjang. Jadi seperti Totem Keabadian dengan cooldown yang tidak dikonsumsi."
 	]
 	quest.79BEECD4E545793F.quest_desc: ["Kawat Berduri bekerja seperti Sarang Laba-laba... hanya lebih tajam! \\n\\nKawat Berduri akan Merusak dan Memperlambat apa pun yang mencoba melewatinya, termasuk kita! \\n\\nBisa dengan aman membongkarnya dengan &6Pemotong Kabel Insinyur&r. \\n\\nAtau bisa menggunakan &6LV &cKabel&r untuk membuatnya memberikan lebih banyak Kerusakan dan Efek Stun!"]
-	quest.79C4CF8D7312FC28.quest_desc: ["Yang terbaik dari Vanilla! &5Netherite&r! Tenang aja ga perlu Smithing Template buat ini, cuma butuh banyak &5Netherite&r. \\n \\nSmelt item tiap 5 Tick yang berarti 4 Item di-Smelt tiap Detik. Iya ini bukan lagi S.P.S. (Seconds per Smelt) tapi sekarang S.P.S. (Smelt per Second). \\n \\nDi-craft dari &dObsidian Furnace&r... tunggu ini bukan Furnace terakhir?"]
-	quest.79C4CF8D7312FC28.title: "&5Netherite Furnace&r"
 	quest.79CA2F401982C04F.quest_subtitle: "Berikan Arcanus Bee sebuah blok Rune"
 	quest.79CA2F401982C04F.title: "Rune Bee"
 	quest.79D2617E01481281.quest_desc: ["Kamu perlu menambang &bCertus Quartz&f dari Meteorit untuk mendapatkan Dust dan Crystal-nya sebagai bahan dasar mod ini."]
@@ -9230,8 +9143,6 @@
 	quest.7A514E27E1A7FE32.title: "&l&cBuilding Gadgets"
 	quest.7A579E233C69871F.quest_desc: ["&b&lHostile Neural Networks&r itu semua tentang mensimulasikan Mob buat farming Loot mereka! \\n\\nGak banyak lagi selain itu."]
 	quest.7A579E233C69871F.title: "&b&lHostile Neural Networks"
-	quest.7A615E2A152917AD.quest_desc: ["Buat ini kamu butuh 2 &5Netherite Furnace&r dan 7 kaca yang masing-masing warna Pelangi. &cMerah&r, &6Orange&r, &eKuning&r, &2Hijau&r, &3Biru&r, &9Nila&r- &5Ungu&r, dan &5Vi&r-&dMagenta&r. Yep! Roy G. Bpm lengkap!"]
-	quest.7A615E2A152917AD.title: "&zRainbow Core"
 	quest.7A873E48E38B5C0E.quest_desc: ["Mesin Baja (Steel) menggunakan uap dua kali lebih banyak daripada mesin Perunggu (Bronze), tetapi mereka mengimbanginya dengan peningkatan kecepatan dua kali lipat."]
 	quest.7A89560F303A8BE6.quest_subtitle: "Tingkat: &63"
 	quest.7A93F07BE2E6EC97.quest_desc: ["Kalau lagi hujan, lempar &aWeather Container&r bakal manfaatin kekuatan hujan.\\n\\nDengan ini, kamu bisa bikin &9Infinite Water Bucket&r, atau &9Infinite Water Source Block&r. Ini semua item yang sangat berguna!\\n\\nKamu juga bisa lakuin ini buat ilangin hujan!"]
@@ -9452,8 +9363,6 @@
 	quest.7D7E4C31DFE59E29.title: "Wyvern Projectile Damage Module"
 	quest.7D81F2381516204D.quest_subtitle: "Dibutuhkan untuk PCB Jadi"
 	quest.7D81F2381516204D.title: "Transistor"
-	quest.7D972A3C4211EB26.quest_desc: ["&zRainbow Coal&r didapetin dengan meledakin &zRainbow Furnace&r."]
-	quest.7D972A3C4211EB26.title: "&zRainbow Coal"
 	quest.7DA48EDCF28DBE03.quest_subtitle: "Ginkgo + Hazel"
 	quest.7DA8ACE06DE8097F.quest_desc: ["&6Copper&r (Tembaga) adalah bijih yang paling melimpah di &2&lMinecraft&r dan kegunaan utamanya adalah untuk dekorasi. \\n\\nSudah ada banyak varian yang ditambahkan oleh &2&lMinecraft&r, tapi &l&bChipped&r merasa itu belum cukup! Jadi kita dapat lebih banyak lagi! \\n\\nBahkan varian untuk versi yang teroksidasi. \\n\\nKamu bisa membuat blok &aEmerald&r palsu."]
 	quest.7DA8ACE06DE8097F.title: "Tembaga &l&bChipped&r"
@@ -9512,8 +9421,6 @@
 	quest.7EB1C1AE52A0027F.title: "Chaotic Projectile Gravity Compensation Module"
 	quest.7EB97C0DDE60DED4.quest_desc: ["Bow terbaik dari Draconic Evolution, juga dengan lebih banyak slot Module!"]
 	quest.7EB97C0DDE60DED4.title: "Chaotic Bow"
-	quest.7EC01E7DB045DB05.quest_desc: ["&aAugment&r adalah upgrade Furnace yang bisa mengubah atau meningkatkan fungsi Furnace.\\n\\n - Blasting: Mengubah Furnace untuk hanya memungkinkan resep Blasting.\\n\\n - Smoking: Mengubah Furnace untuk hanya memungkinkan resep Smoking.\\n\\n - Factory: Mengubah Furnace untuk menggunakan power daripada fuel, dan meng-upgrade-nya ke factory, memungkinkan smelt beberapa item sekaligus. Ini meningkat tergantung tier Furnace.\\n\\n - Speed: Menggandakan kecepatan furnace dengan cost fuel ganda.\\n\\n - Fuel Efficiency: Menggandakan jumlah item yang di-smelt per fuel, tapi mengurangi kecepatan 25%"]
-	quest.7EC01E7DB045DB05.title: "&aAugment&r Furnace"
 	quest.7EC7E12C0880F8F5.quest_subtitle: "Tingkat: &e5"
 	quest.7EC8814940C4C3D7.quest_desc: ["Gunakan item ini untuk mengecilkan ukuran tubuhmu. Sangat membantu saat mengerjakan sistem otomatisasi dan juga seru untuk dimainkan."]
 	quest.7EC8814940C4C3D7.quest_subtitle: "Sayang, Aku Mengecilkan Diriku Sendiri"
@@ -9576,8 +9483,6 @@
 		"Ada juga cara untuk memanggil teman-teman keren yang dikenal sebagai &dFamiliar&r yang memberikan buff spesial dan bahkan ikut bertarung untukmu! Pastikan cek &dFamiliar Rituals&r di buku panduanmu!"
 	]
 	quest.7F59941D62E672B0.title: "&dFamiliar"
-	quest.7F67849DE9F700D8.quest_desc: ["&2Augment&r: Speed bikin Furnace-mu lebih cepat! &bDiamond Furnace&r bakal smelt tiap 40 Tick daripada 80 Tick. Dengan cost pakai Fuel dua kali lipat."]
-	quest.7F67849DE9F700D8.title: "&2Augment&r: Speed"
 	quest.7F6B66566C211735.quest_desc: ["Dripstone yang digunakan pada spawner akan mengurangi darah maksimal (max health) dari mob yang muncul. Ini bisa menurunkan darah mereka hingga serendah 20%."]
 	quest.7F6B66566C211735.title: "Kesehatan"
 	quest.7F757CD6F8C57733.quest_desc: ["Energy Core adalah salah satu, kalau bukan, bank Energy terbaik di semua Minecraft. Dan semua dimulai dengan Core. Ini tengah dan jantung Energy Core Multiblock (pastikan sedikit di atas tanah). Saat kamu letakkan bisa lihat GUI-nya dengan: Build Guide, Tier Down, Tier Up, dan Assemble Core. Tier menentukan seberapa besar dan kuat Core. Build Guide menunjukkan cara merakit Tier Core ini. Kalau kamu punya semua block yang diperlukan kamu bisa tekan Assemble Core dan akan otomatis membuatnya!"]
@@ -9895,7 +9800,6 @@
 	task.382933BEE2BCBD64.title: "Kepala Bor Tunnel Bore"
 	task.388545A0E3B4930D.title: "Hak Cipta Dilindungi"
 	task.389B5B0F35B89FC8.title: "Beton Chipped"
-	task.38B6F45109CB033A.title: "Hak Cipta Dilindungi"
 	task.38E166AC8F55D42E.title: "Upgrade"
 	task.38E290AC5E011888.title: "Kabel ME Dense Smart"
 	task.391AB5CA0E5C35FD.title: "Memahami Latex dan Plastic"
@@ -10041,7 +9945,6 @@
 	task.5C358DFF9CD0D1D9.title: "Sarang Lebah Radioactive"
 	task.5CEB2D56A9EA74D0.title: "Barang Dingin"
 	task.5D3CB6FE8F0ED9A5.title: "Gadget Penambangan"
-	task.5DB7A437BEC3E2D4.title: "Hak Cipta Dilindungi"
 	task.5DD09212E3DB168.title: "Pipa Cairan"
 	task.5DD919AF75C92C8A.title: "Alat"
 	task.5DEABD15EDE5736F.title: "Kaca XyCraft"

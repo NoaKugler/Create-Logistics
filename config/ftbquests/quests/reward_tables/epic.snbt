@@ -18,7 +18,6 @@
 			weight: 2.0f
 		}
 		{ id: "4F4FF3A29C1F75B2", item: { count: 1, id: "mekanism:ultimate_tier_installer" } }
-		{ id: "0E91A04BEFC3D735", item: { count: 1, id: "ironfurnaces:netherite_furnace" } }
 		{ id: "00ED0A3B8DF1CC2B", item: { count: 1, id: "mekanism:quantum_entangloporter" } }
 		{
 			id: "01AE95A6198E1584"

@@ -15,8 +15,6 @@
 	quest.24C9BA6DC32CFAD9.quest_subtitle: "Funda seus troncos"
 	quest.282CE3A088AE5CFB.quest_desc: ["Vou presumir que você tem fabricado itens, certo? Afinal, é MineCRAFT.\\n\\nClaro, você poderia fabricar em seu inventário usando a grade de 2x2, mas isso não te levará muito longe. Precisamos melhorar fazendo uma Bancada de Trabalho!"]
 	quest.282CE3A088AE5CFB.title: "&fColocando o 'Craft' em Minecraft"
-	quest.2AEBE3F28996A6ED.quest_desc: ["Com nossos novos metais, podemos aprimorar nossa Fornalha usando o mod &aIron Furnaces&r!\\n\\nAs Fornalhas do Iron Furnaces (Fornalhas do próprio mod, não apenas a versão de Ferro) permitem que você adicione &aMelhorias&r para aprimorar a velocidade de uma Fornalha, mudar sua função, e muito mais!\\n\\nEstas Fornalhas facilitam a automação ao permitir que você puxe ou empurre automaticamente pelos lados usando a configuração à esquerda da interface."]
-	quest.2AEBE3F28996A6ED.title: "&aMelhorias de Fornalha&r!"
 	quest.2CCAA7C0FEDEB573.quest_desc: ["Se você é como a maioria, esta é a energia que você procura. Tudo o que você faz é colocá-la o mais alto que puder e obter energia de graça. "]
 	quest.2CCAA7C0FEDEB573.title: "Energia Eólica"
 	quest.2EC9668ED4EA47CB.quest_desc: ["Esta missão exige que você faça apenas uma ferramenta ou peça de armadura de Diamante, mas provavelmente é bom obter um conjunto completo!\\n\\nAs ferramentas de Diamante possuem alta durabilidade, e a armadura oferece ótima proteção geral.\\n\\nPara fazer as melhores ferramentas e armaduras do jogo, você precisará de itens de Diamante como base!"]
@@ -94,8 +92,6 @@
 	quest.7975C7145572C438.title: "&fNossa Primeira Picareta"
 	quest.7D38BC3DB3406F51.quest_desc: ["Com nossa Picareta de Madeira, quebrar pedra não deve ser um problema!\\n\\nO &3Pedregulho&r desbloqueia a próxima parte da progressão, permitindo que você crie uma Fornalha para fundir nossos minérios.\\n\\nVocê também vai querer melhorar sua picareta para pedra para minerar minérios melhores como &bFerro&r!"]
 	quest.7D38BC3DB3406F51.title: "&fIdade da Pedra"
-	quest.7EC01E7DB045DB05.quest_desc: ["&aMelhorias&r de Fornalha que podem mudar ou aprimorar a função de uma Fornalha.\\n\\n - Jateamento: Converte a Fornalha para permitir apenas receitas de Jateamento.\\n\\n - Defumação: Converte a Fornalha para permitir apenas receitas de Defumação.\\n\\n - Fábrica: Converte a Fornalha para usar energia em vez de combustível, e a aprimora para uma fábrica, permitindo que derreta vários itens de uma vez. Isso aumenta dependendo do nível da Fornalha.\\n\\n - Velocidade: Dobra a velocidade da fornalha ao custo do dobro de combustível.\\n\\n - Eficiência de Combustível: Dobra a quantidade de itens derretidos por combustível, mas reduz a velocidade em 25%"]
-	quest.7EC01E7DB045DB05.title: "&aMelhorias&r de Fornalha"
 	task.0AFA64F1025569A2.title: "Equipamento de Netherita"
 	task.1693B07767081FB3.title: "Acabamentos de Armadura"
 	task.173044E1C1134A80.title: "Pedregulho"

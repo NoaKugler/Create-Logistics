@@ -162,8 +162,6 @@
 	quest.67C76EDD4BCCFF3F.quest_desc: ["&b스트리지오르의 상위 결속&r을 통해 &b빈 영혼 보석&r을 만들 수 있습니다.\\n\\n이것들은 몹을 안전하게 이동시키거나, &d&l드래곤의 영혼&r을 만드는 데 사용할 수 있습니다.\\n\\n개인적으로 저는 둘 다 해야 한다고 생각합니다!"]
 	quest.67C76EDD4BCCFF3F.title: "&b빈 영혼 보석"
 	quest.6877F33323910716.quest_desc: ["티어 4 포켓 저장소는 아이템을 위한 64개의 슬롯을 가지고 있으며, 각 슬롯은 1,048,575개의 아이템을 담을 수 있습니다. 총 67,108,800개의 아이템을 보관할 수 있습니다. 이제 가방은 치워버리세요, 당신은 대체되었습니다!\\n\\n몇 개의 네더의 별만 있으면 되는데, 모드가 적용된 환경에서는 솔직히 얻는 것에 비해 비싸지 않습니다!"]
-	quest.6A12188E50EAEB78.quest_desc: ["The &cR&6a&ei&2n&3b&9o&5w &cF&6u&er&2n&3a&9c&5e&cs&r는 한 번에 아이템 스택을 제련합니다!\\n\\n이것을 제작하려면 &cR&6a&ei&2n&3b&9o&5w&r &cC&eo&ar&9e&r가 필요하며, 이는 &cNetherite Furnaces&r 2개와 모든 색상의 &cr&6a&ei&2n&3b&9o&5w&r 유리로 만들 수 있습니다!\\n\\n다음으로, &cR&6a&ei&2n&3b&9o&5w&r &cP&6l&ea&at&3i&9n&5g&r이 필요하며, 이는 모드의 거의 모든 다른 화로를 결합하여 얻을 수 있습니다. &3&lImprobable Probablility Device&r를 제작하려면 2개가 필요합니다."]
-	quest.6A12188E50EAEB78.title: "2 &c무&6지&e개&2빛 &3용&9광&5로&c들&6&e&2&3&9&5&c"
 	quest.6A46A9F04D2A0748.quest_desc: ["다이어울프는 모드가 적용된 Minecraft와 동의어이며 &3&lJust Dire Things&r는 그의 작품 중 하나입니다. \\n\\n이것은 Goo를 중심으로 전개됩니다. 네, 매력적으로 들리는 것 압니다!"]
 	quest.6A46A9F04D2A0748.title: "&3&l오직 다이어 무언가"
 	quest.6CAD67D21E1EA861.quest_desc: [""]
@@ -211,8 +209,6 @@
 	quest.73E2A53A088AD29A.quest_subtitle: "젖은 분홍색 블록 11개"
 	quest.750B6316267CF574.quest_desc: ["벌집이 비어 있고 어두울 때 작은 벌 방문객, 해골 벌을 찾을 수 있습니다.\\n\\n그런 다음 새로운 방문객에게 &8위더 장미&r를 먹여서 &8시든 벌&r로 만들 수 있습니다."]
 	quest.750B6316267CF574.title: "&8시든 벌집 블록"
-	quest.752DD0BF36B70D88.quest_desc: ["일반 &2&lMinecraft&r에서는 화로가 충분히 빠르지 않으므로, 모드가 적용된 환경에서는 어떨 것 같나요!?\\n\\n다행히 &7&l철 화로&r가 속도를 크게 향상시켜 줍니다!\\n\\n또한 &c&lGenerator Galore&r와 함께 퀘스트 페이지도 있습니다."]
-	quest.752DD0BF36B70D88.title: "&7&l철 화로"
 	quest.75EE965CBA598FEA.quest_desc: ["제작법이 복잡해 보일 수 있지만 저를 믿으세요. 꽤 &d쉬움&r니다. &d무선 터미널&r을 &d제작&r한 다음 함께 &d제작&r하여 &d유니버설 무선 터미널&r을 만드세요. \\n\\n또한 &d터미널&r에 있던 확장된 패턴과 같은 모든 것을 유지합니다. 이는 &b&lAE2&r를 사용하는 데 매우 유용하지만 &6&lATM의 별&r에는 중요하지 않습니다!"]
 	quest.75EE965CBA598FEA.title: "&d유니버설 무선 터미널"
 	quest.764609E41957DA69.quest_subtitle: "6,561개의 에메랄드 블록"
@@ -228,8 +224,6 @@
 	quest.7A579E233C69871F.title: "&b&l호스타일 뉴럴 네트워크"
 	quest.7BC616DDB5933479.quest_desc: ["이것은 &5혈액 병&r과 두루마리를 만들기 위한 일반 재료로 만들 수 있습니다. \\n반드시 레벨 10으로 만들고 &6전설&r 등급으로 상위 버전으로 변환해야 합니다."]
 	quest.7BC616DDB5933479.title: "&4위더 해골 두루마리"
-	quest.7D972A3C4211EB26.quest_desc: ["&c무&6지&e개 &2석&3탄&9은 &5무&c지&e개 &3용&5광&r로&c를 폭파시켜 얻을 수 있습니다.&6&e&2&3&9&5&c&6&e&2&3&9&5&r"]
-	quest.7D972A3C4211EB26.title: "&c무&6지&e개 &2빛&3깔&9의 &5 &c코&e알&3라&5"
 	quest.7E4367252A39BE6C.quest_desc: ["&c&l파와&r는 힘에 관한 것입니다! &5&lMekanism&r 또는 &l인더스트리얼 포어고잉&r과 같은 다른 모드의 기계를 사용하기 위해 FE와 같은 힘을 생성합니다! \\n\\n제작해야 할 다양한 티어가 있으며 물론 &6&l별&r을 위해 마지막 티어가 필요합니다!"]
 	quest.7E4367252A39BE6C.title: "&c&l파와"
 	task.644EBD9EBC93EB3C.title: "AllRightsReserved"

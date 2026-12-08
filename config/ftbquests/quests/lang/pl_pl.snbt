@@ -39,7 +39,6 @@
 	chapter.6AEC23C6D526F362.title: "Eternal Starlight"
 	chapter.6AEDA2F9BEB57759.title: "Ars Nouveau"
 	chapter.6B13AF321AC831D1.title: "Epoka Ropy i Przeciwwybuchowych Płyt"
-	chapter.73180B829B960E63.title: "Generatory i Piece"
 	chapter.732824E03978A934.title: "&aRozdział 1&r: &bPoczątek"
 	chapter.76DF5FAA7961E5E7.title: "Iron's Spells 'n Spellbooks"
 	chapter.792AD692F1468B1F.chapter_subtitle: ["Plus Star Automation!"]
@@ -275,8 +274,6 @@
 	quest.28FDB2D13D0DDE8E.title: "&l&bChipped&r"
 	quest.2916F873A4DA84E8.title: "Zabij: 10x Endermanów"
 	quest.2AAF57D1D8AB6BF8.title: "Zabij: 50x Endermanów"
-	quest.2AEBE3F28996A6ED.quest_desc: ["Z naszymi nowymi metalami możemy podrasować nasz piec używając modyfikacji &aIron Furnaces&r!\\n\\nIron Furnaces (piece z tej modyfikacji, nie tylko jego żelazna wersja) pozwalają Ci dodawać &aAugmenty&r by ulepszyć ich prędkość, zmienić działanie pieca i wiele więcej!\\n\\nTe piece pozwalają na łatwiejszą automatyzacje pozwalając Ci samoczynnie wypychać lub wkładać przedmioty po bokach używając interfejsu wewnątrz bloku."]
-	quest.2AEBE3F28996A6ED.title: "&aUlepszenia Piecy&r!"
 	quest.2B05A29C62676EB2.title: "&l&9Zlecenia Nadziemne:&r&e Zombie"
 	quest.2B4801CD3E90BD40.quest_desc: ["&l&3Handcrafted&r jest bardzo dekoracyjny w ogólnym mniemaniu. \\n\\nSą tu łóżka (Na samą myśl o nich bierze mnie na spanie a jestem okropnie wybredny!) szafki nocne czy półki. \\n\\nSą również krzesła i stoły do salonu. \\n\\nJest piec, talerze a nawet i miski. \\n\\nNawet są posągi którymi aż chce się chwalić!"]
 	quest.2B4801CD3E90BD40.title: "&l&3Handcrafted&r"
@@ -644,8 +641,6 @@
 	quest.7DE2154159D273C3.title: "&3Zbroja Vibranium"
 	quest.7E49C985A0433B20.quest_desc: ["&d&lArs Nouveau&r to świetna modyfikacja o magii która wprowadza swój własny szereg nowego drewna! \\n\\nArchwood jest w 5 różnych wariantach koloru.\\n\\nSame drzewa znajdziesz na większości biomów ale głównie są na biomie Archwood!"]
 	quest.7E49C985A0433B20.title: "Pnie &d&lArs Nouveau&r"
-	quest.7EC01E7DB045DB05.quest_desc: ["&aAugments&r to ulepszenia Pieca które zarówno mogą go ulepszyć lub zmienić jego działanie.\\n\\n - Blasting: Pozwala piecowi wykorzystywać jedynie funkcje i receptury Pieca Hutniczego.\\n\\n - Smoking: Pozwala piecowi wykorzystywać jedynie funkcje i receptury Wędzarki.\\n\\n - Factory: Pozwala piecowi wykorzystywać energię zamiast paliwa i zamienia go w małą fabrykę pozwalając mu przepalać wiele rzeczy na raz. To zwiększa się z jakością pieca.\\n\\n - Speed: Podwaja prędkość pieca podwójnym kosztem wykorzystywanego paliwa.\\n\\n - Fuel Efficiency: Podwaja ilość przepalanego przedmiotu, ale redukuje swoją prędkość o 25%"]
-	quest.7EC01E7DB045DB05.title: "&aUlepszenia&r Pieca"
 	quest.7EC8814940C4C3D7.quest_desc: ["Użyj tego przedmiotu by się kurczyć (lub powiększać). Przydatne do wchodzenia między kable podczas automatyzacji lub do ogólnej zabawy."]
 	quest.7EC8814940C4C3D7.quest_subtitle: "Kochanie, zmniejszyliśmy się"
 	quest.7EC8814940C4C3D7.title: "Personal Shrinking Device"

@@ -15,8 +15,6 @@
 	quest.24C9BA6DC32CFAD9.quest_subtitle: "Smelt log yang ada"
 	quest.282CE3A088AE5CFB.quest_desc: ["Sudah crafting kan? Ini MineCRAFT kok.\\n\\nTentu, bisa crafting di inventory menggunakan crafting grid 2x2, tapi itu tidak akan jauh. Perlu upgrade dengan membuat Crafting Table!"]
 	quest.282CE3A088AE5CFB.title: "Memasukkan Craft di Minecraft"
-	quest.2AEBE3F28996A6ED.quest_desc: ["Dengan metal baru, bisa upgrade Furnace menggunakan mod &aIron Furnaces&r!\\n\\nIron Furnaces (Furnace dari mod itu sendiri, bukan hanya versi Iron) memungkinkan menambahkan &aAugment&r untuk upgrade kecepatan Furnace, mengubah fungsinya, dan banyak lagi!\\n\\nFurnace ini membuat otomasi lebih mudah dengan memungkinkan auto-pull atau push dari samping menggunakan config di sebelah kiri interface."]
-	quest.2AEBE3F28996A6ED.title: "&aUpgrade Furnace&r!"
 	quest.2CCAA7C0FEDEB573.quest_desc: ["Kalau seperti kebanyakan orang ini adalah power yang dicari. Cukup letakkan setinggi mungkin dan dapat power gratis. "]
 	quest.2CCAA7C0FEDEB573.title: "Wind Power"
 	quest.2EC9668ED4EA47CB.quest_desc: ["Quest ini hanya membutuhkan membuat satu tool atau armor Diamond, tapi mungkin bagus untuk dapat set lengkap!\\n\\nTool Diamond memiliki durability tinggi, dan armor menawarkan proteksi hebat secara keseluruhan.\\n\\nUntuk membuat tool dan armor lebih baik di game, butuh barang Diamond sebagai base!"]
@@ -93,8 +91,6 @@
 	quest.7975C7145572C438.title: "Pickaxe Pertama"
 	quest.7D38BC3DB3406F51.quest_desc: ["Dengan Wooden Pickaxe, batu seharusnya tidak masalah untuk dipecahkan!\\n\\n&3Cobblestone&r membuka bagian progres selanjutnya dengan memungkinkan craft Furnace untuk smelt ore.\\n\\nJuga ingin upgrade pickaxe ke stone untuk menambang ore lebih baik seperti &bIron&r!"]
 	quest.7D38BC3DB3406F51.title: "Zaman Batu"
-	quest.7EC01E7DB045DB05.quest_desc: ["&aAugment&r adalah upgrade Furnace yang bisa mengubah atau meningkatkan fungsi Furnace.\\n\\n - Blasting: Mengubah Furnace untuk hanya memungkinkan resep Blasting.\\n\\n - Smoking: Mengubah Furnace untuk hanya memungkinkan resep Smoking.\\n\\n - Factory: Mengubah Furnace untuk menggunakan power daripada fuel, dan meng-upgrade-nya ke factory, memungkinkan smelt beberapa item sekaligus. Ini meningkat tergantung tier Furnace.\\n\\n - Speed: Menggandakan kecepatan furnace dengan cost fuel ganda.\\n\\n - Fuel Efficiency: Menggandakan jumlah item yang di-smelt per fuel, tapi mengurangi kecepatan 25%"]
-	quest.7EC01E7DB045DB05.title: "&aAugment&r Furnace"
 	task.0AFA64F1025569A2.title: "Netherite Gear"
 	task.1693B07767081FB3.title: "Armor Trim"
 	task.173044E1C1134A80.title: "Cobblestone"

@@ -50,7 +50,6 @@
 	chapter.5E31DF282998B992.title: "PneumaticCraft"
 	chapter.6AEC23C6D526F362.title: "Eternal Starlight"
 	chapter.6AEDA2F9BEB57759.title: "Ars Nouveau"
-	chapter.73180B829B960E63.title: "Geradores e Fornalhas"
 	chapter.732824E03978A934.title: "&aCapítulo 1&r: &bO Começo"
 	chapter.76DF5FAA7961E5E7.title: "Iron's Spells 'n Spellbooks"
 	chapter.792AD692F1468B1F.chapter_subtitle: ["Mais Automação da Estrela!"]
@@ -589,8 +588,6 @@
 	quest.061A51A0EC13CA0F.title: "Construindo a &c&lFundição&r"
 	quest.06210B6FD0F9989B.quest_desc: ["O &d&lTier Supremo&r é o melhor que podemos obter do &5&lMekanism&r! Bem, pelo menos no Sobrevivência.\\n\\nEstes darão o maior número de Slots, conterão o maior número de &eItens&r e moverão o maior número de &eItens&r!\\n\\nCada &d&lNível Supremo&r precisará de &dLigas Atômicas&f, &dCircuitos de Controle Supremos&f e &bDiamantes&r.\\n\\nAs &dLigas Atômicas&r precisarão de &5Obsidiana Refinada&r para serem criadas, siga a &7Missão do Compressor de Ósmio&r para obtê-las. Mas basicamente, precisaremos Infundir uma &bLiga Reforçada&r com 20mb de &5Obsidiana Refinada&r.\\n\\nEntão, combine 2 &dLigas Atômicas&r com 1 &bCircuito de Controle de Elite&r para fazer o &dCircuito de Controle Supremo&r!"]
 	quest.06210B6FD0F9989B.title: "&d&lTier Supremo"
-	quest.062AA943A1629A86.quest_desc: ["Você explodiu a &zFornalha de Arco-íris&r?!?! Apenas colocou TNT bem ao lado dele? Você ficou louco? Isso levou tantas Fornalhas e recursos e você simplesmente explodiu isso!!! Pelo menos você conseguiu algo bom com isso? &zCarvão de Arco-íris&r? Carvão que dura muito tempo? Na verdade, isso vale a pena."]
-	quest.062AA943A1629A86.title: "&zCarvão de Arco-íris"
 	quest.063241B72BB3403E.quest_desc: ["O &0&lEscudo de Chapas Pesadas&r é usado como um Escudo normal, segure-o em sua Mão Secundária e use-o para se defender.\\nO &0&lEscudo de Chapas Pesadas&r tem muito mais Durabilidade e protege de mais Dano.\\n\\nAh, sim, ele também tem Melhorias! Essas melhorias podem ser adicionadas com a &6Bancada do Engenheiro&r.\\n\\nO Escudo pode conter 2 Melhorias."]
 	quest.063241B72BB3403E.title: "&8&lEscudo de Chapas Pesadas"
 	quest.0650996C7818ADB5.quest_desc: ["O &6&lGerador a Calor&r tem 2 modos para gerar &aEnergia&r.\\n\\nPassivo: Cercar o &6&lGerador&r com &cFontes de Lava&r ou blocos fluindo cria &aEnergia&r passiva, gerando &cCalor&r.\\n\\nColoque uma &cFonte de Bloco de Lava&r no topo e deixe fluir pelas laterais.\\n\\nCertifique-se de conectar &bCanos&r primeiro!\\n\\nAtivo: Colocar materiais combustíveis como &0Carvão&r ou &6Madeira&r no &6&lGerador&r queimará o combustível para criar &aEnergia&r.\\n\\nAgora ele cria 320FE/t."]
@@ -685,12 +682,6 @@
 	quest.076A648E3E3245C9.quest_desc: ["Taxa muito rápida de geração de Energia a partir de Combustível, o que o torna muito eficiente. O único problema é que não pode mais ser atualizado. Ainda usa Combustível de Fornalha normal."]
 	quest.076A648E3E3245C9.title: "&aGerador de Esmeralda"
 	quest.07751E1BE48C6024.quest_subtitle: "Nível: &b4"
-	quest.07753C5D94312A50.quest_desc: [
-		"&3Augment&r: Gerador é o oposto do &3Augment&r: Fábrica, em vez de usar Energia para Fundir, ele Funde para Energia. Você não fundirá mais itens nele, todo o Combustível usado será transformado em Energia!"
-		""
-		"(Me pergunto se é melhor conectar um Gerador e Fornalhas de Fábrica em vez de apenas usar Combustível em uma)"
-	]
-	quest.07753C5D94312A50.title: "&3Augment&r: Gerador"
 	quest.077A214422FEFF02.quest_subtitle: "&f6.5 &cDano de Ataque"
 	quest.077B2D62FA7650FB.quest_subtitle: "Alcance: &627&r Blocos"
 	quest.077B2D62FA7650FB.title: "&cGrowth Accelerators de Tertium"
@@ -934,10 +925,6 @@
 	quest.0ACC0092A8F722C6.title: "&cBobinas de Fio"
 	quest.0ACE573560A19309.quest_desc: ["Quase toda &5Máquina&r usará &aEnergia&r, e quando temos dezenas delas... definitivamente não é fácil para nossas Redes.\\n\\nSe adicionarmos &aMelhorias de &8Energia&r, as &5Máquinas&r farão a mesma Tarefa, só que agora exigindo menos &aEnergia&r para completar!\\nSe ao menos pudéssemos colocar isso no &d&lT.F.S.&r!"]
 	quest.0ACE573560A19309.title: "&aMelhoria de &8Energia"
-	quest.0AD2B11565B484E7.quest_desc: ["Você precisará de todas as Fornalhas antes da de &5Netherita&r para estas. Sim, todas, até a de &6Cobre&r! Até a de &7Prata&r! Até a de &3Cristal&r!"]
-	quest.0AD2B11565B484E7.title: "&zChapa de Arco-íris"
-	quest.0ADBE90B33ACC9FB.quest_desc: ["O &zGerador de Arco-íris&r é uma melhoria para o &zFornalha de Arco-íris&r enquanto utiliza a &3Melhoria&r: Gerador. Se todos os outros 9 Fornalhas (sem contar as Fornalhas de AllTheModium e superiores) estiverem ao redor do &zFornalha de Arco-íris&r, tiverem &3Melhoria&r: Gerador, e estiverem ativamente gerando Energia (com combustível e não cheio), eles darão um impulso ao &zFornalha de Arco-íris&r que tem &3Melhoria&r: Gerador e está em funcionamento. Isso fará com que ele gere 2kFE a mais por tick!"]
-	quest.0ADBE90B33ACC9FB.title: "&zGerador de Arco-íris"
 	quest.0AE28C998A3BF136.quest_subtitle: "531.441 Netherrack"
 	quest.0AE6AD813928DE4F.quest_desc: ["O Aquecedor Externo pode ser usado com Fornalhas, como as da &2&lVanilla&r, não a &c&lAlto-forno Bruta&r!\\n\\nEle recebe &cEnergia&r pela parte inferior e a usa para Calor.\\n\\nO Calor sai pelos outros lados, para Blocos adjacentes.\\n\\nTecnicamente, é usado para a &4&lAlto-forno Melhorada&r, ao Criar os Pré-aquecedores, mas eu não conto isso!"]
 	quest.0AE83A6CC21F96D4.quest_desc: ["Eletrólisar uma &#3127F5Singularidade&r produzirá &#DA27F5Matéria UU&r. Nesse processo, a &#3127F5Singularidade&r &n&aNÃO&r é consumida."]
@@ -2711,7 +2698,6 @@
 	quest.20D8DA523E900A52.quest_desc: ["Os Links de Energia Sem Fio ajudam a fazer com que os Cristais Sem Fio possam carregar seus itens. Quanto mais módulos, mais OP ele pode receber e a uma taxa melhor."]
 	quest.20D8DA523E900A52.title: "Link de Energia Sem Fio"
 	quest.20DDAC076A2479A8.quest_subtitle: "Espiral Roxa + Cerejeira Luminosa"
-	quest.20EC8001A05CE2C8.quest_desc: ["O Calor Sem Fio é uma maneira divertida e fácil de alimentar Fornalhas. Primeiro, coloque o Transmissor de Calor Sem Fio e insira Energia nele. Em seguida, coloque o Receptor no Transmissor para vinculá-lo. Finalmente, coloque o Receptor na seção dessas Barras ustível da Fornalha para começar a alimentá-la!"]
 	quest.20F9EF925DB1CE05.quest_desc: ["O &2Altar Natural&r é uma estrutura multibloco feita de 1 &2Altar Natural&r, 20 Tábuas, 16 Tijolos de Pedra, 8 &eTijolos de Pedra Dourados&r e 4 Tijolos de Pedra Cinzelados.\\n\\nO Altar Natural consumirá aura para cada receita e é necessário para continuar progredindo no mod.\\n\\nA imagem à direita desta missão mostra a configuração do multibloco."]
 	quest.20F9EF925DB1CE05.title: "&2Altar Natural"
 	quest.210542B036255FBF.quest_desc: [
@@ -2816,8 +2802,6 @@
 		"Algumas &5Máquinas&r também podem usar &8Melhorias&r! Elas estão no canto superior direito da GUI. \\n\\nAqui você pode ver quais &8Melhorias&r a &5Máquina&r pode usar. Quando você as coloca, ela lhe dirá quantas pode conter. &eMelhorias de Velocidade&8 podem conter mais, enquanto as de Abafamento não precisam de mais!"
 	]
 	quest.21D8B88155648EA6.title: "&l&5Máquinas"
-	quest.21EA29A8C7F950CE.quest_desc: ["&bDiamantes&r, o pilar do &2Minecraft&r, e aparentemente das fornalhas aprimoradas...\\n \\nEstas funcionam ainda mais rápido, levando apenas 80 tiques ou 4 segundos para fundir itens. Isso é mais rápido que um Alto-forno! \\n \\nElas são criadas apenas por &eFornalhas de Ouro&r e podem ser transformadas em &3Fornalhas de Cristal&r ou &aFornalhas de Esmeralda&r."]
-	quest.21EA29A8C7F950CE.title: "&bFornalha de Diamante"
 	quest.21F3379C904BFD50.quest_desc: ["O &6Aquecedor Resistivo&r também gerará &6Calor&r, mas em vez de usaressas Barras ustível de Fornalha, ele usará &aEnergia&r! \\n\\nAo alimentá-lo com &aEnergia&r, podemos escolher quanto &6Calor&r ele produzirá. \\n\\nQuanto mais &6Calor&r ele produz, mais &aEnergia&r ele consome! \\n\\nO &6Calor&r máximo é 9.999.999 e alguma coisa."]
 	quest.21F3379C904BFD50.title: "&6Aquecedor Resistivo"
 	quest.21F4CFF171246537.quest_subtitle: "Tier: &b4"
@@ -2930,8 +2914,6 @@
 	quest.234DC1702333EB18.title: "Infinity Booster"
 	quest.235273F7C9A9B0D0.quest_subtitle: "3/5"
 	quest.235273F7C9A9B0D0.title: "Parte inferior direita da &6&lEstrela ATM&r"
-	quest.2354BC5330350DF6.quest_desc: ["Se &aEsmeraldas&r não são a sua praia, a &3Crystal Furnace&r pode ser o que você quer! \\n \\nFunciona da mesma forma que uma &aEmerald Furnace&r em 40 tiques. \\n \\nFeita com uma &bFornalha de Diamante&r e pode ser transformada em uma &dObsidian Furnace&r. \\n \\n(Não, você não pode ver os itens derretendo dentro dela, é apenas transparente)"]
-	quest.2354BC5330350DF6.title: "&3Crystal Furnace"
 	quest.235E3C386E8D36A3.quest_desc: [
 		"É aqui que a separação entre &4Estante de Livros Infernais&r e &bEstante de Livros da Maré&r termina! \\n\\nPrimeiro, precisaremos criar uma &9Estante de Livros Profunda Adormecida&r. Estas são apenas 6 &8Ladrilhos de Ardosiabissal Rachados&r e 3 &7Livros&r. \\n\\nEntão, precisaremos de &a60 Eterna&r, &c40% Quanta&r e &540% Arcana&r. Podemos obter isso com 12 &bEstantes Marinhas Cristalinas&r ou 12 &4Estantes Infernais Luminosos&r! \\n\\nFinalmente, podemos &d&lInfundir&r nossas &9Estante de Livros Profunda Adormecida&r em &9Estante de Livros Profunda&r regulares!"
 		"{image:atm:textures/questpics/apothic/enchant_deepshelf.png width:100 height:100 align:center}"
@@ -3059,8 +3041,6 @@
 	quest.24FDA15A7ACDF021.quest_desc: ["&5Armadura de Unobtainium&r mas com bônus para os feitiços do &e&lIron's Spells&r!"]
 	quest.24FDA15A7ACDF021.quest_subtitle: "40"
 	quest.24FDA15A7ACDF021.title: "&5Traje de Mago de Unobtainium"
-	quest.25080E3295B1DF01.quest_desc: ["A &5Unobtainium Furnace&r funde itens mais rápido do que qualquer outra fornalha no pacote!"]
-	quest.25080E3295B1DF01.title: "&5Unobtainium Furnace"
 	quest.251464B43353D4C6.quest_desc: ["Nossa querida Estufa de Jardim! É uma Fazenda automática, e com esta Missão é simples de usar! \\n\\nPara começar, ela precisará de &cEntrada de Energia &6pela Esquerda, Direita ou Topo! \\n\\nDepois, precisará de &9Água&r pela Porta Traseira (tente usar uma &9Pia&r). \\n\\nEm seguida, precisaremos Inserir nossas Sementes, Farmland e Fertilizante opcional pela &eEntrada de Itens &6na Parte Inferior! \\n\\nEla precisará da Farmland correta para as Sementes, você pode verificar tudo isso Clicando com o Botão Direito na Estufa para ver sua GUI, a propósito! \\n\\nQuando tiver tudo isso, ela crescerá e colherá rapidamente suas Colheitas e as &6Ejetará&r pela Frente da Cúpula. \\n\\nÚltimas notas: ela manterá a Semente e a Farmland originais e não as consumirá, a Terra será transformada em Farmland, e os Fertilizantes são Enxofre, Escória, Nitrato e Fertilizante Industrial."]
 	quest.25213DBA6E6CEDD2.quest_desc: [
 		"A Gosma de Pulso Sombrio é o quarto e último nível de gosma adicionado pelo JDT e requer materiais da Cidade Ancestral e do Warden para ser criada."
@@ -3173,8 +3153,6 @@
 	quest.2747AEE1F7F97848.quest_desc: ["Poções são legais, mas você não odeia que elas tenham limites de tempo? \\n\\nNão, cale a boca sobre o Infusion Pylon! \\n\\nCom esta &7Unidade&r você correrá mais rápido e pulará mais alto! (Mas você ainda não é bom no Basquete). \\n\\nQuanto mais você tiver, mais rápido e mais alto você irá!"]
 	quest.2747AEE1F7F97848.quest_subtitle: "Calças"
 	quest.2747AEE1F7F97848.title: "&eUnidade de Propulsão Locomotiva"
-	quest.2748ACEAB96A5F60.quest_desc: ["As Fornalha de Ferros (Não se confunda com cada um dos títulos, com &lFornalha de Ferros&r sendo o nome do mod e um nome de Item) funcionam ainda mais rápido que as Fornalhas Normais e de Cobre. Elas levam 160 Ticks para funcionar, ou 8 segundos.\\n\\nElas podem ser criadas a partir de uma Fornalha normal ou de uma &6Fornalha de Cobre&r! E podem ser transformadas em uma &7Silver Furnace&r ou uma &eFornalha de Ouro&r."]
-	quest.2748ACEAB96A5F60.title: "&fFornalha de Ferro"
 	quest.27512B0434531195.quest_desc: ["A &c&lCâmara de Injeção Química&r é outra &5Máquina&r que funciona combinando &eItens &f e &cQuímicos&r, mas desta vez é apenas 1 &eItem&r mais 1 &cQuímico&r para fazer 1 novo &eItem&r! \\n\\nVocê pode obter &bVapor de Água&r colocando &9Água&r em um &c&lCondensentrador &bRotativo&r, e então injetar esse &bVapor de Água&r em Coral Morto para revivê-lo. \\n\\nVocê pode obter &bOxigênio&r de um &9&lSeparador Eletrolítico&r e injetar esse &bOxigênio&f em &6Cobre&r para Oxidá-lo. \\n\\nE o mais importante, usar &3Cloreto de Hidrogênio&r em Blocos de Minério para obter Fragmentos de Minério para Processamento!"]
 	quest.27512B0434531195.title: "&c&lCâmara de Injeção Química"
 	quest.275D97BF0CE9DCD4.quest_subtitle: "Tier: &b3"
@@ -3458,8 +3436,6 @@
 	quest.2ADA491A2485061C.title: "&aExperiência"
 	quest.2AEA51044AD44BE8.quest_desc: ["&eDepósitos&r irão segurar &eItens&r. Eles podem segurá-los para processar os &eItens&r, ou depositar em uma &eCalha&r, ou mesmo apenas para decoração! \\n\\nVocê pode colocar uma &eCalha&r perto do final de uma &eCorreia&r para trazer &eItens&f da &eCorreia &rpara o &eDepósito&r. \\n\\nO &eDepósito&r também pode ser colocado abaixo de uma &6Máquina&r para processar &eItens&r dentro dele. "]
 	quest.2AEA51044AD44BE8.title: "&eDepósito"
-	quest.2AEBE3F28996A6ED.quest_desc: ["Com nossos novos metais, podemos aprimorar nossa Fornalha usando o mod &aIron Furnaces&r!\\n\\nAs Fornalhas do Iron Furnaces (Fornalhas do próprio mod, não apenas a versão de Ferro) permitem que você adicione &aMelhorias&r para aprimorar a velocidade de uma Fornalha, mudar sua função, e muito mais!\\n\\nEstas Fornalhas facilitam a automação ao permitir que você puxe ou empurre automaticamente pelos lados usando a configuração à esquerda da interface."]
-	quest.2AEBE3F28996A6ED.title: "&aMelhorias de Fornalha&r!"
 	quest.2AEC294578952BFD.quest_subtitle: "Lápis + Esquelético"
 	quest.2AEC294578952BFD.title: "&fAbelha de Corante"
 	quest.2AECDD9E2DEA708C.quest_subtitle: "Nível: &a2"
@@ -3702,8 +3678,6 @@
 	quest.2E74B5149D4BD0A0.title: "Cristal de Relé de Energia Básico"
 	quest.2E7D6A54B361B727.quest_desc: ["Com 2 &8Penas de Stymphalian&r (e um Graveto) podemos criar uma &8Adaga de Stymphalian&r! \\n\\nEla causa tanto dano quanto uma Espada de Ferro, mas com uma Velocidade de Ataque muito maior. \\n\\nQuase duas vezes mais rápida que espadas normais, e três vezes mais rápida que um Machado!"]
 	quest.2E7D6A54B361B727.title: "&8Adaga de Stymphalian"
-	quest.2E85D6E2CFCC356E.quest_desc: ["A &3Vibranium Furnace&r é ainda melhor que a &6Allthemodium Furnace&r!"]
-	quest.2E85D6E2CFCC356E.title: "&3Vibranium Furnace"
 	quest.2E88CCBC7B97A1F0.quest_desc: ["Se ao menos aquele portal gigante na Cidade Ancestral fizesse algo! Ah, espere, com &9&lDeeper and Darker&r ele pode! \\n\\nVocê só precisa de um..."]
 	quest.2E88CCBC7B97A1F0.title: "&9&lDeeper and Darker"
 	quest.2E89A03BA809634E.quest_desc: ["Estes só podem ser trocados com Armeiros. \\n\\nProjéteis Especializados são aqueles que fazem coisas únicas! \\n\\nHoming, Explosivos e Sinalizadores precisam ser fabricados com estes &9Blueprints&r."]
@@ -3744,12 +3718,6 @@
 	quest.2EDE91023F7924FB.quest_desc: ["Coloque o Bloco de Teleporte no &d&lThe End&r para ir para o &5&lAlém&r."]
 	quest.2EDE91023F7924FB.title: "&d&lThe End"
 	quest.2EE4E88FC814AFA4.quest_subtitle: "Nível: &91"
-	quest.2EE8FCB63A338BC4.quest_desc: [
-		"A &zFornalha de Arco-Íris&r precisa, literalmente, de todas as outras Fornalhas para ser fabricada. 8 &zChapas de Arco-Íris&r e 1 &zNúcleo de Arco-Íris&r nos dão a melhor Fornalha que poderíamos imaginar!"
-		""
-		"Sim, leva 20 Ticks para fundir ou 1 Segundo para fundir, mas não funde 1 item. Quantos itens você pergunta? Quantos há em uma pilha de itens?"
-	]
-	quest.2EE8FCB63A338BC4.title: "&zFornalha de Arco-Íris"
 	quest.2EF0C033C540A7B1.title: "&fProcessamento de &5Rubi"
 	quest.2F0D6267569F740B.quest_desc: ["Materiais Comuns são um degrau acima e mais raros que os Abundantes. Estes são principalmente Barras e Drops de Mobs mais raros como Pérolas do Ender ou Pele de Coelho. \\n\\nNovamente, você pode ver a lista completa em Tags."]
 	quest.2F16B6A173525277.quest_desc: [
@@ -3991,14 +3959,6 @@
 	quest.32C3E14578D48E6C.quest_subtitle: "Upgraded Pressure Tubes"
 	quest.32C45C6C811FB5F9.quest_desc: ["Aparentemente, as &dFadas&r gostam de Bolo. Se você jogá-lo perto delas, elas se tornarão suas Amigas! \\n\\nQuando forem suas Amigas, elas irão te seguir — a menos que sejam instruídas a Sentar e ficar. \\n\\nÉ aqui que as Cores delas se tornam importantes, pois cada Cor dará um Efeito diferente a você quando estiver próximo e for amigo delas! \\n\\n&bAzul&r: concede Velocidade. \\n\\n&dRosa&r: concede Força. \\n\\n&eAmarelo&r: concede Pressa. \\n\\n&aVerde&r: concede Sorte. \\n\\n&5Roxo&r: concede Impulso de Pulo."]
 	quest.32C45C6C811FB5F9.title: "Fazendo amizade com &dFadas"
-	quest.32C7D8AE859BF89E.quest_desc: [
-		"Pode ser de &dObsidiana&r, mas não se preocupe, você não precisa de uma &bPicareta de Diamante&r para pegá-la, apenas para criá-la."
-		""
-		"Funciona a cada 20 Ticks ou a cada Segundo. Sim, não Segundos, apenas Segundo."
-		""
-		"Pode ser criada com uma &3Crystal Furnace&r ou &aEmerald Furnace&r, e pode ser transformada em uma &5Fornalha de Netherita&r!"
-	]
-	quest.32C7D8AE859BF89E.title: "&dObsidian Furnace"
 	quest.32D2CE292E088939.title: "Orbe de Melhoria de &cFogo&r"
 	quest.32D585D9F73CD9FD.quest_desc: ["O &#EDDF55Alto-forno Elétrico&r permitirá que você processe diversos recursos. As receitas exigem uma &#B8ED55bobina específica&r para ser usada na estrutura."]
 	quest.32D585D9F73CD9FD.title: "&eAlto-forno Elétrico"
@@ -4044,8 +4004,6 @@
 		"{image:atm:textures/questpics/logistics/pipez_fluid.png width:200 height:50 align:center}"
 	]
 	quest.33433A443B65D252.title: "&bPipez de Fluido"
-	quest.33436ED0D9F128BD.quest_desc: ["&4Augmento&r: Defumação transforma sua Fornalha de Ferro em um Defumador de Ferro. Agora ele só irá defumar itens de Comida, mas duas vezes mais rápido! Como o &4Augmento&r: Detonação, este também se acumula com outras melhorias!"]
-	quest.33436ED0D9F128BD.title: "&4Augmento&r: Defumação"
 	quest.3347CB6478F486C6.quest_subtitle: "Bancada de Células Onde Quer Que Você Vá"
 	quest.334AB2ED426108C7.quest_subtitle: "Chame como quiser, isso mói"
 	quest.33532408B21A5378.quest_desc: ["O Gerador Lamentável gera uma pequena quantidade de FE usando combustíveis queimáveis como Carvão."]
@@ -4555,8 +4513,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_knight.png width:100 height:150 align:center}"
 	]
 	quest.395A33977B18B9AD.title: "&5&lCavaleiro Ancestral"
-	quest.39605F1FEB1A5A1C.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods. \\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. \\n\\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição."]
-	quest.39605F1FEB1A5A1C.title: "TodosOsDireitosReservados"
 	quest.39647A2473F6F7D7.quest_desc: [
 		"Nosso próximo passo é uma incursão nos &6Rituais de Infusão&r. Esses rituais são usados para imbuir itens com a magia de demônios."
 		""
@@ -4639,8 +4595,6 @@
 		"Fornece ao jogador uma Élitros. Note que a Élitros fornecida por este aprimoramento é afetada pelos Melhorias de Velocidade de Caminhada e Corrida."
 	]
 	quest.3A4A8EAA3022C7BA.quest_desc: ["As Rodas d'Água são uma das Máquinas que podemos usar para o Kinetic Dynamo. \\n\\nElas são muito mais compactas, mas também mais caras, em comparação com o Moinho de Vento. \\n\\nPara usá-las, você precisará de &9Água&r fluindo sobre a Roda d'Água. Quanto mais &9Água&r ao redor, mais rápido ela irá. Apenas certifique-se de que a &9Água&r não esteja fluindo em 2 direções diferentes! \\n\\nSer mais compacta significa que podemos colocar 3 Rodas d'Água em 1 Kinetic Dynamo para obter ainda mais Energia."]
-	quest.3A4C17878FC8315B.quest_desc: ["A &6Allthemodium Furnace&r é praticamente a mesma coisa que a Fornalha de Netherita. Você precisará dela para criar a &3Vibranium Furnace&r."]
-	quest.3A4C17878FC8315B.title: "&6Allthemodium Furnace"
 	quest.3A4C62865C7CC862.quest_desc: ["Os &bTanques de Fluido&r podem conter &bFluidos&r. Como Baús, mas para &9Água&r e coisas do tipo! \\n\\nVocê só pode inserir &bFluidos&r com Baldes, mas com &bCanos&r você pode inserir e extrair &bFluidos&r deles. \\n\\nCada &bTanque de Fluido&r pode conter 8 Baldes ou 8000mB de &bFluido&r. Mas esse número aumentará quando os combinarmos! \\n\\nSim, você ouviu direito! Podemos colocar vários &bTanques de Fluido&r um ao lado do outro para conectar seus inventários. Eles se empilharão quando colocados um sobre o outro até 32, ou em 2x2 ou 3x3."]
 	quest.3A4C62865C7CC862.title: "&bTanques de Fluido"
 	quest.3A79E24283523E58.quest_subtitle: "Pinheiro + Bétula"
@@ -5315,8 +5269,6 @@
 	quest.41FD145B911BD625.title: "&fAbelha de Iesnium"
 	quest.420CB9502DF8E1BC.quest_desc: ["A &b&lAranha de Gelo&r. \\n\\nEste é um Inimigo com 50 &4Corações&r e 20 Pontos de Armadura. \\n\\nSe você se aproximar, ela vai te Morder ou Te Dar um Golpe com um de seus muitos Braços! \\nSe você se afastar, ela vai ou Lançar algum tipo de &bCocoon de Gelo&r? Eu acho? Seja o que for, isso te Dano e &bCongela&r você no lugar. Ou ela pode enviar uma linha de &bPedras de Gelo&r do chão em sua direção para te causar Dano. \\n\\nAo morrer, ela soltará Fios, &5Essência Arcana&r, e às vezes uma &bPresas de Gelo&r."]
 	quest.420CB9502DF8E1BC.title: "&b&lAranha de Gelo"
-	quest.420FE84DEE12CCE0.quest_desc: ["A &eFornalha de Ouro&r é melhor que as de Ferro, com um tempo de cozimento de 120 Ticks.\\n\\nEla pode ser criada com uma &7Silver&r ou Fornalha de Ferro e é transformada em uma de &bDiamand&r!"]
-	quest.420FE84DEE12CCE0.title: "&eFornalha de Ouro"
 	quest.4211F29561F21643.quest_desc: ["A forma como a &9&lTurbina&r funciona é recebendo Vapor através das &9Portas&r, e esse Vapor moverá as &9Pás&r nos &9Rotores&r. \\n\\nAh, espere, eu provavelmente deveria te dizer como criar as partes internas da &9&lTurbina&r! \\n\\nOs &9Rotores&r serão colocados a partir do chão, no centro exato de nossas &9&lTurbinas&r. Cada &9Rotor&r pode conter 2 &9Pás&r. \\n\\nQuanto mais &9Pás &fe &9Rotores&r, mais larga ela se tornará. Não poderemos usar uma Base 5x5 com partes internas maiores. \\n\\nNo topo do nosso &9Rotor&r mais alto, colocaremos o &9Complexo Rotacional&r. Confie em mim, é importante!"]
 	quest.4211F29561F21643.title: "Partes móveis"
 	quest.421851D4D39910DB.quest_desc: ["Afeta a probabilidade da abelha perder seu ferrão sempre que atacar algo. Essa característica é menos importante em comparação com as 3 primeiras que mencionei, mas vou falar sobre ela mesmo assim. Existem 4 níveis disso: &aFraca&r, &9Normal&r, &dMédia&r, &cForte&r. &cForte&r é o que vou focar. Certas Abelhas, como Dracônicas, Obsidianas e algumas outras abelhas que talvez eu não tenha mencionado, naturalmente possuem resistência forte, permitindo que mantenham seu ferrão."]
@@ -5725,9 +5677,6 @@
 		"- Sem Pisotear"
 		"- Crescimento Acelerado de Culturas I"
 	]
-	quest.47750F3CB020104C.quest_desc: ["&lGenerator's Galore&r e &lFornalha de Ferros&r são dois mods diferentes, mas também semelhantes. Ambos começam com a lendária Fornalha!"]
-	quest.47750F3CB020104C.quest_subtitle: "Tudo começa aqui"
-	quest.47750F3CB020104C.title: "A Fornalha"
 	quest.47764EFC822E462A.quest_desc: ["Este bloco produz leite ao longo do tempo e habilita receitas de leite para a multiblock da cozinha.\\n\\nPara colocar uma vaca no frasco, coloque o frasco em um buraco. Atraia a vaca para cair no referido buraco acima do frasco, depois jogue uma bigorna nela.\\n\\nNão faço ideia do que este vidro é feito, mas é mais forte que meu relacionamento com a Galinha."]
 	quest.47764EFC822E462A.quest_subtitle: "Poderes de ordenha fenomenais....espacinho de vida minúsculo"
 	quest.47764EFC822E462A.title: "Uma Vaca em um Frasco"
@@ -5890,8 +5839,6 @@
 	quest.49DC0BD7DC1B893C.title: "O Abismo"
 	quest.49EDAA2F57D3BF1D.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods. \\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. \\n\\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição."]
 	quest.49EF8A4346AEF582.quest_desc: ["Jogar Brasa do Eclipse em Combustível de Voidflame criará Combustível de Brasa do Eclipse Não Refinado. Realizar a Dispersão de Gosma com gosma de nível quatro converterá o Combustível de Brasa do Eclipse Não Refinado em Combustível de Brasa do Eclipse."]
-	quest.49F08DE190AAD0D8.quest_desc: ["&3Aprimoramento&r: Fábrica torna sua Fornalha mais parecida com a Fábrica de Fundição do Mekanism. Em vez de usar Combustível, agora usará Energia! Conecte um pouco de Energia e ela começará a Fundir."]
-	quest.49F08DE190AAD0D8.title: "&3Aprimoramento&r: Fábrica"
 	quest.49FDD8666356A3E7.quest_desc: ["Podemos usar um ou ambos, &2Invólucro à Prova de Explosão&r ou Células de Item Portáteis de 256M para Criar o &3&lDispositivo de Probabilidade Improvável&r. \\n\\nEspere, eu disse um ou ambos? \\n\\nSim, eu disse! Podemos usar 2 &2Invólucros à Prova de Explosão&r ou 2 Células de Item Portáteis de 256M ou um de cada."]
 	quest.49FDD8666356A3E7.title: "Um ou ambos: &2Invólucros à Prova de Explosão&f e Células de Item Portáteis de 256M"
 	quest.4A01C5F5DCF32C19.quest_desc: ["A &3Élitros das Almas&r funciona como uma &8Élitra&r normal, só que agora com mais Durabilidade e Pontos de Armadura! \\n\\nElas não podem ser reparadas com &7Membranas de Phantom&r como as &8Élitras&r normais... mas os Encantamentos ainda podem repará-las! \\n\\nPara criar uma, você precisará de uma &8Élitra&r, 4 &3Ossos de Sculk&r que dropam dos &3Estilhaçado&r, 2 &3Pós de Alma&r que dropam dos &3Agarrador de Sculk &fou &3Sanguessugas de Sculk&r, e um &3Cristal de Alma&r que dropa do &3&lPerseguidor&r."]
@@ -6708,8 +6655,6 @@
 	quest.53829B3E51936ACD.quest_desc: ["Segure uma &bEspada de Diamante&r na sua mão secundária e o &7Pergaminho do Fortalecimento&r na sua principal e segure o Clique Direito."]
 	quest.53829B3E51936ACD.title: "Espada Forte"
 	quest.53880926982968FD.quest_subtitle: "Diga meu nome"
-	quest.538821E23E39BE97.quest_desc: ["&2Aumento&r: Eficiência de Combustível é para todos vocês, Amantes da Terra, Abraçadores de Árvores, Adeptos do Capitão Planeta, Hippies. A Fornalha consome metade da quantidade de Combustível ao custo de metade do tempo. O Carvão não Fundirá 8 itens, mas sim 16!"]
-	quest.538821E23E39BE97.title: "&2Aumento&r: Eficiência de Combustível"
 	quest.5391385A75535EC8.quest_desc: ["&e&lArmadura da Natureza&r de &e&lIron's Spells&r!"]
 	quest.5391385A75535EC8.quest_subtitle: "20"
 	quest.5391385A75535EC8.title: "Traje &2Empesteado"
@@ -6853,8 +6798,6 @@
 	quest.552CA2ABE659A507.quest_desc: ["&cLava&r entra. Energia sai."]
 	quest.552CA2ABE659A507.title: "&cGerador Magmático"
 	quest.552F0B9B00F4F914.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods. \\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. \\n\\nEsta missão está intencionalmente oculta, se você está vendo isso, você está no modo de edição."]
-	quest.553220A2CD7CAFE4.quest_desc: ["No Natal todos os Baús parecem Presentes... mas as Fornalhas se destacam! Agora isso pode ser mudado com o Papel de Embrulho! Você pode Clicar com o Botão Direito em qualquer &lFornalha de Ferro&r e ela estará pronta para a temporada de festas! E depois que a temporada acabar, você pode Clicar com Shift e Botão Direito para desembrulhá-la!"]
-	quest.553220A2CD7CAFE4.quest_subtitle: "Tudo Embrulhado"
 	quest.553ADA7040B652CD.quest_desc: ["A &4&lBroca de Mineração&r, &2&lSerra Elétrica&r e o &b&lLançador Químico&r normalmente armazenam 1.000mB ou o equivalente a 1 Balde de &bFluido&r. \\n\\nNormalmente não significa sempre! Com o Tanque Grande, eles agora podem armazenar 2.000mB ou o equivalente a 2 Baldes. \\n\\nNão parece muito, mas confie em mim, é."]
 	quest.553C44F85E508DE3.quest_desc: ["Este é único, pois não é usado para apenas 1 Roteador, mas para múltiplos. \\n\\nSe você quer que múltiplos Roteadores funcionem ao mesmo tempo, então cada um precisa de uma Melhoria de Sincronização. \\n\\nPrecisará ser ajustado em sua própria GUI."]
 	quest.554F47A0AF7506EC.quest_subtitle: "59.049 Pedras do End"
@@ -7754,8 +7697,6 @@
 	quest.617C6D6C35B4917D.title: "&dFadas"
 	quest.618411DCC5C1A13C.quest_subtitle: "Alimente uma Abelha Radioativa com Pó de Plutônio"
 	quest.618411DCC5C1A13C.title: "&fAbelha de Cristal Uranita"
-	quest.61847F47CCA225D9.quest_desc: ["Seguindo o mesmo padrão, estas fundem em 140 Ticks ou 7 Segundos.\\n\\nElas podem ser criadas com Fornalhas de &6Cobre&r ou Ferro e podem ser usadas para criar uma &eFornalha de Ouro&r."]
-	quest.61847F47CCA225D9.title: "Silver Furnace"
 	quest.6187837A51BA09DC.quest_desc: ["A &cCidadela&r é a maior Estrutura que &lFeitiços de Ferro&r nos oferece. Ela é quase inteiramente feita de &0Pedra Negra&r. \\n\\nEla tem enormes Paredes e Torres que cercam e se conectam ao edifício principal. Essas têm Geradores de &5Cavaleiros Antigos&r e Barris de Loot. \\n\\nO edifício principal tem a Sala de Biblioteca/Pesquisa no primeiro andar. Ela possui bilhões de Livros, além de Baús e mais &5Cavaleiros Antigos&r! \\n\\nO andar acima terá os Cofres da Cidadela, bem como &5Armaduras Amaldiçoadas&r. Cuidado ao tentar pegar o Loot deles, eles podem defender sua propriedade! \\n\\nO andar superior é a arena..."]
 	quest.6187837A51BA09DC.title: "&cCidadela"
 	quest.618F1434757C8E69.quest_desc: ["&lGenerator's Galore&r adiciona Geradores muito simples. Os mais básicos agem como Fornalhas com o &3Augment&r: Gerador. Eles pegarão Combustível e o transformarão em Energia! \\n \\nSim, você tem que começar com o &6Copper Generator&r."]
@@ -8026,14 +7967,6 @@
 	quest.661114AFCBBD5F28.title: "&aCemitério"
 	quest.6616A62426ED4D15.quest_desc: ["O Injetor precisa estar em um lado diferente de todos os Estabilizadores e deve compartilhar o mesmo Eixo que o Núcleo. É aqui que o OP precisará ser injetado! Para ativar e gerar OP, a Saturação de Energia precisa ser um pouco elevada. Saturação de Energia é a Energia armazenada e a Energia que em breve será gerada."]
 	quest.6616A62426ED4D15.title: "Injetor de Energia do Reator"
-	quest.661C072E48F8D41F.quest_desc: [
-		"O &6Cobre&r é um dos minérios mais comuns que você pode encontrar, se não o mais comum, então por que não usar um monte de &6Cobre&r sobrando para aprimorar sua fornalha!"
-		""
-		"Fornalhas normais levam 200 Ticks para fundir 1 Item (20 Ticks = 1 Segundo), enquanto as &6Fornalhas de Cobre&r levam 180 Ticks."
-		""
-		"Elas podem ser transformadas em &7Fornalhas de Prata&r ou &fde Ferro&r."
-	]
-	quest.661C072E48F8D41F.title: "&6Fornalha de Cobre"
 	quest.662DD269B027B6C8.quest_desc: ["Você não pode carregar sua &c&lMochila Acumuladora&r sem fio... mas pode carregá-la &ccom fio&r! \\n\\nSimplesmente conecte sua Antena de Carregamento à sua &c&lMochila Acumuladora&r e aproxime-se de quaisquer &cFios&r que transportam &cEnergia&r e parte dela virá para sua &c&lMochila&r."]
 	quest.66324D7D0C51AEAC.quest_desc: ["A Melhoria Base é usada para criar os várias Melhorias em Productive Bees."]
 	quest.66324D7D0C51AEAC.title: "&fMelhoria &6Base"
@@ -8243,8 +8176,6 @@
 	quest.6852BEFDD4DE4E4B.quest_desc: ["&9Estantes Profundas Tocadas pela Alma&r são uma melhoria para as &9Estantes Profundas&r. \\n\\nElas são Criadas com uma &bLanterna de Alma&r e 3 &3Blocos de Sculk&r. Você precisará de &5Toque Suave&r para pegar os &3Blocos de Sculk&r. \\n\\nEntão, podemos Criar nossa versão &9Tocada pela Alma&r. Elas darão muito mais &cQuanta&r, com &c15%&r! \\n\\nTambém aumenta a &aEterna&r máxima para &a75&r."]
 	quest.6852BEFDD4DE4E4B.title: "&9Estante Profunda Tocada pela Alma"
 	quest.685C4A646E092A82.title: "Armadura de Supremium &6Desperta"
-	quest.686B25F2E9D8CC97.quest_desc: ["Na época em que escrevo isto, é final de julho, então tenho cerca de 3 meses até o Halloween. Mas nunca é cedo demais para começar a ficar Assustador! Assim como a Spirit Halloween, podemos ficar Assustadores 3 meses antes de realmente começar. Desta vez, Clicando com o Botão Direito em uma Fornalha com o Spook-alator! Quando for a hora de começar a se preparar para o Dia de Ação de Graças, Clique com Shift e Botão Direito nelas para Des-Assustadorizar!"]
-	quest.686B25F2E9D8CC97.quest_subtitle: "\"Isto é Halloween\""
 	quest.686EB173C94301C0.quest_desc: ["&e&lArmadura de Gelo&r de &bIron's Spells&r!"]
 	quest.686EB173C94301C0.quest_subtitle: "20"
 	quest.686EB173C94301C0.title: "Traje de &bCriomante"
@@ -8370,8 +8301,6 @@
 	quest.6A1145678E80FB8E.title: "&bGerador de Encantamentos"
 	quest.6A1174845810C7A1.quest_desc: ["A &7&lEstação de Modificação&r é como nós vamos instalar nossas &7Unidades de Módulo&r em nossas Ferramentas e Armaduras. \\n\\nEla precisará de &aEnergia&r para operar, porque é claro que precisa. \\n\\nQuando você Clica com o Botão Direito em uma &7&lEstação de Modificação&r (energizada), ela abrirá sua GUI. Aqui podemos ver todo o nosso Inventário, incluindo Armadura e mão secundária. Nós também temos uma Tela e 2 Slots extras. \\n\\nOs 2 Slots extras são onde nossas &7Unidades de Módulo&r (Slot da Esquerda) e nossas Armaduras ou Ferramentas que queremos adicionar as &7Unidades de Módulo&r vão (Slot da Direita). \\n\\nAssim que ambos forem adicionados em seus Slots, eles colocarão automaticamente as &7Unidades de Módulo&r no &eItem&r. Se elas permanecerem no Slot, podemos visualizar as &7Unidades de Módulo&r instaladas no &eItem&r na Tela. \\n\\nSe você quiser remover uma &7Unidade de Módulo&r, clique nela na Tela e então aperte o Botão de Remover. \\n\\nQuando tivermos &7Unidades de Módulo&r instaladas, podemos apertar (\\\\) para abrir suas Configurações. Aqui podemos Ativá-las ou Desativá-las, e mais! "]
 	quest.6A1174845810C7A1.title: "&l&7Estação de Modificação"
-	quest.6A12188E50EAEB78.quest_desc: ["As &zFornalhas de Arco-íris&r irão fundir uma pilha de Itens de cada vez! \\n\\nPara fazê-lo, você precisará de um &zNúcleo de Arco-íris&r, que necessita de 2 &cFornalhas de Netherita&r e todas as cores do &zarco-íris&r em Vidro! \\n\\nDepois, você precisará de &zRevestimento de Arco-íris&r, que você obtém combinando quase todas as outras fornalhas do mod. Você precisará de 2 deles para fabricar o &3&lDispositivo de Probabilidade Improvável&r."]
-	quest.6A12188E50EAEB78.title: "2 &zFornalhas de Arco-íris"
 	quest.6A18B971C3DB83AE.quest_subtitle: "Tier: &63"
 	quest.6A1C0B17B22CE50F.quest_desc: ["O &9Amuleto de Impulso de Mana&r dá um impulso à mana máxima. \\n\\nO &6Amuleto de Regeneração de Mana&r dá um impulso à sua regeneração de mana."]
 	quest.6A1C0B17B22CE50F.title: "Os Amuletos"
@@ -8948,8 +8877,6 @@
 	quest.711826BBCA832EE2.quest_desc: ["Todos os &8Moldes (Casts)&r são feitos da mesma forma. Em outro sentido, quero dizer que são feitos do mesmo jeito. \\n\\nDerramando &8Aço&r sobre um Item em uma &8Mesa de Fundição (Casting Table)&r! \\n\\nComo fazemos &8Aço&r, você pergunta? Simplesmente derreta quaisquer Itens ou Barras de &8Aço&r. Ou você pode ligar 9 de &7Ferro&r com 10 de &0Carvão&r. \\n\\nA ligação ocorrerá quando a &c&lFundição (Foundry)&r estiver &6Aquecida&r e as quantidades corretas de diferentes &7Metais Líquidos&r estiverem nela. Esses dois &7Metais Líquidos&r se combinarão em um &7Metal Líquido&r!"]
 	quest.711826BBCA832EE2.title: "&8Moldes (Casts)"
 	quest.7119F8C352D057BC.quest_desc: ["Agora estamos chegando na parte divertida! Os itens Raros chegam até a Élitros! Sim, eu pensaria que é melhor que Raro, mas não fui eu que fiz essa classificação."]
-	quest.711DDD55CEC439E5.quest_desc: ["A &aEmerald Furnace&r, me pergunto se os Villagers trocarão por ela? \\n \\nEla funciona em 40 Ticks ou apenas 2 segundos para derreter! Pisque e você pode perder. \\n \\nEstas são criadas a partir da &bFornalha de Diamante&r e podem ser transformadas em uma &dObsidian Furnace&r."]
-	quest.711DDD55CEC439E5.title: "&aEmerald Furnace"
 	quest.712EB19B26D405DD.quest_subtitle: "Tier: &e1"
 	quest.713006AB89E43C6D.quest_desc: [
 		"O topo da imensa &9Acropolis&r é onde a &9&lScylla&r vai aparecer. Assim como o &d&lGuardião Ender&r, você só precisa estar perto para que ela apareça aqui. \\n\\nEla é um dos menores Chefes de &4&lCataclysm&r, com apenas cerca de 3 Blocos de altura. Além disso, no momento, ela tem 390 &4Corações&r e 12 Pontos de Armadura. Não se preocupe, ela será Fortalecida muito em breve! \\n\\nNão deixe que seu Tamanho ou a falta de Buffs de &6&lATM10&r façam você subestimá-la, ela tem alguns dos maiores Ataques de todos os Chefes daqui. \\n\\nEla pode usar sua &9Âncora&r, &9Ceranus&r, para puxá-lo para mais perto dela de longe, ou simplesmente balançá-la em sua direção para causar um dano enorme! \\n\\nEla pode lançar &9Lanças de Raios&r em você de suas Costas ou das Nuvens. Até pode saltar para o Ar e cair de volta, trazendo &9Raios de Relâmpago&r ao redor do local onde ela atingiu. \\n\\nIsso não é tudo! Ela também tem controle sobre a &9Água&r, permitindo que ela envie &9Ondas&r em sua direção ou até invoque &9Cobras Marinhas&r para morder você! \\n\\nQuando derrotada, ela soltará o Equipamento usual de Chefes, além de &9Lacrima&r e &9Essência da Tempestade&r."
@@ -9206,8 +9133,6 @@
 	quest.73FC51144FC2DA52.quest_desc: ["Com esta &7Luva&r você roubará a vida de quaisquer inimigos que acertar!\\n\\nAh sim, desculpe, esqueci... bleh bleh blehhh!"]
 	quest.73FC51144FC2DA52.quest_subtitle: "Mãos"
 	quest.73FC51144FC2DA52.title: "&7Luva Vampírica&r"
-	quest.73FF01D830A669AA.quest_desc: ["&4Augment&r: Fundição transforma sua Fornalha de Ferro em um Alto-forno de Ferro! Agora ela só derreterá Minérios, mas com o dobro da velocidade! Sim, isso acumula com os efeitos de outros Augments e diferentes Tiers de Fornalha."]
-	quest.73FF01D830A669AA.title: "&4Augment&r: Fundição"
 	quest.74015945716FD10A.quest_desc: ["O &3Funil Omnidirecional&r pode inserir itens de qualquer lado, além de poder ser atualizado para ser muito mais rápido que um Funil normal! Bom para quando não são necessários Tubos."]
 	quest.74015945716FD10A.quest_subtitle: "Um funil configurável"
 	quest.7408CCF998D9CD37.quest_desc: ["Um &eLivro de Feitiços&r Criável... sim, não é fácil de criar. \\n\\nO mais difícil de conseguir seria o Livro Arruinado, que você pode encontrar em Baús da &9Cidade Ancestral&r. &4Frascos de Sangue&r podem ser obtidos colocando um Mob (ou até você mesmo) em um Caldeirão sobre uma Fogueira ou um Caldeirão Alquímico. A &5Garrafa de Relâmpago&r vem de usar uma Garrafa em um Creeper Carregado. \\n\\nDepois de fazer tudo isso, você pode criar o Códice Ancestral. Seus 12 espaços para &3Feitiços&r são muito úteis!"]
@@ -9276,8 +9201,6 @@
 	quest.7503823ACDDB0491.title: "&2Cachecol da Sorte&r"
 	quest.750B6316267CF574.quest_desc: ["Quando suas Colmeias estiverem vagas e no escuro, você pode encontrar uma pequena abelha visitante, a Abelha Esquelética. \\n\\nVocê pode então alimentar sua nova visitante com uma &8Rosa de Wither&r para torná-la uma &8Abelha Withered&r."]
 	quest.750B6316267CF574.title: "&8Bloco de Favo Withered"
-	quest.752DD0BF36B70D88.quest_desc: ["As Fornalhas simplesmente não são rápidas o suficiente no &2&lMinecraft&r normal, então como você acha que elas vão se sair no Modded!?\\n\\nFelizmente, o &7&lFornalha de Ferros&r ajuda a acelerá-las bastante! \\n\\nEle também tem uma página de Missões, só está dividindo o espaço com o &c&lGenerator Galore&r."]
-	quest.752DD0BF36B70D88.title: "&7&lFornalha de Ferros"
 	quest.753B3EF7CC94A6DD.quest_desc: ["Este é um drop único de &aJogadores&r, incluindo quando você morre!\\n\\nVocê &opoderia&r conseguir isso morrendo repetidamente, ou participando de PvP."]
 	quest.754500BB7FD8C413.quest_subtitle: "Tier: &b4"
 	quest.754B8F1FBCD983C5.quest_desc: ["Os &eIndicadores de Ações&r podem ser configurados para a &eRede&r clicando com o botão direito no &eLink de Ações &fcom o &eIndicador de Ações&r na Mão. \\n\\nDepois, coloque o &eIndicador de Ações&r e dê a ele um &eGuardião de Ações&r, colocando um &cBlaze Burner&r ou um Mob em um Assento próximo. \\n\\nVocê saberá que eles são um &eGuardião de Ações&r pelo seu estereotipado Visor &aVerde&r. Agora podemos clicar com o botão direito no &eGuardião de Ações&r para ver e encomendar &eItens&r da nossa &eRede&r. \\n\\nQuando você encomenda &eItens&r, eles serão colocados em um &ePacote &fde um &eEmpacotador &fabaixo do &eLink de Ações&r."]
@@ -9296,8 +9219,6 @@
 	quest.756628F4B7F79446.title: "&cAmaramber&r"
 	quest.7574A782DCFB87CE.quest_desc: ["Kivi pode ser usado para algumas coisas, principalmente para decorações e máquinas.\\n\\nVocê precisará de Kivi para Estruturas de Máquinas e outras máquinas no XyCraft. Pode ser usado com Gemas de Xychorium em um Cortador de Pedra para blocos decorativos."]
 	quest.7574A782DCFB87CE.title: "&l&7Kivi"
-	quest.757B14D08A9A03C4.quest_desc: ["Assim como a maioria das máquinas Modded, as Fornalha de Ferros têm Configurações. As configurações podem ser encontradas clicando no canto superior esquerdo. Haverá as Entradas, Saídas e ativação de Redstone. A ativação de Redstone muda quando a Fornalha irá derreter. Os botões superiores determinam se ela entra ou sai automaticamente, o que significa que se moverá automaticamente para e de Inventários conectados. As caixas são de cada lado da Fornalha e determinam se ela Entra, Sai, faz ambos, Entra Combustível ou não faz nada. Isso importa para Itens sendo Canalizados para dentro ou para fora. O Vinculador de Configurações de Fornalha copiará todas essas configurações para outras Fornalhas!"]
-	quest.757B14D08A9A03C4.title: "Configurações"
 	quest.7580037DB8ADEB3C.quest_desc: ["Miau miau, eu sou uma Vaca..."]
 	quest.7580037DB8ADEB3C.quest_subtitle: "Tier: &a2"
 	quest.75B14A09FE39EDDA.quest_desc: ["Você gosta das suas &aEngenhocas&r indo apenas em linha reta? Então, o &aCarro de Pórtico&r é perfeito para você! \\n\\nColoque os &aEixos de Pórtico&r na linha que você deseja que sua &aEngenhoca&r siga e dê a ela &dEnergia Rotacional&r. \\n\\nDepois, coloque seu &aCarro de Pórtico&r em cima do &aPórtico &fe do&a Eixo&r e ele se moverá junto. \\n\\nVocê pode &aColar&r Blocos e &6Máquinas&r em cima do &aCarro de Pórtico&r para que também se movam com ele! \\n\\nOs &aEixos de Pórtico&r podem ser parados com um &4Sinal de Redstone&r. Você também percebe como eles se parecem com aqueles postes de barbearia?"]
@@ -9529,12 +9450,6 @@
 	quest.78BCED8699ADEDF4.title: "&3Vidro à Prova de Som"
 	quest.78CCD8075249E2B7.quest_subtitle: "Magmatic + Água"
 	quest.78CCD8075249E2B7.title: "Abelha de Projétil de Vento"
-	quest.78D1C97A542133D8.quest_desc: [
-		"Augments são Melhorias para Fornalha de Ferro Furnaces!"
-		""
-		"No canto superior direito da INTERFACE da Fornalha estará o botão para olhar a Augment Section. Haverá um local Vermelho, Verde e Azul, cada um pode conter 1 de seus Augments coloridos."
-	]
-	quest.78D1C97A542133D8.title: "&lAugments"
 	quest.78D8F40AA9568511.quest_desc: ["A Máquina de Rolar Motorizada é uma versão muito melhor da Máquina de Rolar Manual. \\n\\nVocê não precisa ficar olhando na máquina para criar coisas e ela criará todas elas automaticamente. \\n\\nO único problema é que precisa de energia!"]
 	quest.78DA970F97002975.quest_desc: ["Barris são formas simples de armazenar &bFluidos&r. \\n\\nHá Barris de Madeira e Barris de Metal. Os de madeira só podem conter &bFluidos&r frios e à temperatura ambiente, não &bFluidos&r quentes ou Gases. Enquanto os Barris de Metal podem conter todos os tipos de &bFluidos&r e Gases. \\n\\nAmbos os Barris podem conter 12 Baldes de &bFluido&r. Eles automaticamente &9Entram&r pelo lado de cima e &6Saem&r pelo de baixo, mas isso pode ser alterado."]
 	quest.78DA970F97002975.title: "Armazenando &bFluidos"
@@ -9649,8 +9564,6 @@
 		"Permite ao jogador enganar a morte, tem um tempo de recarga muito longo. Basicamente, um Totem da Imortalidade com tempo de recarga que não é consumido."
 	]
 	quest.79BEECD4E545793F.quest_desc: ["Fio Laminado funciona como Teias de Aranha... só que mais afiado! \\n\\nO Fio Laminado causará Dano e Lentidão a tudo que tentar passar por ele, incluindo nós! \\n\\nPodemos desmontá-lo com segurança com nossos &6Corta-fios de Engenheiro&r. \\n\\nOu podemos usar &6Fios&r &cLV&r para fazê-lo causar mais Dano e um Efeito de Atordoamento!"]
-	quest.79C4CF8D7312FC28.quest_desc: ["O melhor que o Vanilla tem! &5Netherita&r! Não se preocupe, você não precisará do Modelo de Ferraria para isso, apenas de muita &5Netherita&r. \\n \\nEla derrete um item a cada 5 Ticks, o que significa 4 Itens Derretidos por Segundo. Sim, não é mais T.F.S. (Segundos por Derretimento), agora é D.P.S. (Derretimentos por Segundo). \\n \\nCriada a partir da &dObsidian Furnace&r... espere, esta não é a Fornalha final?"]
-	quest.79C4CF8D7312FC28.title: "&5Fornalha de Netherita&r"
 	quest.79CA2F401982C04F.quest_subtitle: "Alimente uma Abelha Arcanus com um Bloco de Runas"
 	quest.79CA2F401982C04F.title: "&fAbelha de Runa"
 	quest.79D2617E01481281.quest_desc: ["Para começar com o AE2, você precisará minerar um recurso importante para o mod conhecido como &bQuartzo Certus&f. Você encontrará Cristais de Quartzo Certus em Meteoritos que você pode minerar para obter &ePó&f e &eCristais&f de &bQuartzo Certus&r."]
@@ -9702,8 +9615,6 @@
 	quest.7A514E27E1A7FE32.title: "&l&cBuilding Gadgets&r"
 	quest.7A579E233C69871F.quest_desc: ["&b&lHostile Neural Networks&r é tudo sobre simular Mobs para farmar seus Loots! \\n\\nNão há muito mais do que isso."]
 	quest.7A579E233C69871F.title: "&b&lHostile Neural Networks"
-	quest.7A615E2A152917AD.quest_desc: ["Para isso, você precisa de 2 &5Fornalhas de Netherita&r e 7 pedaços de vidro, cada um com a cor do Arco-Íris. &cVermelho&r, &6Laranja&r, &eAmarelo&r, &2Verde&r, &3Azul&r, &9Índig&r- &5Roxo&r, e &5Vi&r-&dMagenta&r. Sim! O Roy G. Bpm inteiro!"]
-	quest.7A615E2A152917AD.title: "&zNúcleo de Arco-íris"
 	quest.7A873E48E38B5C0E.quest_desc: ["As &8Máquinas de Aço&r usam o dobro de vapor comparadas às de &6Bronze&r, mas compensam com o dobro de velocidade."]
 	quest.7A873E48E38B5C0E.title: "&fA Era do &7Aço"
 	quest.7A89560F303A8BE6.quest_subtitle: "Nível: &63"
@@ -9947,8 +9858,6 @@
 	quest.7D7E4C31DFE59E29.title: "Módulo de Dano de Projétil Wyvern"
 	quest.7D81F2381516204D.quest_subtitle: "Necessário para PCBs Acabados"
 	quest.7D81F2381516204D.title: "Transistores"
-	quest.7D972A3C4211EB26.quest_desc: ["&zCarvão de Arco-íris&r é obtido ao explodir uma &zFornalha de Arco-íris&r."]
-	quest.7D972A3C4211EB26.title: "&zCarvão de Arco-íris"
 	quest.7DA48EDCF28DBE03.quest_subtitle: "Ginkgo + Avelã"
 	quest.7DA8ACE06DE8097F.quest_desc: ["&6Cobre&r é o Minério mais abundante no &2&lMinecraft&r e seu uso principal é para decoração. \\n\\nJá existem muitas variantes diferentes adicionadas pelo &2&lMinecraft&r, mas &l&bChipped&r não achou que era bom o suficiente! Então temos mais! \\n\\nAté variantes para as versões oxidadas. \\n\\nVocê pode fazer &aBlocos de Esmeralda&r falsos."]
 	quest.7DA8ACE06DE8097F.title: "&6Cobre &l&bChipped"
@@ -10016,8 +9925,6 @@
 	quest.7EB1C1AE52A0027F.title: "Módulo de Compensação de Gravidade de Projétil Caótico"
 	quest.7EB97C0DDE60DED4.quest_desc: ["O melhor Arco do Draconic Evolution, também com mais slots para Módulos!"]
 	quest.7EB97C0DDE60DED4.title: "Arco Caótico"
-	quest.7EC01E7DB045DB05.quest_desc: ["&aMelhorias&r de Fornalha que podem mudar ou aprimorar a função de uma Fornalha.\\n\\n - Jateamento: Converte a Fornalha para permitir apenas receitas de Jateamento.\\n\\n - Defumação: Converte a Fornalha para permitir apenas receitas de Defumação.\\n\\n - Fábrica: Converte a Fornalha para usar energia em vez de combustível, e a aprimora para uma fábrica, permitindo que derreta vários itens de uma vez. Isso aumenta dependendo do nível da Fornalha.\\n\\n - Velocidade: Dobra a velocidade da fornalha ao custo do dobro de combustível.\\n\\n - Eficiência de Combustível: Dobra a quantidade de itens derretidos por combustível, mas reduz a velocidade em 25%"]
-	quest.7EC01E7DB045DB05.title: "&aMelhorias&r de Fornalha"
 	quest.7EC7E12C0880F8F5.quest_subtitle: "Nível: &e5"
 	quest.7EC8814940C4C3D7.quest_desc: ["Use este item para encolher. Útil para trabalhar na automação e também divertido no geral."]
 	quest.7EC8814940C4C3D7.quest_subtitle: "Querida, eu me encolhi"
@@ -10082,8 +9989,6 @@
 		"Existem também maneiras de invocar amigos legais conhecidos como &dFamiliares&r que dão buffs especiais e até lutam por você! Certifique-se de conferir os &dFamiliar Rituals&r no seu livro guia!"
 	]
 	quest.7F59941D62E672B0.title: "&dFamiliares"
-	quest.7F67849DE9F700D8.quest_desc: ["&2Aprimoramento&r: Velocidade faz com que sua Fornalha seja mais rápida! A &bFornalha de Diamante&r irá, em vez disso, derreter a cada 40 Ticks em vez de 80 Ticks. Ao custo do dobro do uso de Combustível."]
-	quest.7F67849DE9F700D8.title: "&2Aprimoramento&r: Velocidade"
 	quest.7F6B66566C211735.quest_desc: ["&3Espeleotema Pontiagudo&r usada no gerador reduzirá a &csaúde máxima&r do mob gerado. Isso pode diminuir sua saúde em até 20%"]
 	quest.7F6B66566C211735.title: "&5Saúde"
 	quest.7F757CD6F8C57733.quest_desc: ["O Núcleo de Energia é um dos, se não o maior, banco de Energia de todo o Minecraft. E tudo começa com o Núcleo. Este é o centro e o coração do Multibloco do Núcleo de Energia (certifique-se de que esteja um pouco acima do chão). Ao colocá-lo, você pode ver sua GUI com: Guia de Construção, Nível Anterior, Próximo Nível e Montar Núcleo. Os Níveis determinam o quão grande e poderoso o Núcleo é. O Guia de Construção mostra como montar este Nível de Núcleo. Se você tiver todos os blocos necessários, pode pressionar Montar Núcleo e ele o criará automaticamente!"]
@@ -10432,7 +10337,6 @@
 	task.382933BEE2BCBD64.title: "Cabeças de Tuneladora"
 	task.388545A0E3B4930D.title: "TodosOsDireitosReservados"
 	task.389B5B0F35B89FC8.title: "Concreto Chipped"
-	task.38B6F45109CB033A.title: "TodosOsDireitosReservados"
 	task.38E166AC8F55D42E.title: "Melhorias"
 	task.38E290AC5E011888.title: "Cabo ME Denso Inteligente"
 	task.391AB5CA0E5C35FD.title: "Entendendo Látex e Plástico"
@@ -10603,7 +10507,6 @@
 	task.5CEB2D56A9EA74D0.title: "Itens Frios"
 	task.5D3CB6FE8F0ED9A5.title: "Mining Gadgets"
 	task.5D77A872C811C243.title: "&6Favo do &eEnd"
-	task.5DB7A437BEC3E2D4.title: "TodosOsDireitosReservados"
 	task.5DD919AF75C92C8A.title: "Ferramentas"
 	task.5DEABD15EDE5736F.title: "Vidro do XyCraft"
 	task.5DEBE38C614EFBB4.title: "TodosOsDireitosReservados"

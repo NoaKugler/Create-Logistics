@@ -184,8 +184,6 @@
 	quest.67C76EDD4BCCFF3F.quest_desc: ["通过&b斯特里戈尔的更高绑定&r，我们可以制作一个&b空灵魂宝石&r。\\n\\n这些可以用来安全地传送怪物，或者制作&d&l龙魂&r。\\n\\n我个人认为我们应该两者都做！"]
 	quest.67C76EDD4BCCFF3F.title: "&b空灵魂宝石"
 	quest.6877F33323910716.quest_desc: ["4级便携存储有64个物品槽，每个槽可以容纳1,048,575个物品。总共是67,108,800个物品。背包们，你们已经被取代了！\\n\\n它只花费几个下界之星，在模组中，这实际上不是昂贵的！"]
-	quest.6A12188E50EAEB78.quest_desc: ["&c彩&e虹&9熔&a炉&r可以一次熔炼一堆物品！\\n\\n要制作它，你需要一个&c彩&e虹&9核&a心&r，这需要2个&c下界合金熔炉&r和所有颜色的&c彩&e虹&r玻璃！\\n\\n然后，你需要&c彩&e虹&9外&a壳&r，你可以通过组合模组中的几乎所有其他熔炉来获得。你需要2个来制作&3&l不可能概率装置&r。"]
-	quest.6A12188E50EAEB78.title: "2个&c彩&e虹&9熔&a炉&r"
 	quest.6A46A9F04D2A0748.quest_desc: ["Direwolf是与模组Minecraft相关的代名词，&3&lJust Dire Things&r是他的作品之一。\\n\\n它围绕着胶质，是的，我知道听起来很诱人！"]
 	quest.6A46A9F04D2A0748.title: "&3&lJust Dire Things"
 	quest.6CAD67D21E1EA861.quest_desc: [""]
@@ -234,8 +232,6 @@
 	quest.73E2A53A088AD29A.quest_subtitle: "11 个粉红色方块"
 	quest.750B6316267CF574.quest_desc: ["当你的蜂巢空着且在黑暗中时，你可能会发现一只小蜜蜂访客，即骷髅蜜蜂。\\n\\n然后你可以喂你的新访客一个 &8凋灵玫瑰&r 来让它变成 &8凋亡蜜蜂&r。"]
 	quest.750B6316267CF574.title: "&8凋亡蜜脾块"
-	quest.752DD0BF36B70D88.quest_desc: ["在正常的 &2&lMinecraft&r 中，熔炉的速度不够快，那么在模组中它们的表现如何？！\\n\\n幸运的是，&7&l铁熔炉&r 可以大大加快它们的速度！\\n\\n它还有一个任务页面，它与 &c&l发电机大全&r 共享。"]
-	quest.752DD0BF36B70D88.title: "&7&l铁熔炉"
 	quest.75EE965CBA598FEA.quest_desc: ["这个配方看起来可能令人困惑，但相信我，其实很简单。制作任何 &d无线终端&r，然后将它们组合在一起以制作 &d通用无线终端&r。\\n\\n它还会保留你在 &d终端&r 上的任何内容，比如扩展模式，这对于使用 &b&lAE2&r 非常有帮助，但对于 &6&lATM 星&r 来说并不重要！"]
 	quest.75EE965CBA598FEA.title: "&d通用无线终端"
 	quest.764609E41957DA69.quest_subtitle: "6,561 个绿宝石块"
@@ -255,8 +251,6 @@
 	quest.7BC616DDB5933479.title: "&4凋灵头颅卷轴"
 	quest.7D359283625C1869.quest_desc: ["&4&l灾变&r 是一个冒险模组，专注于添加新的Boss！以及围绕它们的一切！\\n\\n你将在 &2&l主世界&r、&4&l下界&r 和 &5&l末地&r 中找到这些结构。\\n\\n其中将有新的怪物、小Boss和非常困难的Boss。你可以击杀它们来获得新的武器、盔甲和物品！"]
 	quest.7D359283625C1869.title: "&4&l灾变"
-	quest.7D972A3C4211EB26.quest_desc: ["&c彩&e虹&9煤&a炭&r是通过引爆&c彩&e虹&9熔&a炉&r获得的。"]
-	quest.7D972A3C4211EB26.title: "&c彩&e虹&9煤&a炭&r"
 	quest.7E4367252A39BE6C.quest_desc: ["&c&l能量&r 是关于能量！生成能量如 FE 以用于其他模组的机器，如 &5&l通用机械&r 或 &l工业先锋&r！\\n\\n有不同的等级你需要制作到，并且当然我们需要最后一个等级来制作 &6&lATM 星&r！"]
 	quest.7E4367252A39BE6C.title: "&c&l能量"
 	task.644EBD9EBC93EB3C.title: "保留所有权利"

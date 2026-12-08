@@ -44,7 +44,6 @@
 	chapter.6AEC23C6D526F362.title: "エターナル・スターライト"
 	chapter.6AEDA2F9BEB57759.title: "アルス・ヌーヴォー"
 	chapter.6B13AF321AC831D1.title: "石油と耐爆プレート"
-	chapter.73180B829B960E63.title: "発電機とかまど"
 	chapter.732824E03978A934.title: "&aチャプター1&r: &b始まり&r"
 	chapter.76DF5FAA7961E5E7.title: "Iron's Spells 'n Spellbooks"
 	chapter.792AD692F1468B1F.chapter_subtitle: ["スターの自動化も!"]
@@ -551,8 +550,6 @@
 	quest.061A51A0EC13CA0F.title: "&c&l鋳造所&rの建設"
 	quest.06210B6FD0F9989B.quest_desc: ["&d&lアルティメットティア&rは&5&lMekanism&rから得られる最高のものです！少なくともサバイバルでは。 \\n\\nこれらは最も多くのスロットを提供し、最も多くの&eアイテム&rを保持し、最も多くの&eアイテム&rを移動します！ \\n\\n各&d&lアルティメットティア&rには&d原子合金&f、&dアルティメット制御回路&f、&bダイヤモンド&rが必要です。 \\n\\n&d原子合金&rを作成するには&5精製黒曜石&rが必要で、&7オスミウム圧縮機クエスト&rに従ってそれらを取得します。基本的に&b強化合金&rに20mbの&5精製黒曜石&rを注入する必要があります。 \\n\\nそして、2つの&d原子合金&rと1つの&bエリート制御回路&rを組み合わせて&dアルティメット制御回路&rを作ります！"]
 	quest.06210B6FD0F9989B.title: "&d&lアルティメットティア"
-	quest.062AA943A1629A86.quest_desc: ["&cレ&6イ&eン&2ボ&3ー&9フ&5ァ&rー&cネ&6ス&rを爆破したのですか？！？！その隣にTNTを置いて点火したのですか？正気ですか？あれは多くの炉とリソースがかかったのに、爆破してしまったのですね！！！少なくとも何か良いものは手に入りましたか？&cレ&6イ&eン&2ボ&3ー&9石&5炭&r？非常に長持ちする石炭？実際、それはかなり価値があります。"]
-	quest.062AA943A1629A86.title: "&cレ&6イ&eン&2ボ&3ー&9石&5炭"
 	quest.063241B72BB3403E.quest_desc: ["&0&lHeavy Plated Shield&r は通常の盾と同じように使用します。オフハンドに持って自分を守るために使用します。\n&0&lHeavy Plated Shield&r はより多くの耐久力を持ち、より多くのダメージから保護します。\n\nそうそう、アップグレードもできます！これらのアップグレードは &6Engineer's Workbench&r で追加できます。\n\n盾は2つのアップグレードを保持できます"]
 	quest.063241B72BB3403E.title: "&8&lHeavy Plated Shield"
 	quest.064BBCC379A69748.quest_desc: ["これはバニラのかまどの約2倍の性能があり、さらに効率的です！他のかまどMODには及びませんが、MI専用のプレイスルーではこのかまどは信じられないほど強力です！"]
@@ -646,12 +643,6 @@
 	quest.076A648E3E3245C9.quest_desc: ["燃料からエネルギーを生成する速度が非常に速く、とても効率的です。唯一の問題は、これ以上アップグレードできないことです。通常のかまどの燃料を使用します"]
 	quest.076A648E3E3245C9.title: "&aエメラルド炉"
 	quest.07751E1BE48C6024.quest_subtitle: "ティア: &b4"
-	quest.07753C5D94312A50.quest_desc: [
-		"&3Augment&r: Generator は &3Augment&r: Factory の反対で、エネルギーを使用して精錬する代わりに、エネルギーを生成するために精錬します。もはやアイテムを精錬することはできず、使用された燃料はすべてエネルギーに変換されます！"
-		""
-		"（Generator と Factory かまどを接続する方が、1つの燃料だけを使用するよりも良いのかもしれません）"
-	]
-	quest.07753C5D94312A50.title: "&3Augment&r: Generator"
 	quest.077A214422FEFF02.quest_subtitle: "&f6.4&r &4ダメージ&r"
 	quest.077B2D62FA7650FB.quest_subtitle: "範囲: &627&r ブロック"
 	quest.077B2D62FA7650FB.title: "&cテルチウム 成長アクセラレーター&r"
@@ -857,10 +848,6 @@
 	quest.0ACC0092A8F722C6.title: "&cWire Coils"
 	quest.0ACE573560A19309.quest_desc: ["ほぼすべての&5マシン&rは&aエネルギー&rを使用し、数十個ある場合...グリッドには確実に負担がかかりません。 \\n\\n&aエネルギー&8アップグレード&rを追加すると、&5マシン&rは同じタスクを実行しますが、完了に必要な&aエネルギー&rが少なくなります！ \\nこれらを&d&lS.P.S.&rに付けることができればいいのに！"]
 	quest.0ACE573560A19309.title: "&aエネルギー&8アップグレード"
-	quest.0AD2B11565B484E7.quest_desc: ["&5ネザライト&r までのすべての かまど が必要です。はい、全部です。&6Copper&r も！ &7Silver&r も！ &3Crystal&r も！"]
-	quest.0AD2B11565B484E7.title: "&cレ&6イ&eン&2ボ&3ー&9メ&5ッ&cキ"
-	quest.0ADBE90B33ACC9FB.quest_desc: ["&cレ&6イ&eン&2ボ&3ー&9ジ&5ェ&cネ&6レ&eー&2タ&3ー&r は &3拡張&r: ジェネレーターを使用している &cレ&6イ&eン&2ボ&3ー&9か&5ま&cど&r のブーストになります。他の8つのかまど（&5ネザライトかまど&r を除く）が &cレ&6イ&eン&2ボ&3ー&9か&5ま&cど&r の周りにあり、&3拡張&r: ジェネレーターを持ち、実際にエネルギーを生成している場合（燃料があり、満タンでない）、&3拡張&r: ジェネレーターを持ち稼働中の &cレ&6イ&eン&2ボ&3ー&9か&5ま&cど&r にブーストを与えます。1 tick あたり 50kFE 多く生成します！"]
-	quest.0ADBE90B33ACC9FB.title: "&cレ&6イ&eン&2ボ&3ー &cG&6e&en&2e&3r&9a&5t&ce&6r"
 	quest.0AE28C998A3BF136.quest_subtitle: "531,441 ネザーラック"
 	quest.0AE6AD813928DE4F.quest_desc: ["外部ヒーターは &2&lバニラ&r のかまどで使用できます。&c&l粗製溶鉱炉&r では使えません！\n\n底面から &cエネルギー&r を受け取り、それを熱に変換します。\n\n熱は隣接するブロックに対して他の面から出力されます。\n\n技術的には &4&l改良型溶鉱炉&r でプリヒーターをクラフトする際に使用されますが、それはカウントしません！"]
 	quest.0AEAEA976ED0C470.quest_desc: ["&3Charging Station&r は圧力を使用して &aPneumaticCraft&r の様々なツールやガジェットを充電するために使用されます"]
@@ -2513,7 +2500,6 @@
 	quest.20C3AADEE2D4800D.title: "液体の移動"
 	quest.20D4568857887D38.quest_desc: ["時には Router が危険な状況（例：ウィザーのスポーン）に置かれることがあります。\n\nそれを保護するには Blast Upgrade が必要です。\n\nTNT でも壊れず、ウィザーでも壊れず、あなたにしか壊せません"]
 	quest.20DDAC076A2479A8.quest_subtitle: "パープルスパイラル + スパークルチェリー"
-	quest.20EC8001A05CE2C8.quest_desc: ["ワイヤレスヒートは かまど に電力を供給する楽しく簡単な方法です。まず Wireless Heat Transmitter を設置してエネルギーを供給します。次に Receiver を Transmitter に入れて連携させます。最後に Receiver を かまど の燃料スロットに入れると電力供給が開始されます！"]
 	quest.20F9EF925DB1CE05.quest_desc: ["&2ナチュラルアルター&r はマルチブロック構造で、1つの &2ナチュラルアルター&r、20個の木材、16個の石レンガ、8個の &e金の石レンガ&r、4個の模様入り石レンガで構成されています。\n\nナチュラルアルターはレシピごとにオーラを消費し、Mod の進行に必要です。\n\nこのクエストの右側の画像にマルチブロックの設置方法が示されています"]
 	quest.20F9EF925DB1CE05.title: "&2ナチュラル アルター"
 	quest.210542B036255FBF.quest_desc: [
@@ -2606,8 +2592,6 @@
 		"一部の&5マシン&rは&8アップグレード&rも使用できます！これらはGUIの右上にあります。 \\n\\nここで&5マシン&rが使用できる&8アップグレード&rを確認できます。それらを入れると、保持できる数を教えてくれます。&eスピード&8アップグレード&rはより多く保持でき、消音はより多く必要ありません！"
 	]
 	quest.21D8B88155648EA6.title: "&l&5マシン"
-	quest.21EA29A8C7F950CE.quest_desc: ["&bダイアモンド&rは&2マインクラフト&rの主要アイテムですが、かまどのアップグレードにも使われるようです...\n\nこれはさらに速く、アイテムを精錬するのにわずか80ティック、つまり4秒しかかかりません。溶鉱炉よりも速いんです！\n\nこれは&e金のかまど&rからのみ作成でき、&3クリスタル&rや&aエメラルドのかまど&rにアップグレードできます"]
-	quest.21EA29A8C7F950CE.title: "&bダイアモンドのかまど"
 	quest.21F3379C904BFD50.quest_desc: ["&6抵抗ヒーター&rも&6熱&rを生成しますが、かまど燃料の代わりに&aエネルギー&rを使用します！ \\n\\n&aエネルギー&rを供給することで、作る&6熱&rの量を選択できます。 \\n\\nより多くの&6熱&rを作るほど、より多くの&aエネルギー&rを取ります！ \\n\\n最大&6熱&rは9,999,999何かです。"]
 	quest.21F3379C904BFD50.title: "&6抵抗ヒーター"
 	quest.21F4CFF171246537.quest_subtitle: "ティア: &b4"
@@ -2708,8 +2692,6 @@
 	quest.234DC1702333EB18.title: "AEインフィニティブースター"
 	quest.235273F7C9A9B0D0.quest_subtitle: "3/5"
 	quest.235273F7C9A9B0D0.title: "右下の &6&lATM Star&r パーツ"
-	quest.2354BC5330350DF6.quest_desc: ["&aエメラルド&r が好みでないなら、&3Crystal Furnace&r があなたの求めているものかもしれません！\n\n40 Tick で &aEmerald Furnace&r と同じように動作します。\n\n&bDiamond Furnace&r で作られ、&dObsidian Furnace&r に作り変えることができます。\n\n(中で精錬されているアイテムは見えません。単にスケスケなだけです)"]
-	quest.2354BC5330350DF6.title: "&3Crystal Furnace"
 	quest.235E3C386E8D36A3.quest_desc: [
 		"ここで&4ヘルシェルフ&rと&bシーシェルフ&rの分離が終わります！\\n\\nまず、&9休眠ディープシェルフ&rをクラフトする必要があります。これらは単に6つの&8ひび割れた深層岩レンガ&rと3つの&7本&rです。\\n\\nそして、&a60エテルナ&r、&c40%クオンタ&r、&540%アルカナ&rが必要になります。これは12個の&b結晶化シーシェルフ&rまたは12個の&4輝くヘルシェルフ&rで得ることができます！\\n\\n最後に、&9休眠ディープシェルフ&rを通常の&9ディープシェルフ&rに&d&l注入&rすることができます！"
 		"{image:atm:textures/questpics/apothic/enchant_deepshelf.png width:100 height:100 align:center}"
@@ -2821,8 +2803,6 @@
 	quest.24FDA15A7ACDF021.quest_desc: ["&5アンオブタニウムの防具&r に &e&lIron's Spells&r の呪文の強化効果が付いています！"]
 	quest.24FDA15A7ACDF021.quest_subtitle: "40"
 	quest.24FDA15A7ACDF021.title: "&5アンオブタニウムの魔術師の装備"
-	quest.25080E3295B1DF01.quest_desc: ["&5アンオブタニウムかまど&r はこのパックの中で最も速くアイテムを精錬できます！"]
-	quest.25080E3295B1DF01.title: "&5アンオブタニウムかまど"
 	quest.251464B43353D4C6.quest_desc: ["私たちの愛する Garden Cloche！これは自動農場で、このクエストで使い方は簡単です！\n\n始めるには左、右、または上から &cエネルギー &6入力&r が必要です！\n\n次に、背面のポートから &9水&r が必要です（&9Sink&r を使ってみてください）。\n\n次に、底部の &eアイテム &6入力&r から種、耕地、オプションの肥料を入力する必要があります！\n\n種には適切な耕地が必要です。これらはすべて右クリックで GUI を確認できます！\n\nすべてが揃うと、素早く作物を成長させて収穫し、ドームの前面に &6出力&r します。\n\n最後に注意点：元の種と耕地は消費されません。土は耕地に変換され、肥料として硫黄、スラグ、硝酸塩、工業用肥料が使用できます"]
 	quest.25213DBA6E6CEDD2.quest_desc: [
 		"Shadowpulse Goo は JDT が追加した4番目で最後の段階の goo で、Ancient City と Warden の素材が必要です"
@@ -2924,8 +2904,6 @@
 	quest.2747AEE1F7F97848.quest_desc: ["ポーションは良いですが、時間制限があることを嫌いませんか？ \\n\\nいいえ、注入パイロンについて黙ってください！ \\n\\nこの&7ユニット&rでより速く走り、より高くジャンプします！（しかし、バスケットボールはまだ下手です）。 \\n\\nより多く持っているほど、より速くより高く行きます！"]
 	quest.2747AEE1F7F97848.quest_subtitle: "パンツ"
 	quest.2747AEE1F7F97848.title: "&e移動ブースト&7ユニット"
-	quest.2748ACEAB96A5F60.quest_desc: ["Iron Furnace（&lIron Furnaces&r がMod名とアイテム名の両方で混乱しないように）は通常のかまどや Copper Furnace よりも速く動作します。処理に160ティック、つまり8秒かかります。\n\nこれは通常のかまどまたは &6Copper Furnace&r から作ることができます！そして &7Silver Furnace&r または &e金のかまど&r にアップグレードできます"]
-	quest.2748ACEAB96A5F60.title: "&f鉄のかまど"
 	quest.27512B0434531195.quest_desc: ["&c&l化学注入チャンバー&rは&eアイテム&fと&c化学物質&rを組み合わせる別の&5マシン&rですが、今回は1つの&eアイテム&rと1つの&c化学物質&rで1つの新しい&eアイテム&rを作ります！ \\n\\n&9水&rを&c&l回転&b凝縮器&rに入れて&b水蒸気&rを得て、その&b水蒸気&rを死んだサンゴに注入して復活させることができます。 \\n\\n&9&l電解分離器&rから&bオキシゲン&rを得て、その&bオキシゲン&fを&6銅&rに注入して酸化させることができます。 \\n\\nそして最も重要なのは、&3塩化水素&rを鉱石ブロックに使用して処理用の鉱石破片を得ることです！"]
 	quest.27512B0434531195.title: "&c&l化学注入チャンバー"
 	quest.275D97BF0CE9DCD4.quest_subtitle: "ティア: &b3"
@@ -3217,14 +3195,6 @@
 	quest.2ADA491A2485061C.title: "&a経験値"
 	quest.2AEA51044AD44BE8.quest_desc: ["&eデポ&rは&eアイテム&rを保持します。&eアイテム&rを処理するため、または&eシュート&rに預けるため、あるいは単に装飾のために保持できます！\\n\\n&eベルト&rの端の近くに&eシュート&rを置いて、&eベルト&rから&eデポ&rに&eアイテム&fを運ぶことができます。\\n\\n&eデポ&rは&6機械&rの下に置いて、その中の&eアイテム&rを処理することもできます。"]
 	quest.2AEA51044AD44BE8.title: "&eデポ"
-	quest.2AEBE3F28996A6ED.quest_desc: [
-		"新しい金属を手に入れたので、MOD &aIron Furnaces&r を使用してかまどをアップグレードしましょう！"
-		""
-		"Iron Furnaces （MOD自体の炉、鉄バージョンだけでなく）は、速度をアップグレードしたり、かまどの機能を変更したりする&aAugments&rを追加することができます！"
-		""
-		"これらの炉は、インターフェースの左側の設定を使用して側面から自動的に引き出したり押し出したりすることで、自動化を容易にします"
-	]
-	quest.2AEBE3F28996A6ED.title: "&aかまどのアップグレード！&r"
 	quest.2AEC294578952BFD.quest_subtitle: "ラピス + スケルタル"
 	quest.2AEC294578952BFD.title: "染料ミツバチ"
 	quest.2AECDD9E2DEA708C.quest_subtitle: "ティア: &a2"
@@ -3440,8 +3410,6 @@
 	quest.2E6F761585C1FB4D.quest_subtitle: "Ash + Silver Lime"
 	quest.2E7D6A54B361B727.quest_desc: ["2つの&8ステュムパリアンフェザー&r（と棒）で&8ステュムパリアンダガー&rをクラフトできます！\\n\\n鉄の剣と同程度のダメージしか与えませんが、攻撃速度がはるかに速いです。\\n\\n通常の剣のほぼ2倍、斧の3倍の速さです！"]
 	quest.2E7D6A54B361B727.title: "&8ステュムパリアンダガー"
-	quest.2E85D6E2CFCC356E.quest_desc: ["&3ヴィブラニウム かまど&rは&6オールザモディウム かまど&rよりもさらに優れています！"]
-	quest.2E85D6E2CFCC356E.title: "&3ヴィブラニウム かまど"
 	quest.2E88CCBC7B97A1F0.quest_desc: ["古代都市の巨大なポータルが何かをするなんて！ &9&lDeeper and Darker&r があれば可能です！\n\nあなたに必要なのは..."]
 	quest.2E88CCBC7B97A1F0.title: "&9&lDeeper and Darker"
 	quest.2E89A03BA809634E.quest_desc: ["これらは Gunsmith とのトレードでのみ入手できます。\n\nSpecialized Projectile は特殊な効果を持つものです！\n\n誘導、爆発、フレアは&9設計図&rを使ってクラフトする必要があります"]
@@ -3498,12 +3466,6 @@
 	quest.2EDE91023F7924FB.quest_desc: ["&d&lジ・エンド&r で Teleport Pad を設置して &5&lThe Beyond&r に行きましょう"]
 	quest.2EDE91023F7924FB.title: "&d&lジ・エンド"
 	quest.2EE4E88FC814AFA4.quest_subtitle: "&9ティア 1&r"
-	quest.2EE8FCB63A338BC4.quest_desc: [
-		"&cR&6a&ei&2n&3b&9o&5w &cF&6u&er&2n&3a&9c&5e&rを作るには、文字通り他のすべての かまど が必要です。8つの &cR&6a&ei&2n&3b&9o&5w &cP&6l&ea&2t&3i&9n&5g&r と1つの &cR&6a&ei&2n&3b&9o&5w &cC&eo&3r&5e&r で、想像できる最高の かまど が作れます！"
-		""
-		"はい、精錬には20 Tick つまり1秒かかりますが、1アイテムだけではありません。いくつのアイテムかって？スタックできる最大数はいくつでしょうか？"
-	]
-	quest.2EE8FCB63A338BC4.title: "&cR&6a&ei&2n&3b&9o&5w &cF&6u&er&2n&3a&9c&5e"
 	quest.2F0D6267569F740B.quest_desc: ["Common Materials は Abundant よりも一段階上で、より希少です。これらは主にインゴットや エンダーパール や ウサギの皮 のようなレアなモブドロップです。\n\nまた、Tags で全リストを確認できます"]
 	quest.2F16B6A173525277.quest_desc: [
 		"&bMEコントローラー&fは、大規模なMEネットワークにとって最後のピースです"
@@ -3733,14 +3695,6 @@
 	quest.32C3E14578D48E6C.quest_subtitle: "アップグレードされた Pressure Tubes"
 	quest.32C45C6C811FB5F9.quest_desc: ["どうやら&dピクシー&rはケーキが好きなようです。彼らの目の前にドロップして渡すと、友達になってくれます！\\n\\n友達になると、座って待機するように指示されない限り、あなたについてきます。\\n\\nここで色が重要になります。各色は、近くにいて友達になったときに異なる効果を与えるからです！\\n\\n&b青&r: スピードを与えます。\\n\\n&dピンク&r: 力を与えます。\\n\\n&e黄色&r: 採掘速度上昇を与えます。\\n\\n&a緑&r: 幸運を与えます。\\n\\n&5紫&r: 跳躍力上昇を与えます。"]
 	quest.32C45C6C811FB5F9.title: "&dピクシー&rと友達になる"
-	quest.32C7D8AE859BF89E.quest_desc: [
-		"&d黒曜石&r かもしれませんが、ご心配なく。採掘には &bダイアモンド ツルハシ&r は必要ありません、クラフトにだけ必要です"
-		""
-		"20 Tick つまり1秒ごとに動作します。そう、複数の秒ではなく1秒です"
-		""
-		"&3Crystal Furnace&r や &aEmerald Furnace&r でクラフトでき、&5Netherite Furnace&r にアップグレードできます！"
-	]
-	quest.32C7D8AE859BF89E.title: "&d黒曜石かまど"
 	quest.32D2CE292E088939.title: "&cFire&r Upgrade Orb"
 	quest.32E52AD6EF194A60.quest_desc: ["Expulsion Pylon は他人を自分の土地から追い払う方法として機能します。\n\n設置すると、ホワイトリストに登録されていないプレイヤーを設定された範囲のチャンクから遠ざけます。\n\nチャンクは GUI の左上で 1x1、3x3、または 5x5 チャンクに設定できます。\n\nまた、スポーン地点の近くには設置できません。荒らし行為をしたい人たちの気持ちはわかっていますが、そうはさせません！\n\nプレイヤーをホワイトリストに登録するには Player Filter クエストをチェックしてください！"]
 	quest.32E52AD6EF194A60.quest_subtitle: "私の土地から出て行け！"
@@ -3785,8 +3739,6 @@
 		"{image:atm:textures/questpics/logistics/pipez_fluid.png width:200 height:50 align:center}"
 	]
 	quest.33433A443B65D252.title: "&b液体パイプ"
-	quest.33436ED0D9F128BD.quest_desc: ["&4Augment&r: 燻製は鉄かまどを鉄の燻製器に変換します。食品アイテムのみを2倍の速さで燻製できるようになります！&4Augment&r: 溶鉱炉と同様に、この拡張も他のアップグレードと重ね合わせることができます！"]
-	quest.33436ED0D9F128BD.title: "&4Augment&r: 燻製"
 	quest.33532408B21A5378.quest_desc: ["Pitiful Generator は石炭のような燃料を使用して少量のFEを生成します"]
 	quest.33682F4B44950123.quest_desc: [
 		"魔法の呪文についてさらに知識を得るためには、特定のタイプの魔法の木が必要です！"
@@ -4208,8 +4160,6 @@
 	]
 	quest.395A33977B18B9AD.title: "&5&lAncient Knight"
 	quest.395E27E7DCE7AE6E.quest_desc: ["ブロンズから完全に離れる前に必要な最後のものは steel wiremill です。これによって異なる種類のワイヤーを作成でき、&lThe Electric Age&r へと進むことができます"]
-	quest.39605F1FEB1A5A1C.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
-	quest.39605F1FEB1A5A1C.title: "AllRightsReserved"
 	quest.39647A2473F6F7D7.quest_desc: [
 		"次のステップは &6Infusion Rituals&r への進出です。これらの儀式は、アイテムに悪魔の魔法を吹き込むために使用されます。"
 		""
@@ -4276,8 +4226,6 @@
 		"プレイヤーに Elytra を提供します。このアップグレードによって提供される Elytra は、歩行速度と走行速度のアップグレードの影響を受けることに注意してください"
 	]
 	quest.3A4A8EAA3022C7BA.quest_desc: ["水車は Kinetic Dynamo で使用できる機械の1つです。\n\n風車と比べてコンパクトですが、高価です。\n\n使用するには水車の周りに&9水&rを流す必要があります。周りの&9水&rが多いほど、速く回転します。ただし、&9水&rが2つの異なる方向に流れないようにしてください！\n\nよりコンパクトであることは、1つの Kinetic Dynamo に3つの水車を設置してさらに多くのエネルギーを得ることができることを意味します"]
-	quest.3A4C17878FC8315B.quest_desc: ["&6オールザモディウム かまど&rは基本的にネザライトかまどと同じです。&3ヴィブラニウム かまど&rをクラフトするために必要になります"]
-	quest.3A4C17878FC8315B.title: "&6オールザモディウム かまど"
 	quest.3A4C62865C7CC862.quest_desc: ["&b液体タンク&rは&b液体&rを保持できます。チェストのようなものですが、&9水&rなどのためのものです！\\n\\nバケツでしか&b液体&rを入れることはできませんが、&bパイプ&rを使えば&b液体&rの入出力ができます。\\n\\n各&b液体タンク&rは8バケツまたは8000mBの&b液体&rを保持できます。しかし、それらを組み合わせると、その数は増えます！\\n\\nはい、聞いた通りです！複数の&b液体タンク&rを隣り合わせに配置して、それらのインベントリを接続できます。それらは上に積み重ねると最大32まで、または2x2や3x3で積み重なります。"]
 	quest.3A4C62865C7CC862.title: "&b液体タンク"
 	quest.3A79E24283523E58.quest_subtitle: "Spruce + Birch"
@@ -4907,8 +4855,6 @@
 	quest.41F9CC26C7D86AE9.quest_desc: ["&bヒッポカンパスのヒレ&rと棒で、全てのModded &2&lMinecraft&rで最高の武器をクラフトできます！\\n\\n&bヒッポカンパススラッパー&r！\\n\\nいえ、最大ダメージは与えません...しかしそれで命中したモブに鈍化IIIと吐き気IIIを与えます！\\n\\nそう、そう、最高ではありません、どちらかというとジョーク武器です...でもそれでも！"]
 	quest.41F9CC26C7D86AE9.title: "&bヒッポカンパススラッパー"
 	quest.41FD145B911BD625.quest_subtitle: "銀ミツバチのスポーンエッグをスピリットファイアに"
-	quest.420FE84DEE12CCE0.quest_desc: ["&e金のかまど&r は 120 Tick の調理時間で鉄のかまどより優れています。\n\n&7Silver&r または鉄のかまどから作ることができ、&bダイアモンドのかまど&r にアップグレードできます！"]
-	quest.420FE84DEE12CCE0.title: "&e金のかまど"
 	quest.4211F29561F21643.quest_desc: ["&9&lタービン&rの動作方法は、&9ポート&r経由で蒸気を取り入れ、その蒸気が&9ローター&r上の&9ブレード&rを動かすことです。 \\n\\nああ、待って、&9&lタービン&rの内部の作り方を教えるべきでしょう！ \\n\\n&9ローター&rは&9&lタービン&rの正確な中央の床から上に配置されます。各&9ローター&rは2つの&9ブレード&rを保持できます。 \\n\\nより多くの&9ブレード&fと&9ローター&rがあるほど、より広くなります。より大きな内部では5x5ベースを使用できません。 \\n\\n最も高い&9ローター&rの上に&9回転複合体&rを配置します。信じてください、これは重要です！"]
 	quest.4211F29561F21643.title: "可動部品"
 	quest.4221D6CDDF90DACB.quest_subtitle: "ティア: &b4"
@@ -5279,9 +5225,6 @@
 		"- 作物を踏み荒らさない"
 		"- 作物成長促進 I"
 	]
-	quest.47750F3CB020104C.quest_desc: ["&lGenerator's Galore&r と &lIron Furnaces&r は異なりますが、似ているMODです。どちらも伝説の かまど から始まります！"]
-	quest.47750F3CB020104C.quest_subtitle: "すべてはここから始まる"
-	quest.47750F3CB020104C.title: "かまど"
 	quest.47764EFC822E462A.quest_desc: [
 		"このブロックは時間とともにミルクを生産し、マルチブロックのためのミルクレシピを可能にします"
 		""
@@ -5435,8 +5378,6 @@
 	quest.49DC0BD7DC1B893C.title: "深淵"
 	quest.49EDAA2F57D3BF1D.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
 	quest.49EF8A4346AEF582.quest_desc: ["Eclipse Ember を Voidflame Fuel に落とすと、Unrefined Eclipse Ember Fuel が作成されます。Tier Four goo で Goo Spread を実行すると、Unrefined Eclipse Ember Fuel が Eclipse Ember Fuel に変換されます"]
-	quest.49F08DE190AAD0D8.quest_desc: ["&3Augment&r: Factory はかまどを Mekanism の Smelting Factory のようにします。燃料の代わりにエネルギーを使用するようになります！エネルギーを供給すると製錬を開始します"]
-	quest.49F08DE190AAD0D8.title: "&3Augment&r: Factory"
 	quest.49FDD8666356A3E7.quest_desc: ["&2爆発耐性ケーシング&rまたは256Mポータブルアイテムセルのいずれかまたは両方を使用して&3&l非現実的確率装置&rをクラフトできます。 \\n\\n待って、いずれかまたは両方と言いましたか？ \\n\\nはい、そう言いました！2つの&2爆発耐性ケーシング&rまたは2つの256Mポータブルアイテムセルまたはそれぞれ1つずつ使用できます。"]
 	quest.49FDD8666356A3E7.title: "&2爆発耐性ケーシング&fと256Mポータブルアイテムセルのいずれかまたは両方"
 	quest.4A03A671757B2EBF.quest_desc: ["耐久値、液体レベル、エネルギーレベル、エンチャントレベル、そして食料値はすべて検査フィルターで使用できるカテゴリーです。\n\n数値と比較して、より大きい、より小さい、等しい、またはそれらを組み合わせて選択できます。\n\n次に数値を入力してプラスボタンを押すとフィルターに追加されます。\n\nこれを使用して、耐久値の高いツールや食料値の高い食べ物だけを保持することができます"]
@@ -6181,8 +6122,6 @@
 	quest.537B39B42C7D21ED.title: "&l&aOh The Biomes We've Gone&r の石"
 	quest.53829B3E51936ACD.quest_desc: ["利き手でない方に&bダイヤモンドの剣&rを、利き手に&7強化の巻物&rを持ち、右クリックを長押しせよ。"]
 	quest.53829B3E51936ACD.title: "強力な剣"
-	quest.538821E23E39BE97.quest_desc: ["&2Augment&r: Fuel Efficiency は、地球を愛し、木を抱きしめ、キャプテンプラネットを受け入れる、ヒッピーのためのものです。かまどは燃料の消費量が半分になりますが、処理時間も半分になります。石炭は8個ではなく16個のアイテムを精錬できます！"]
-	quest.538821E23E39BE97.title: "&2Augment&r: Fuel Efficiency"
 	quest.5391385A75535EC8.quest_desc: ["&e&lIron's Spells&r &2Nature Armor&r！"]
 	quest.5391385A75535EC8.quest_subtitle: "20"
 	quest.5391385A75535EC8.title: "&2Plagued Outfit"
@@ -6307,8 +6246,6 @@
 	quest.552CA2ABE659A507.quest_desc: ["&c溶岩&rを入れると、エネルギーが出てきます"]
 	quest.552CA2ABE659A507.title: "&cMagmatic Generator"
 	quest.552F0B9B00F4F914.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
-	quest.553220A2CD7CAFE4.quest_desc: ["クリスマスの間、すべてのチェストはプレゼントのように見えます...でもかまどは目立ちすぎてしまいます！Wrapping Paper を使えばそれも変えられます！任意の &lIron Furnace&r に右クリックすると、ホリデーシーズンの準備が整います！シーズンが終わったら、Shift 右クリックで包装を解くことができます！"]
-	quest.553220A2CD7CAFE4.quest_subtitle: "すべてラッピング完了"
 	quest.553ADA7040B652CD.quest_desc: ["&4&lMining Drill&r、&2&lBuzzsaw&r、&b&lChemical Thrower&r は通常 1,000mB または1バケツ分の&b液体&rを保持します。\n\n通常とは限りません！Large Tank があれば 2,000mB または2バケツ分保持できます。\n\n大した量に聞こえないかもしれませんが、信じてください、十分な量です"]
 	quest.553C44F85E508DE3.quest_desc: ["これは1つの Router だけでなく、複数の Router に使用できるユニークなものです。\n\n複数の Router を同時に動作させたい場合、それぞれに Sync Upgrade が必要です。\n\n独自の GUI でチューニングする必要があります"]
 	quest.554F47A0AF7506EC.quest_subtitle: "59,049 エンドストーン"
@@ -7176,8 +7113,6 @@
 	]
 	quest.617C6D6C35B4917D.title: "&dピクシー"
 	quest.618411DCC5C1A13C.quest_subtitle: "放射性ビーにプルトニウムダストを与える"
-	quest.61847F47CCA225D9.quest_desc: ["同じパターンに従って、これらは140 Tick つまり7秒で精錬します。\n\n&6Copper&r または Iron Furnace でクラフトでき、&eGold Furnace&r をクラフトするのに使用できます"]
-	quest.61847F47CCA225D9.title: "Silver Furnace"
 	quest.618F1434757C8E69.quest_desc: ["&lGenerator's Galore&r は非常にシンプルなジェネレーターを追加します。最も基本的なものは &3Augment&r: 「ジェネレーターかまど」のように動作します。燃料を受け取りエネルギーに変換します！\n\nはい、&6Copper Generator&r から始める必要があります"]
 	quest.618F1434757C8E69.title: "&6銅ジェネレーター&r"
 	quest.61999669BDE127F9.quest_desc: [
@@ -7461,14 +7396,6 @@
 		"{image:atm:textures/questpics/iceandfire/iaf_struct_ghost.png width:200 height:100 align:center}"
 	]
 	quest.661114AFCBBD5F28.title: "&a墓地"
-	quest.661C072E48F8D41F.quest_desc: [
-		"&6銅&r は最も一般的な鉱石の1つです。余った &6銅&r を使って かまど をアップグレードしてみましょう！"
-		""
-		"通常のかまどは1アイテムを精錬するのに200 Tick かかりますが（20 Tick = 1秒）、&6Copper Furnace&r は180 Tick で済みます"
-		""
-		"これらは &7Silver&r または &f鉄のかまど&r にクラフトすることができます"
-	]
-	quest.661C072E48F8D41F.title: "&6Copper Furnace"
 	quest.662DD269B027B6C8.quest_desc: ["&c&lAccumulator Backpack&r をワイヤレス充電することはできませんが... &c有線&r で充電することはできます！\n\nCharging Antenna を &c&lAccumulator Backpack&r に取り付けて、&cエネルギー&r を運ぶ &cWire&r の近くを歩くだけで、エネルギーが &c&lBackpack&r に充電されます"]
 	quest.66324D7D0C51AEAC.quest_desc: ["アップグレードベースは、プロダクティブミツバチでさまざまなアップグレードを作成するために使用されます"]
 	quest.6648BC7D14233006.quest_desc: ["Augment はアップグレードに似ていますが、個々の Module 用のものです！"]
@@ -7633,8 +7560,6 @@
 	quest.6852BEFDD4DE4E4B.quest_desc: ["&9ソウルタッチディープシェルフ&rは&9ディープシェルフ&rのアップグレード版です。\\n\\n&bソウルランタン&rと3つの&3スカルクブロック&rでクラフトされます。&3スカルクブロック&rを回収するには&5シルクタッチ&rが必要です。\\n\\nそして、&9ソウルタッチ&r版を作ることができます。これらは&c15%&rという大量の&cクオンタ&rを提供します！\\n\\nまた、最大&aエテルナ&rを&a75&rまで増加させます。"]
 	quest.6852BEFDD4DE4E4B.title: "&9Soul-Touched Deepshelf"
 	quest.685C4A646E092A82.title: "&c覚醒アーマー&r"
-	quest.686B25F2E9D8CC97.quest_desc: ["これを書いている時点で7月末なので、ハロウィンまであと3ヶ月ほどです。でも、Spooky になるのに早すぎることはありません！Spirit Halloween のように、実際に始まる3ヶ月前から Spooky になれます。今回は Spook-alator で かまどを右クリックするだけです！感謝祭の準備を始める時期になったら、Shift + 右クリックで Un-Spook-Alate することができます！"]
-	quest.686B25F2E9D8CC97.quest_subtitle: "「これがハロウィン」"
 	quest.686EB173C94301C0.quest_desc: ["&e&lIron's Spells&r &b氷の防具&r!"]
 	quest.686EB173C94301C0.quest_subtitle: "20"
 	quest.686EB173C94301C0.title: "&b氷使いの装備"
@@ -7749,8 +7674,6 @@
 	quest.6A1145678E80FB8E.title: "&bエンチャントジェネレーター"
 	quest.6A1174845810C7A1.quest_desc: ["&7&l改造ステーション&rは&7モジュールユニット&rをツールと防具に投入する方法です。 \\n\\n動作するには&aエネルギー&rが必要です、もちろんそうです。 \\n\\n（電力が供給された）&7&l改造ステーション&rを右クリックすると、GUIが開きます。ここでは防具とオフハンドを含む全インベントリを見ることができます。また、画面と2つの追加スロットもあります。 \\n\\n2つの追加スロットは&7モジュールユニット&r（左スロット）と&7モジュールユニット&rを追加したい防具やツール（右スロット）が入る場所です。 \\n\\n両方がスロットに追加されると、自動的に&7モジュールユニット&rを&eアイテム&rに配置します。スロットに残っている場合、画面で&eアイテム&rにインストールされた&7モジュールユニット&rを表示できます。 \\n\\n&7モジュールユニット&rを取り出したい場合は、画面でクリックして削除ボタンを押します。 \\n\\n&7モジュールユニット&rがインストールされている場合、(\\\\)を押して設定を開くことができます。ここで有効または無効にしたり、その他の操作ができます！"]
 	quest.6A1174845810C7A1.title: "&l&7改造ステーション"
-	quest.6A12188E50EAEB78.quest_desc: ["&cレ&6イ&eン&2ボ&3ー&9か&5ま&cど&rは一度に1スタックのアイテムを精錬できます！\n\nクラフトするには&cレ&6イ&eン&2ボ&3ー&9コ&5ア&rが必要で、それには2つの&cネザライトかまど&rと&cレ&6イ&eン&2ボ&3ー&rのすべての色のガラスが必要です！\n\nそして、&cレ&6イ&eン&2ボ&3ー&r &cメ&6ッ&eキ&rが必要で、これはMOD内のほぼすべての他のかまどを組み合わせて入手します。&3&l不可確率装置(Improbable Probability Device)&rをクラフトするには2つ必要です"]
-	quest.6A12188E50EAEB78.title: "2つの&cレ&6イ&eン&2ボ&3ー&9か&5ま&cど"
 	quest.6A18B971C3DB83AE.quest_subtitle: "ティア: &63"
 	quest.6A1C0B17B22CE50F.quest_desc: [
 		"&9マナブーストのアミュレット&rは、最大マナを増加させます"
@@ -8294,8 +8217,6 @@
 	quest.711826BBCA832EE2.quest_desc: ["すべての&8鋳型&rは平等に作られています。別の意味では、同じ方法で作られるということです。 \\n\\n&8鋳造テーブル&rでアイテムに&8鋼鉄&rを注ぐことによって！ \\n\\n&8鋼鉄&rをどうやって作るのかって？単純に&8鋼鉄&rアイテムやインゴットを溶かします。または9つの&7鉄&rを10の&0石炭&rと合金化できます。 \\n\\n合金化は&c&l鋳造所&rが&6加熱&rされ、適切な量の異なる&7液体金属&rが入っているときに起こります。これら2つの&7液体金属&rは1つの&7液体金属&rに結合します！"]
 	quest.711826BBCA832EE2.title: "&8鋳型"
 	quest.7119F8C352D057BC.quest_desc: ["いよいよ楽しいものが始まります！レアアイテムはエリトラまで上がります！レアよりも良いと思うかもしれませんが、この分類は私が作ったものではありません"]
-	quest.711DDD55CEC439E5.quest_desc: ["&aエメラルド かまど&r、村人と取引できるのかな？ \n \n40 Tick、つまりたった2秒で精錬できます！瞬きをしたら見逃すかもしれません。 \n \nこれは &bダイアモンド かまど&r から作られ、&d黒曜石 かまど&r にアップグレードできます"]
-	quest.711DDD55CEC439E5.title: "&aエメラルド かまど"
 	quest.712EB19B26D405DD.quest_subtitle: "ティア: &e1"
 	quest.713548E540B18E07.quest_desc: ["Moonring Bow は Lunar Monstrosity （月光の怪物） からのみドロップします。\n\n通常の弓のように矢を放ちますが、矢が飛んだ方向と同じ方向に地面から突起が出現します！"]
 	quest.713EF442D59501BA.quest_desc: ["Chain of Souls は Tangled Hatred （タングルドの怨念） と Lunar Monstrosity （月光の怪物） のドロップアイテムからのみ作成できます。\n\nこれはグラップリングフックです！右クリックで投げ出し、何かに当たると引き寄せられ始めます。解除するには再度右クリックする必要があります。\n\nまた、ATM Star にも必要です！"]
@@ -8510,8 +8431,6 @@
 	quest.73FC51144FC2DA52.quest_desc: ["この &7Glove&r を使うと、攻撃した敵の生命力を奪うことができます！\n\nああそうだ、忘れてた... ブレブレブレー！"]
 	quest.73FC51144FC2DA52.quest_subtitle: "手"
 	quest.73FC51144FC2DA52.title: "&7Vampiric Glove&r"
-	quest.73FF01D830A669AA.quest_desc: ["&4Augment&r: Blasting は鉄かまどを鉄の溶鉱炉に変換します！鉱石のみを精錬するようになりますが、2倍の速度で処理します！この効果は他の Augment や異なるティアのかまどの効果と重ね掛けできます"]
-	quest.73FF01D830A669AA.title: "&4Augment&r: Blasting"
 	quest.74015945716FD10A.quest_desc: ["&3Omnidirectional Hopper&r はどの面からもアイテムを受け入れることができ、さらにアップグレードすることで通常のホッパーよりもはるかに高速になります！パイプが必要ない場合に便利です"]
 	quest.74015945716FD10A.quest_subtitle: "設定可能なホッパー"
 	quest.7408CCF998D9CD37.quest_desc: ["クラフト可能な &eスペルブック&r... はい、クラフトは簡単ではありません。\n\n最も入手が難しいのは Ruined Book で、&9Ancient City&r のチェストで見つけることができます。&4Blood Vials&r は、モブ（または自分自身）を焚き火の上のるつぼや Alchemical Cauldron に入れることで入手できます。&5Bottle O' Lightning&r は、帯電したクリーパーにビンを使用することで入手できます。\n\nこれらすべてを集めると Ancient Codex をクラフトできます。12個の &3スペル&r スロットがとても役立ちます！"]
@@ -8576,8 +8495,6 @@
 	quest.7503823ACDDB0491.title: "&2ラッキースカーフ&r"
 	quest.750B6316267CF574.quest_desc: ["巣箱が空で暗闇にある時、小さなミツバチの訪問者、スケルトンミツバチが現れるかもしれません。\n\nその新しい訪問者に&8ウィザーローズ&rを与えると、&8ウィザードミツバチ&rになります"]
 	quest.750B6316267CF574.title: "&8Withered Comb Block"
-	quest.752DD0BF36B70D88.quest_desc: ["通常の &2&lMinecraft&r では、かまどの処理速度が十分ではありません。MOD入りではどうなると思いますか！？\n\nありがたいことに &7&lIron Furnaces&r が大幅な速度アップを実現してくれます！\n\nまた、&c&lGenerator Galore&r と一緒にクエストページもあります"]
-	quest.752DD0BF36B70D88.title: "&7&lIron Furnaces"
 	quest.753B3EF7CC94A6DD.quest_desc: [
 		"これは&aプレイヤー&rからのユニークなドロップで、あなたが死んだときも含まれます！"
 		""
@@ -8593,8 +8510,6 @@
 	quest.7574A782DCFB87CE.quest_desc: ["Kivi はいくつかの用途に使用でき、主に装飾やマシンに使用されます。\n\nXyCraft のマシンフレームやその他のマシンに Kivi が必要になります。Stonecutter で Xychorium Gems と組み合わせて装飾ブロックを作ることができます"]
 	quest.7574A782DCFB87CE.title: "&l&7Kivi"
 	quest.7578ED590C84EA3A.quest_desc: ["ホットなインゴットを冷ますには、フリーザーを使用する必要があります。"]
-	quest.757B14D08A9A03C4.quest_desc: ["ほとんどの Mod マシンと同様に、Iron Furnaces には設定があります。設定は左上をクリックすることで見つけることができます。入力、出力、レッドストーンの作動があります。レッドストーンの作動は製錬炉がいつ製錬を行うかを変更します。上部のボタンは自動入力または出力を行うかどうかを決定し、これは接続されたインベントリとの間で自動的にアイテムを移動することを意味します。ボックスは製錬炉の各面を表し、入力、出力、両方、燃料の入力、または何もしないかを決定します。これはアイテムがパイプで搬入または搬出される際に重要です。Furnace Settings Linker はこれらの設定を他の製錬炉にコピーします！"]
-	quest.757B14D08A9A03C4.title: "設定"
 	quest.7580037DB8ADEB3C.quest_desc: ["モーモー、私はウシです..."]
 	quest.7580037DB8ADEB3C.quest_subtitle: "ティア: &a2"
 	quest.75B14A09FE39EDDA.quest_desc: ["&aからくり&rが直線上だけを動くのが好きですか？そんなあなたには&aガントリーキャリッジ&rが最適です！\\n\\n&aからくり&rを動かしたい方向に&aガントリーシャフト&rを設置し、&d回転力&rを与えてください。\\n\\n次に、&aガントリー&fと&aシャフト&rの上に&aガントリーキャリッジ&rを設置すると、それに沿って動きます。\\n\\n&aガントリーキャリッジ&rの上に&a接着剤&rでブロックや&6機械&rを貼り付けると、一緒に動かすことができます！\\n\\n&aガントリーシャフト&rは&4レッドストーン信号&rを与えることで停止させることができます。これらが理髪店のポールのように見えることにお気づきですか？"]
@@ -8829,12 +8744,6 @@
 		"これにて cupronickel EBF を使用してこれを溶かし、ステンレス鋼の熱いインゴットにすることができます。"
 	]
 	quest.78CCD8075249E2B7.quest_subtitle: "マグマティック + 水"
-	quest.78D1C97A542133D8.quest_desc: [
-		"Augment は Iron Furnace のアップグレードです！"
-		""
-		"かまどの GUI の右上に Augment セクションを見るためのボタンがあります。赤、緑、青のスポットがあり、それぞれの色の Augment を1つずつ設置できます"
-	]
-	quest.78D1C97A542133D8.title: "&lAugment"
 	quest.78D8F40AA9568511.quest_desc: ["Powered Rolling Machine は Manual Rolling Machine の改良版です。\n\nアイテムをクラフトするためにマシンを確認し続ける必要がなく、自動的にすべてをクラフトします。\n\n唯一の問題は、電力が必要なことです！"]
 	quest.78DA970F97002975.quest_desc: ["樽は&b液体&rを保持するシンプルな方法です。\n\n木製の樽と金属製の樽があります。木製の樽は冷たい&b液体&rと常温の&b液体&rのみを保持でき、熱い&b液体&rやガスは保持できません。一方、金属製の樽はすべての種類の&b液体&rとガスを保持できます。\n\n両方の樽は12バケツ分の&b液体&rを保持できます。自動的に上面から&9入力&rし、底面から&6出力&rしますが、これは変更可能です"]
 	quest.78DA970F97002975.title: "&b液体&rの保管"
@@ -8932,8 +8841,6 @@
 		"プレイヤーが死を免れることを可能にします。クールダウンが非常に長いです。つまり、消費されない不死のトーテムのようなものです"
 	]
 	quest.79BEECD4E545793F.quest_desc: ["Razor Wire はクモの巣のように機能します...ただし、より鋭いです！\n\nRazor Wire は通過しようとするものすべてにダメージを与え、速度を低下させます。これは私たちも例外ではありません！\n\n&6Engineer's Wirecutters&r を使えば安全に解体できます。\n\nまたは &6LV &cWires&r を使用して、より多くのダメージとスタン効果を与えることができます！"]
-	quest.79C4CF8D7312FC28.quest_desc: ["バニラの最高峰！&5Netherite&r！心配いりません、鍛冶型は必要ありません。ただたくさんの &5Netherite&r が必要です。\n\n5 Ticksごとに1アイテムを精錬し、つまり1秒間に4アイテムを精錬します。はい、もはや S.P.S.（Seconds per Smelt）ではなく、S.P.S.（Smelts per Seconds）になりました。\n\n&dObsidian Furnace&r からクラフトします...待って、これが最後の かまど ではないんですか？"]
-	quest.79C4CF8D7312FC28.title: "&5Netherite Furnace&r"
 	quest.79CA2F401982C04F.quest_subtitle: "アルカヌス・ビーにルーンブロックを与える"
 	quest.79D2617E01481281.quest_desc: ["AE2 を始めるには、このMODの重要な資源である &bケルタスクォーツ&f が必要です。隕石の中に ケルタスクォーツ の結晶があり、そこから ケルタスクォーツの &e粉末&f と &e結晶&f を採掘できます"]
 	quest.79D2617E01481281.title: "ケルタスクォーツ"
@@ -8972,8 +8879,6 @@
 	quest.7A514E27E1A7FE32.title: "&a建築ガジェット&r"
 	quest.7A579E233C69871F.quest_desc: ["&b&lHostile Neural Networks&rは、モブをシミュレートしてそのドロップアイテムを農業するためのものです！\n\nそれ以外の機能はありません"]
 	quest.7A579E233C69871F.title: "&b&lHostile Neural Networks"
-	quest.7A615E2A152917AD.quest_desc: ["これには2つの&5ネザライト製かまど&rと、虹色の7色のガラスが必要です。&c赤&r、&6オレンジ&r、&e黄&r、&2緑&r、&3青&r、&9藍&r-&5紫&r、そして&5紫&r-&dマゼンタ&r。そう！完全なRoy G. Bpmです！"]
-	quest.7A615E2A152917AD.title: "&c虹&6色&eの&2コ&3ア"
 	quest.7A89560F303A8BE6.quest_subtitle: "ティア: &63"
 	quest.7A93F07BE2E6EC97.quest_desc: [
 		"雨が降っているとき、&aウェザーコンテナ&rを投げ入れると、雨の力を利用します"
@@ -9205,8 +9110,6 @@
 	quest.7D7DC3C695CD7236.quest_subtitle: "Silver Lime + Spruce"
 	quest.7D81F2381516204D.quest_subtitle: "完成した PCB に必要"
 	quest.7D81F2381516204D.title: "Transistors"
-	quest.7D972A3C4211EB26.quest_desc: ["&cレ&6イ&eン&2ボ&3ー&9石&5炭&rは&cレ&6イ&eン&2ボ&3ー&9か&5まど&rを爆発させることで入手できます"]
-	quest.7D972A3C4211EB26.title: "&cレ&6イ&eン&2ボ&3ー&9石&5炭"
 	quest.7DA48EDCF28DBE03.quest_subtitle: "Ginkgo + Hazel"
 	quest.7DA8ACE06DE8097F.quest_desc: ["&6銅&rは&2&lMinecraft&rで最も豊富な鉱石で、その主な用途は装飾です。\\n\\n&2&lMinecraft&rによってすでに多くの異なるバリエーションが追加されていますが、&l&bChipped&rはそれでは十分ではないと考えました！そこで、さらに多くのバリエーションが追加されました！\\n\\n酸化したバージョンのバリエーションもあります。\\n\\n偽の&aエメラルドブロック&rを作ることもできます。"]
 	quest.7DA8ACE06DE8097F.title: "&l&b安価な&6銅"
@@ -9271,20 +9174,6 @@
 	quest.7E9E03274A88347D.title: "スタックアップグレード ティア1"
 	quest.7EAFF64FFE8B5378.quest_subtitle: "鉄 + スウェット"
 	quest.7EAFF64FFE8B5378.title: "亜鉛ミツバチ"
-	quest.7EC01E7DB045DB05.quest_desc: [
-		"&aAugments&rはかまどの機能を変更またはアップグレードするかまどのアップグレードです"
-		""
-		"- Blasting: かまどをBlastingレシピのみを許可するように変換します"
-		""
-		"- Smoking: かまどをSmokingレシピのみを許可するように変換します"
-		""
-		"- Factory: かまどを燃料ではなく電力を使用するファクトリーに変換し、一度に複数のアイテムを溶かすことができます。これはかまどのティアによって増加します"
-		""
-		"- Speed: 燃料の消費を倍増させる代わりにかまどの速度を倍増します"
-		""
-		"- Fuel Efficiency: 燃料ごとに溶かすアイテムの量を倍増させますが、速度は25%減少します"
-	]
-	quest.7EC01E7DB045DB05.title: "かまどの&aアップグレード&r"
 	quest.7EC7E12C0880F8F5.quest_subtitle: "ティア: &e5"
 	quest.7EC8814940C4C3D7.quest_desc: ["このアイテムを使って縮小しましょう。１マス以下の狭い穴にも潜れます、フツーに楽しいです"]
 	quest.7EC8814940C4C3D7.quest_subtitle: "自分をちっちゃくしちゃった！"
@@ -9349,8 +9238,6 @@
 		"特別なバフを与えたり、あなたのために戦ったりするクールな友達として知られる&d使い魔&rを召喚する方法もあります！ガイドブックの&d使い魔の儀式&rを確認してください！"
 	]
 	quest.7F59941D62E672B0.title: "&d使い魔&r"
-	quest.7F67849DE9F700D8.quest_desc: ["&2拡張機能&r: Speed は、かまどの処理速度を上げます！ &bダイアモンドかまど&rは80 Ticksではなく40 Ticksごとに精錬を行います。ただし、燃料の消費量は2倍になります"]
-	quest.7F67849DE9F700D8.title: "&2拡張機能&r: Speed"
 	quest.7F6B66566C211735.quest_desc: ["スポナーに 鍾乳石を使用すると、スポーンするモブの最大体力が減少します。体力を20%まで減らすことができます"]
 	quest.7F6B66566C211735.title: "体力"
 	quest.7F7ED94590B5B857.quest_desc: ["いくつかの&e呪文&rは&7巻物&rに封じ込めることができ、必要な時にいつでも使用することが可能なり。\\n\\nまずは&7呪文布&rを用意し、地に敷くべし。そして通常の儀式と同じく、&7呪文布&rの上にて儀式を執り行うのだ。\\n\\n全ての&4血&rと&b粉末&rが注がれし時、&7呪文布&rを右クリックせよ。すると見よ！&7巻物&rの完成なり！\\n\\nただし、全ての&e呪文&rが&7巻物&rに封じられるわけではない。故に、材料の無駄遣いについて我は一切の責任を負わぬものとする。"]
@@ -9628,7 +9515,6 @@
 	task.382933BEE2BCBD64.title: "トンネルボーラーヘッド"
 	task.388545A0E3B4930D.title: "AllRightsReserved"
 	task.389B5B0F35B89FC8.title: "安価なコンクリート"
-	task.38B6F45109CB033A.title: "AllRightsReserved"
 	task.38E166AC8F55D42E.title: "アップグレード"
 	task.38E290AC5E011888.title: "ME 高密度スマートケーブル"
 	task.391AB5CA0E5C35FD.title: "ラテックス？うん？"
@@ -9759,7 +9645,6 @@
 	task.5C358DFF9CD0D1D9.title: "放射性 ハニカム"
 	task.5CEB2D56A9EA74D0.title: "冷たいアイテム"
 	task.5D3CB6FE8F0ED9A5.title: "Mining Gadgets"
-	task.5DB7A437BEC3E2D4.title: "AllRightsReserved"
 	task.5DD919AF75C92C8A.title: "道具"
 	task.5DEABD15EDE5736F.title: "XyCraft のガラス"
 	task.5DEBE38C614EFBB4.title: "AllRightsReserved"

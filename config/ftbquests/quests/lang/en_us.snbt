@@ -50,7 +50,6 @@
 	chapter.5E31DF282998B992.title: "PneumaticCraft"
 	chapter.6AEC23C6D526F362.title: "Eternal Starlight"
 	chapter.6AEDA2F9BEB57759.title: "Ars Nouveau"
-	chapter.73180B829B960E63.title: "Generators N Furnaces"
 	chapter.732824E03978A934.title: "&aChapter 1&r: &bThe Beginning"
 	chapter.76DF5FAA7961E5E7.title: "Iron's Spells 'n Spellbooks"
 	chapter.792AD692F1468B1F.chapter_subtitle: ["Plus Star Automation!"]
@@ -577,8 +576,6 @@
 	quest.061A51A0EC13CA0F.title: "Building the &c&lFoundry&r"
 	quest.06210B6FD0F9989B.quest_desc: ["&d&lUltimate Tier&r is the best we can get from &5&lMekanism&r! Well atleast in Survival. \\n\\nThese will give the most Slots, hold the most &eItems&r, and move the most &eItems&r! \\n\\nEach &d&lUltimate Tier&r will need &dAtomic Alloys&f, &dUltimate Control Circuits&f, and &bDiamonds&r. \\n\\n&dAtomic Alloys&r will need &5Refined Obsidian&r to create, follow the &7Osmium Compressor Quest&r to get those. But basically we'll need to Infuse a &bReinforced Alloy&r with 20mb of &5Refined Obsidian&r. \\n\\nThen, combine 2 &dAtomic Alloys&r with 1 &bElite Control Circuit&r to make the &dUltimate Control Circuit&r!"]
 	quest.06210B6FD0F9989B.title: "&d&lUltimate Tier"
-	quest.062AA943A1629A86.quest_desc: ["You blew up the &zRainbow Furnace&r?!?! Just lit TNT right next to it? Are you mad? That took so many Furnaces and resources and you just blew it up!!! Did you atleast get something good from it? &zRainbow Coal&r? Coal that lasts a very long time? Actually that's pretty worth it."]
-	quest.062AA943A1629A86.title: "&zRainbow Coal"
 	quest.063241B72BB3403E.quest_desc: ["The &0&lHeavy Plated Shield&r is used just like a normal Shield, hold it in your Offhand and use it to defend yourself. \\nThe &0&lHeavy Plated Shield&r does have much more Durability and protects from more Damage. \\n\\nOh yeah it also has Upgrades! These upgrades can be added on with the &6Engineer's Workbench&r. \\n\\nThe Shield can hold 2 Upgrades."]
 	quest.063241B72BB3403E.title: "&8&lHeavy Plated Shield"
 	quest.0650996C7818ADB5.quest_desc: ["The &6&lHeat Generator&r has 2 modes to generate &aEnergy&r. \\n\\nPassive: Surrounding the &6&lGenerator&r with &cLava Source&r or flowing blocks creates passive &aEnergy&r by creating &6Heat&r. \\n\\nPlace one &cLava Source Block&r on top, and let it flow over the sides. \\n\\nMake sure to connect &bPipes&r first!\\n\\nActive: Placing combustible materials such as &0Coal&r or &6Wood&r into the &6&lGenerator&r will burn the fuel to create &cEnergy&r. \\n\\nIt now creates 320FE/t."]
@@ -671,12 +668,6 @@
 	quest.076A648E3E3245C9.quest_desc: ["Very fast Rate of making Energy from Fuel which makes it the very efficient. Only problem is it can't be upgraded anymore. Still uses normal Furnace Fuel."]
 	quest.076A648E3E3245C9.title: "&aEmerald Generator"
 	quest.07751E1BE48C6024.quest_subtitle: "Tier: &b4"
-	quest.07753C5D94312A50.quest_desc: [
-		"&3Augment&r: Generator is the opposite of the &3Augment&r: Factory, instead of using Energy to Smelt, it Smelts for Energy. You will no longer smelt items in it, every Fuel used will be made into Energy!"
-		""
-		"(I wonder if it's better to connect a Generator and Factory Furnaces instead of just using Fuel in one)"
-	]
-	quest.07753C5D94312A50.title: "&3Augment&r: Generator"
 	quest.077A214422FEFF02.quest_subtitle: "&f6.5 &cAttack Damage"
 	quest.077B2D62FA7650FB.quest_subtitle: "Range: &627&r Blocks"
 	quest.077B2D62FA7650FB.title: "&cTertium Growth Accelerator"
@@ -909,10 +900,6 @@
 	quest.0ACC0092A8F722C6.title: "&cWire Coils"
 	quest.0ACE573560A19309.quest_desc: ["Almost every &5Machine&r will use &aEnergy&r, and when we got dozens of them... it's definitely not easy on our Grids. \\n\\nIf we add &aEnergy &8Upgrades&r, the &5Machines&r will do the same Task, just now requiring less &aEnergy&r to complete! \\nIf only we can put these on the &d&lS.P.S.&r!"]
 	quest.0ACE573560A19309.title: "&aEnergy &8Upgrade"
-	quest.0AD2B11565B484E7.quest_desc: ["You'll need every Furnace before &5Netherite&r for these. Yes all, even the &6Copper&r! Even the &7Silver&r! Even the &3Crystal&r!"]
-	quest.0AD2B11565B484E7.title: "&zRainbow Plating"
-	quest.0ADBE90B33ACC9FB.quest_desc: ["The &zRainbow Generator&r is a boost to the &zRainbow Furnace&r while using &3Augment&r: Generator. If all other 9 Furnaces (not counting AllTheModium Furnaces and above) are around the &zRainbow Furnace&r, have &3Augment&r: Generator, and are actively making Energy (fueled up and not full) they will give a boost to a &zRainbow Furnace&r that has &3Augment&r: Generator and is working. It will make 2kFE a tick more!"]
-	quest.0ADBE90B33ACC9FB.title: "&zRainbow Generator"
 	quest.0AE28C998A3BF136.quest_subtitle: "531,441 Netherrack"
 	quest.0AE6AD813928DE4F.quest_desc: ["The External Heater can be used with Furnaces, like the &2&lVanilla&r ones, not &c&lCrude Blast Furnace&r! \\n\\nIt takes in &cEnergy&r from the Bottom and uses it for Heat. \\n\\nThe Heat comes out of the other sides of it, to adjacent Blocks. \\n\\nIt is technically used for the &4&lImproved Blast Furnace&r, by Crafting the Preheaters but I don't count that!"]
 	quest.0AE83A6CC21F96D4.quest_desc: ["Electrolysing a &#3127F5Singularity&r will make &#DA27F5UU Matter&r. In this process, the &#3127F5Singularity&r is &n&aNOT&r consumed."]
@@ -2623,7 +2610,6 @@
 	quest.20D8DA523E900A52.quest_desc: ["Wireless Energy Links help to make it so Wireless Crystals can charge your items. The more modules, the more OP it can take it and at a better rate."]
 	quest.20D8DA523E900A52.title: "Wireless Energy Link"
 	quest.20DDAC076A2479A8.quest_subtitle: "Purple Spiral + Sparkle Cherry"
-	quest.20EC8001A05CE2C8.quest_desc: ["Wireless Heat is a fun and easy way of powering Furnaces. First place the Wireless Heat Transmitter and put Energy into it. Then put the Receiver into the Transmitter to bind it. Finally put the Receiver into the Furnace Fuel section to start powering it!"]
 	quest.20F9EF925DB1CE05.quest_desc: ["The &2Natural Altar&r is a multiblock structure made from 1 &2Natural Altar&r, 20 Planks, 16 Stone Bricks, 8 &eGolden Stone Bricks&r and 4 Chiseled Stone Bricks.\\n\\nThe Natural Altar will use up aura for each recipe and is needed to continue progressing in the mod.\\n\\nThe image to the right of this quest shows the multiblock setup."]
 	quest.20F9EF925DB1CE05.title: "&2Natural Alter"
 	quest.210542B036255FBF.quest_desc: [
@@ -2726,8 +2712,6 @@
 		"Some &5Machines&r can also use &8Upgrades&r! These are in the Top Right of the GUI. \\n\\nHere you can see which &8Upgrades&r the &5Machine&r can use. When you put them in it'll tell you how many it can hold. &eSpeed&8 Upgrades&r can hold more while Muffling doesn't need more!"
 	]
 	quest.21D8B88155648EA6.title: "&l&5Machines"
-	quest.21EA29A8C7F950CE.quest_desc: ["&bDiamonds&r the staple of &2Minecraft&r, and of upgraded Furnaces apparently...\\n \\nThese work even faster only taking 80 Ticks or 4 Seconds to smelt items. That's even faster than a Blast Furnace! \\n \\nThese are only crafted by &eGold Furnaces&r and can be crafted into &3Crystal&r or &aEmerald Furnaces&r."]
-	quest.21EA29A8C7F950CE.title: "&bDiamond Furnace"
 	quest.21F3379C904BFD50.quest_desc: ["The &6Resistive Heater&r will also generate &6Heat&r, but instead of using Furnace Fuel, it will use &aEnergy&r! \\n\\nBy feeding it &aEnergy&r, we can choose however much &6Heat&r it will make. \\n\\nThe more &6Heat&r it makes, the more &aEnergy&r it takes! \\n\\nThe max &6Heat&r is 9,999,999 something."]
 	quest.21F3379C904BFD50.title: "&6Resistive Heater"
 	quest.21F4CFF171246537.quest_subtitle: "Tier: &b4"
@@ -2833,8 +2817,6 @@
 	quest.234DC1702333EB18.title: "Infinity Booster"
 	quest.235273F7C9A9B0D0.quest_subtitle: "3/5"
 	quest.235273F7C9A9B0D0.title: "Bottom Right &6&lATM Star&r part"
-	quest.2354BC5330350DF6.quest_desc: ["If &aEmeralds&r aren't your thing the &3Crystal Furnace&r might be what you want! \\n \\nWorks the same as an &aEmerald Furnace&r at 40 Tick. \\n \\nMade with a &bDiamond Furnace&r and can be made into an &dObsidian Furnace&r. \\n \\n(No you can't see the Items smelting inside it, it's just transparent)"]
-	quest.2354BC5330350DF6.title: "&3Crystal Furnace"
 	quest.235E3C386E8D36A3.quest_desc: [
 		"This is where the seperation of &4Hellshelves&r and &bSeashelves&r end! \\n\\nFirst, we'll need to Craft a &9Dormant Deepshelf&r. These are just 6 &8Cracked Deepslate Tiles&r and 3 &7Books&r. \\n\\nThen, we'll need &a60 Eterna&r, &c40% Quanta&r, and &540% Arcana&r. We can get that with 12 &bCrystalline Seashelves&r or 12 &4Glowing Hellshelves&r! \\n\\nFinally, we can &d&lInfuse&r our &9Dormant Deepshelves&r into regular &9Deepshelves&r!"
 		"{image:atm:textures/questpics/apothic/enchant_deepshelf.png width:100 height:100 align:center}"
@@ -2956,8 +2938,6 @@
 	quest.24FDA15A7ACDF021.quest_desc: ["&5Unobtainium Armor&r but with buffs to &e&lIron's Spells&r Spells!"]
 	quest.24FDA15A7ACDF021.quest_subtitle: "40"
 	quest.24FDA15A7ACDF021.title: "&5Unobtainium Mage Outfit"
-	quest.25080E3295B1DF01.quest_desc: ["The &5Unobtainium Furnace&r smelts items faster than any other Furnace in the pack!"]
-	quest.25080E3295B1DF01.title: "&5Unobtainium Furnace"
 	quest.251464B43353D4C6.quest_desc: ["Our beloved Garden Cloche! It is an automatic Farm, and with this Quest is simple to use! \\n\\nTo start it will need &cEnergy &6Input&r from either the Left, Right, or Top! \\n\\nIt will then need &9Water&r from Back Port, (try using a &9Sink&r). \\n\\nNext, we'll need to Input our Seeds, Farmland, and optional Fertilizer by the &eItem &6Input&r at the Bottom! \\n\\nIt will need the correct Farmland for the Seeds, you can check this all by Right Clicking the Cloche to see its GUI BTW! \\n\\nOnce it has all that, it will quickly grow and harvest your Crops and &6Output&r them on the Front of the Dome. \\n\\nLast notes: it will keep the original Seed and Farmland and won't use them up, Dirt will be made into Farmland, and the Fertilizers are Sulfur, Slag, Nitrate, and Industrial Fertilizer."]
 	quest.25213DBA6E6CEDD2.quest_desc: [
 		"Shadowpulse Goo is the fourth and final tier of goo added by JDT and requires Ancient City and Warden materials to craft."
@@ -3066,8 +3046,6 @@
 	quest.2747AEE1F7F97848.quest_desc: ["Potions are nice but don't you hate that they have time limits? \\n\\nNo, shut up about the Infusion Pylon! \\n\\nWith this &7Unit&r you will run faster and jump higher! (But you're still no good at Basketball). \\n\\nThe more you have, the faster and higher you'll go!"]
 	quest.2747AEE1F7F97848.quest_subtitle: "Pants"
 	quest.2747AEE1F7F97848.title: "&eLocomotive Boosting &7Unit"
-	quest.2748ACEAB96A5F60.quest_desc: ["Iron Furnaces (Don't be confused with each of the titles with &lIron Furnaces&r being the mod name and an Item name) work even faster than Normal and Copper Furnaces. They take 160 Ticks to work, or 8 seconds.\\n\\nThese can be crafted from either a normal Furnace or &6Copper Furnace&r! And they can be made into either a &7Silver Furnace&r or &eGold Furnace&r."]
-	quest.2748ACEAB96A5F60.title: "&fIron Furnace"
 	quest.27512B0434531195.quest_desc: ["The &c&lChemical Injection Chamber&r is another &5Machine&r that works with combining &eItems &fand &cChemicals&r, but this time it is just 1 &eItem&r plus 1 &cChemical&r to make 1 new &eItem&r! \\n\\nYou can get &bWater Vapor&r from putting &9Water&r into a &c&lRotary &bCondensator&r, then Inject that &bWater Vapor&r into Dead Coral to revive it. \\n\\nYou can get &bOxygen&r from an &9&lElectrolytic Separator&r and Inject that &bOxygen&f into &6Copper&r to Oxidize it. \\n\\nAnd most important, using &3Hydrogen Chloride&r into Ore Blocks to get Ore Shards for Processing!"]
 	quest.27512B0434531195.title: "&c&lChemical Injection Chamber"
 	quest.275D97BF0CE9DCD4.quest_subtitle: "Tier: &b3"
@@ -3350,8 +3328,6 @@
 	quest.2ADA491A2485061C.title: "&aExperience"
 	quest.2AEA51044AD44BE8.quest_desc: ["&eDepots&r will hold &eItems&r. They can hold them to process the &eItems&r, or deposit to a &eChute&r, or even just for decoration! \\n\\nYou can place a &eChute&r near the end of a &eBelt&r to bring &eItems&f from the &eBelt &fonto the &eDepot&r. \\n\\nThe &eDepot&r can also be placed beneath a &6Machine&r to process &eItems&r within it. "]
 	quest.2AEA51044AD44BE8.title: "&eDepot"
-	quest.2AEBE3F28996A6ED.quest_desc: ["With our new metals, we can upgrade our Furnace using the mod &aIron Furnaces&r!\\n\\nIron Furnaces (Furnaces from the mod itself, not just the Iron version) allow you to add &aAugments&r to upgrade a Furnace's speed, change its function, and much more!\\n\\nThese Furnaces make automation easier by allowing you to auto-pull or push from the sides using the config on the left of the interface."]
-	quest.2AEBE3F28996A6ED.title: "&aFurnace Upgrades&r!"
 	quest.2AEC294578952BFD.quest_subtitle: "Lapis + Skeletal"
 	quest.2AEC294578952BFD.title: "Dye Bee"
 	quest.2AECDD9E2DEA708C.quest_subtitle: "Tier: &a2"
@@ -3589,8 +3565,6 @@
 	quest.2E74B5149D4BD0A0.title: "Basic Energy Relay Crystal"
 	quest.2E7D6A54B361B727.quest_desc: ["With 2 &8Stymphalian Feathers&r (and a Stick) we can Craft a &8Stymphalian Dagger&r! \\n\\nIt only does as much Damage as an Iron Sword but much faster Attack Speed. \\n\\nAlmost twice as fast as normal Swords, and three times as fast as an Axe!"]
 	quest.2E7D6A54B361B727.title: "&8Stymphalian Dagger"
-	quest.2E85D6E2CFCC356E.quest_desc: ["The &3Vibranium Furnace&r is even better than the &6Allthemodium Furnace&r!"]
-	quest.2E85D6E2CFCC356E.title: "&3Vibranium Furnace"
 	quest.2E88CCBC7B97A1F0.quest_desc: ["If only that giant portal in the Ancient City did something! Oh wait with &9&lDeeper and Darker&r it can! \\n\\nYou only need a..."]
 	quest.2E88CCBC7B97A1F0.title: "&9&lDeeper and Darker"
 	quest.2E89A03BA809634E.quest_desc: ["These can only be Traded with Gunsmiths for. \\n\\nSpecialized Projectiles are ones that do unique things! \\n\\nHoming, Explosive, and Flares are needed to be Crafted with these &9Blueprints&r."]
@@ -3630,12 +3604,6 @@
 	quest.2EDE91023F7924FB.quest_desc: ["Place the Teleport Pad in &d&lThe End&r to go to &5&lThe Beyond&r."]
 	quest.2EDE91023F7924FB.title: "&d&lThe End"
 	quest.2EE4E88FC814AFA4.quest_subtitle: "Tier: &91"
-	quest.2EE8FCB63A338BC4.quest_desc: [
-		"The &zRainbow Furnace&r needs quite literally every other Furnace to Craft. 8 &zRainbow Plating&r and 1 &zRainbow Core&r gives us the best Furnace we could imagine!"
-		""
-		"Yes it takes 20 Ticks to smelt or 1 Second to smelt, but it doesn't smelt 1 item. How many items you ask? How many are in a stack of items?"
-	]
-	quest.2EE8FCB63A338BC4.title: "&zRainbow Furnace"
 	quest.2EF0C033C540A7B1.title: "Ruby Processing"
 	quest.2F0D6267569F740B.quest_desc: ["Common Materials are a step higher and rarer than Abundant. These are mostly Ingots and rarer Mob Drops like Ender Pearls or Rabbit Hide. \\n\\nAgain you can see the whole list in Tags."]
 	quest.2F16B6A173525277.quest_desc: [
@@ -3863,14 +3831,6 @@
 	quest.32C3E14578D48E6C.quest_subtitle: "Upgraded Pressure Tubes"
 	quest.32C45C6C811FB5F9.quest_desc: ["Apparently &dPixies&r like Cake. If you hand it to them by Dropping it right at them, they'll become your Friend! \\n\\nWhen they are your Friend, they will Follow you, unless told to Sit and stay. \\n\\nHere is when their Colors become important, because each Color will give a different Effect to you when near and befriended! \\n\\n&bBlue&r: gives Speed. \\n\\n&dPink&r: gives Strength. \\n\\n&eYellow&r: gives Haste. \\n\\n&aGreen&r: gives Luck. \\n\\n&5Purple&r: gives Jump Boost."]
 	quest.32C45C6C811FB5F9.title: "Befriending &dPixies"
-	quest.32C7D8AE859BF89E.quest_desc: [
-		"It may be &dObsidian&r but don't worry you don't need a &bDiamond Pickaxe&r to pick it up, just to craft it."
-		""
-		"It works every 20 Ticks or every Second. Yeah not Seconds just Second."
-		""
-		"It can be crafted with a &3Crystal Furnace&r or &aEmerald Furnace&r, and can be crafted into a &5Netherite Furnace&r!"
-	]
-	quest.32C7D8AE859BF89E.title: "&dObsidian Furnace"
 	quest.32D2CE292E088939.title: "&cFire&r Upgrade Orb"
 	quest.32D585D9F73CD9FD.quest_desc: ["The &#EDDF55Electric Blast Furnace&r will allow you to cook several different resources. The recipes do require a &#B8ED55specific coil&r to be used in the structure."]
 	quest.32E52AD6EF194A60.quest_desc: ["The Expulsion Pylon works as a way of keeping people off your lawn. \\n\\nWhen placed down it will keep any Players who aren't whitelisted from a set amount of Chunks around it. \\n\\nThe Chunks are set in it's GUI in the top left from 1x1, 3x3, or 5x5 Chunks. \\n\\nAlso no it can't be set too close to Spawn. We know what you trolls want and we ain't giving it! \\n\\nTo Whitelist players check the Player Filter Quest!"]
@@ -3914,8 +3874,6 @@
 		"{image:atm:textures/questpics/logistics/pipez_fluid.png width:200 height:50 align:center}"
 	]
 	quest.33433A443B65D252.title: "&bFluid Pipez"
-	quest.33436ED0D9F128BD.quest_desc: ["&4Augment&r: Smoking transforms your Iron Furnace into an Iron Smoker. Now it will only smoke Food items but twice as fast! Like &4Augment&r: Blasting this one also stacks with other upgrades!"]
-	quest.33436ED0D9F128BD.title: "&4Augment&r: Smoking"
 	quest.3347CB6478F486C6.quest_subtitle: "Cell Workbench Wherever You Go"
 	quest.334AB2ED426108C7.quest_subtitle: "Call it what you want, it grinds"
 	quest.33532408B21A5378.quest_desc: ["The Pitiful Generator generates a small amount of FE using burnable fuels like Coal."]
@@ -4417,8 +4375,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_knight.png width:100 height:150 align:center}"
 	]
 	quest.395A33977B18B9AD.title: "&5&lAncient Knight"
-	quest.39605F1FEB1A5A1C.quest_desc: ["This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks. \\n\\nAs all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission. \\n\\nThis quest is intentionally hidden, if you're seeing this, you're in editing mode."]
-	quest.39605F1FEB1A5A1C.title: "AllRightsReserved"
 	quest.39647A2473F6F7D7.quest_desc: [
 		"Our next step is a foray into &6Infusion Rituals&r. These rituals are used to imbue items with the magic of demons."
 		""
@@ -4498,8 +4454,6 @@
 		"Provides the player with an Elytra, note the Elytra provided by this upgrade is affected by the Walk and Run Speed upgrades."
 	]
 	quest.3A4A8EAA3022C7BA.quest_desc: ["Water Wheels are one of the Machines we can use for the Kinetic Dynamo. \\n\\nThese are much more compact but also expensive, compared to the Windmill. \\n\\nTo use them you'll need &9Water&r flowing over the Waterwheel. The more &9Water&r around it, the faster it'll go. Just make sure the &9Water&r isn't flowing in 2 different ways! \\n\\nBeing more compact means we can place 3 Waterwheels on 1 Kinetic Dynamo to get even more Energy."]
-	quest.3A4C17878FC8315B.quest_desc: ["The &6Allthemodium Furnace&r is pretty much the same as the Netherite Furnace. You will need this to craft the &3Vibranium Furnace&r."]
-	quest.3A4C17878FC8315B.title: "&6Allthemodium Furnace"
 	quest.3A4C62865C7CC862.quest_desc: ["&bFluid Tanks&r can hold &bFluids&r. Like Chests, but for &9Water&r and such! \\n\\nYou can only Input &bFluids&r with Buckets but with &bPipes&r you can Input and Output &bFluids&r from them. \\n\\nEach &bFluid Tank&r can hold 8 Buckets or 8000mB of &bFluid&r. But that number will rise when we combine them! \\n\\nYes, you heard me right! We can place multiple &bFluid Tanks&r next to each other to connect their Inventories. They will stack when placed on top of each other up to 32, or by 2x2 or 3x3."]
 	quest.3A4C62865C7CC862.title: "&bFluid Tanks"
 	quest.3A79E24283523E58.quest_subtitle: "Spruce + Birch"
@@ -5146,8 +5100,6 @@
 	quest.41FD145B911BD625.title: "Iesnium Bee"
 	quest.420CB9502DF8E1BC.quest_desc: ["The &b&lIce Spider&r. \\n\\nThis is an Enemy with 50 &4Hearts&r and 20 Armor Points. \\n\\nIf you get near they will Bite you or Smack you with one of their many Arms! \\nIf you get farther they will either Shoot some sort of &bIcy cocoon&r? I think? Whatever it is, it Damages you and &bFreezes&r you in place. Or they might send a line of &bIce Rocks&r toward you from the ground to Damage you. \\n\\nOn Death they'll Drop String, &5Arcane Essence&r, and sometimes an &bIcy Fang&r."]
 	quest.420CB9502DF8E1BC.title: "&b&lIce Spider"
-	quest.420FE84DEE12CCE0.quest_desc: ["The &eGold Furnace&r is better than the Iron ones with a Cooktime of 120 Ticks.\\n\\nIt can be crafted with &7Silver&r or Iron Furnace and is crafted into a &bDiamond one&r!"]
-	quest.420FE84DEE12CCE0.title: "&eGolden Furnace"
 	quest.4211F29561F21643.quest_desc: ["The way the &9&lTurbine&r works is it takes in Steam via the &9Ports&r and that Steam will move the &9Blades&r on the &9Rotors&r. \\n\\nOh wait I should probably tell you how to create the &9&lTurbine&r insides! \\n\\nThe &9Rotors&r will be placed from the floor up within the exact center of our &9&lTurbines&r. Each &9Rotor&r can hold 2 &9Blades&r. \\n\\nThe more &9Blades &fand &9Rotors&r the wider it will get. We won't be able to use 5x5 Base with bigger insides. \\n\\nOn top of our highest &9Rotor&r we'll place the &9Rotational Complex&r. Trust me it is important!"]
 	quest.4211F29561F21643.title: "Moving parts"
 	quest.421851D4D39910DB.quest_desc: ["Affects the bee's likelihood of losing its stinger whenever it attacks something. This trait is less important compared to the first 3 I mentioned, but I will talk about it anyway. There are 4 levels of this: &aWeak&r, &9Normal&r, &dMedium&r, &cStrong&r. &cStrong&r is the one I will focus on. Certain Bees, like Draconic, Obsidian, and some other bees I may not have mentioned naturally have strong Endurance, allowing them to keep their stinger."]
@@ -5540,9 +5492,6 @@
 		"- No Trampling"
 		"- Accelerated Crop Growth I"
 	]
-	quest.47750F3CB020104C.quest_desc: ["&lGenerator's Galore&r and &lIron Furnaces&r are two different but also similar mods. Both start with the legendary Furnace!"]
-	quest.47750F3CB020104C.quest_subtitle: "It all starts here"
-	quest.47750F3CB020104C.title: "The Furnace"
 	quest.47764EFC822E462A.quest_desc: ["This block produces milk over time, and enables milk recipes for the kitchen multi-block.\\n\\nTo get a cow in the jar, place the jar in a hole. Lure the cow to fall in said hole above the jar, then drop an anvil on it.\\n\\nI have no clue what this glass is made of, but it's stronger than my relationship with Chicken."]
 	quest.47764EFC822E462A.quest_subtitle: "Phenomenal Milking Powers....Itty bitty living space"
 	quest.47764EFC822E462A.title: "A Cow in a Jar"
@@ -5700,8 +5649,6 @@
 	quest.49DC0BD7DC1B893C.title: "The Abyss"
 	quest.49EDAA2F57D3BF1D.quest_desc: ["This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks. \\n\\nAs all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission. \\n\\nThis quest is intentionally hidden, if you're seeing this, you're in editing mode."]
 	quest.49EF8A4346AEF582.quest_desc: ["Dropping Eclipse Ember into Voidflame Fuel will create Unrefined Eclipse Ember Fuel. Perfoming Goo Spread with Tier Four goo will convert Unrefined Eclipse Ember Fuel into Eclipse Ember Fuel."]
-	quest.49F08DE190AAD0D8.quest_desc: ["&3Augment&r: Factory makes your Furnace more like the Smelting Factory from Mekanism. Instead of using Fuel it will now use Energy! Pipe in some Energy and it will start Smelting."]
-	quest.49F08DE190AAD0D8.title: "&3Augment&r: Factory"
 	quest.49FDD8666356A3E7.quest_desc: ["We can use either or both &2Blastproof Casing&r or 256M Portable Item Cells to Craft the &3&lImprobable Probability Device&r. \\n\\nWait did I say either or both? \\n\\nYes I did! We can use 2 &2Blastproof Casings&r or 2 256M Portable Item Cells or one of each."]
 	quest.49FDD8666356A3E7.title: "Either or &2Blastproof Casings&f and 256M Portable Item Cells"
 	quest.4A01C5F5DCF32C19.quest_desc: ["The &3Soul Elytra&r works just like a normal &8Elytra&r, just now with more Durability and Armor Points! \\n\\nThey can't be repaired with &7Phantom Membranes&r like normal &8Elytras&r... but Enchantments can still repair them! \\n\\nTo Craft one you'll need an &8Elytra&r, 4 &3Sculk Bones&r which drop from &3Shattered&r, 2 &3Soul Dust&r which drop from &3Sculk Snappers &for &3Sculk Leeches&r, and a &3Soul Crystal&r which drops from the &3&lStalker&r."]
@@ -6503,8 +6450,6 @@
 	quest.53829B3E51936ACD.quest_desc: ["Hold a &bDiamond Sword&r in your off hand and the &7Scroll of Strengthening&r in your main and hold Right Click."]
 	quest.53829B3E51936ACD.title: "Strong Sword"
 	quest.53880926982968FD.quest_subtitle: "Say my name"
-	quest.538821E23E39BE97.quest_desc: ["&2Augment&r: Fuel Efficiency is for all you Earth-Loving, Tree-Hugging, Captain Planet Embracing, Hippies. The Furnace consumes half of the amount of Fuel at the cost of half the time. Coal will not Smelt 8 items but rather 16!"]
-	quest.538821E23E39BE97.title: "&2Augment&r: Fuel Efficiency"
 	quest.5391385A75535EC8.quest_desc: ["&e&lIron's Spells&r &2Nature Armor&r!"]
 	quest.5391385A75535EC8.quest_subtitle: "20"
 	quest.5391385A75535EC8.title: "&2Plagued Outfit"
@@ -6646,8 +6591,6 @@
 	quest.552CA2ABE659A507.quest_desc: ["&cLava&r goes in. Energy comes out."]
 	quest.552CA2ABE659A507.title: "&cMagmatic Generator"
 	quest.552F0B9B00F4F914.quest_desc: ["This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks. \\n\\nAs all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission. \\n\\nThis quest is intentionally hidden, if you're seeing this, you're in editing mode."]
-	quest.553220A2CD7CAFE4.quest_desc: ["During Christmas all the Chests look like Presents... but the Furnaces just stick out like a sore thumb! Now that can be changed with the Wrapping Paper! You can Right Click it onto any &lIron Furnace&r and it'll be all set for the holiday season! And after the season is over you can Shift Right Click it to unwrap it!"]
-	quest.553220A2CD7CAFE4.quest_subtitle: "All Wrapped up"
 	quest.553ADA7040B652CD.quest_desc: ["The &4&lMining Drill&r, &2&lBuzzsaw&r, and &b&lChemical Thrower&r normally hold 1,000mB or 1 Bucket worth of &bFluid&r. \\n\\nNormally doesn't mean always! With the Large Tank they can now hold 2,000mB or 2 Buckets worth. \\n\\nIt doesn't sound like a lot but trust me it is."]
 	quest.553C44F85E508DE3.quest_desc: ["This one is unique as it's not used for just 1 Router but for multiple. \\n\\nIf you want mutliple Routers working at the same time then each needs a Sync Upgrade. \\n\\nWill need to be tuned in its own GUI."]
 	quest.554F47A0AF7506EC.quest_subtitle: "59,049 End Stone"
@@ -7530,8 +7473,6 @@
 	quest.617C6D6C35B4917D.title: "&dPixies"
 	quest.618411DCC5C1A13C.quest_subtitle: "Feed Plutonium Dust to Radioactive Bee"
 	quest.618411DCC5C1A13C.title: "Uranite Bee"
-	quest.61847F47CCA225D9.quest_desc: ["Following the same pattern, these ones smelt at 140 Ticks or 7 Seconds.\\n\\nThey can be crafted with &6Copper&r or Iron Furnaces and can be used to craft a &eGold Furnace&r."]
-	quest.61847F47CCA225D9.title: "Silver Furnace"
 	quest.6187837A51BA09DC.quest_desc: ["The &cCitadel&r is the biggest Structure &lIron's Spells&r gives us. It is almost entirely made of &0Blackstone&r. \\n\\nIt has huge Walls and Towers surrounding and connecting to the main building. These have &5Ancient Knight&r Spawners and Barrels of Loot. \\n\\nThe main building has the Library/Research Room on the first floor. This one has billions of Books as well as Chests and more &5Ancient Knights&r! \\n\\nThe floor above will have the Citadel Vaults as well as &5Cursed Armor Stands&r. Careful trying to take their Loot off, they might defend their property! \\n\\nThe top floor is the arena..."]
 	quest.6187837A51BA09DC.title: "&cCitadel"
 	quest.618F1434757C8E69.quest_desc: ["&lGenerator's Galore&r adds very simple Generators. The most basic ones act like Furnaces with &3Augment&r: Generator. They'll take Fuel and make it into Energy! \\n \\nYes you have to start with &6Copper Generator&r."]
@@ -7800,14 +7741,6 @@
 	quest.661114AFCBBD5F28.title: "&aGraveyard"
 	quest.6616A62426ED4D15.quest_desc: ["The Injector needs to be on a different side of all the Stabilizers and has to share the same Axis as the Core. This is where OP will need to pumped in from! To activate and make OP the Energy Saturation needs to be raised up a bit. Energy Saturation is the stored Energy and soon to be made Energy."]
 	quest.6616A62426ED4D15.title: "Reactor Energy Injector"
-	quest.661C072E48F8D41F.quest_desc: [
-		"&6Copper&r is one if not the most common Ore you can find, so why not use a bunch of spare &6Copper&r to upgrade your furnace!"
-		""
-		"Normal Furnaces take 200 Ticks to smelt 1 Item, (20 Ticks = 1 Second) while &6Copper Furnaces&r take 180 Ticks."
-		""
-		"They can be crafted into either &7Silver&r or &fIron Furnaces&r."
-	]
-	quest.661C072E48F8D41F.title: "&6Copper Furnace"
 	quest.662DD269B027B6C8.quest_desc: ["You can't wirelessly charge your &c&lAccumulator Backpack&r... but you can charge it &cwired&r! \\n\\nSimply attach your Charging Antenna to your &c&lAccumulator Backpack&r and walk up to any &cWires&r transporting &cEnergy&r and some of it will come to your &c&lBackpack&r."]
 	quest.66324D7D0C51AEAC.quest_desc: ["The Upgrade Base is used to craft the various Upgrades in Productive Bees."]
 	quest.6647A9652EFDDCDF.quest_desc: ["To cool down the &#ADF0EEHot Stainless Steel Ingot&r simply put it into a &#56E3DFVacuum Freezer&r to turn it into usable &#ADF0EEStainless Steel Ingot&r."]
@@ -8013,8 +7946,6 @@
 	quest.6852BEFDD4DE4E4B.quest_desc: ["&9Soul-Touched Deepshelves&r are an upgrade to &9Deepshelves&r. \\n\\nThey are Crafted with a &bSoul Lantern&r and 3 &3Sculk Blocks&r. You'll need &5Silk Touch&r to pick up &3Sculk Blocks&r. \\n\\nThen, we can Craft our &9Soul-Touched&r version. These will give a ton more &cQuanta&r at &c15%&r! \\n\\nIt also increases max &aEterna&r to &a75&r."]
 	quest.6852BEFDD4DE4E4B.title: "&9Soul-Touched Deepshelf"
 	quest.685C4A646E092A82.title: "&6Awakened Supremium Armor"
-	quest.686B25F2E9D8CC97.quest_desc: ["At the time of writing this it's the end of July so I've got about 3 months until Halloween. But it's never to early to start getting Spooky! Just like Spirit Halloween we can get Spooky 3 months before it actually starts. This time by Right Clicking a Furnace with the Spook-alator! Once it's time to start getting ready for Thanksgiving Shift Right Click them to Un-Spook-Alate!"]
-	quest.686B25F2E9D8CC97.quest_subtitle: "\"This is Halloween\""
 	quest.686EB173C94301C0.quest_desc: ["&e&lIron's Spells&r &bIce Armor&r!"]
 	quest.686EB173C94301C0.quest_subtitle: "20"
 	quest.686EB173C94301C0.title: "&bCryomancer Outfit"
@@ -8136,8 +8067,8 @@
 	quest.6A1145678E80FB8E.title: "&bEnchantment Generator"
 	quest.6A1174845810C7A1.quest_desc: ["The &7&lModification Station&r is how we will throw our &7Module Units&r into our Tools and Armor. \\n\\nIt will need &aEnergy&r to operate, because of course it does. \\n\\nWhen you Right Click a (powered) &7&lModification Station&r it will open up its GUI. Here we can see our entire Inventory including Armor and Offhand. We also have a Screen and 2 extra Slots. \\n\\nThe 2 extra Slots are where our &7Module Units&r (Left Slot) and our Armor or Tools we want to add the &7Module Units&r go (Right Slot). \\n\\nOnce both are added into their Slots, they will automatically place the &7Module Units&r into the &eItem&r. If they stay in the Slot, we can view the &7Module Units&r installed in the &eItem&r in the Screen. \\n\\nIf you want to take our a &7Module Unit&r, click it on the Screen, and then hit the Remove Button. \\n\\nWhen we have &7Module Units&r installed we can hit (\\\\) to pull up their Configs. Here we can Enable or Disable them, and more! "]
 	quest.6A1174845810C7A1.title: "&l&7Modification Station"
-	quest.6A12188E50EAEB78.quest_desc: ["The &zRainbow Furnaces&r will smelt a stack of Items at a time! \\n\\nTo craft it you will need a &zRainbow Core&r which needs 2 &cNetherite Furnaces&r and all the colors of the &zrainbow&r in Glass! \\n\\nThen, you'll need &zRainbow Plating&r which you get from combining almost every other Furnace in the mod. You'll need 2 of them to craft the &3&lImprobable Probablility Device&r."]
-	quest.6A12188E50EAEB78.title: "2 &zRainbow Furnaces"
+	quest.6A12188E50EAEB78.quest_desc: ["The &6Large Engine&r is the biggest engine in &6&lCreate: The Factory Must Grow&r. It is made in a &6Mechanical Crafter&r from &7Steel Mechanisms&r, &7Heavy Plates&r, a &7Steel Fluid Tank&r, &7Heavy Machinery Casing&r and &7Aluminum&r.\\n\\nYou need 2 of them for the &3&lImprobable Probability Device&r."]
+	quest.6A12188E50EAEB78.title: "2 &6Large Engines"
 	quest.6A18B971C3DB83AE.quest_subtitle: "Tier: &63"
 	quest.6A1C0B17B22CE50F.quest_desc: ["The &9Amulet of Mana Boost&r gives a boost to max mana. \\n\\nThe &6Amulet of Mana Regen&r gives a boost to your mana regen."]
 	quest.6A1C0B17B22CE50F.title: "The Amulets"
@@ -8683,8 +8614,6 @@
 	quest.711826BBCA832EE2.quest_desc: ["All &8Casts&r are made equal. In another sense I mean they are made the same way. \\n\\nBy Pouring &8Steel&r onto an Item in a &8Casting Table&r! \\n\\nHow do we make &8Steel&r you ask? Simply Melt down any &8Steel&r Items or Ingots. Or you can Alloy 9 &7Iron&r to 10 &0Coal&r. \\n\\nAlloying will happen when the &c&lFoundry&r is &6Heated&r and the right amounts of different &7Liquid Metals&r are in it. These two &7Liquid Metals&r will combine into one &7Liquid Metal&r!"]
 	quest.711826BBCA832EE2.title: "&8Casts"
 	quest.7119F8C352D057BC.quest_desc: ["Now we're getting to the fun stuff! The Rare items even go up the Elytra! Yeah I would think it's better than Rare but I didn't make this sorting."]
-	quest.711DDD55CEC439E5.quest_desc: ["The &aEmerald Furnace&r, I wonder if Villagers will trade for it? \\n \\nIt works at 40 Ticks or only 2 Seconds to smelt! Blink and you might miss it. \\n \\nThese are crafted by &bDiamond Furnace&r and can be made into an &dObsidian Furnace&r."]
-	quest.711DDD55CEC439E5.title: "&aEmerald Furnace"
 	quest.712EB19B26D405DD.quest_subtitle: "Tier: &e1"
 	quest.713006AB89E43C6D.quest_desc: [
 		"The tippy top of the massive &9Acropolis&r is where the &9&lScylla&r will spawn. Like the &d&lEnder Guardian&r you just need to be near to Spawn here. \\n\\nShe is one of the smallest Bosses in &4&lCataclsym&r only being around 3 Blocks Tall. As well as right now, she has 390 &4Hearts&r and 12 Armor Points. Don't worry, she'll be Buffed very soon! \\n\\nDon't let her Size or lack of &6&lATM10&r Buffs let you underestimate her, she has some of the most Attacks of all Bosses here. \\n\\nShe can use her &9Anchor&r, &9Ceranus&r, to pull you closer to her from far away, or simply swing it at you to deal a ton of Damage! \\n\\nShe can toss &9Lightning Spears&r at you from her Back or from Clouds. Even leaping into the Air and Jumping back down to bring &9Lightning Strikes&r all around where she Hit. \\n\\nThat's not even it! She also has control over &9Water&r allowing her to send &9Waves&r at you or even summon &9Water Snakes&r to Bite you! \\n\\nWhen slayed, she will Drop the usual Boss Gear, as well as &9Lacrima&r and &9Essence of the Storm&r."
@@ -8929,8 +8858,6 @@
 	quest.73FC51144FC2DA52.quest_desc: ["With this &7Glove&r you will steal the life from any enemies you hit!\\n\\nOh yeah sorry I forgot... bleh bleh blehhh!"]
 	quest.73FC51144FC2DA52.quest_subtitle: "Hands"
 	quest.73FC51144FC2DA52.title: "&7Vampiric Glove&r"
-	quest.73FF01D830A669AA.quest_desc: ["&4Augment&r: Blasting transforms your Iron Furnace to an Iron Blast Furnace! It will now only smelt Ores but at twice the speed! Yes this stacks with the effects of other Augments and different Tiers of Furnace."]
-	quest.73FF01D830A669AA.title: "&4Augment&r: Blasting"
 	quest.74015945716FD10A.quest_desc: ["Thie &3Omnidirectional Hopper&r can input items from any side, plus it can be upgraded to be way faster than a regular Hopper! Nice for when Pipes aren't needed."]
 	quest.74015945716FD10A.quest_subtitle: "A configurable hopper"
 	quest.7408CCF998D9CD37.quest_desc: ["A Craftable &eSpell Book&r... yeah it's not easy to craft. \\n\\nHardest to get would be the Ruined Book, which you can find in &9Ancient City&r Chests. &4Blood Vials&r can be obtained from either putting a Mob (or even yourself) into a Cauldron above a Campfire or an Alchemical Cauldron. &5Bottle O' Lightning&r comes from using a Bottle on a Charged Creeper. \\n\\nOnce you do all that you can craft the Ancient Codex. Its 12 &3Spell&r Slots is very helpful!"]
@@ -8998,8 +8925,6 @@
 	quest.7503823ACDDB0491.title: "&2Lucky Scarf&r"
 	quest.750B6316267CF574.quest_desc: ["When your Hives are vacant and in the dark you may find a little Bee visitor, the Skeletal Bee. \\n\\nYou can then feed your new visitor a &8Wither Rose&r to make them a &8Withered Bee&r. "]
 	quest.750B6316267CF574.title: "&8Withered Comb Block"
-	quest.752DD0BF36B70D88.quest_desc: ["Furnaces just aren't fast enough in normal &2&lMinecraft&r, so how do you think they're going to fair in Modded!?\\n\\nThankfully &7&lIron Furnaces&r helps speed them up by a lot! \\n\\nIt also has a Quest page it is just rooming together with &c&lGenerator Galore&r."]
-	quest.752DD0BF36B70D88.title: "&7&lIron Furnaces"
 	quest.753B3EF7CC94A6DD.quest_desc: ["This is a unique drop from &aPlayers&r, including when you die!\\n\\nYou &ocould&r get this by dying over and over, or by participating in PvP."]
 	quest.754500BB7FD8C413.quest_subtitle: "Tier: &b4"
 	quest.754B8F1FBCD983C5.quest_desc: ["&eStock Tickers&r can be set to the &eNetwork&r by Right Clicking the &eStock Link &fwith the &eStock Ticker&r in Hand. \\n\\nThen, place down the &eStock Ticker&r and give it a &eStock Keeper&r by either placing down a &cBlaze Burner&r or a Mob on a Seat nearby. \\n\\nYou'll know they are a &eStock Keeper&r by their stereotypical &aGreen&r Visor. We can now Right Click the &eStock Keeper&r to view and order &eItems&r from our &eNetwork&r. \\n\\nWhen you order &eItems&r, they'll be placed into a &ePackage &ffrom a &ePackager &fbelow the &eStock Link&r."]
@@ -9018,8 +8943,6 @@
 	quest.756628F4B7F79446.title: "&cAmaramber&r"
 	quest.7574A782DCFB87CE.quest_desc: ["Kivi can be used for a couple of things, mainly for decorations and machines.\\n\\nYou'll need Kivi for Machine Frames and other machines in XyCraft. It can be used with Xychorium Gems in a Stonecutter for decorative blocks."]
 	quest.7574A782DCFB87CE.title: "&l&7Kivi"
-	quest.757B14D08A9A03C4.quest_desc: [" Like most Modded machines, Iron Furnaces has Configurations. Configs can be found by clicking the Top Left. There will be the Inputs, Outputs, and Redstone activation. The Redstone activation changes when the Furnace will smelt. The top buttons determine if it auto Inputs or Outputs, which means it will automatically move to and from connected Inventories. The boxes are each side of the Furnace and determine whether it Inputs, Outputs, does both, Inputs Fuel, or does nothing. This matters for Items being Piped in or out. The Furnace Settings Linker will copy all of these settings to other Furnaces!"]
-	quest.757B14D08A9A03C4.title: "Configurations"
 	quest.7580037DB8ADEB3C.quest_desc: ["Meow meow I'm a Cow..."]
 	quest.7580037DB8ADEB3C.quest_subtitle: "Tier: &a2"
 	quest.75B14A09FE39EDDA.quest_desc: ["Do you like your &aContraptions&r going only on a straight line? Then, the &aGantry Carriage&r is perfect for you! \\n\\nPlace down the &aGantry Shafts&r down in the line you wish your &aContraption&r to go and give it &dRotational Power&r. \\n\\nThen, place down your &aGantry Carriage&r on top of the &aGantry &fand&a Shaft&r and it will move along with it. \\n\\nYou can &aGlue&r Blocks and &6Machines&r on top of the &aGantry Carriage&r to also move with it! \\n\\nThe &aGantry Shafts&r can be stopped by giving it a &4Redstone Signal&r. Do you also notice how they look like those poles Barbershops have?"]
@@ -9249,12 +9172,6 @@
 	quest.78BFDD3A9B996655.title: "&5Ender Lead"
 	quest.78CCD8075249E2B7.quest_subtitle: "Magmatic + Water"
 	quest.78CCD8075249E2B7.title: "BreezBee"
-	quest.78D1C97A542133D8.quest_desc: [
-		"Augments are Upgrades to Iron Furnace Furnaces!"
-		""
-		"In the Top Right of the Furnace GUI will be the button to look at the Augment Section. There will be a Red, Green, and Blue spot, each can hold 1 of their colored Augments. "
-	]
-	quest.78D1C97A542133D8.title: "&lAugments"
 	quest.78D8F40AA9568511.quest_desc: ["The Powered Rolling Machine is much better version of the Manual Rolling Machine. \\n\\nYou don't have to keep looking in the machine to craft things and it will automatically craft all of them. \\n\\nThe only problem is it needs power!"]
 	quest.78DA970F97002975.quest_desc: ["Barrels are simple ways of holding &bFluids&r. \\n\\nThere's Wooden Barrels and Metal Barrels. Wooden ones can only hold cold and room temperature &bFluids&r, not warm &bFluids&r or Gases. While Metal Barrels can hold all types of &bFluids&r and Gases. \\n\\nBoth Barrels can hold 12 Buckets of &bFluid&r. They automatically &9Input&r from the Top side and &6Output&r to the Bottom but this can be changed."]
 	quest.78DA970F97002975.title: "Storing &bFluids"
@@ -9367,8 +9284,6 @@
 		"Allows the player to cheat death, has a very long cooldown. So otherwise a Totem of Undying with a cooldown that isn't consumed."
 	]
 	quest.79BEECD4E545793F.quest_desc: ["Razor Wire works like Cobwebs... just sharper! \\n\\nThe Razor Wire will Damage and Slow anything that tries to go through it, including us! \\n\\nWe can safely take it apart with our &6Engineer's Wirecutters&r. \\n\\nOr we can use &6LV &cWires&r to make it do more Damage and a Stun Effect!"]
-	quest.79C4CF8D7312FC28.quest_desc: ["The best Vanilla gets! &5Netherite&r! Don't worry you won't need Smithing Template for it, just a lotta &5Netherite&r. \\n \\nIt smelts an item every 5 Ticks which means 4 Items Smelted every Second. Yes it's no longer S.P.S. (Seconds per Smelt) it's now S.P.S. (Smelts per Seconds). \\n \\nCrafted from &dObsidian Furnace&r... wait this isn't the final Furnace?"]
-	quest.79C4CF8D7312FC28.title: "&5Netherite Furnace&r"
 	quest.79CA2F401982C04F.quest_subtitle: "Feed an Arcanus Bee a Rune Block"
 	quest.79CA2F401982C04F.title: "Rune Bee"
 	quest.79D2617E01481281.quest_desc: ["To get started with AE2, you will need to mine an important resource for the mod known as &bCertus Quartz&f. You will find Certus Quartz Crystals in Meteroites that you can mine for Certus Quartz &eDust&f and &eCrystals&f."]
@@ -9419,8 +9334,6 @@
 	quest.7A514E27E1A7FE32.title: "&l&cBuilding Gadgets&r"
 	quest.7A579E233C69871F.quest_desc: ["&b&lHostile Neural Networks&r is all about simulating Mobs for farming their Loot! \\n\\nNot much else to it."]
 	quest.7A579E233C69871F.title: "&b&lHostile Neural Networks"
-	quest.7A615E2A152917AD.quest_desc: ["For this you need 2 &5Netherite Furnaces&r and 7 pieces of glass which are each the color of the Rainbow. &cRed&r, &6Orange&r, &eYellow&r, &2Green&r, &3Blue&r, &9Indig&r- &5Purple&r, and &5Vi&r-&dMagenta&r. Yep! The whole Roy G. Bpm!"]
-	quest.7A615E2A152917AD.title: "&zRainbow Core"
 	quest.7A873E48E38B5C0E.quest_desc: ["Steel Machines use twice as much steam as the Bronze ones but they also make up for it with the twice the speed increase."]
 	quest.7A89560F303A8BE6.quest_subtitle: "Tier: &63"
 	quest.7A93F07BE2E6EC97.quest_desc: ["When it's raining, throwing in a &aWeather Container&r will harness the power of the rain.\\n\\nWith this, you can create an &9Infinite Water Bucket&r, or an &9Infinite Water Source Block&r. These are both incredibly useful items to have!\\n\\nYou can also just do this to get rid of the rain!"]
@@ -9651,8 +9564,8 @@
 	quest.7D7E4C31DFE59E29.title: "Wyvern Projectile Damage Module"
 	quest.7D81F2381516204D.quest_subtitle: "Needed for Finished PCBs"
 	quest.7D81F2381516204D.title: "Transistors"
-	quest.7D972A3C4211EB26.quest_desc: ["&zRainbow Coal&r is obtained by blowing up a &zRainbow Furnace&r."]
-	quest.7D972A3C4211EB26.title: "&zRainbow Coal"
+	quest.7D972A3C4211EB26.quest_desc: ["A &8Block of Coal 5x&r is 59,049 pieces of &8Coal&r compressed five times over.\\n\\nBetter get your coal mining and compressing automated!"]
+	quest.7D972A3C4211EB26.title: "&8Block of Coal 5x"
 	quest.7DA48EDCF28DBE03.quest_subtitle: "Ginkgo + Hazel"
 	quest.7DA8ACE06DE8097F.quest_desc: ["&6Copper&r is the most abundant Ore in &2&lMinecraft&r and its main use is for decoration. \\n\\nThere's already plenty of different variants added by &2&lMinecraft&r but &l&bChipped&r didn't think it was good enough! So we got more! \\n\\nEven variants for the oxidized versions. \\n\\nYou can make faux &aEmerald Blocks&r."]
 	quest.7DA8ACE06DE8097F.title: "&l&bChipped &6Copper"
@@ -9717,8 +9630,6 @@
 	quest.7EB1C1AE52A0027F.title: "Chaotic Projectile Gravity Compensation Module"
 	quest.7EB97C0DDE60DED4.quest_desc: ["Best Bow from Draconic Evolution, also with more Module slots!"]
 	quest.7EB97C0DDE60DED4.title: "Chaotic Bow"
-	quest.7EC01E7DB045DB05.quest_desc: ["&aAugments&r are Furnace upgrades that can either change or upgrade the function of a Furnace.\\n\\n - Blasting: Converts the Furnace to only allow for Blasting recipes.\\n\\n - Smoking: Converts the Furnace to only allow for Smoking recipes.\\n\\n - Factory: Converts the Furnace to use power instead of fuel, and upgrades it to a factory, allowing it to smelt multiple items at once. This increases depending on the tier of Furnace.\\n\\n - Speed: Doubles the speed of the furnace at the cost of double the fuel.\\n\\n - Fuel Efficiency: Doubles the amount of items smelted per fuel, but reduces the speed by 25%"]
-	quest.7EC01E7DB045DB05.title: "Furnace &aAugments"
 	quest.7EC7E12C0880F8F5.quest_subtitle: "Tier: &e5"
 	quest.7EC8814940C4C3D7.quest_desc: ["Use this item to shrink. Helpful for working on automation and also just overall fun."]
 	quest.7EC8814940C4C3D7.quest_subtitle: "Honey I Shrunk Myself"
@@ -9780,8 +9691,6 @@
 		"There are also ways to summon cool friends known as &dFamiliars&r that give special buffs and even fight for you! Make sure to check out the &dFamiliar Rituals&r in your guide book!"
 	]
 	quest.7F59941D62E672B0.title: "&dFamiliars"
-	quest.7F67849DE9F700D8.quest_desc: ["&2Augment&r: Speed makes it so your Furnace is faster! &bDiamond Furnace&r will instead smelt every 40 Ticks instead of 80 Ticks. At the cost of twice the Fuel usage."]
-	quest.7F67849DE9F700D8.title: "&2Augment&r: Speed"
 	quest.7F6B66566C211735.quest_desc: ["Dripstone used on the spawner will reduce the max health of the mob spawned. This can decrease their health to as low as 20%"]
 	quest.7F6B66566C211735.title: "Health"
 	quest.7F757CD6F8C57733.quest_desc: ["The Energy Core is one, if not the, greatest Energy bank in all of Minecraft. And it all starts with the Core. This is the middle and heart of the Energy Core Multiblock (make sure it's a bit off the ground). When you place it down you can see it's GUI with the: Build Guide, Tier Down, Tier Up, and Assemble Core. The Tiers determine how big and powerful the Core is. The Build Guide shows you how to assemble this Tier of Core. If you have all the blocks necessary you can press Assemble Core and it will automatically make it!"]
@@ -10105,7 +10014,6 @@
 	task.382933BEE2BCBD64.title: "Tunnel Bore Heads"
 	task.388545A0E3B4930D.title: "AllRightsReserved"
 	task.389B5B0F35B89FC8.title: "Chipped Concrete"
-	task.38B6F45109CB033A.title: "AllRightsReserved"
 	task.38E166AC8F55D42E.title: "Upgrades"
 	task.38E290AC5E011888.title: "ME Dense Smart Cables"
 	task.391AB5CA0E5C35FD.title: "Understanding Latex and Plastic"
@@ -10263,7 +10171,6 @@
 	task.5C358DFF9CD0D1D9.title: "Radioactive Comb"
 	task.5CEB2D56A9EA74D0.title: "Cold Items"
 	task.5D3CB6FE8F0ED9A5.title: "Mining Gadgets"
-	task.5DB7A437BEC3E2D4.title: "AllRightsReserved"
 	task.5DD919AF75C92C8A.title: "Tools"
 	task.5DEABD15EDE5736F.title: "XyCraft Glass"
 	task.5DEBE38C614EFBB4.title: "AllRightsReserved"

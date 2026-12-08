@@ -37,14 +37,6 @@
 	quest.24C9BA6DC32CFAD9.quest_subtitle: "原木を焼く"
 	quest.282CE3A088AE5CFB.quest_desc: ["確かに、インベントリ内の2x2クラフトグリッドを使ってクラフトすることもできますが、それだけでは遠くまで行けません。作業台を作ってアップグレードしましょう！"]
 	quest.282CE3A088AE5CFB.title: "マインクラフトのクラフトを楽しもう！"
-	quest.2AEBE3F28996A6ED.quest_desc: [
-		"新しい金属を手に入れたので、MOD &aIron Furnaces&r を使用してかまどをアップグレードしましょう！"
-		""
-		"Iron Furnaces （MOD自体の炉、鉄バージョンだけでなく）は、速度をアップグレードしたり、かまどの機能を変更したりする&aAugments&rを追加することができます！"
-		""
-		"これらの炉は、インターフェースの左側の設定を使用して側面から自動的に引き出したり押し出したりすることで、自動化を容易にします"
-	]
-	quest.2AEBE3F28996A6ED.title: "&aかまどのアップグレード！&r"
 	quest.2CCAA7C0FEDEB573.quest_desc: ["ほとんどの人が求めているパワーです。できるだけ高い場所に設置するだけで、無料の電力が得られます"]
 	quest.2CCAA7C0FEDEB573.title: "風力発電"
 	quest.2EC9668ED4EA47CB.quest_desc: [
@@ -209,20 +201,6 @@
 		""
 	]
 	quest.7D38BC3DB3406F51.title: "石器時代"
-	quest.7EC01E7DB045DB05.quest_desc: [
-		"&aAugments&rはかまどの機能を変更またはアップグレードするかまどのアップグレードです"
-		""
-		"- Blasting: かまどをBlastingレシピのみを許可するように変換します"
-		""
-		"- Smoking: かまどをSmokingレシピのみを許可するように変換します"
-		""
-		"- Factory: かまどを燃料ではなく電力を使用するファクトリーに変換し、一度に複数のアイテムを溶かすことができます。これはかまどのティアによって増加します"
-		""
-		"- Speed: 燃料の消費を倍増させる代わりにかまどの速度を倍増します"
-		""
-		"- Fuel Efficiency: 燃料ごとに溶かすアイテムの量を倍増させますが、速度は25%減少します"
-	]
-	quest.7EC01E7DB045DB05.title: "かまどの&aアップグレード&r"
 	task.0AFA64F1025569A2.title: "ネザライト装備"
 	task.1693B07767081FB3.title: "防具トリム"
 	task.173044E1C1134A80.title: "丸石"

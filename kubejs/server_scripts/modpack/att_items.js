@@ -21,7 +21,7 @@ ServerEvents.recipes(allthemods => {
   B: 'ae2:singularity',
   C: Ingredient.of(['megacells:portable_item_cell_256m', 'modern_industrialization:blastproof_casing']),
   D: 'pneumaticcraft:aerial_interface',
-  F: 'ironfurnaces:million_furnace', 
+  F: 'tfmg:large_engine',
   G: 'irons_spellbooks:lightning_upgrade_orb'
   }).id('allthemods:allthetweaks/improbable_probability_device')
 
@@ -54,7 +54,7 @@ ServerEvents.recipes(allthemods => {
   // Philosopher's Fuel
   allthemods.shaped('allthetweaks:philosophers_fuel', ['ABC', 'DEF', 'GHI'], {
   A: 'createaddition:alternator',
-	B: 'ironfurnaces:rainbow_coal'  ,
+	B: 'allthecompressed:coal_block_5x',
 	C: 'allthecompressed:uranium_block_3x',
 	D: Ingredient.of(['modern_industrialization:uranium_fuel_rod_quad','create:blaze_burner']),
 	E: 'mysticalagradditions:insanium_coal_block',
