@@ -191,16 +191,6 @@ ItemEvents.modifyTooltips(allthemods => {
             Text.of('Use crafting table to convert to the new version.')
         ])
     }
-	// Apotheosis Gateway Warning
-	allthemods.add([
-	'gateways:gate_pearl[gateways:gateway="apotheosis:tiered/frontier"]',
-	'gateways:gate_pearl[gateways:gateway="apotheosis:tiered/ascent"]',
-	'gateways:gate_pearl[gateways:gateway="apotheosis:tiered/summit"]',
-	'gateways:gate_pearl[gateways:gateway="apotheosis:tiered/pinnacle"]'],
-	[
-		Text.of("§cWARNING: Will implode at wave 3 outside of the following dimensions:"),
-		Text.of("§cOverworld, The Nether, The End, The Twilight Forest")
-	])
 	// Botany Pot Sculk
 	allthemods.add([
 	"minecraft:sculk",

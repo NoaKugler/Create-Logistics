@@ -106,7 +106,6 @@
 				"47043AF7D1FABC43"
 				"51538F4DCE24E3E7"
 				"6E17595887A051C2"
-				"01EC5DB1A4A25B0B"
 				"69F7A0DE8D70AC44"
 				"2837E05AD0B67189"
 				"70B6C9409AE69284"
@@ -509,34 +508,6 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 3.5d
-		}
-		{
-			id: "01EC5DB1A4A25B0B"
-			rewards: [
-				{
-					id: "521785B7BFC658D2"
-					item: {
-						components: {
-							"gateways:gateway": "gateways:basic/enderman"
-						}
-						count: 1
-						id: "gateways:gate_pearl"
-					}
-					type: "item"
-				}
-				{
-					id: "3C93E099D1A2D2FA"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [{
-				id: "4410E4942D7C15E9"
-				item: { components: { "ftbfiltersystem:filter": "item(gateways:gate_pearl)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 2.0d
 			y: 3.5d
 		}
 		{
