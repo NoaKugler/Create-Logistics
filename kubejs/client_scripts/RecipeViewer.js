@@ -122,7 +122,6 @@ RecipeViewerEvents.removeEntries('item', allthemods => {
         "forbidden_arcanus:draco_arcanus_staff",
         "naturesaura:multiblock_maker",
         "modern_industrialization:creative_barrel",
-        "mininggadgets:upgrade_battery_creative",
         "immersiveengineering:capacitor_creative",
         "twilightforest:uncrafting_table",
         "mifa:efficiency_addon_5",

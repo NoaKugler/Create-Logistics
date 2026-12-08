@@ -442,23 +442,6 @@
 			y: -4.5d
 		}
 		{
-			dependencies: ["5151CDD8FCDE7A07"]
-			id: "3B88D58B11B5DC78"
-			optional: true
-			rewards: [{
-				id: "35A24AB368AF86E1"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				id: "5D3CB6FE8F0ED9A5"
-				item: { components: { "ftbfiltersystem:filter": "or(item(mininggadgets:mininggadget_simple)item(mininggadgets:mininggadget_fancy)item(mininggadgets:mininggadget))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: -3.5d
-		}
-		{
 			hide_dependent_lines: true
 			id: "5151CDD8FCDE7A07"
 			rewards: [
