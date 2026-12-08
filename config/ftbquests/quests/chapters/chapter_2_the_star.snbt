@@ -1277,18 +1277,9 @@
 			y: -10.0d
 		}
 		{
-			dependencies: ["76C63670624C3C56"]
 			hide_dependent_lines: true
 			id: "4CB488E5CF10F3A4"
 			rewards: [
-				{
-					id: "39AEB8115BCD86E9"
-					item: {
-						count: 1
-						id: "generatorgalore:netherstar_generator_8x"
-					}
-					type: "item"
-				}
 				{
 					id: "5544C0DF9B6BA88B"
 					item: {
@@ -1306,7 +1297,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "44DE0C14A2545FEE"
-				item: { count: 1, id: "generatorgalore:netherstar_generator_64x" }
+				item: { count: 1, id: "allthecompressed:nether_star_block_1x" }
 				type: "item"
 			}]
 			x: 10.0d
@@ -1454,18 +1445,9 @@
 			y: -4.0d
 		}
 		{
-			dependencies: ["76C63670624C3C56"]
 			hide_dependent_lines: true
 			id: "263C9A0FC04472AB"
 			rewards: [
-				{
-					id: "6CBE081AC55CF0CF"
-					item: {
-						count: 1
-						id: "generatorgalore:magmatic_generator_8x"
-					}
-					type: "item"
-				}
 				{
 					id: "2A3E7F685CA9AF65"
 					item: {
@@ -1490,7 +1472,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "2FFF1FAD3E5A2D2A"
-				item: { count: 1, id: "generatorgalore:magmatic_generator_64x" }
+				item: { count: 1, id: "tfmg:engine_controller" }
 				type: "item"
 			}]
 			x: 10.0d
@@ -1630,7 +1612,6 @@
 			y: 12.0d
 		}
 		{
-			dependencies: ["76C63670624C3C56"]
 			hide_dependent_lines: true
 			id: "59EC02C1FBCF14EA"
 			rewards: [
@@ -1652,7 +1633,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "194A26964952B3BF"
-				item: { count: 1, id: "generatorgalore:ender_generator" }
+				item: { count: 1, id: "createaddition:alternator" }
 				type: "item"
 			}]
 			x: 10.0d
@@ -3272,37 +3253,6 @@
 			}]
 			x: 14.0d
 			y: -2.0d
-		}
-		{
-			icon: {
-				id: "generatorgalore:copper_generator"
-			}
-			id: "76C63670624C3C56"
-			rewards: [
-				{
-					count: 2
-					id: "1409306D81BE3A18"
-					item: {
-						count: 1
-						id: "minecraft:coal_block"
-					}
-					type: "item"
-				}
-				{
-					id: "54C82B7BE56A13B4"
-					type: "xp"
-					xp: 100
-				}
-			]
-			shape: "rsquare"
-			size: 2.0d
-			tasks: [{
-				id: "0D3DC52244DC7ADD"
-				item: { count: 1, id: "minecraft:furnace" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 12.0d
 		}
 		{
 			id: "24F3E90C14BFD1B4"

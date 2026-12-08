@@ -3300,8 +3300,8 @@
 	quest.262B307753106817.title: "Drowning in Despair"
 	quest.263860CADB3D76C6.quest_desc: ["Powered Spawner is the Mob Spawner made using EnderIO. First, you'll need a filled Soul Vial and a Broken Spawner. (Technically you only need the Soul Vial to change the Spawner but that's whatever). Once you have a Broken Spawner you like, craft the Powered Spawner with it! Then, place it down, give it a Capacitor, and power it. Boom! now you are spawning mobs with EnderIO.\\n\\nYou can also make this Spawner fill Soul Vials directly, without the need of a Clicker."]
 	quest.263860CADB3D76C6.quest_subtitle: "EnderIO's Spawner"
-	quest.263C9A0FC04472AB.quest_desc: ["This one can either eat &cLava&r like no other, or be used for the &6&lStar&r. \\n\\nThis one's a hard one, I like seeing &cLava&r disappear instead of my stuff disappearing into &cLava&r."]
-	quest.263C9A0FC04472AB.title: "&464x Magmatic Generator"
+	quest.263C9A0FC04472AB.quest_desc: ["&6&lPhilosopher's Fuel&r needs an &6Engine Controller&r from TFMG, built on a Mechanical Crafter."]
+	quest.263C9A0FC04472AB.title: "&6Engine Controller"
 	quest.263FBD9ED2756190.quest_subtitle: "Walnut + Coconut"
 	quest.264BFB8C5F79616F.quest_desc: ["Placing a Snow Nest in a snowy biome will lure in a Sweat Bee."]
 	quest.264BFB8C5F79616F.quest_subtitle: "Lures the Sweat Bee in Cold Biomes"
@@ -6532,7 +6532,7 @@
 	quest.4C8C56F960D92E9D.quest_subtitle: "&f51 &cAttack Damage"
 	quest.4CA17B0A80020B2F.quest_desc: ["The &3Manometer&r is used to show extra information about a machine."]
 	quest.4CA17B0A80020B2F.quest_subtitle: "I need more Info!"
-	quest.4CB488E5CF10F3A4.quest_desc: ["Only the most powerful and expensive Generator from &c&lGenerator Galore&r. \\n\\nYou'll need an &9Echo Shard&r, a &bConduit&r, and a ton of Netherstar Generators!"]
+	quest.4CB488E5CF10F3A4.quest_desc: ["The &6&lWithers Compass&r needs a block of 9 compressed &bNether Stars&r."]
 	quest.4CC963F5AECF285A.quest_desc: ["Normally the Router moves 1 item each of it's Ticks. This can be doubled and stacked! with the Stack Upgrade. \\n\\n1 Stack Upgrade is 2 Items, 2 Stacks 4 Items, and 6 Stacks is 64 Items a second."]
 	quest.4CCA1E2AAA9AB9D9.quest_desc: [
 		"When's this one going to come to the Mod?"
@@ -7628,8 +7628,8 @@
 		"{image:atm:textures/questpics/iron_spells/spells_pyromancer.png width:100 height:200 align:center}"
 	]
 	quest.59E68086A8B99EA7.title: "&c&lPyromancer"
-	quest.59EC02C1FBCF14EA.quest_desc: ["You can upgrade your &5Obsidian Generator&r into an &3Ender Generator&r. \\n\\nThen, it can use &3Ender Pearls&r or &3Eyes of Ender&r to make Energy! \\n\\nOr make the &6&lStar&r, your choice."]
-	quest.59EC02C1FBCF14EA.title: "&3Ender Generator"
+	quest.59EC02C1FBCF14EA.quest_desc: ["&6&lPhilosopher's Fuel&r needs an &6Alternator&r from Create Crafts and Additions, which turns rotation into Energy."]
+	quest.59EC02C1FBCF14EA.title: "&6Alternator"
 	quest.59F5ED931FD70C55.quest_desc: ["&9Patterns&r are the bread and butter of autocrafting. These store recipes to let your RS network know how to craft items."]
 	quest.59F5ED931FD70C55.quest_subtitle: "Follow the Pattern"
 	quest.59F5ED931FD70C55.title: "Autocrafting"
