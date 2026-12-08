@@ -94,7 +94,7 @@ allthemods.shaped('allthetweaks:pulsating_black_hole', ['ABC', 'DEF', 'GHI'], {
   B: 'ae2:quantum_ring'  ,
   C: 'pneumaticcraft:micromissiles' ,
   D: 'justdirethings:paradoxmachine',
-  E: 'pocketstorage:psu_4',
+  E: 'sophisticatedbackpacks:netherite_backpack',
   F: 'occultism:stable_wormhole',
   G: 'rootsclassic:crystal_staff',
   H: 'industrialforegoing:mycelial_explosive',

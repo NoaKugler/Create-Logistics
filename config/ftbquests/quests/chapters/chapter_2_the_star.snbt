@@ -1098,7 +1098,6 @@
 			y: 12.0d
 		}
 		{
-			dependencies: ["2B57C8D2F98A9279"]
 			hide_dependent_lines: true
 			id: "6877F33323910716"
 			rewards: [
@@ -1119,7 +1118,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "520BCB874A3E5942"
-				item: { count: 1, id: "pocketstorage:psu_4" }
+				item: { count: 1, id: "sophisticatedbackpacks:netherite_backpack" }
 				type: "item"
 			}]
 			x: -12.0d
@@ -3516,34 +3515,6 @@
 			}]
 			x: 10.0d
 			y: 8.0d
-		}
-		{
-			id: "2B57C8D2F98A9279"
-			rewards: [
-				{
-					count: 4
-					id: "15E699D768E8E21D"
-					item: {
-						count: 1
-						id: "minecraft:gold_ingot"
-					}
-					type: "item"
-				}
-				{
-					id: "330198AA1A42860D"
-					type: "xp"
-					xp: 100
-				}
-			]
-			shape: "rsquare"
-			size: 2.0d
-			tasks: [{
-				id: "7330E1F4B62A7A99"
-				item: { count: 1, id: "pocketstorage:psu_1" }
-				type: "item"
-			}]
-			x: -14.0d
-			y: -2.0d
 		}
 		{
 			icon: {
