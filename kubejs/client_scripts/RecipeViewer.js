@@ -68,8 +68,7 @@ RecipeViewerEvents.removeEntries('item', allthemods => {
     }
 
     // From JEI blacklist.json
-    allthemods.remove(["immersiveengineering:shovel_steel",
-        "railcraft:steel_sword",
+    allthemods.remove(["railcraft:steel_sword",
         "railcraft:steel_hoe",
         "railcraft:steel_axe",
         "railcraft:steel_pickaxe",
