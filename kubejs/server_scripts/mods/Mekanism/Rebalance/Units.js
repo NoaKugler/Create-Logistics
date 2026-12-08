@@ -271,7 +271,7 @@ ServerEvents.recipes(allthemods => {
         'mekanism:alloy_reinforced',
         'mekanism:elite_control_circuit',
         '#c:storage_blocks/redstone',
-        'simplemagnets:basicmagnet',
+        'minecraft:lodestone',
         '#c:storage_blocks/allthemodium',
     )
     //Frost Walker
