@@ -18,14 +18,6 @@
 		}
 		{
 			height: 2.0d
-			image: "generatorgalore:block/copper_generator_top_on"
-			rotation: 0.0d
-			width: 2.0d
-			x: 12.0d
-			y: 10.0d
-		}
-		{
-			height: 2.0d
 			image: "atm:textures/questpics/occultism/aviarcircle.png"
 			rotation: 0.0d
 			width: 2.0d
@@ -215,14 +207,6 @@
 			width: 2.679611650485437d
 			x: -2.5d
 			y: -18.0d
-		}
-		{
-			height: 2.0d
-			image: "stevescarts:item/creative_hull_icon"
-			rotation: 0.0d
-			width: 2.0d
-			x: -4.0d
-			y: -14.0d
 		}
 		{
 			height: 4.0d

@@ -106,14 +106,6 @@
 			y: 6.0d
 		}
 		{
-			height: 1.0d
-			image: "generatorgalore:block/copper_generator_front"
-			rotation: 0.0d
-			width: 1.0d
-			x: 3.0d
-			y: 6.0d
-		}
-		{
 			height: 0.8d
 			image: "minecraft:block/furnace_front_on"
 			rotation: 0.0d
