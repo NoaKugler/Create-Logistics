@@ -113,14 +113,6 @@
 			y: -6.0d
 		}
 		{
-			height: 3.0d
-			image: "atm:textures/questpics/gettingstarted/started_roots.png"
-			rotation: 0.0d
-			width: 3.527114967462039d
-			x: -4.0d
-			y: -9.5d
-		}
-		{
 			height: 2.0d
 			image: "atm:textures/questpics/gettingstarted/started_enchant.png"
 			rotation: 0.0d
@@ -1125,7 +1117,6 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["2171DC0B13C4BD43"]
 			hide_dependent_lines: true
 			id: "2D474F8075E9DBD0"
 			rewards: [{
@@ -1136,7 +1127,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "4D67925AE82498ED"
-				item: { count: 1, id: "rootsclassic:crystal_staff" }
+				item: { count: 1, id: "tfmg:napalm_bomb" }
 				type: "item"
 			}]
 			x: -6.0d
@@ -3368,34 +3359,6 @@
 			}]
 			x: 0.0d
 			y: -19.0d
-		}
-		{
-			id: "2171DC0B13C4BD43"
-			rewards: [
-				{
-					count: 5
-					id: "7801AEE59EB6FAB8"
-					item: {
-						count: 1
-						id: "rootsclassic:verdant_sprig"
-					}
-					type: "item"
-				}
-				{
-					id: "1524A05A8654DAFD"
-					type: "xp"
-					xp: 100
-				}
-			]
-			shape: "rsquare"
-			size: 2.0d
-			tasks: [{
-				id: "3768935221C60A6D"
-				item: { count: 1, id: "rootsclassic:verdant_sprig" }
-				type: "item"
-			}]
-			x: -5.5d
-			y: -8.0d
 		}
 		{
 			icon: {

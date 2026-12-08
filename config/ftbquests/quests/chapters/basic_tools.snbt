@@ -1026,7 +1026,7 @@
 			}]
 			tasks: [{
 				id: "224A2A7012749DFC"
-				item: { components: { "ftbfiltersystem:filter": "or(item(rootsclassic:living_pickaxe)item(naturesaura:infused_iron_pickaxe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(naturesaura:infused_iron_pickaxe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 2.5d
@@ -1361,7 +1361,7 @@
 			}]
 			tasks: [{
 				id: "236DA60F43220525"
-				item: { components: { "ftbfiltersystem:filter": "or(item(rootsclassic:living_sword)item(naturesaura:infused_iron_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(naturesaura:infused_iron_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1452,23 +1452,6 @@
 			}]
 			x: 0.0d
 			y: 3.0d
-		}
-		{
-			dependencies: ["5151CDD8FCDE7A07"]
-			id: "70DB76D3E7704E2C"
-			optional: true
-			rewards: [{
-				id: "29340F9AE760DEA3"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				id: "427C079B92F20671"
-				item: { count: 1, id: "rootsclassic:engraved_blade" }
-				type: "item"
-			}]
-			x: -1.0d
-			y: 8.0d
 		}
 		{
 			dependencies: ["5151CDD8FCDE7A07"]

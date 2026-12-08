@@ -96,7 +96,7 @@ allthemods.shaped('allthetweaks:pulsating_black_hole', ['ABC', 'DEF', 'GHI'], {
   D: 'justdirethings:paradoxmachine',
   E: 'sophisticatedbackpacks:netherite_backpack',
   F: 'occultism:stable_wormhole',
-  G: 'rootsclassic:crystal_staff',
+  G: 'tfmg:napalm_bomb',
   H: 'industrialforegoing:mycelial_explosive',
   I: 'evilcraft:lightning_bomb'
 }).id('allthemods:pressure/allthetweaks/pulsating_black_hole')
