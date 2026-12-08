@@ -1,5 +1,8 @@
 # Builds a .mrpack of this profile for sharing with the friend.
-# Run it by double-clicking "Export mrpack.cmd" in the profile folder.
+# Run it with the "Export" Quick Command in Orca, or from any terminal:
+#   powershell -NoProfile -ExecutionPolicy Bypass -File tools\export-mrpack.ps1
+# Output: Downloads\<modpackName> <modpackVersion>.mrpack (both from config\bcc-common.toml).
+# Close Minecraft first so configs are saved; needs internet for the Modrinth lookup.
 #
 # What goes in: the folders listed below, minus everything .gitignore excludes
 # (worlds, logs, caches, per-player settings). Mods that exist on Modrinth are
