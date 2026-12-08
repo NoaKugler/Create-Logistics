@@ -16,14 +16,9 @@ ServerEvents.recipes(allthemods => {
     allthemods.remove({ id: 'railcraft:steel_boots'})
 
     // Shields
-    allthemods.remove({ id: 'the_bumblezone:honey_crystal_shield'})
     allthemods.remove({ id: 'twilightforest:equipment/knightmetal_shield'})
     allthemods.remove({ id: 'undergarden:cloggrum_shield'})
 
-    allthemods.shaped('the_bumblezone:honey_crystal_shield', ['HSH', 'HHH', ' H '], {
-        S: 'minecraft:shield',
-        H: 'the_bumblezone:honey_crystal_shards'
-    }).id('allthemods:the_bumblezone/honey_crystal_shield')
     allthemods.shaped('twilightforest:knightmetal_shield', ['KSK', 'KKK', ' K '], {
         S: 'minecraft:shield',
         K: '#c:ingots/knightmetal'

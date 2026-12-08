@@ -34,9 +34,6 @@
 	quest.13517D17E6BF015F.quest_desc: ["Dengan &bDiamond Armor&r dan beberapa &aInferium Item&r, kita bisa membuat &aInferium Armor&r! \\n\\nArmor ini juga bisa ditingkatkan melalui Tinkering!"]
 	quest.13517D17E6BF015F.quest_subtitle: "21"
 	quest.13517D17E6BF015F.title: "&aInferium Armor"
-	quest.1366B946928C873B.quest_desc: ["Cek halaman quest &6&lBumblezone&r untuk info lebih lanjut!"]
-	quest.1366B946928C873B.quest_subtitle: "10"
-	quest.1366B946928C873B.title: "Bee Armor 1"
 	quest.140DF670162C68DA.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_steeleaf.png width:100 height:150 align:center}"]
 	quest.140DF670162C68DA.title: "&aSteeleaf"
 	quest.1452D9CF827782B5.quest_desc: ["Arctic Gear dibuat menggunakan Arctic Fur. Arctic Fur dijatuhkan oleh Winter Wolf dan Yeti! \\n\\nNggak, kamu nggak bisa mencukur (shear) mereka berdua. \\n\\nGear ini bisa diwarnai seperti &7Leather Armor&r!"]
@@ -312,9 +309,6 @@
 	quest.79D3055DE0EEA6B0.quest_desc: ["&cFire Armor&r dari mod &d&lArs Elemental&r!"]
 	quest.79D3055DE0EEA6B0.quest_subtitle: "15"
 	quest.79D3055DE0EEA6B0.title: "&cPyromancer Outfit"
-	quest.7ADE27F9398D97F1.quest_desc: ["Yang ini nggak ada bedanya, ngapain kamu ngecek?"]
-	quest.7ADE27F9398D97F1.quest_subtitle: "10"
-	quest.7ADE27F9398D97F1.title: "Bee Armor 2"
 	quest.7B76EC62E3F7E12C.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_aethersent.png width:100 height:150 align:center}"]
 	quest.7B76EC62E3F7E12C.title: "&5Aethersent&r"
 	quest.7C1D407CF67786F6.quest_desc: ["&fAir Armor&r dari mod &d&lArs Elemental&r!"]

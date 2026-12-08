@@ -27,7 +27,6 @@
 	chapter.4293754F9B2D05F0.title: "&aRozdział 2&r: &eAllthemodium"
 	chapter.43BB00A7A7E1042C.title: "Mahou Tsukai"
 	chapter.4791C8461B1B4D5F.title: "Pierwsza Zbroja"
-	chapter.48410B67C276ED1F.title: "The Bumblezone"
 	chapter.48DB721214AA88E0.title: "Siła Implozji"
 	chapter.4B9D26E0087CD163.title: "Podstawowe Narzędzia"
 	chapter.4C507C004144BFEE.title: "Occultism"
@@ -243,8 +242,6 @@
 		"{image:atm:textures/questpics/allthemodium/all_1.png width:100 height:100 align:center}"
 	]
 	quest.201EE3566D4D3123.title: "&6Sztabka Allthemodium"
-	quest.219AA017149C36E2.quest_desc: ["Trapped Trader Carpets natychmiast zabija Wędrownego Handlarza gdy tylko pojawi się w okolicy!\\n\\nTo może być jeden z najlepszych przedmiotów w całej paczce."]
-	quest.219AA017149C36E2.quest_subtitle: "Koniec z wkurzającymi handlarzami!"
 	quest.226B8B60AF864FEF.quest_desc: [
 		"By ulepszyć przedmioty z wersji &6Allthemodium&r do &3Vibranium&r będziesz potrzebował kolejnego szablonu kowalskiego. \\nTen możesz znaleźć zamiatając pędzlem Suspicious Soul Sand. \\n\\nZnajdziesz go w Bastionach w &l&cNetherze&r.\\n"
 		"{image:atm:textures/questpics/allthemodium/all_bastion.png width:200 height:100 align:center}"

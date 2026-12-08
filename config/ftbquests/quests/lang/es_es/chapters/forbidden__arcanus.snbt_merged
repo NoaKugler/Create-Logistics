@@ -177,9 +177,5 @@
 		"¡Los &9bloques de Piedraoscura Pulida&r en la capa intermedia es donde colocaremos nuestras Escotillas!"
 	]
 	quest.798B592E956AD28C.title: "&b&lCrisol Rúnico&r"
-	quest.79C9875A1A494762.quest_desc: ["Si prefieres no usar &9Almas Corruptas&r para cultivar Edelwood, ¡puedes confiar en la Suerte! \\n\\nEl Comerciante Ambulante tiene la posibilidad de venderte Edelwood en Crecimiento, que se puede plantar para cultivar Edelwood. \\n\\nSin embargo, el Comerciante Ambulante es muy aleatorio, ¡intenta usar Alfombras de Comerciante para al menos saber dónde aparecerá!"]
-	quest.79C9875A1A494762.quest_subtitle: "De Wandy T'"
-	quest.79C9875A1A494762.title: "Comprando Edelwood"
-	task.0B79080463C860ED.title: "Alfombras de Comerciante Ambulante"
 	task.6B772FA03562537D.title: "Ir al nivel Y 1"
 }

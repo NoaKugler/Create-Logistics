@@ -84,7 +84,6 @@
 				"70B6C9409AE69284"
 				"5EE945A1185E8336"
 				"7A514E27E1A7FE32"
-				"219AA017149C36E2"
 				"0790D3BB481162A6"
 				"030DCC13171C3E16"
 			]
@@ -231,35 +230,6 @@
 			]
 			x: 0.0d
 			y: 1.5d
-		}
-		{
-			icon: {
-				components: {
-					"ftbquests:missing_item": "utilitarian:white_trapped_soliciting_carpet"
-				}
-				id: "ftbquests:missing_item"
-			}
-			id: "219AA017149C36E2"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "127E7D75FED16CC1"
-					table_id: 487623848494439020L
-					type: "random"
-				}
-				{
-					id: "5D49D26FB7E63F55"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [{
-				id: "0D5203048B6E068C"
-				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(the_bumblezone:bee_queen/dedicated_trade_tags/modded/utilitarian_trapped_soliciting_carpets)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: 2.5d
 		}
 		{
 			id: "32ECD93A8F2FAB8F"

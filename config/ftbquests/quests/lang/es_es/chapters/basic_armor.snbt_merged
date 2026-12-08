@@ -34,9 +34,6 @@
 	quest.13517D17E6BF015F.quest_desc: ["¡Con &bArmadura de Diamante&r y algunos &aObjetos de Inferium&r podemos fabricar &aArmadura de Inferium&r! \\n\\n¡También pueden mejorarse con Tinkering!"]
 	quest.13517D17E6BF015F.quest_subtitle: "21"
 	quest.13517D17E6BF015F.title: "&aArmadura de Inferium"
-	quest.1366B946928C873B.quest_desc: ["¡Revisa la Página de Misiones de &6&lBumblezone&r para aprender más!"]
-	quest.1366B946928C873B.quest_subtitle: "10"
-	quest.1366B946928C873B.title: "Armadura de Abeja 1"
 	quest.140DF670162C68DA.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_steeleaf.png width:100 height:150 align:center}"]
 	quest.140DF670162C68DA.title: "&aSteeleaf"
 	quest.1452D9CF827782B5.quest_desc: ["El Equipo Ártico está hecho con Piel Ártica. ¡La Piel Ártica es soltada por Lobos de Invierno y Yetis! \\n\\nNo, no puedes esquilar a ninguno de ellos. \\n\\n¡El Equipo puede teñirse como la &7Armadura de Cuero&r!"]
@@ -312,9 +309,6 @@
 	quest.79D3055DE0EEA6B0.quest_desc: ["¡&d&lArs Elemental&r &cArmadura de Fuego&r!"]
 	quest.79D3055DE0EEA6B0.quest_subtitle: "15"
 	quest.79D3055DE0EEA6B0.title: "&cAtuendo de Piromante"
-	quest.7ADE27F9398D97F1.quest_desc: ["Este no es diferente, ¿por qué lo estás revisando?"]
-	quest.7ADE27F9398D97F1.quest_subtitle: "10"
-	quest.7ADE27F9398D97F1.title: "Armadura de Abeja 2"
 	quest.7B76EC62E3F7E12C.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_aethersent.png width:100 height:150 align:center}"]
 	quest.7B76EC62E3F7E12C.title: "&5Enviado del Éter&r"
 	quest.7C1D407CF67786F6.quest_desc: ["¡&d&lArs Elemental&r Armadura de Aire!"]

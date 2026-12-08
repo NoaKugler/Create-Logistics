@@ -209,9 +209,5 @@
 		"&9Polished Darkstone block&r di layer tengah adalah tempat kita taruh Hatch!"
 	]
 	quest.798B592E956AD28C.title: "&b&lRunic Crucible&r"
-	quest.79C9875A1A494762.quest_desc: ["Kalau lebih suka gak pakai &9Corrupt Soul&r untuk tumbuh Edelwood, bisa andalkan Luck! \\n\\nWandering Trader punya kemungkinan jual Growing Edelwood ke kamu, yang bisa ditanam untuk tumbuh Edelwood. \\n\\nWandering Trader sangat random, coba pakai Trader Carpet untuk setidaknya tau dimana dia spawn!"]
-	quest.79C9875A1A494762.quest_subtitle: "Dari Wandy T'"
-	quest.79C9875A1A494762.title: "Beli Edelwood"
-	task.0B79080463C860ED.title: "Wandering Trader Carpet"
 	task.6B772FA03562537D.title: "Ke Y level 1"
 }

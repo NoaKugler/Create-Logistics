@@ -34,9 +34,6 @@
 	quest.13517D17E6BF015F.quest_desc: ["使用&b钻石盔甲&r和一些&a下级精华物品&r，我们可以合成&a下级精华盔甲&r！\\n\\n它们还可以通过匠魂改造进行升级！"]
 	quest.13517D17E6BF015F.quest_subtitle: "21"
 	quest.13517D17E6BF015F.title: "&a下级精华盔甲"
-	quest.1366B946928C873B.quest_desc: ["查看&6&l蜜蜂领域&r任务页面以了解更多信息！"]
-	quest.1366B946928C873B.quest_subtitle: "10"
-	quest.1366B946928C873B.title: "蜜蜂盔甲 1"
 	quest.140DF670162C68DA.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_steeleaf.png width:100 height:150 align:center}"]
 	quest.140DF670162C68DA.title: "&a钢叶"
 	quest.1452D9CF827782B5.quest_desc: ["极地装备由极地毛皮制成。极地毛皮由寒冬狼和雪怪掉落！\\n\\n不，这两种生物都无法被剪毛。\\n\\n此装备可以像&7皮革甲&r一样进行染色！"]
@@ -312,9 +309,6 @@
 	quest.79D3055DE0EEA6B0.quest_desc: ["&d&l元素魔艺&r的&c火元素盔甲&r！"]
 	quest.79D3055DE0EEA6B0.quest_subtitle: "15"
 	quest.79D3055DE0EEA6B0.title: "&c炽焰术士套装"
-	quest.7ADE27F9398D97F1.quest_desc: ["这套盔甲没什么不同，你为什么要检查它？"]
-	quest.7ADE27F9398D97F1.quest_subtitle: "10"
-	quest.7ADE27F9398D97F1.title: "蜜蜂盔甲 2"
 	quest.7B76EC62E3F7E12C.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_aethersent.png width:100 height:150 align:center}"]
 	quest.7B76EC62E3F7E12C.title: "&5天赐质&r"
 	quest.7C1D407CF67786F6.quest_desc: ["&d&l元素魔艺&r的气元素盔甲！"]

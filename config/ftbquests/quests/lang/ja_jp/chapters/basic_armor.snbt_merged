@@ -34,9 +34,6 @@
 	quest.13517D17E6BF015F.quest_desc: ["&bダイアモンド防具&rと&aInferium アイテム&rがあれば、&aInferium 防具&rをクラフトできます！\n\nまた、Tinkeringでアップグレードすることもできます！"]
 	quest.13517D17E6BF015F.quest_subtitle: "21"
 	quest.13517D17E6BF015F.title: "&aInferium 防具"
-	quest.1366B946928C873B.quest_desc: ["詳しくは&6&lBumblezone&rクエストページをチェックしてください！"]
-	quest.1366B946928C873B.quest_subtitle: "10"
-	quest.1366B946928C873B.title: "ミツバチ防具 1"
 	quest.140DF670162C68DA.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_steeleaf.png width:100 height:150 align:center}"]
 	quest.140DF670162C68DA.title: "&a葉鋼"
 	quest.1452D9CF827782B5.quest_desc: ["Arctic Gear は Arctic Fur で作られます。Arctic Fur は Winter Wolves と Yetis からドロップします！\n\nいいえ、どちらも毛刈りはできません。\n\nこの防具は&7革の防具&rのように染色できます！"]
@@ -312,9 +309,6 @@
 	quest.79D3055DE0EEA6B0.quest_desc: ["&d&lArs Elemental&r &c火のアーマー&r！"]
 	quest.79D3055DE0EEA6B0.quest_subtitle: "15"
 	quest.79D3055DE0EEA6B0.title: "&c炎使いの装備"
-	quest.7ADE27F9398D97F1.quest_desc: ["これは何も違いはありません。なぜ確認しているのですか？"]
-	quest.7ADE27F9398D97F1.quest_subtitle: "10"
-	quest.7ADE27F9398D97F1.title: "ミツバチ アーマー 2"
 	quest.7B76EC62E3F7E12C.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_aethersent.png width:100 height:150 align:center}"]
 	quest.7B76EC62E3F7E12C.title: "&5Aethersent&r"
 	quest.7C1D407CF67786F6.quest_desc: ["&d&lArs Elemental&r Air 防具！"]

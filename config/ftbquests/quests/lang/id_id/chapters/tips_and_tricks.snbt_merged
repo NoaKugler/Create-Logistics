@@ -12,8 +12,6 @@
 	quest.0E9CE6241CDBC420.quest_desc: ["&9Ranged Pump&r sangatlah spesial hingga ia memiliki mod-nya sendiri! \\n\\n&9Pompa&r ini akan mengumpulkan &9Sumber Air (Water Source)&r di bawahnya dan menggantinya dengan Batu (Stone). \\nIa membutuhkan energi untuk bekerja, tapi sangat sepadan karena jangkauannya yang sangat luas! \\n\\n&9Air&r yang terkumpul di dalamnya harus disalurkan keluar menggunakan pipa."]
 	quest.0E9CE6241CDBC420.title: "&l&9Ranged Pump"
 	quest.0F8F37D7E12078F5.quest_subtitle: "Selesaikan semua tips!"
-	quest.219AA017149C36E2.quest_desc: ["Trapped Trader Carpet akan membunuh setiap Wandering Trader (Pedagang Keliling) yang muncul di dekatnya secara instan!\\n\\nMungkin ini adalah item terbaik di seluruh modpack ini."]
-	quest.219AA017149C36E2.quest_subtitle: "Tidak Ada Lagi Pedagang yang Mengganggu!"
 	quest.28E60192912BEBAD.quest_desc: ["Di &l&2Vanilla&r, berurusan dengan Villager bisa sangat menjengkelkan. Mengganti daftar dagangan tidaklah mudah, dan profesi terkadang sulit diatur.\\n\\n&l&2Easy Villagers&r adalah mod yang membuat semuanya jauh lebih mudah! Sebagai permulaan, kamu bisa mengambil Villager dengan cara shift-klik kanan pada mereka. Mereka kemudian bisa diletakkan dengan mudah di dunia, atau di blok spesifik dari mod &l&2Easy Villagers&r!\\n\\nKamu bisa mencari &d@EasyVillagers&r di JEI untuk melihat blok apa saja yang ditawarkan mod ini!"]
 	quest.28E60192912BEBAD.quest_subtitle: "Villager Jadi Mudah"
 	quest.28E60192912BEBAD.title: "&l&2Easy Villagers"
@@ -45,7 +43,6 @@
 	quest.7EC8814940C4C3D7.quest_desc: ["Gunakan item ini untuk mengecilkan ukuran tubuhmu. Sangat membantu saat mengerjakan sistem otomatisasi dan juga seru untuk dimainkan."]
 	quest.7EC8814940C4C3D7.quest_subtitle: "Sayang, Aku Mengecilkan Diriku Sendiri"
 	quest.7EC8814940C4C3D7.title: "Personal Shrinking Device"
-	task.0D5203048B6E068C.title: "Trapped Trader Carpets"
 	task.3B1F1A7CAC8B7BC7.title: "Drawer"
 	task.3DC008A578A93CCF.title: "Tips dan Trik!"
 	task.42DA8E971B27ACED.title: "Tipped Out"

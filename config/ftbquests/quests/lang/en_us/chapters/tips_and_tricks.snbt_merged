@@ -20,8 +20,6 @@
 	quest.0E9CE6241CDBC420.quest_desc: ["The &9Ranged Pump&r is so special it gets its own Mod! \\n\\nThe &9Pump&r will collect &9Water Sources&r beneath it and replace them with Stone. \\nIt does need Energy to work though, but it's worth it, it has a huge range! \\n\\nThe &9Water&r collected in it will need to be Piped out."]
 	quest.0E9CE6241CDBC420.title: "&l&9Ranged Pump"
 	quest.0F8F37D7E12078F5.quest_subtitle: "Complete all the tips!"
-	quest.219AA017149C36E2.quest_desc: ["Trapped Trader Carpets will kill any Wandering Traders that spawn near it instantly!\\n\\nThese might be the best items in the entire pack."]
-	quest.219AA017149C36E2.quest_subtitle: "No more Annoying Traders!"
 	quest.2837E05AD0B67189.quest_desc: ["Swabs are my favorite way of getting Spawn Eggs, you'll need to use Mob Grinding Utils for it. Simply right click a mob with the Swab then craft Chicken Feed with it, seeds, and a bucket of any kind of &aXP Fluid&r. I don't care which type of &aXP Fluid&r you use for this. Once you have that, feed a Chicken it. Unfortunately the Chicken won't survive the procedure but hey, Spawn Eggs!"]
 	quest.2837E05AD0B67189.quest_subtitle: "A way to get Spawn Eggs"
 	quest.28E60192912BEBAD.quest_desc: ["In &l&2Vanilla&r, Villagers can be really frustrating to deal with. Cycling trades is not easy at all, and professions can sometimes be tough to deal with.\\n\\n&l&2Easy Villagers&r is a mod to make all of it much easier to deal with! For starters, you can pick up a villager by sneak-right clicking them. They can then be easily placed in the world, or in specific blocks from the &l&2Easy Villager&r mod!\\n\\nYou can search &d@EasyVillagers&r in JEI to see blocks the mod offers!"]
@@ -61,7 +59,6 @@
 	quest.7EC8814940C4C3D7.quest_desc: ["Use this item to shrink. Helpful for working on automation and also just overall fun."]
 	quest.7EC8814940C4C3D7.quest_subtitle: "Honey I Shrunk Myself"
 	quest.7EC8814940C4C3D7.title: "Personal Shrinking Device"
-	task.0D5203048B6E068C.title: "Trapped Trader Carpets"
 	task.19E660235EADB8AA.title: "Keybind Bundles"
 	task.279AB1DAAFD60C52.title: "Disenchantment Methods"
 	task.3B1F1A7CAC8B7BC7.title: "Drawers"

@@ -34,9 +34,6 @@
 	quest.13517D17E6BF015F.quest_desc: ["Com &bArmadura de Diamante&r e alguns &aItens de Inferium&r, podemos criar a &aArmadura de Inferium&r! \\n\\nEles também podem ser melhorados com Modificações!"]
 	quest.13517D17E6BF015F.quest_subtitle: "21"
 	quest.13517D17E6BF015F.title: "Armadura de &aInferium"
-	quest.1366B946928C873B.quest_desc: ["Confira a Página de Missões da &6&lBumblezone&r para saber mais!"]
-	quest.1366B946928C873B.quest_subtitle: "10"
-	quest.1366B946928C873B.title: "Armadura de Abelha 1"
 	quest.140DF670162C68DA.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_steeleaf.png width:100 height:150 align:center}"]
 	quest.140DF670162C68DA.title: "&aSteeleaf"
 	quest.1452D9CF827782B5.quest_desc: ["Equipamento Ártico é feito com Pele Ártica. A Pele Ártica é dropada de Lobos de Inverno e Yetis! \\n\\nNão, você não pode tosquiar nenhum deles. \\n\\nO Equipamento pode ser tingido como &7Armadura de Couro&r!"]
@@ -312,9 +309,6 @@
 	quest.79D3055DE0EEA6B0.quest_desc: ["&d&lArs Elemental&r &cArmadura de Fogo&r!"]
 	quest.79D3055DE0EEA6B0.quest_subtitle: "15"
 	quest.79D3055DE0EEA6B0.title: "&cTraje de Piromante"
-	quest.7ADE27F9398D97F1.quest_desc: ["Esta não é diferente, por que você está verificando?"]
-	quest.7ADE27F9398D97F1.quest_subtitle: "10"
-	quest.7ADE27F9398D97F1.title: "Armadura de Abelha 2"
 	quest.7B76EC62E3F7E12C.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_aethersent.png width:100 height:150 align:center}"]
 	quest.7B76EC62E3F7E12C.title: "&5Aethersent&r"
 	quest.7C1D407CF67786F6.quest_desc: ["&d&lArs Elemental&r Armadura de Ar!"]

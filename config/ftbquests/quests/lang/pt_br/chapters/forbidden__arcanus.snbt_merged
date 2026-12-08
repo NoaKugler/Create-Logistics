@@ -213,10 +213,6 @@
 		"Os &9blocos de Pedra Sombria Polida&r na camada do meio são onde colocaremos nossos Escotilhas! Se você não quiser fazer tudo isso manualmente, pode se agachar e clicar com o botão direito no Controlador do &b&lCrisol Rúnico&r para construir automaticamente o Multibloco para você."
 	]
 	quest.798B592E956AD28C.title: "&b&lCrisol Rúnico&r"
-	quest.79C9875A1A494762.quest_desc: ["Se você prefere não usar &9Almas Corrompidas&r para cultivar Edelwood, pode contar com a Sorte! \\n\\nO Vendedor Ambulante tem a chance de vender Edelwood Crescente para você, que pode ser plantada para cultivar Edelwood. \\n\\nO Vendedor Ambulante é muito aleatório, no entanto, tente usar Tapetes de Vendedor para pelo menos saber onde ele vai aparecer!"]
-	quest.79C9875A1A494762.quest_subtitle: "Vendedor A+"
-	quest.79C9875A1A494762.title: "Comprando Edelwood"
-	task.0B79080463C860ED.title: "Tapetes de Vendedor Ambulante"
 	task.3C7296E2E064C061.title: ""
 	task.3DBE6E5DFF071416.title: "&eVisite o Bioma: &cFloresta Sombria"
 	task.6B772FA03562537D.title: "Vá para a camada Y1"

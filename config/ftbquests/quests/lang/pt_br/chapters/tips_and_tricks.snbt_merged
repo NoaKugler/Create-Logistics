@@ -20,8 +20,6 @@
 	quest.0E9CE6241CDBC420.quest_desc: ["A &9Bomba de Longo Alcance&r é tão especial que tem seu próprio Mod!\\n\\nA &9Bomba&r coletará &9Fontes de Água&r abaixo dela e as substituirá por Pedra.\\nEla precisa de Energia para funcionar, mas vale a pena, tem um alcance enorme!\\n\\nA &9Água&r coletada nela precisará ser bombeada para fora."]
 	quest.0E9CE6241CDBC420.title: "&l&9Bomba de Longo Alcance"
 	quest.0F8F37D7E12078F5.quest_subtitle: "Complete todas as dicas!"
-	quest.219AA017149C36E2.quest_desc: ["Os Tapetes de Comerciante Aprisionado matarão instantaneamente quaisquer Comerciantes Ambulantes que aparecerem perto deles!\\n\\nEstes podem ser os melhores itens de todo o pacote."]
-	quest.219AA017149C36E2.quest_subtitle: "Chega de Comerciantes Irritantes!"
 	quest.2837E05AD0B67189.quest_desc: ["Os Cotonetes são minha maneira favorita de obter Ovos de Geração, você precisará usar o Mob Grinding Utils para isso. Simplesmente clique com o botão direito em um mob com o Swab e depois faça Ração de Frango com ele, sementes e um balde de qualquer tipo de &aFluido de XP&r. Não me importo com qual tipo de &aFluido de XP&r você use para isso. Depois de ter isso, alimente um Frango com ele. Infelizmente o Frango não sobreviverá ao procedimento, mas ei, Ovos de Geração!"]
 	quest.2837E05AD0B67189.quest_subtitle: "Uma maneira de obter Ovos de Geração"
 	quest.28E60192912BEBAD.quest_desc: ["No &l&2Vanilla&r, os Aldeões podem ser muito frustrantes de lidar. Trocar as negociações não é nada fácil, e as profissões às vezes podem ser difíceis de lidar.\\n\\n&l&2Easy Villagers&r é um mod para tornar tudo isso muito mais fácil de lidar! Para começar, você pode pegar um aldeão agachando e clicando com o botão direito nele. Eles podem então ser facilmente colocados no mundo, ou em blocos específicos do mod &l&2Easy Villager&r!\\n\\nVocê pode pesquisar &d@EasyVillagers&r no JEI para ver os blocos que o mod oferece!"]
@@ -61,7 +59,6 @@
 	quest.7EC8814940C4C3D7.quest_desc: ["Use este item para encolher. Útil para trabalhar na automação e também divertido no geral."]
 	quest.7EC8814940C4C3D7.quest_subtitle: "Querida, eu me encolhi"
 	quest.7EC8814940C4C3D7.title: "Dispositivo de Encolhimento Pessoal"
-	task.0D5203048B6E068C.title: "Tapetes de Vendedor com Armadilha"
 	task.19E660235EADB8AA.title: "Pacotes de Atalhos"
 	task.279AB1DAAFD60C52.title: "Métodos de Desencantamento"
 	task.3B1F1A7CAC8B7BC7.title: "Gavetas"

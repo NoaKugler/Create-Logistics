@@ -12,8 +12,6 @@
 	quest.0E9CE6241CDBC420.quest_desc: ["&9远程泵&r 非常特别，它拥有自己的模组！\\n\\n&9泵&r 会收集其下方的 &9水源&r 并将其替换为石头。\\n它确实需要能量才能运行，但值得，它的范围非常大！\\n\\n&9水&r 被收集后需要通过管道排出。"]
 	quest.0E9CE6241CDBC420.title: "&l&9远程泵"
 	quest.0F8F37D7E12078F5.quest_subtitle: "完成所有提示！"
-	quest.219AA017149C36E2.quest_desc: ["陷阱商人地毯会立即杀死任何在其附近生成的流浪商人！\\n\\n这些可能是整个模组包中最好的物品。"]
-	quest.219AA017149C36E2.quest_subtitle: "再也不用担心烦人的商人！"
 	quest.28E60192912BEBAD.quest_desc: ["在 &l&2原版&r 中，村民可能非常令人沮丧。轮换交易并不容易，职业有时也很难处理。\\n\\n&l&2简易村民&r 是一个让所有这些都更容易处理的模组！首先，你可以通过潜行右键点击来拾起一个村民。然后可以轻松地将他们放置在世界中，或放置在 &l&2简易村民&r 模组提供的特定方块中！\\n\\n你可以在 JEI 中搜索 &d@EasyVillagers&r 来查看模组提供的方块！"]
 	quest.28E60192912BEBAD.quest_subtitle: "让村民变得简单"
 	quest.28E60192912BEBAD.title: "&l&2简易村民"
@@ -45,7 +43,6 @@
 	quest.7EC8814940C4C3D7.quest_desc: ["使用此物品缩小自己。对于自动化工作非常有用，而且整体上也很有趣。"]
 	quest.7EC8814940C4C3D7.quest_subtitle: "亲爱的，我把自己缩小了"
 	quest.7EC8814940C4C3D7.title: "个人缩小装置"
-	task.0D5203048B6E068C.title: "陷阱商人地毯"
 	task.3B1F1A7CAC8B7BC7.title: "抽屉"
 	task.3DC008A578A93CCF.title: "提示和技巧！"
 	task.42DA8E971B27ACED.title: "提示完成"

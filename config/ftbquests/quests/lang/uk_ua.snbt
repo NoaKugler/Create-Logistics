@@ -29,7 +29,6 @@
 	chapter.4293754F9B2D05F0.title: "&aРозділ 2&r: &eУсемодій"
 	chapter.43BB00A7A7E1042C.title: "Mahou Tsukai"
 	chapter.4791C8461B1B4D5F.title: "Basic Armor"
-	chapter.48410B67C276ED1F.title: "The Bumblezone"
 	chapter.48DB721214AA88E0.title: "Implosion Power"
 	chapter.4B9D26E0087CD163.title: "Базові інструменти"
 	chapter.4C507C004144BFEE.title: "Occultism"
@@ -104,7 +103,6 @@
 	quest.00611844AFD5C31E.quest_subtitle: "Plug in"
 	quest.0072C4F028C327CB.quest_subtitle: "Magmatic + Nomad"
 	quest.0072C4F028C327CB.title: "BlazBee"
-	quest.00764A738DA6451C.quest_desc: ["Вбийте 4 &dЕндермітів&r. \\n\\nМи вже вбиваємо все підряд, так?"]
 	quest.007A11C49E06F15F.quest_desc: ["These can be Crafted. \\n\\nThe &9Crafting Component Blueprint&r is one of the most important &9Blueprints&r. \\n\\nIt is used to help the &6Engineer's Workbench&r make small Mechanical Components for cheaper than Crafting Tables. \\n\\nIt also can be used for Crafting unique Items like Light Bulbs and Circuits!"]
 	quest.007A11C49E06F15F.title: "&9Crafting Components Blueprints "
 	quest.008D186B4E0ED14F.quest_desc: [
@@ -250,10 +248,6 @@
 	]
 	quest.027E6E294D9E1375.quest_desc: ["Take notes &lCorail&r! This is how you do Holidays! (I say this will 100% love, we love you &lCorail&r!) \\n\\nThis addition adds plenty of decorations for Christmas and Halloween. \\n\\nFrom Christmas Trees, Presents, and Lights for Christmas to Pumpkins, Spiders, and Witch Hats for Halloween."]
 	quest.027E6E294D9E1375.title: "&b&lMacaw's Holidays&r"
-	quest.027EF5C8A74B1596.quest_desc: [
-		"Головна зброя &6Б&8д&6ж&8і&6л&r — це їхні жала. \\n\\nТо чому б нам не використати це для власної зброї? Ти можеш створити, знайти або обмінятися на Жалоспис, який працює подібно до тризубця. \\n\\nПроте він значно слабший і накладає Отруту на мобів!"
-		"{image:atm:textures/questpics/bumblezone/bumble_spear.png width:100 height:150 align:center}"
-	]
 	quest.027FD9135DEC4949.quest_subtitle: "Lures in Ghostly Bees when placed in the Nether and given Ghast Tears"
 	quest.0298A17C2AAC5765.quest_desc: ["Збільшує розмір стосу в ранці на 8."]
 	quest.0298A17C2AAC5765.title: "&bПокращення «Стос» III"
@@ -277,11 +271,6 @@
 	quest.02F2DF9D9DA7833A.title: "&5Зачарування на здобич душ"
 	quest.02F3133A9006BC1E.quest_subtitle: "Iron + Coal"
 	quest.02F3133A9006BC1E.title: "Steel Bee"
-	quest.02F4C3BEBD8427AD.quest_desc: [
-		"Повір, ти одразу впізнаєш це місце. \\n\\nДесятки садів, що звисають зі стелі Вулика. Тут ростуть сотні різних квітів і дерев, навіть з інших модів, як-от Eternal Starlight чи Regions Unexplored!\\n"
-		"{image:atm:textures/questpics/bumblezone/bumble_garden.png width:200 height:100 align:center}"
-	]
-	quest.02F4C3BEBD8427AD.title: "Висячий Сад"
 	quest.030AC1AF8F735550.quest_desc: ["Щоб наповнити резервуар рідиною, потрібні якісь труби.\\n\\nГідронасос може автоматично наповнювати їх водою повільно, але безкоштовно!"]
 	quest.030AC1AF8F735550.title: "Труби"
 	quest.03250A0202C25E80.quest_desc: ["After you've successfully slain the &9Unbound Marid&r Demon that you summoned with &4Abras' Fortified Conjure&r, you can use the &9Marid Essence&r that it drops to craft the \"highest\" colored Chalk, Blue Chalk."]
@@ -305,7 +294,6 @@
 	quest.036D5767E07005BC.title: "&c&lFoundry&r &bDrains"
 	quest.037415D5B965E214.quest_desc: ["Це покращення робить так, що ранець не може бути знищений."]
 	quest.037488EF1F3581CE.quest_desc: ["By default, an ME network on its own only has an internal buffer of 800AE without an ME Controller, with the controller adding an extra 8kAE per block. For large enough networks, this can be insufficient and may cause a network to power off intermittently when trying to recoup power for any connected devices.\\n\\nThe &bEnergy Cell&f allows for an ME network to hold significantly more energy, adding another 200kAE per regular Energy Cell and 1.6MAE per &bDense&f Energy Cell. These can also be placed anywhere in the network to provide the increased energy buffer."]
-	quest.037E0DAA5ECC5AB8.quest_desc: ["Вдарте 24 різних істоти &eПилковими Кульками&r. \\n&6Б&8д&6ж&8о&6л&8и&r — найвеселіші для цього!"]
 	quest.038812A14456236C.quest_desc: ["By combining some Processors, an Energy Cell, and any Dense Cable we get the ME Quantum Ring. \\n\\nUsually we'd use it to connect our ME system across Dimensions but we only care about the &6&lATM Star&r!"]
 	quest.03B40AB768FC0161.quest_desc: [
 		"Shimmer Rivers are friendly rivers. These won't go out of their way to kill you. \\n\\nThey sometimes connect Seas together and go through Forests. \\n\\nClearly they have Water but within the Water is plenty of goods!"
@@ -331,11 +319,6 @@
 	]
 	quest.041365A540BF5A03.quest_desc: ["&7Словник&r не допоможе звичайному гравцю: він не копає, не ставить блоки, не майструє, не переправляє, не взаємодіє з чимось напряму. \\n\\nВін потрібен для пошуку тегів! \\n\\nМожна клацнути блок &7Словником&r у руці — теги блоку з'являться у чаті. Так само з істотами. \\n\\nЦього мало? Можна Shift+ПКМ, щоб відкрити &7Словник&r! \\n\\nТут можна переглянути предмети в інвентарі та всі їхні теги: предметні, зілля, чари — нічого не сховається від &7Словника&r!"]
 	quest.041365A540BF5A03.title: "&7Словник"
-	quest.041D16DA96BC4253.quest_desc: [
-		"&e&lЗапилені стовпи&r — це те, що з'єднує &e&lЗапилені поля&r з &6&lСтінами вулика&r. \\nВони поєднують у собі найкраще з обох: величезні круті стіни з &6меду&r, вкриті шарами &eпилку&r!\\n"
-		"{image:atm:textures/questpics/bumblezone/bumble_pollenpillar.png width:200 height:100 align:center}"
-	]
-	quest.041D16DA96BC4253.title: "&e&lЗапилені Стовпи"
 	quest.041ED280691BB05D.quest_desc: ["&9Froststeel&r is a common Ore in the Cold Biomes of the &2&lUndergarden&r. "]
 	quest.041ED280691BB05D.quest_subtitle: "18"
 	quest.041ED280691BB05D.title: "&9Froststeel Armor"
@@ -350,7 +333,6 @@
 	quest.0447551EF7FB171B.title: "&4Кров"
 	quest.0460DDEEFDEB0AAF.quest_desc: ["Divination Rods are our Tools we use to contact the spirits to find certain Items. \\n\\nFirst, you'll need to select the Block or Item by either Shift Right Clicking it with the Rod, or crafting the Rod with its &eAlchemical Sulfur&r!\\n\\nBy holding them and holding Right Click the Rod will look for a selected Item. It will make a noise and the Rod will light up for how close the Block or Item is. \\n\\nIf close enough an orb might appear showing you the way to the Item."]
 	quest.0460DDEEFDEB0AAF.title: "Divination Rods"
-	quest.04665EFC3A37250E.quest_desc: ["Вбийте 8 &7сріблястих риб&r."]
 	quest.047F3F99035CE623.quest_subtitle: "I yearn for the Mines"
 	quest.0480DF316ACF12DA.quest_subtitle: "Western Hemlock + Jungle"
 	quest.0484051446480B54.quest_desc: ["Завдає купу шкоди та рубає дерева! Що ще потрібно?"]
@@ -424,12 +406,6 @@
 	quest.051E0C85E7B71CE0.quest_desc: ["Припускаю, ви вже ходили у шахту, так? Це ж MINEcraft!\\n\\nВи знайдете багато нових руд, які можуть заплутати, але для початку тримайтеся ванільних матеріалів!\\n\\nМіді багато, і вона стане у пригоді для &aOre Hammer&r чи &eПоліпшувачів для скринь&r, тож запасайтеся!\\n\\nЗалізо — мабуть, найважливіша руда, яку варто брати завжди. Світ модованого MC тримається на залізі."]
 	quest.051E0C85E7B71CE0.title: "&9Металева&r доба"
 	quest.052BE1D845794702.quest_subtitle: "Teak + Acacia"
-	quest.053483E3349B2F8A.quest_desc: [
-		"This structure looks similar to the Hanging Gardens, but there's only one Garden and it's massive. You'll know it's the &bBlue Sempiternal Sanctum&r by the &bBlue&r in the &bLuminescent Ancient Wax&r. \\n\\nGo into the structure and follow the way to the bottom room, (careful of Sentry Watchers) there you will find &bBlue Essence&r. \\n\\nWalk into it and get ready to hold your breathe. You'll need to fight off hordes of Drowneds, Guardians, and Elder Guardians underwater. Once all are dead you'll get..."
-		"{image:atm:textures/questpics/bumblezone/bumble_blue1.png width:200 height:100 align:center}"
-		"{image:atm:textures/questpics/bumblezone/bumble_blue2.png width:200 height:100 align:center}"
-	]
-	quest.053483E3349B2F8A.title: "&bБлакитний Вічний Санктум"
 	quest.0539AF15A10B2859.quest_desc: ["&lCompact Machines&r allow you to enter a compacted dimension. After placing a &lCompact Machine&r, you can enter it using the Personal Shrinking Device.\\n\\nThe size of the &lCompact Machine&r is dependent on the recipe, ranging from 5x5x5 to 45x45x45!\\n\\nYou can't break the &lCompact Machine&r's walls, and you can exit by Right Clicking the Personal Shrinking Device."]
 	quest.0539AF15A10B2859.title: "&lCompact Machines"
 	quest.0542FE108089A0A2.quest_desc: ["&l&6Theurgy&r is the art of using Magic for Alchemy! Or in our sense using Machines and Items to make more or different Items! \\n\\nLot's of the Machines that we need for &l&6Theurgy&r needs Copper so start there!"]
@@ -446,11 +422,6 @@
 	]
 	quest.0576C32B0FB360B0.title: "Lunar Monstrosity"
 	quest.0583862ED0114442.quest_subtitle: "&f4 &cшкоди"
-	quest.0584073A7383E0EA.quest_desc: [
-		"Деякі завдання &5Бджолиної Матки&r можуть здатися виснажливими, адже місць для фарму &dЕндермайтів&r та &7Лусківниць&r не так вже й багато. \\n\\nАле це було до останніх оновлень! Ласкаво просимо до Майтової Фортеці! \\n\\nУ величезних гострих спорудах із &7Каменю&r ви знайдете безліч &7Лусківниць&r (а ще чимало скарбів, особливо всередині &5Обсидіану&r). \\n\\nУ центрі цієї споруди, де все забарвлене у &5Фіолетовий&r, мешкають &dЕндермайти&r. \\n\\nДо речі, ви знали, що &6Б&8д&6ж&8о&6л&8и&r нападають на &dЕндермайтів&r та &7Лусківниць&r? Вирушайте в бій разом із ними, щоб завоювати серце їхньої &5Матки&r!"
-		"{image:atm:textures/questpics/bumblezone/bumble_mite.png width:200 height:100 align:center}"
-	]
-	quest.0584073A7383E0EA.title: "Майтова Фортеця"
 	quest.05850541675B2493.quest_desc: ["It does. \\n\\nYou have created the &6&lATM Star&r, that means you have beat the modpack!\\n\\nSo what's next?"]
 	quest.05850541675B2493.quest_subtitle: "Does this mean you win?"
 	quest.05850541675B2493.title: "&6&lATM Star"
@@ -458,11 +429,6 @@
 	quest.0589911EB4D30FAD.title: "Painted Planks"
 	quest.0591CAFD665CE151.quest_subtitle: "Рівень: &b4"
 	quest.0596F6C70758EEC0.quest_desc: ["While being the most expensive, they also are the prettiest! \\n\\nAnd that is what matters for Builds!"]
-	quest.05A4496705B6C6AF.quest_desc: [
-		"Джмелі — це унікальні &6Б&8д&6ж&8о&6л&8и&r, які більше схожі на диких літаючих коней, ніж на звичайних бджіл. \\n\\nЇх можна приручити, якщо погодувати рідким &6медом&r — у пляшці або відрі. \\n\\nВони мають рівень дружби, який визначає, чи приручені вони вами, а також їхню швидкість і кількість здоров'я! Годування підвищує рівень дружби, а нанесення шкоди — знижує. \\n\\nКоли рівень дружби досягне максимуму, вони стануть &5Джмелиною Маткою&r! \\n\\nВони слідують за &6відрами меду&r, як корови за пшеницею (також спробуйте дати їм маточне молоко). "
-		"{image:atm:textures/questpics/bumblezone/bumble_beehemoth.png width:100 height:100 align:center}"
-	]
-	quest.05A4496705B6C6AF.title: "Джмель"
 	quest.05B0A7D0B991050F.title: "Реактор (Загартований)"
 	quest.05B5E640F1B68A28.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_golem.png width:100 height:150 align:center}"]
 	quest.05B5E640F1B68A28.title: "&3Golem Steel&r"
@@ -659,8 +625,6 @@
 	quest.08E484DD3E751697.title: "&bСиній ксіхорієвий самоцвіт"
 	quest.090B564935D7A8F5.quest_desc: ["Не хочете піднімати &5Машини&r для покращення? Використайте &eПредмет&r! \\n\\nЗ &7Встановлювачами рівнів&r просто використайте &eПредмет&r на &5Машині&r — і вона покращиться! \\n\\nКиньте &a&lБазовий встановлювач&r на стандартну &5Машину&r — і вона стане &a&lБазовою&r. \\n\\nНі, пропускати рівні не можна. Не вийде зробити з &a&lБазової&r одразу &d&lОстаточну&r одним &dВстановлювачем&r."]
 	quest.090B564935D7A8F5.title: "&lВстановлювачі рівнів"
-	quest.0910C28A609ECBC1.quest_desc: ["&6Медовий Компас&r — дуже корисний інструмент, доданий &6&lBumblezone&r. \\n\\nЙого можна змайструвати або отримати в обмін. \\n\\nЗатисніть Shift і натисніть ПКМ по &eВулику&r, щоб відстежити цей &eВулик&r (включаючи &lProductive Beehives&r), або натисніть ПКМ по повітрю, щоб знайти Лабіринт Комірок."]
-	quest.0910C28A609ECBC1.title: "&6Медовий Компас"
 	quest.09223F02621781BF.quest_subtitle: "Iron + Mason"
 	quest.09223F02621781BF.title: "Silver Bee"
 	quest.0923C941A9696122.quest_desc: ["Incase you have to bring 256 Million Items on an Adventure with you! \\n\\nYou'll need a few simple Items like &8MEGA Item Cell Housing&r, &5ME Chest&r, and a &5Dense Energy Cell&r. \\n\\nAnd we'll then need the &d256M MEGA Storage Component&r... this one is much harder to make. \\n\\nIf repetitive Crafting makes you hate &2&lMinecraft&r, then you might want to Craft the &2Blastproof Casing&r! \\n\\nWe'll need either 2 256M Portable Item Cells, 2 &2Blastproof Casings&r, or a mix of both to Craft the &3&lImprobable Probability Device&r."]
@@ -688,11 +652,6 @@
 	quest.09733948CBCB3FB9.quest_desc: ["&dРівень 6&r — це найвищий рівень, ним можна добувати все, що можна зламати, включаючи Вібраній та Унобтаній."]
 	quest.09733948CBCB3FB9.title: "&dДоступ до руди 6 рівня"
 	quest.097DE7038A746847.quest_subtitle: "Spawns from a Reed Nest"
-	quest.0980661B2F7FBC10.quest_desc: [
-		"Стрибай по Свічках і через них, щоб дістатися вершини! \\n\\nТам на тебе чекають Медові Кокони. \\n\\nНе обпали ноги!\\n"
-		"{image:atm:textures/questpics/bumblezone/bumble_candle.png width:200 height:100 align:center}"
-	]
-	quest.0980661B2F7FBC10.title: "Свічковий паркур"
 	quest.09830BB2A23E94B4.quest_desc: ["Деякі &5Машини&r використовують &cХімікати&r, особливо для додавання до &eПредметів&r. Наприклад, &9&lМеталургійний наповнювач&r, &c&lХімічний ін'єктор&r, &b&lОчищувачі&r. \\n\\nЦі покращення дозволяють витрачати менше &cХімікатів&r на ті ж завдання! \\n\\nНе гарантую, що це працює з усіма &eПредметами&r і &5Машинами&r. І ні, я не тестував на всіх!"]
 	quest.09830BB2A23E94B4.title: "&cChemical &8Upgrade"
 	quest.0990D6CEE042F44E.quest_desc: ["This map is a must have for the &9Twilight Forest&r.\\n\\nUsing a &eBlank Magic Map&r will give you a map that shows icons for nearby bosses and structures."]
@@ -810,11 +769,6 @@
 	quest.0AEC181F5E21A299.quest_subtitle: "Кавунова енергія!"
 	quest.0AEC181F5E21A299.title: "&9Mekanism: &dГазогенератор"
 	quest.0AF5FB1B5AA5AA11.quest_subtitle: "Рівень: &b4"
-	quest.0B0BDC37185AF9EC.quest_desc: [
-		"Стародавні Обручі — це високі вежі, зроблені зі Стародавнього Воску. \\n\\nНа їх вершинах можуть бути обручі, крізь які дме Вітряне Повітря. \\n\\nТам же ти знайдеш Кокони! \\n\\nВиглядає як ідеальне місце, щоб скористатися елітрами!\\n"
-		"{image:atm:textures/questpics/bumblezone/bumble_hoops.png width:200 height:100 align:center}"
-	]
-	quest.0B0BDC37185AF9EC.title: "Стародавні Обручі"
 	quest.0B1DF8A040826D87.quest_desc: ["Now that you have &cRossinite&r, you can mix it with &aBenitoite&r to create &dInsanite&r ingots.\\n\\n&aBenitoite Ore&r can be found in the Nether."]
 	quest.0B1DF8A040826D87.title: "Insanite"
 	quest.0B218DD73FE8D985.quest_desc: ["If you did that last quest correctly, you should have turned that singularity into a pair of &bQuantum Entangled Singularities&f. These new singularities are used to link together a ring-shaped device known as a &eQuantum Network Bridge&f.\\n\\nWhen two of these individual rings have been linked using the Quantum Entangled Singularities and jumpstarted with some AE power (e.g. an energy cell), an ME network can be expanded wirelessly on the other side of the bridge, across either long distances or even dimensions."]
@@ -869,11 +823,6 @@
 	quest.0BD6365534BF04D5.quest_subtitle: "Who you gonna call?"
 	quest.0BD6365534BF04D5.title: "&aIhagan's Enthrallment"
 	quest.0BD908937BC6E97B.quest_subtitle: "Kapok + Rosewood"
-	quest.0BE2E7C9454058C3.quest_desc: [
-		"Частиною чарівних &d&lКвіткових Луків&r є &dВишневе Дерево&r, яке значно старіше й більше за інші. \\n\\n&6Б&8д&6ж&8о&6л&8и&r, здається, дуже полюбили ці &dДерева&r і облаштували поруч маленькі &eВулики&r, повні своїх малят!"
-		"{image:atm:textures/questpics/bumblezone/bumble_cherry.png width:200 height:100 align:center}"
-	]
-	quest.0BE2E7C9454058C3.title: "&dВишня ветерана"
 	quest.0BE6CE2C264140AD.quest_subtitle: "Рівень: &a2"
 	quest.0BFAF1499415DD68.quest_subtitle: "Silver Lime + Cherry"
 	quest.0C096EE635645E43.quest_desc: ["The Crystal Crossbow is a crafted like a Mechanical Crossbow just with Crystals instead of sticks. \\n\\nIt shoots Arrows and does same damage as a normal Crossbow but this one gives Crystal Infection. Crystal Infection does 1 damage every second with the Crystals that spawn on them! And yes it will kill them."]
@@ -898,11 +847,6 @@
 	quest.0C7D96DB3573EF9C.quest_desc: [""]
 	quest.0C7D96DB3573EF9C.quest_subtitle: "&oAbility to create life."
 	quest.0C7D96DB3573EF9C.title: "&5&lCreative Essence"
-	quest.0C8180524757B238.quest_desc: [
-		"&7Плавучі споруди&r технічно не є структурами у файлах Minecraft, але для гравців це справжні структури. \\n\\nВони можуть з'являтися в будь-якому біомі, але особливо багато їх у &7&lРевучих конструкціях&r! \\n\\nЦе плаваючі дископодібні утворення з Стародавнього воску. Якщо ви ще не використовували Есенцію Бджіл, то при дотику до Стародавнього воску отримаєте Слабкість, Повільність і Утому. На них також можна знайти &6Медові Кокони&r або &5Кристали&r!"
-		"{image:atm:textures/questpics/bumblezone/bumble_floaters.png width:200 height:100 align:center}"
-	]
-	quest.0C8180524757B238.title: "&7Плавучі споруди"
 	quest.0C82CE3AFBD48C1E.quest_desc: ["&l&aSushi Go Crafting&r doesn't add many Blocks but the ones it does I highly recommend using in your Kitchen! \\n\\nEspecially the Rice Cooker; no more using the Microwave for Rice anymore."]
 	quest.0C82CE3AFBD48C1E.title: "&l&aSushi Go Crafting&r"
 	quest.0C856BBB1679A7DD.quest_desc: ["На цій сторінці ви знайдете корисні предмети та інформацію, які допоможуть у вашій подорожі!"]
@@ -913,7 +857,6 @@
 		"{image:atm:textures/questpics/undergarden/undergarden_frostytrees.png width:200 height:100 align:center}"
 	]
 	quest.0C98503A2F20484D.title: "Frosty Smogstem Forest"
-	quest.0C9C5639D76FDF65.quest_desc: ["Врятуйте 12 &6Б&8д&6ж&8о&6л&8и&r, повернувши їм жало. \\n\\nКоли &6Б&8д&6ж&8о&6л&8и&r жалить моба чи навіть вас, вона втрачає жало й отримує смертельне отруєння. \\n\\nЯкщо натиснути ПКМ із жалом, можна повернути його й врятувати бджолу!"]
 	quest.0C9DD8E53A1B92C0.quest_desc: [
 		"Valid Upgrades:"
 		"- Ore Miner"
@@ -1014,8 +957,6 @@
 	quest.0E2515424291BB59.quest_subtitle: "20"
 	quest.0E2515424291BB59.title: "&5Battlemages Outfit"
 	quest.0E2AD156E5EF263A.quest_desc: ["Used to inscribe spells on with the Scribe's Table."]
-	quest.0E32DB6B8E023764.quest_desc: ["&6&lProductive Bees&r? Що ви тут робите? \\n\\nІноді вздовж &6&lСтіни Вулика&r або &6&lСтовпів&r можна знайти комірки від &l&6Productive Bees&r! \\n\\nМайже як видобуток руди у &2Зовнішньому світі&r."]
-	quest.0E32DB6B8E023764.title: "Кросовер?"
 	quest.0E3FDD8BB6D17A30.quest_desc: [
 		"&lAbility Type:&r Active"
 		""
@@ -1110,7 +1051,6 @@
 	quest.0F4783FA019C4567.quest_desc: ["Amaraber is found rarely by stripping Torreya Logs. \\n\\nIt can be crafted into Ingots to make Armor and Tools or used in other recipes like a campfire which will you give you regen!"]
 	quest.0F49E9167B5E97C9.quest_desc: ["Any damage you take when falling (ignoring armor) will also be dealt to nearby mobs."]
 	quest.0F49E9167B5E97C9.quest_subtitle: "Max: 1"
-	quest.0F5549B02D1B383B.quest_desc: ["Вбийте 16 Печерних Павуків. \\n\\nНе хвилюйтеся, у &6&lBumblezone&r є багато речей, що допоможуть із отруєнням."]
 	quest.0F55D0B4D5094EDB.quest_desc: ["Поки я створював багато квестових лінійок для ATM7, Крамар постійно штовхав мене на екрані квестів — мабуть, йому це здавалося смішним.\\n\\n«Позбудься їх. Усіх до одного.»\\n\\n- AlfredGG \\n\\n«Я підтримую!» \\n\\n- Toshiba"]
 	quest.0F55D0B4D5094EDB.quest_subtitle: "«Це вже особисте» – AlfredGG"
 	quest.0F55D0B4D5094EDB.title: "Вбийте крамаря та його докучливих лам"
@@ -1251,7 +1191,6 @@
 		"Ви зрозумієте, що все працює, коли &6Контролер&r засвітиться!"
 	]
 	quest.120572510F525930.title: "&6&lТермічна Випарна Установка"
-	quest.1207E5C3E7BD0584.title: "Шаблон стяга: Бджола"
 	quest.120BDCB70AD352AC.quest_desc: [
 		"If you want to turn your Bee Farm into a factory for resources, you'll need to start by spawning in Bees with &6Nests&r."
 		""
@@ -1311,7 +1250,6 @@
 		""
 		"Для роботи йому потрібна мотика для обробки рослин і скриня або інший інвентар зверху для зберігання врожаю. Зробіть усе це, і якщо він увімкнений — ферма почне працювати!"
 	]
-	quest.12EF38830108D02B.quest_desc: ["Вбийте 32 звичайних Павуків."]
 	quest.12F3A604329EC604.quest_subtitle: "Increases the Efficiency of Machines"
 	quest.130577AD1A1A8222.quest_desc: ["&7Cloggrum&r has stats a little worse than Iron Armor, but it pratically grows on Trees so I think that's fair. \\n\\nThe Boots also help with going through Scintling Goo!"]
 	quest.130577AD1A1A8222.title: "&7Cloggrum&r Armor"
@@ -1360,10 +1298,6 @@
 	quest.13517D17E6BF015F.title: "&aInferium Armor"
 	quest.135A16EDEEE27FA9.quest_desc: ["Everything related to &cWires&r and &cpower&r in &8&lIE&r can be Tiered. &6Low Voltage&r (&6LV&r), &eMedium Voltage&r (&eMV&r), and &5High Voltage&r (&5HV&r). \\n\\nThe higher the Voltage the more &cEnergy&r can be moved and used. Some Machines will need higher Voltage to be used. \\n\\nIn order to transfer different Voltages you'll need &cTransformers&r, check out their Quest!"]
 	quest.135A16EDEEE27FA9.title: "Tiered Voltage"
-	quest.1366B946928C873B.quest_desc: ["Checkout the &6&lBumblezone&r Quest Page to learn more!"]
-	quest.1366B946928C873B.quest_subtitle: "10"
-	quest.1366B946928C873B.title: "Bee Armor 1"
-	quest.13681866CE6A831C.title: "Шаблон стяга: Мечі"
 	quest.13AA91D39A2CABF2.quest_desc: ["Welcome to &6Productive Bees&r!\\n\\nTo get started with the mod, you'll first need to find some Honeycombs and Honey Bottles! Find yourself a Beehive, and let the bees do their work for a little. Shearing it when it is full will give you honeycombs, and glass bottles will give you Honey Bottles!\\n\\n&9Important Note&r: With the bee quests requiring combs, the recipes will not be shown. Make sure to look them up in JEI if you need them!"]
 	quest.13AA91D39A2CABF2.title: "Productive Bees!"
 	quest.13AEBC331F29BC3D.quest_desc: ["&eЛогістика предметів&r — важлива частина &6&lCreate&r. &6Жорна&r потребують &eпредметів&f, &6застосовувачі &fпотребують &eпредметів&f, &6механічні змішувачі&f — теж &eпредметів&r і так далі. \\n\\nЯк &6&lCreate&r пропонує нам переміщати &eпредмети&r? За допомогою &eстрічок&r! \\n\\n&eСтрічки&r можна прикріпити до двох &8валів&r, щоб з'єднати і рухати їх. Якщо перший &8вал&r обертається &e&oза годинниковою&r, другий рухатиметься з тією ж швидкістю і напрямком. \\n\\nТак само і &eстрічки&r, розміщені на цих &8валах&r, рухатимуться з тією ж швидкістю і напрямком, що й &8вали&r між якими вони розміщені. \\n\\n&8Стрічки&r можна розміщувати ідеально горизонтально, вертикально або під кутом 45°. \\n\\nПісля розміщення і запуску будь-які &eпредмети&r чи істоти будуть рухатися разом зі &eстрічкою&r. Істоти можуть зійти зі &eстрічки&r, тож будь обережний. На щастя, &eпредмети&r не можуть зійти чи зникнути, поки на ній! \\n\\n&eПредмети&r будуть доставлені туди, куди веде &eстрічка&r. Якщо вона раптово закінчується — &eпредмети&r просто впадуть. Якщо веде до &eдепо&r — &eпредмет&r покладеться у &eдепо&r. Якщо під &6механізмом&r — &6механізм&r використає його. \\n\\nЩоб забрати &eпредмети &fзі &eстрічки&r — просто клацни по ній правою!"]
@@ -1376,11 +1310,6 @@
 	quest.13BB75A7E1973488.title: "Вбийте Місячну потвору"
 	quest.13D5F689E6884281.quest_desc: ["&eKobolediators&r are one of the two mini-bosses within the &eCursed Pyramid&r. \\n\\nThey will remain dormant until a Player (in Survival, took me awhile to figure that out) walks near them and they will wake up. \\n\\nThey have 1080 &4Hearts&r and will inflict Mining Fatigue on you. \\n\\nThey will swing their Sword at you if you get too close! If you gain some distance from them, they will charge at you as if you were holding a Football and running for the endzone! \\n\\nOn death they will drop Koboleton Bones, Ancient Metal Ingots, and their Skull!"]
 	quest.13D5F689E6884281.title: "&eKobolediator"
-	quest.13E3DE157B89E847.quest_desc: [
-		"Дуже проста споруда: кілька &6Б&8д&6ж&8і&6л&r та інші речі замерзли всередині льодяника."
-		"{image:atm:textures/questpics/bumblezone/bumble_ice.png width:200 height:100 align:center}"
-	]
-	quest.13E3DE157B89E847.title: "Льодяний Моноліт"
 	quest.13F68CA518CD287C.quest_desc: ["&3Diesel&r can be used to make more Kerosene or to make Lubricant."]
 	quest.13F68CA518CD287C.quest_subtitle: "Poor Sel"
 	quest.13F68CA518CD287C.title: "Diesel"
@@ -1451,7 +1380,6 @@
 		"{image:atm:textures/questpics/extremereactors/importexample.png width:150 height:150 align:1}"
 	]
 	quest.14E5349DD740D026.title: "Fueling our Passive Reactor"
-	quest.14F6ED7F0C1DC503.quest_desc: ["Випийте 8 &6Пляшок Меду&r. \\n\\nЦе для мене найважче — не можу терпіти звук пиття &6Пляшок Меду&r."]
 	quest.14F7F256DA863280.quest_subtitle: "Створює різні матеріали Сутінкового Лісу"
 	quest.14F856E0D32FBB5B.quest_subtitle: "Teak + Balsa"
 	quest.15006CF73F8CAB7C.quest_desc: ["Just like the &cCharm of Life I&r, the &eCharm of Life II&r is consumed to prevent your death. When consumed, you'll regen all of your health and be given Regen IV, Resistance, and Fire Resistance for 30 seconds.\\n\\nThese can be crafted with 4 &cCharms of Life I&r."]
@@ -1853,10 +1781,6 @@
 	quest.1A46A97A00A31C03.title: "Step 2: Target Pedestal"
 	quest.1A4B1CA7EC15348E.quest_desc: ["Використовуючи &aінструмент з'єднання&r, ви можете з'єднати 2 Шухляди Енду для синхронізації їхнього вмісту.\\n\\nПрацює так само, як Скриня Енду, але у вигляді шухляди.\\n\\nЩоб з'єднати, клацніть правою кнопкою по першій Шухляді Енду з &aінструментом з'єднання&r, потім лівою по другій."]
 	quest.1A4B1CA7EC15348E.quest_subtitle: "Вимірна шухляда..."
-	quest.1A67F4F87B3D456C.quest_desc: [
-		"&6Б&8д&6ж&8о&6л&8о&6м&8е&6т&r можна або змайструвати, знайти у структурах, або отримати в обмін у &5Бджолиної Матки&r. \\n\\nВсе дуже просто: клацніть ПКМ по &6Б&8д&6ж&8о&6л&8і&r, щоб зарядити її, а потім утримуйте ПКМ і відпустіть, щоб вистрілити &6Б&8д&6ж&8о&6л&8о&6ю&r! \\n\\nНе хвилюйтеся, бджоли не стануть агресивними після пострілу — здається, їм це навіть подобається."
-		"{image:atm:textures/questpics/bumblezone/bumble_cannon2.png width:75 height:150 align:center}"
-	]
 	quest.1A6A383B4EF26B20.quest_desc: ["The &4&lMining Drill&r doesn't have many choices, we have an &7Iron Drill Head&r or a &8Steel Drill Head&r. \\n\\n&7Iron Drill Heads&r Mine in a 2x2 Area at the Tier of an &7Iron Pickaxe&r. It also does 6 Damage and has less Durability than the... \\n\\n&8Steel Drill Heads&r Mine in a 3x3 Area at the same Tier of a &bDiamond Pickaxe&r. These do 7 Damage and have more Durability!"]
 	quest.1A6A383B4EF26B20.title: "&8Drill Heads"
 	quest.1A739D36D5E3B1AD.quest_subtitle: "Більше варіантів фільтрації"
@@ -1954,11 +1878,6 @@
 	quest.1C5EA7D62BAF2108.quest_desc: ["In order to fight &5&lThe Leviathan&r you'll need a sacrifice. The &5Abyssal Sacrifice&r to be specific. \\n\\nThe most basic Items needed is the Blocks of Ingots and Amethyst which are just &2&lVanilla&r Items. \\n\\nThen, you'll need a Nautilus Shell and a Heart of the Sea. These are &2&lVanilla&r Items which are rare to get... unless you kill &5Deeplings&r which can drop them! \\n\\nYou'll also need an Athame which is a weapon used by &5Deepling Warlocks &fand &5Priests&r and dropped by them on death. \\nThe last part gives us a choice, either Crystallized Coral or Coral Chunk. Both are drops from &5Coral Golem&r and &5Coralssus&r."]
 	quest.1C5EA7D62BAF2108.quest_subtitle: "Waking up The Leviathan"
 	quest.1C5EA7D62BAF2108.title: "&5Abyssal Sacrifice"
-	quest.1C6B815C0F43312D.quest_desc: [
-		"Трохи зміни темпу для &6&lBumblezone&r. \\n\\n&d&lКвіткові Луки&r — це трава, вишневі дерева та ще більше &dквітів&r, ніж можна уявити. (До речі, підпишіться на Minty Meadow на Twitch). \\n\\nСтоп, якщо у &6Б&8д&6ж&8і&6л&r є &dквіти&r у своїх &eВуликах&r, навіщо нам саджати &dквіти&r ще й зовні?!?!?!?!"
-		"{image:atm:textures/questpics/bumblezone/bumble_meadow.png width:200 height:100 align:center}"
-	]
-	quest.1C6B815C0F43312D.title: "&d&lКвіткові Луки"
 	quest.1C73E60FC70408D4.quest_desc: ["Finally a unique Generator! Culinary is the name for the art of Food. These Generators don't take Coal, Lava, or even logs, they take Food. Anything with Food Points can be used to make Energy, the amount it makes is based off the amount of Food Points the Food consists of. Steak will give more Energy than a Carrot."]
 	quest.1C76E244AE3582E6.quest_desc: [
 		"The &5&lAssembler&r, unlike most Machines, work mostly in its GUI. \\n\\nRight Click the Machine and set up 3 Recipes, by putting them into the Grids at the top of the screen. The order they are in, is the order it will follow for priority. \\n\\nYou can &9Input &eItems&r from the &eBelts&r and they will &6Output&r out of the back &aBelts&r. You can also &6Input &bFluids&r which will be used to refill &bBuckets&r or &bTanks&r used in Crafting! \\n\\nYou'll also need to power it with &cEnergy&r from the Top."
@@ -2018,8 +1937,6 @@
 	quest.1D48298525EEADC9.quest_desc: ["You should have everything you need already."]
 	quest.1D48298525EEADC9.quest_subtitle: "Pour some Sugar on me!"
 	quest.1D48298525EEADC9.title: "You're so sweet"
-	quest.1D4973B187284CBB.quest_desc: ["Дуже мирний і корисний предмет, тримайте його у другій руці для використання. Коли він у другій руці, він удобрює культури та саджанці. \\n\\nТакож лікує приручених істот і гравців поруч. \\n\\nІ знімає Отруєння та В'янення з гравців і приручених істот. Не знаю, як ваші істоти отримують В'янення, але тепер ми це виправимо! \\n\\nПісля достатньої кількості лікування чи удобрення буде 10-хвилинне перезарядження."]
-	quest.1D4973B187284CBB.title: "&aЕсенція Життя"
 	quest.1D4E7F548431263A.quest_desc: ["Easily the simplest of these Blocks to make. \\n\\nIron and &4Redstone&r you'll just get from &2&lVanilla&r gameplay, the only \"difficult\" Item is the &7Iron Sheetmetal&r."]
 	quest.1D4E7F548431263A.title: "&4Redstone Engineering Block"
 	quest.1D56D3B444A4B2D4.quest_desc: ["The &dGauntlet of &bBulwark&r acts different from what you'd assume. \\n\\nInstead of bringing mobs closer it pushes them away, when Holding Right Click, and gives them &bBlazing Brand&r. \\n\\nThen when you release Right Click you'll charge in the direction you are looking. \\n\\nIt's made by fusing the &dGauntlet of Guard&r with a &bBulwark of Flame&r in the &4Mechanical Fusion Anvil&r."]
@@ -2213,7 +2130,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_necromancer.png width:100 height:200 align:center}"
 	]
 	quest.204B969DA081056A.title: "Necromancers"
-	quest.206918773B0BD7A0.title: "A Last First Last"
 	quest.2077D64428E9C067.quest_desc: [
 		"An important concept within AE2 is a technique known as '&esubnetting&f', wherein an extra separate ME network (a &esubnetwork&f) acts in conjunction with the main network to perform some specialised function or process. "
 		""
@@ -2241,8 +2157,6 @@
 	quest.20C3AADEE2D4800D.title: "Fluid Movement"
 	quest.20D4568857887D38.quest_desc: ["Іноді роутер може опинитися в небезпечній ситуації, наприклад, при виклику Візера. \\n\\nЩоб захистити його, знадобиться вибухозахисне покращення. \\n\\nДинаміт не зламає його, Візер не зламає, лише ви зможете."]
 	quest.20DDAC076A2479A8.quest_subtitle: "Purple Spiral + Sparkle Cherry"
-	quest.20E5C888891FBCFE.quest_desc: ["Коли тримаєте у другій руці, всі істоти поруч перестають бути агресивними до вас. \\n\\nЧи ви їх розізлили, чи вони просто злі за замовчуванням — тепер ні. \\n\\nМає 600 використань за раз, а після використання чи переривання потрібно почекати 10 хвилин у вашому інвентарі для перезарядки. \\n\\nПереривається, якщо ви отримуєте шкоду або вдарите істоту."]
-	quest.20E5C888891FBCFE.title: "&bЕсенція Спокою"
 	quest.20EC8001A05CE2C8.quest_desc: ["Wireless Heat is a fun and easy way of powering Furnaces. First place the Wireless Heat Transmitter and put Energy into it. Then put the Receiver into the Transmitter to bind it. Finally put the Receiver into the Furnace Fuel section to start powering it!"]
 	quest.20F9EF925DB1CE05.quest_desc: ["&2Природний алтар&r — це багатоблокова структура, що складається з 1 &2Природного Алтаря&r, 20 дощок, 16 кам'яних цеглин, 8 &eЗолотих Кам'яних Цеглин&r та 4 різьблених кам'яних цеглин.\\n\\nПриродний Алтар витрачає ауру на кожен рецепт і необхідний для подальшого розвитку у моді.\\n\\nЗображення праворуч від цього квесту показує схему побудови."]
 	quest.20F9EF925DB1CE05.title: "&2Природний алтар"
@@ -2262,10 +2176,6 @@
 	quest.212EC1F41227184D.title: "&9Scepter of Twilight"
 	quest.212EF8601746C500.quest_desc: ["Ефекти:\\n\\n - Поглинання II (3:00)\\n - Швидкість II (3:00)\\n - Стійкість II (3:00)\\n - Регенерація II (3:00)"]
 	quest.212EF8601746C500.title: "&9Імперієве яблуко"
-	quest.2149833F65D523E5.quest_desc: [
-		"Подібно до &6Б&8д&6ж&8о&6л&8о&6м&8е&6т&8а&r, Кристалічну гармату можна: змайструвати, знайти у структурах або отримати в обмін у &5Бджолиної Матки&r. \\n\\nЦя гармата використовується як арбалет: якщо у вашому інвентарі є &5Уламки медового кристала&r, затисніть ПКМ, щоб зарядити &5Кристал&r, і відпустіть, щоб вистрілити!"
-		"{image:atm:textures/questpics/bumblezone/bumble_cannon1.png width:75 height:150 align:center}"
-	]
 	quest.2156C00E30424844.quest_desc: ["&4Tanks&r are made for adding Liquids into our &c&lFoundry&r. \\n\\nMostly Fuel. \\n\\nMostly &cLava&r! \\n\\nThat appears to be one of the only ways to actually Fuel the &c&lFoundry&r."]
 	quest.2156C00E30424844.title: "&l&cFoundry&r &4Tanks"
 	quest.215AD616E6847E9A.quest_desc: ["Each &5Insanium Gemstone&r is 2 &5Insanium Essence&r. So each &5Gemstone Block&r is 18 &5Insanium Essence&r. \\n\\nThat means we can take our 9,216 &aInferium Essence&r for the &5Insanium Blocks&r and double it to get 18,432 &aInferium Essence&r for just the 4 &5Insanium Gemstone Blocks&r."]
@@ -2303,8 +2213,6 @@
 	quest.219932CB19258C16.title: "16k Storage Component"
 	quest.219A5BDA5A01A420.quest_desc: ["&4Наповнюючий кристал Майстера&r працює так само, як і звичайний наповнюючий кристал, але він ніколи не ламається."]
 	quest.219A5BDA5A01A420.title: "&4Наповнюючий кристал Майстера"
-	quest.219AA017149C36E2.quest_desc: ["Килимки проти крамарів миттєво вбивають будь-яких мандрівних крамарів, які з'являються поруч!\\n\\nМожливо, це найкращі предмети у всій збірці."]
-	quest.219AA017149C36E2.quest_subtitle: "Більше ніяких набридливих крамарів!"
 	quest.21A0FD474FBB49F7.quest_desc: [
 		"Another structure to cover the barreness of &5The End&r, the &dRuined Citadel&r. \\n\\nThe &dRuined Citadel&r is a Palace of &5Obsidian&r, Endstone, and &dPurpur&r. \\n\\nIn the palace you'll find Chests, Shulker Boxes, Shulkers, and even the unique &dVoid Stone&r! \\n\\nJust be careful of the afformentioned Shulkers, &dEndermaptera&r, and &dEnder Golems&r."
 		"{image:atm:textures/questpics/cataclysm/cataclysm_citadel.png width:200 height:100 align:center}"
@@ -2321,8 +2229,6 @@
 	quest.21BEE9867796933A.quest_desc: ["Тут усе просто. Одягніть &9Рукавиці&r, візьміть трохи &fснігу&r, зліпіть його — і ось у вас &fсніжка&r! Вони кращі за &2ванільні&r &fсніжки&r, бо зроблені з &9рукавицями&r!"]
 	quest.21BEE9867796933A.quest_subtitle: "Знаходиться у селах тайги або снігової тайги"
 	quest.21BEE9867796933A.title: "&9Вовняна рукавиця"
-	quest.21BFDE6AD1C0F62A.quest_desc: ["Звісно, у реальному житті є набагато більше, ніж просто &6Медоносні Бджоли&r чи &6Джмелі&r, тому &6&lBumblezone&r додає більше унікальних &6Б&8д&6ж&8і&6л&r! \\n\\nВід &#6B4226Неапо&#F8E8C8літан&#F89CA8ських&r &6Б&8д&6ж&8і&6л&r, до &#5bcefaТ&#f5a9b8р&fа&#f5a9b8н&#5bcefaс&r &6Б&8д&6ж&8і&6л&r, навіть &#0066CCУкраї&#FFCC00нська&r &6Б&8д&6ж&8о&6л&8а&r є!"]
-	quest.21BFDE6AD1C0F62A.title: "Варіанти &6Б&8д&6ж&8і&6л"
 	quest.21D323D95F5A7DB3.quest_desc: ["Hold a Stick in your off hand and the &7Scroll of Strengthening&r in your main and hold Right Click."]
 	quest.21D323D95F5A7DB3.title: "Strong Stick"
 	quest.21D8B88155648EA6.quest_desc: [
@@ -2384,9 +2290,6 @@
 	quest.22ADCF96AE3E609B.quest_desc: ["&dСаджанці стародавнього дерева&r створюються за допомогою &aРитуалу Лісу&r. Коли вони виростають, дерева намагаються підтримувати нормальний рівень аури (не надто високий і не надто низький).\\n\\nЯкщо аура падає, листя починає гнити й процес повертається назад."]
 	quest.22ADCF96AE3E609B.quest_subtitle: "Не ті стародавні саджанці"
 	quest.22ADCF96AE3E609B.title: "Стародавні дерева"
-	quest.22BB55249EF2E819.quest_desc: ["&l&6Bumblezone&r — це мод на дослідження, який додає цілий новий вимір усередині наших &eВуликів&r. \\n\\nЦікаво, чим займаються &6Б&8д&6ж&8о&6л&8и&r у своїх &eВуликах&r? Тепер ви можете дізнатися, вирушивши у пригоду!"]
-	quest.22BB55249EF2E819.quest_subtitle: "Ласкаво просимо у Бджолозону!"
-	quest.22BB55249EF2E819.title: "&l&6Bumblezone!"
 	quest.22C4318523A43B49.quest_desc: ["&eTerminals&f provide access to any of the contents of an ME network. The standard &eME Terminal&f simply lists everything in the network as one large grid to pull from and insert into, akin to a single inventory.\\n\\nThe &eME Crafting Terminal&f is an extension of the ME Terminal which also provides a built-in crafting grid, allowing for convenient crafting using any item contained in the network and visible through the terminal screen."]
 	quest.22C4318523A43B49.quest_subtitle: "[Linux user joke goes here]"
 	quest.22C4318523A43B49.title: "Terminals"
@@ -2545,10 +2448,6 @@
 		"{image:atm:textures/questpics/eternal/starlight_gaze.png width:150 height:100 align:center}"
 	]
 	quest.252AD9C886DE45C8.title: "Twilight Gaze"
-	quest.253957D992A88C88.quest_desc: [
-		"Цей щит, як і більшість предметів тут, можна: знайти у структурах, змайструвати або отримати в обмін у &5Бджолиної Матки&r. \\n\\nВін працює як &2Ванільний&r щит — тримайте його в другій руці та блокуйте атаки. \\n\\nЙого особливість у тому, що після ремонту &5Медовими кристалами&r він стає ще міцнішим."
-		"{image:atm:textures/questpics/bumblezone/bumble_shield.png width:100 height:150 align:center}"
-	]
 	quest.2542D8A6894816C6.quest_desc: ["The &eEye of Desert&r will take you to the &eCursed Pyramid&r to fight the &e&lAncient Remnant&r."]
 	quest.2542D8A6894816C6.title: "&eEye of Desert&r"
 	quest.2559201BCF5D497C.quest_subtitle: "Створює різні матеріали Верхнього світу"
@@ -2583,7 +2482,6 @@
 	quest.260C7F3C1F51221D.title: "&aArchevoker Outfit"
 	quest.260F9C98DC2E485B.quest_subtitle: "Рівень: &b4"
 	quest.262036FE8E87F50A.quest_subtitle: "3x3 Mining"
-	quest.262B307753106817.title: "Drowning in Despair"
 	quest.263C9A0FC04472AB.quest_desc: ["This one can either eat &cLava&r like no other, or be used for the &6&lStar&r. \\n\\nThis one's a hard one, I like seeing &cLava&r disappear instead of my stuff disappearing into &cLava&r."]
 	quest.263C9A0FC04472AB.title: "&464x Magmatic Generator"
 	quest.263FBD9ED2756190.quest_subtitle: "Walnut + Coconut"
@@ -2610,7 +2508,6 @@
 	quest.268EA2DEC8840D13.quest_desc: ["When working on &4Computers&r, especially Quantum ones, the Hammers and Pliers on the Crafting Table won't be able to craft us what we need, we'll need a &bCrystal Assembler&r. \\n\\nFor this one we'll need a whole bunch of &9Singularities&r!"]
 	quest.268EA2DEC8840D13.title: "&4Quantum Computer Multi-Threader"
 	quest.268F6E67AA79A7BD.quest_subtitle: "&f69 &cшкоди"
-	quest.26988330D3E5BF95.title: "Шаблон стяга: Стріли"
 	quest.26988E22BD019628.quest_desc: ["Автоматично переплавляє предмети в ранці."]
 	quest.26988E22BD019628.quest_subtitle: "Автоматизація"
 	quest.26988E22BD019628.title: "&eПросунуте покращення «Плавильня»"
@@ -2623,8 +2520,6 @@
 	quest.26F9DB31A835B69C.title: "Casting Items"
 	quest.26FADB78B04F592B.quest_desc: ["&l&aBuilding Gadgets 2&r is a Mod that adds a few very helpful Items. \\n\\nAll for of course, building! \\n\\nEach requires &cEnergy&r to work and has a Menu which is pulled up by default &lG&r."]
 	quest.26FADB78B04F592B.title: "&l&aBuilding Gadgets&r"
-	quest.270498437D938DD4.quest_desc: ["Створивши Суперсвічку з Маточного Молока та Зілля, ви отримаєте Пахучу Суперсвічку! \\n\\nКоли вона запалена, дає ефект зілля всім поруч."]
-	quest.270498437D938DD4.title: "Пахуча суперсвічка"
 	quest.271A112ABDD923A6.quest_desc: ["Like normal Mangrove but these aren't ugly."]
 	quest.272CF280BAE6870E.quest_desc: [
 		"Характеристики майже як у звичайних &6усемодієвих обладунків&r, але ці дають більше сили для заклинань Iron Spell's. \\n\\nА ще має власний запас мани та регенерацію мани!"
@@ -2656,7 +2551,6 @@
 		"{image:atm:textures/questpics/basic_power/wireless_ui.png width:125 height:150 align:center}"
 	]
 	quest.27A4FA38992448A0.title: "Бездротова зарядка"
-	quest.27B5D0329DD92126.quest_desc: ["Суп... з бджіл? Звучить якось негуманно... \\n\\nВживання цього дає ефект Бджолорійності на певний час і шанс отримати Везіння! \\n\\nТакож є шанс отримати Левітацію, Повільне Падіння, Отруєння чи Параліч. \\n\\nДо речі, з цим супом можна варити Паралізуючі Зілля."]
 	quest.27CF1A2587321A2C.quest_desc: ["The best &eSpell Book&r you can imagine! 15 &3Spell&r Slots! Are there even 15 &3Spells&r?!?! Oh wait yeah there is 15 isn't that much... \\n\\nDo the same as before: previous Book, Ingot, and Template."]
 	quest.27CF1A2587321A2C.title: "&5Unobtainium&r Spell Book"
 	quest.27E34DCC9C94F4FF.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
@@ -2666,12 +2560,6 @@
 	quest.27E951F4F4F6F847.title: "&cПолум'яний кулон&r"
 	quest.27FA2DB7839172BB.quest_desc: ["The &c&lBackpack&r by default will only charge &eItems&r in your Hand and Armor you are wearing. But what if we wanted to charge more than that! \\n\\nThen we'll need the Induction Charger! With this attached, every &eItem&r in your Inventory that can take charge, will charge."]
 	quest.27FD46A8C958D259.quest_desc: ["Totem of Death Recall is a one time use time that allows a player to teleport back to thier location of death."]
-	quest.27FEF80A08AF43C2.quest_desc: [
-		"The &6B&8e&6e&r colored Sanctum! \\n\\nGo through the structure, I recommened not touching anything Lever, Button, Tripwire, or Pressure Plate wise or it might be deadly! \\n\\nOnce you get to the &eYellow Essence&r get ready for some running! \\n\\nYou'll need to run and jump through &eElectric Rings&r. Once you do it, more will spawn! Just keep doing it for a long time and hopefully someday you'll finish it."
-		"{image:atm:textures/questpics/bumblezone/bumble_yellow1.png width:200 height:100 align:center}"
-		"{image:atm:textures/questpics/bumblezone/bumble_yellow2.png width:200 height:100 align:center}"
-	]
-	quest.27FEF80A08AF43C2.title: "&eЖовтий Вічний Санктум&r"
 	quest.2801B7B6BF61E978.quest_desc: ["&3Kerosene&r can be used to make Gasoline or it can be used as fuel in a Kerosene Lamp."]
 	quest.2801B7B6BF61E978.quest_subtitle: "Have you Kero-seen this?"
 	quest.2801B7B6BF61E978.title: "Kerosene"
@@ -2708,11 +2596,6 @@
 	quest.28847A536C38EEA0.quest_desc: ["&cTransformers&r are how we go from &6LV&r Connections to &eMV&r Connections. The little &cConnector&r is &6LV&r and bigger one is &eMV&r! \\n\\nIf you want to go from &eMV&r to &5HV&r we'll need an &5HV Transformer&r. These work the same as the other &cTransformer&r, just the smaller &cConnector&r is &eMV&r and bigger one is &5HV&r! \\n\\nNo, you can't go from &6LV&r to &5HV&r without &eMV&r!"]
 	quest.28847A536C38EEA0.quest_subtitle: "Directed by Michael Bay"
 	quest.28847A536C38EEA0.title: "&cTransformers"
-	quest.288A4A32CDBB14D5.quest_desc: [
-		"Ще одна споруда, переважно зроблена зі Стародавнього воска. \\n\\nЦя нагадує супутникову тарілку! Всередині повно &eПилку&r, тож алергікам варто бути обережними. \\n\\nУ центрі можна знайти блок смарагда та чимало аметиста."
-		"{image:atm:textures/questpics/bumblezone/bumble_dish.png width:200 height:100 align:center}"
-	]
-	quest.288A4A32CDBB14D5.title: "Стародавнє Святилище"
 	quest.2893F483C10293E6.quest_desc: [
 		"&lWelcome to &bApplied Energistics 2&f!\\n\\nApplied Energistics 2 (or &oAE2&r for short) is an incredibly versatile &bdigital storage&f mod, allowing for extremely efficient storage and all sorts of automation capabilities to greatly augment your modded Minecraft experience from as early as you want to the very endgame.\\n\\nFor more information on AE2 beyond this chapter, consult the wiki over at"
 		"&o&bappliedenergistics.github.io&f&r."
@@ -2778,12 +2661,6 @@
 	]
 	quest.29A1E1FF02BD9219.title: "Starlight Forest"
 	quest.29AE69722AB4C75C.quest_subtitle: "Рівень: &a2"
-	quest.29C78845B488EDF8.quest_desc: [
-		"The many many &5Purple Flowers&r and &5Purple Luminescent Ancient Wax&r show us this is the &5Purple structure&r. \\n\\nGo through the &5purple Wind Tunnels&r, sink past the &5purple sewers&r, walk through the &5purple rooms&r full of &5purple flowers&r, amethyst, and string curtains, to get to the &5Purple Essence&r. \\nOnce in you'll have to survive through the time limit to win. Purple Spikes will come out of the ground to kill you, avoid them!|"
-		"{image:atm:textures/questpics/bumblezone/bumble_purple1.png width:200 height:100 align:center}"
-		"{image:atm:textures/questpics/bumblezone/bumble_purple2.png width:200 height:100 align:center}"
-	]
-	quest.29C78845B488EDF8.title: "&5Фіолетовий Вічний Санктум"
 	quest.29C83B00AC4AFC23.quest_desc: [
 		"Now that you've come this far, you may be asking yourself, what's next? Well, there are so many more things to explore in Occultism! "
 		""
@@ -2799,14 +2676,6 @@
 	quest.29D28983E0200A3C.quest_desc: ["&l&dArs Nouveau&r is all about using Glyphs in Spellbooks to be able to cast them as Spells!"]
 	quest.29D28983E0200A3C.title: "&d&lArs Nouveau"
 	quest.29D309F9740FAEEA.quest_subtitle: "Рівень: &c5"
-	quest.29DF2E7D0402284F.title: "Radiance"
-	quest.29E2033EA65E706E.quest_desc: [
-		"Тут ти знайдеш оселю Слимакового фермера, який просто намагається вижити... Стривай, що? Як тут опинився Селянин?\\n"
-		"{image:atm:textures/questpics/bumblezone/bumble_ranch.png width:200 height:100 align:center}"
-	]
-	quest.29E2033EA65E706E.quest_subtitle: "«Слимаковий фермер»"
-	quest.29E2033EA65E706E.title: "&6Ферма Медових Слимаків&r"
-	quest.29E9E361DDC8041B.title: "Шаблон стяга: Сонце"
 	quest.29EC143D7E0347DE.quest_desc: ["The Dagger of Hunger is made with the Teeth of Hunger. No, I am not saying Tooths. \\n\\nThe Dagger has a Hunger Value. When you hit Mobs it will go up, when it's inactive it will decrease. When it gets to 100% you'll get boosts. And if it goes to 0% it will start killing you. \\n\\nWhen you hit Mobs (or Players) it will also give the Hunger effect. \\n\\nI don't blame it, I get angry when hungry too."]
 	quest.29EE878BC8D3A742.quest_desc: [
 		"To get our own bee farm going, we'll have to find us some bees... and capture them."
@@ -2858,19 +2727,9 @@
 	]
 	quest.2A5004EB99AE4F96.quest_subtitle: "Quit eating that fruit!"
 	quest.2A5004EB99AE4F96.title: "Tools of the Trade: Spectral Goggles"
-	quest.2A50A687C40DB864.quest_desc: [
-		"&6&lСтіни Вулика&r — це основа &l&6Bumblezone&r. \\n\\nЦе величезні стіни з &6Стільників&r та &eВоску&r, які тягнуться від підлоги до стелі. \\n\\nУ них також містяться стільники &lProductive Bee&r і отвори в &6&lСтінах&r, де з'являються розплідники."
-		"{image:atm:textures/questpics/bumblezone/bumble_hivewall.png width:200 height:100 align:center}"
-	]
-	quest.2A50A687C40DB864.title: "&6&lСтіна Вулика"
 	quest.2A6753C806D2AF8D.quest_desc: ["Завдає більше шкоди, ніж вам коли-небудь знадобиться! Але має і свої недоліки."]
 	quest.2A6753C806D2AF8D.quest_subtitle: "&f∞ &cшкоди"
 	quest.2A69272FD3C57924.quest_subtitle: "Трохи краще"
-	quest.2A6FC21142E75DD5.quest_desc: [
-		"Озера, океани, ставки та річки &l&6Bumblezone&r. \\n\\nЙмовірно, спочатку тут була звичайна &bВода&r, але з часом у &eВулику&r вона перетворилася на &bЦукрову воду&r. \\n\\nЦі водойми дуже корисні для втечі з &l&6Bumblezone&r, адже в цьому біомі значно менше блоків. \\n\\nТакож тут інколи з'являються &6Медові слимаки&r."
-		"{image:atm:textures/questpics/bumblezone/bumble_sugar.png width:200 height:100 align:center}"
-	]
-	quest.2A6FC21142E75DD5.title: "Озера Цукру! (&bВода&r)"
 	quest.2A72B262AF4F11C9.quest_desc: ["To get the &6Socotra Dragon&r Sapling you'll need to Breed &7Wenge&r with &4Cocobolo&r. \\n\\nTo get &7Wenge&r you'll need to Breed &4Cocobolo&r with &fBalsa&r. \\n\\nTo get &4Cocobolo&r you'll need to Breed Balsa with &8Dark Oak&r. \\n\\nTo get &fBalsa&r you'll need to Breed &cAcacia&r with &eTeak&r. \\n\\nTo get &fTeak&r you can Breed &2Jungle&r and &8Dark Oak&r."]
 	quest.2A72B262AF4F11C9.title: "&6Socotra Dragon&r Sapling"
 	quest.2A787B99A8B0C767.quest_desc: [
@@ -2894,14 +2753,8 @@
 	quest.2AA407EB0BF2922E.quest_subtitle: "Sweetgum + Loblolly"
 	quest.2AB0FA084739827A.quest_desc: ["To actually use a &9Tunnel Bore&r you'll need a &9Tunnel Bore Head&r. \\n\\nThey come in 4 different styles and it mines dependent on the &9Bore Head&r. \\n\\nIt can be enchanted and has durability so you'll want to enchant it!"]
 	quest.2AB0FA084739827A.title: "&9Tunnel Bore, Bore Head"
-	quest.2ABAE97E992BB800.title: "Шаблон стяга: Медові стільники"
 	quest.2AC7BC448C007BDB.quest_desc: ["Підсиль ківі алюмінієм — і отримаєш рамки машин, необхідні для створення механізмів."]
 	quest.2ACFD25B43F0499C.quest_subtitle: "Ipe + Luck"
-	quest.2AD13B965611DC86.quest_desc: [
-		"Безперечно, найзахопливіший біом у &l&6Bumblezone&r — це &7&lРевучі Конструкції&r. \\n\\nНа землі тут є шипи з Зацукрованого Каменю, &eРізьблений віск&r та &6Мед&r. \\n\\nАле найцікавіше — не на землі. Усюди в &l&7Ревучих Конструкціях&r розташовані &7плавучі споруди&r. \\n\\nВони зроблені зі Стародавнього Воску, про який ти ще дізнаєшся."
-		"{image:atm:textures/questpics/bumblezone/bumble_constructs.png width:200 height:100 align:center}"
-	]
-	quest.2AD13B965611DC86.title: "&7&lРевучі Конструкції"
 	quest.2AD68066C1948C90.quest_desc: [
 		"That first &eFoliot Crusher&r was cool, but what if I told you that you could summon a demon that gives you 6 dusts per raw ore it crushes?"
 		""
@@ -2969,7 +2822,6 @@
 	quest.2B5E14A47062F83C.quest_subtitle: "«R» у Roy G. Biv"
 	quest.2B5E14A47062F83C.title: "&cЧервоний ксіхорієвий самоцвіт"
 	quest.2B60D123123A5E8E.quest_desc: ["Навіщо задавати місце для енергії? Чому б не дати їй волю! \\n\\nЯк випустити рій бджіл — енергія розповсюдиться майже миттєво (тільки без дзижчання). Усі блоки поруч, яким потрібна енергія, будуть заряджені бездротово."]
-	quest.2B857941D7BBA0B8.quest_desc: ["Можна знайти у структурах &6&lBumblezone&r або отримати в обмін у &5Бджолиної Матки&r! \\n\\nДратує, коли застрягаєш у &6Медових Блоках&r? Або коли &eПилок&r сповільнює? Не біда, адже Наголінники медоносної &6Б&8д&6ж&8о&6л&8и&r допоможуть легше рухатися крізь ці блоки. Чим більше бджолиних обладунків — тим легше подорож! \\n\\nТакож можна проходити крізь &eПилок&r із затиснутим Shift, щоб збирати його! "]
 	quest.2B864D741F7C7549.quest_desc: ["&lProductive Trees&r is all about Trees and Breeding Trees to make more Trees. \\n\\nSo you are safe to guess it brings more Wood types to &2&lMinecraft&r! \\n\\nHeck even some specialty Wood!"]
 	quest.2B864D741F7C7549.title: "&lProductive Trees"
 	quest.2B901ECF97FFA181.quest_desc: ["When you finally combine the Ancient Knowledge Fragments you'll get the... &9Eldritch Manuscript&r! That's what the last class is! \\n\\n&9Eldritch&r is the last class, the most powerful of all &3Spells&r. They are crafted with &9Echo Shards&r and need to be learned from the &9Manuscript&r to use them. Each &9Manuscript&r is only one use."]
@@ -3097,7 +2949,6 @@
 	quest.2DDA04088C8220D2.quest_desc: ["Уламки процвітання — це основний інгредієнт для майстрування в цьому моді. Щоб знайти руду процвітання, вирушайте в шахту."]
 	quest.2DDA04088C8220D2.quest_subtitle: "Ми нарешті отримаємо процвітання?"
 	quest.2DDA04088C8220D2.title: "&bУламки процвітання"
-	quest.2DE2E5A1275E4B20.quest_desc: ["Можна знайти у структурах &6&lBumblezone&r або отримати в обмін у &5Бджолиної Матки&r! \\n\\n&6Б&8д&6ж&8о&6л&8и&r мають дуже цікаві способи знаходити й спілкуватися одне з одним. Не знаю, як саме, але, мабуть, їхні Антени приймають і передають радіосигнали. \\n\\nЯкщо носити Бджолиний шолом без жала, затисніть Shift, щоб підсвітити всіх &6Б&8д&6ж&8і&6л&r навколо. \\n\\nТакож під час носіння отруєння та нудота минають швидше."]
 	quest.2DE7CC686B56881F.quest_desc: ["Protects you from Mekanism radiation."]
 	quest.2DE7CC686B56881F.quest_subtitle: "Max: 1"
 	quest.2DE9A4B9D493AAC7.quest_desc: ["&lВітаємо!"]
@@ -3257,11 +3108,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_pyromancertower.png width:200 height:100 align:center}"
 	]
 	quest.30B7AF815D9D7553.title: "&cPyromancer Tower"
-	quest.30C12E249F7E2D52.quest_desc: [
-		"One of the biggest structures in &6&lBumblezone&r which of course means most loot!\\n\\nThere's a ton of different rooms connected in some sort of puzzle design.\\n\\nIf you haven't used the Essence of Bees yet or have Protection of the Hive Effect on, you will get Wrath of the Hive while in the Cell Maze. So feed some Bees!\\n\\nAlso the &5Throne Pillar Compass&r will always spawn in this structure.\\n"
-		"{image:atm:textures/questpics/bumblezone/bumble_cell.png width:200 height:100 align:center}"
-	]
-	quest.30C12E249F7E2D52.title: "Лабіринт Комірок"
 	quest.30C5B597610F4AFB.quest_desc: ["The first and most important item to make using Eziveus' Spectral Compulsion is the Research Fragment Dust. This is used in combination with some crushed Emeralds to create Lime Chalk!"]
 	quest.30C5B597610F4AFB.title: "&aLime Chalk"
 	quest.30CC20E33EFA2EDA.quest_desc: ["The &cBlaze Burner&r is actually probably one of the easiest &6&lStar&r Ingrediants! \\n\\nFirst, we'll need an &cEmpty Blaze Burner&r. These are just 4 &7Iron Plates&r and a single &cNetherrack&r. \\n\\nThen, take your &cEmpty Blaze Burner&r and find a &cBlaze&r. You should know where they spawn but incase you don't: &cBlazes&r spawn in Structures in &c&lThe Nether&r. Just Right Click the &cBlaze&r with the &cEmpty Blaze Burner&r to capture it! \\n\\nOnce captured, it can be used in exchange for the &aUranium Quad Fuel Rods&r to make the &c&lPhilosopher's Fuel&r."]
@@ -3431,7 +3277,6 @@
 	quest.33436ED0D9F128BD.title: "&4Augment&r: Smoking"
 	quest.334AB2ED426108C7.quest_subtitle: "Називайте як хочете, але воно подрібнює"
 	quest.33532408B21A5378.quest_desc: ["The Pitiful Generator generates a small amount of FE using burnable fuels like Coal."]
-	quest.3365017C9B24C0A9.quest_desc: ["Використовуйте Луки або Арбалети, щоб випустити 32 Жала. \\n\\nТак, це можливо!"]
 	quest.33682F4B44950123.quest_desc: ["To gain further knowledge of spells, we'll need a specific type of magical wood! \\n\\nArchwood trees can be found in the overworld."]
 	quest.3371570F189DF994.quest_desc: ["The &6Scepter of Fortification&r summons shields around you for protection.\\n\\nTo recharge, combine with &6Golden Apples&r in a crafting grid."]
 	quest.3371570F189DF994.quest_subtitle: "Summons Shields"
@@ -3444,7 +3289,6 @@
 	quest.338BD467EBE6EE1F.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_sentry.png width:100 height:150 align:center}"]
 	quest.338BD467EBE6EE1F.quest_subtitle: "Pillager Outpost"
 	quest.338BD467EBE6EE1F.title: "Sentry Armor Trim"
-	quest.339384ADC9CDB944.title: "Knowing"
 	quest.33977CEF056F0A13.quest_subtitle: "Alder + Rowan"
 	quest.339DF320DDCAD98B.title: "Item  Fluid Transport"
 	quest.33A0E06FE5CFD8F3.quest_desc: ["The &9Centrifuge&r is used to process Combs from Bees into useful items and honey! While you can definitely just use a regular &9Centrifuge&r in the beginning, getting a &6Powered Centrifuge&r soon after is a must. This is a faster Centrifuge that runs off of power!\\n\\nIf you're looking for the best way to process your Combs, the &cHeated Centrifuge&r is even faster and processes &aComb Blocks&r instead of Combs!\\n\\nThese can all be made faster by using Speed Upgrades."]
@@ -3474,7 +3318,6 @@
 	quest.3416DB9F58D8AA2C.quest_subtitle: "28"
 	quest.3416DB9F58D8AA2C.title: "&3Neptunium Armor"
 	quest.341BB1353A1E45EA.quest_desc: ["Gun Turrets will act as a &d&lRevolver&r with a Computer brain! \\n\\nThey'll need &cEnergy&r from below it, and a &4Redstone Signal&r to turn on. Or use an &6Engineer's Screwdriver&r on it to make it always on. \\n\\nIt uses the same Ammo as a &d&lRevolver&r, that includes Speciality Projectiles! You can &9Input&r Bullets into it and &6Output&r the Casings, or just have them dropped out with the Expel Casing Button. \\n\\nBefore it starts shooting, we'll need to set its targeting. First, it won't attack the person who placed it. We also have a Type Bar we can add any Player or Mob name to Add in. These will make it so it spares them! \\n\\nIt is automatically set to Blacklist, if it is Blacklisted that means it'll Shoot what is listed. We then have Animals which means Passive Mobs. Players means just Players. Neutral stands for any Neutral Mobs and Villagers. Don't worry it was always target Hostile Mobs!"]
-	quest.341DF467E3936E78.quest_desc: ["Вбийте &dДракона Енду&r, одягнувши повний комплект &6Б&8д&6ж&8о&6л&8а&r-броні! \\n\\nВаше ім'я запам'ятають на століття!"]
 	quest.342D1FA0BCBB847A.quest_subtitle: "Рівень: &b4"
 	quest.342EEB042DEC2B8C.quest_desc: ["Magma and Geysers both spawn on the bottom of The Abyss. \\n\\nMagma will help you get down below and help keep your breath. \\n\\nGeysers just look cool!"]
 	quest.3446803FB59D8875.quest_desc: ["Надає тобі ефект Шипів. Не твоїй броні, а саме тобі! Як у скелезуба!"]
@@ -3529,7 +3372,6 @@
 	quest.3512F47DADC07EAE.title: "&5Unobtainium Arcanist Gear"
 	quest.3514E9C1A8C7400C.quest_subtitle: "Tier: &b2"
 	quest.3514E9C1A8C7400C.title: "&bSimple Machine Frame"
-	quest.351769579833FA9E.title: "Bee-laxing with the Hom-bees"
 	quest.3525D5DCC3A534D9.quest_desc: ["Це одні з моїх улюблених! \\n\\n&9Рийні кігті&r: 1. Збільшують швидкість копання, наче додають рівень Ефективності до всіх кайл, 2. Твої кулаки працюють як кам'яне кайло! \\n\\nДуже корисно для будівництва та гри загалом!"]
 	quest.3525D5DCC3A534D9.quest_subtitle: "Руки"
 	quest.3525D5DCC3A534D9.title: "&9Рийні кігті&r"
@@ -3554,11 +3396,6 @@
 	quest.355244420EA47546.quest_subtitle: "Автомайструвальник"
 	quest.356102D5B5F3CA1E.quest_desc: ["Сплав, доданий &6&lForbidden \\& Arcanus&r — це &5Обсидіанова сталь&r. \\n\\nВиготовляється у &l&bКлібано&r, поєднуючи необроблене залізо та &5Обсидіан&r. \\n\\nПотрібна Реліквія майстра для створення сплаву! \\n\\nТакож ви отримаєте &6Мідь&r як побічний продукт, хоча це, мабуть, не задумано..."]
 	quest.356102D5B5F3CA1E.title: "&5Обсидіанова сталь&r"
-	quest.358D4F507521075F.quest_desc: [
-		"&eВулик&r у &eВулику&r, &eВулик&r-цепція.\\n"
-		"{image:atm:textures/questpics/bumblezone/bumble_shrine.png width:200 height:100 align:center}"
-	]
-	quest.358D4F507521075F.title: "Вуликовий &eХрам&r"
 	quest.35ABB0DEE70DF7FD.quest_desc: ["Вірите чи ні, але мод &aPowah&r має чудові варіанти отримання... енергії.\\n\\nОбов'язково перегляньте розділ квестів &cPowah&r, щоб дізнатися більше!"]
 	quest.35ABB0DEE70DF7FD.title: "Більше &aPowah&r!"
 	quest.35BC118040E7428F.quest_desc: [
@@ -3830,9 +3667,6 @@
 	]
 	quest.39647A2473F6F7D7.quest_subtitle: "Put some Demon Dust™ on it!"
 	quest.39647A2473F6F7D7.title: "&eEziveus' Spectral Compulsion"
-	quest.396CEB9D05700927.quest_desc: ["Щоб потрапити у &l&6Bumblezone&r, спершу потрібен &eВулик&r. Підійде як звичайний, так і &eПокращений Вулик&r! \\n\\nПотім потрібно або кинути Перлину Енду у вулик, або щоб поршень штовхнув вас у нього! \\n\\nІ ви потрапите у &eВулик&r та ввійдете у &l&6Bumblezone&r!"]
-	quest.396CEB9D05700927.quest_subtitle: "Бджовижно!"
-	quest.396CEB9D05700927.title: "У &eВулик"
 	quest.396E7A2078F2CBC5.quest_subtitle: "Ash + Whitebeam"
 	quest.3971FF7D044D1FE5.quest_desc: ["Armor abilities can be configured and toggled in the configuration menu. Use a JDT tool or wand to open the menu and click on your armor to configure the abilities of that armor piece."]
 	quest.39796D8EE440F318.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_dune.png width:100 height:150 align:center}"]
@@ -3909,8 +3743,6 @@
 	quest.3ABE7074E500494D.title: "&7Steel Armor"
 	quest.3AC03D1FA5C341A7.quest_desc: ["The Recrystallizer allows you to combine together different crystals to make new crystals to use to make weapons, tools and armor."]
 	quest.3AD4367855B3E595.quest_subtitle: "Рівень: &b4"
-	quest.3ADC0CBB059FF927.quest_desc: ["Щоб скористатися: 1. Тримайте у другій руці 2. Має бути день 3. Ви маєте бути під відкритим небом. \\n\\nТоді ви отримаєте Регенерацію, Насичення, Швидкість, Спритність і Спротив. Також відновлює міцність броні. \\n\\nПісля використання буде 10-хвилинне перезарядження."]
-	quest.3ADC0CBB059FF927.title: "&eЕсенція Сяйва"
 	quest.3ADCAD65EA6900BA.quest_desc: ["&2Археологія&r дозволяє знаходити предмети всередині &aПідозрілих&r блоків, таких як пісок і гравій.\\n\\nЦі блоки можна знайти у різних структурах: Теплі підводні руїни, Храми, Пустельні колодязі та &eРуїни стежки&r.\\n\\nЩоб дістати предмет із підозрілого блоку, створіть &aЩітку&r і обережно розчистіть блок."]
 	quest.3ADCAD65EA6900BA.title: "&2Археологія&r!"
 	quest.3AE0198177A8E91B.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_coast.png width:100 height:150 align:center}"]
@@ -3962,19 +3794,8 @@
 	quest.3B6F1BD64C0C570F.title: "Сонячна енергія"
 	quest.3B6F723B03C4BF55.quest_desc: ["Digestion (very crude form of processing) is how we change &3Alchemical Niters&r to different forms. \\n\\nFirst we'll need Purified Gold which can be made from putting Gold, &bAlchemical Salt&r, and &9Water&r into the Digestion Vat and Shift Right Click to close it like the Fermentation Vat. \\n\\nThen we can either combine 4 of one &3Alchemical Niter&r with Purified Gold and &dSal Ammoniac&r to get a higher Tier or do the reverse for a lower Tier."]
 	quest.3B6F723B03C4BF55.title: "Digestion Vat"
-	quest.3B7BB08D6AA2E7FE.quest_desc: [
-		"Now the &cRed Super Candles&r finally look in place! We know it's the &cRed one&r by the &cRed Flowers&r and &cRed Luminescent Ancient Wax&r. \\n\\nVenture through the &cfirey red rooms&r to get to the &cRed Essence&r. \\n\\nDozens of different angry Mobs will spawn: Wolves, Polar Bears, and Hoglins. Kill them all to win!"
-		"{image:atm:textures/questpics/bumblezone/bumble_red1.png width:200 height:100 align:center}"
-		"{image:atm:textures/questpics/bumblezone/bumble_red2.png width:200 height:100 align:center}"
-	]
-	quest.3B7BB08D6AA2E7FE.title: "&cЧервоний Вічний Санктум&r"
 	quest.3B884E05AE2EEBFC.quest_subtitle: "Рівень: &c5"
 	quest.3B88D58B11B5DC78.quest_subtitle: "Рівень: &54"
-	quest.3B9E6FBEDABA4F7E.quest_desc: [
-		"Глибоко всередині &6&lСтін Вулика&r ти можеш знайти &6Медове&r підземелля! \\n\\nТут можна знайти &6Медову рідину&r, &5Медові кристали&r, Розплідники та навіть Джмелів! \\n\\nУсе, що пов'язане з &6медом&r. "
-		"{image:atm:textures/questpics/bumblezone/bumble_cave.png width:200 height:100 align:center}"
-	]
-	quest.3B9E6FBEDABA4F7E.title: "&6Медове&r Підземелля"
 	quest.3BA4504DEFB87264.quest_desc: ["Works similar to the &lSimply Lights&r, Inverted will Light when no Redstone is applied to it while normal will only work with Redstone. \\n\\nThese need to be attached to a Wall to be placed though."]
 	quest.3BA4504DEFB87264.title: "Wall Lamps"
 	quest.3BAEF1A3FDB818A4.quest_subtitle: "European Larch + Red Maple"
@@ -4004,7 +3825,6 @@
 	]
 	quest.3C2F5AB815A6C949.quest_desc: ["Щоб отримати &2Злиток Насиченого Заліза&r, покладіть залізний злиток на &2Природний Алтар&r.\\n\\nЦей процес буде швидшим, ніж із &6Зіпсованим Золотом&r."]
 	quest.3C3FE45CEF5E242B.quest_desc: ["While the other &aReprocessor Parts&r have a mandatory spot when building, these three parts can be placed on any vertical face as long as they aren't on the frame!\\n\\nThe &cPower Port&r is used to give power to the multiblock machine to process waste.\\n\\nThe &9Fluid Injector Port&r is used to inject the liquid needed, which will depend on the type of waste injected. For Cyanite, that means water!\\n\\nThe &aOutput Port&r is used to output the reprocessed material. You can right click it to grab the material out by hand, or pipe it out for automation."]
-	quest.3C413D4A210A3BDE.title: "Honey Bee"
 	quest.3C54C36CE97A48DC.quest_desc: ["Викидачі викидають,\\nроздавачі роздають, \\nа жбурлячі жбурляють! \\n\\nЗамість акуратно класти предмети з буфера, модуль Flinger їх жбурляє. Як далеко? Вирішувати вам!"]
 	quest.3C5734448FEC128B.quest_desc: ["The cheapest Divination Rod, the Glass Divination Rod. \\n\\nIt can find all Ores that a Stone Pickaxe can mine. So Copper, Coal, and Iron. Nothing higher."]
 	quest.3C5A5432E6B1EF9E.quest_desc: [
@@ -4287,12 +4107,6 @@
 	quest.40258842B0359A2D.quest_desc: ["&6Ironwood Armor&r can be crafted using &6Ironwood&r and comes automatically enchanted."]
 	quest.40258842B0359A2D.title: "&6Ironwood Armor"
 	quest.403F76908A8A5661.quest_desc: ["Пілон вигнання виганяє гравців із території, але якщо ви хочете, щоб &lдеякі&r гравці залишалися поруч — знадобиться Фільтр гравців. \\n\\nКлацніть ПКМ по гравцю цим фільтром, щоб додати його, а потім вставте фільтр у пілон для додавання у білий список! \\n\\nТож коли всіх інших вижене, ваш друг залишиться! \\n\\nТакож власника пілона за замовчуванням не виганяє."]
-	quest.4040BFCD4BE56621.quest_desc: [
-		"The &6Honey&r Hotel (Honitel) is a big and relatively safe structure, besides fall damage. \\n\\nIt has dozens of rooms for &6B&8e&6e&8s&r to stay in. Also in the rooms is plenty of loot for you to take. \\n\\nI just hope you can feel guilty for stealing it from these innocent &6B&8e&6e&8s&r.\\n"
-		"{image:atm:textures/questpics/bumblezone/bumble_honitel.png width:200 height:100 align:center}"
-	]
-	quest.4040BFCD4BE56621.quest_subtitle: "Немає місць"
-	quest.4040BFCD4BE56621.title: "Готель Меду"
 	quest.404AA0F5557D7E35.quest_desc: ["Для вирощування насіння Унобтанію потрібно розмістити під ними Магічний ґрунт."]
 	quest.404AA0F5557D7E35.quest_subtitle: "Рівень: &bМагічний"
 	quest.405D2571E61694FD.quest_desc: ["By Right Clicking a &dPatrick &aBee&r with an &6&lATM Star Block&r, you'll get a &6Starry Bee&r! \\n\\nYou'll need another &6&lATM Star Block&r for them to pollinate... I probably should have told you that before... \\n\\nThe &6Starry Bees&r will make &6Starry Combs&r which can then be used in a Centrifuge to rarely get &6Star Shards&r!"]
@@ -4409,11 +4223,6 @@
 	quest.41CF7CAEE4F60CCD.quest_desc: ["When placed in the Nether and given Glowstone, the Glowstone Nest will lure in a Glowing Bee."]
 	quest.41CF7CAEE4F60CCD.quest_subtitle: "Lures a Glowing Bee in the Nether"
 	quest.41D246E896BD791F.quest_subtitle: "Рівень: &63"
-	quest.41D539DA3B3EC287.quest_desc: [
-		"Голіаф недооцінює цей &6Медовий&r Фонтан. Думайте ще масштабніше, ще грандіозніше! \\n\\nГігантський &6Медовий&r Фонтан — це гігантська споруда, в якій міститься цілий океан &6Рідкого Меду&r. \\n\\nТи навіть можеш досліджувати її зсередини та знайти безліч &6Медових Кристалів&r і &5Аметисту&r."
-		"{image:atm:textures/questpics/bumblezone/bumble_goliath.png width:200 height:100 align:center}"
-	]
-	quest.41D539DA3B3EC287.title: "Гігантський &6Медовий&r Фонтан Голіафа"
 	quest.41DBE44D7AA0B623.quest_desc: ["Саме на Складальному столі ви додаєте ці покращення до своїх есенцієвих обладунків!"]
 	quest.41E8550FC36ABCA5.title: "Infinity Tools"
 	quest.420158B1736A1354.quest_desc: ["...is not implemented.\\n\\nInstead, head to the giant castle in the Final Plateau and grab some door blocks!\\n\\nThere is a Kobold that spawns in as a \"placeholder\" but you will get nothing from killing it."]
@@ -4479,7 +4288,6 @@
 	quest.42AAEC41F2BC2474.title: "&bGlacite&r"
 	quest.42AF4EBDA5D6CC36.quest_desc: ["You can make &2Blastproof Alloy&r by combining the three strongest Metals available. &5Tungsten&r, &dTitanium&r, and &7Stainless Steel&r. Yes, stains matter apparently. \\n\\nWith these you can combine them to make the &2Casing&r. \\n\\nFor the &3&lImprobable Probablity Device&r we'll need either 2 &2Blastproof Casings&r, or 2 256M Portable Item Cells, or we can use a mix of both!"]
 	quest.42AF4EBDA5D6CC36.title: "&2Blastproof Casing"
-	quest.42CB494F72FA1FD1.quest_desc: ["Створіть 6 &eВуликів&r або &eБджолиних гнізд&r. Це також включає &l&6Productive Bee's&r &eВулики&r!"]
 	quest.42D173B9FF8D16E4.quest_desc: ["Шукаєте варіанти енергії для початку гри? Ось хороші способи розпочати генерацію енергії.\\n\\nВони не виробляють багато енергії, але зазвичай прості або дешеві для отримання на старті!"]
 	quest.42D173B9FF8D16E4.quest_subtitle: "Стартова енергія"
 	quest.42D173B9FF8D16E4.title: "&8&lВаріанти енергії для початку гри"
@@ -4590,12 +4398,6 @@
 		""
 		"Allows the player to walk though blocks. There is a block tag to blacklist blocks from being able to be phased through."
 	]
-	quest.454AC491FDFC3FDB.quest_desc: [
-		"На відміну від більшості кубічних мобів, &6Медові Слимаки&r — дружелюбні! \\n\\nЇх можна розводити цукром, а ще їх можна... доїти? Пляшками для отримання &6Пляшок меду&r. Але якщо ви їх подоїте, вони розсердяться, якщо тільки на вас немає Есенції Бджіл. \\n\\nПісля смерті вони залишають цукор. \\n\\nЗустріти їх можна у деяких структурах, у &bЦукрових Озерах&r або іноді при вирощуванні &6Б&8д&6ж&8і&6л&r у Стільниковому розпліднику."
-		"{image:atm:textures/questpics/bumblezone/bumble_slime.png width:100 height:100 align:center}"
-	]
-	quest.454AC491FDFC3FDB.quest_subtitle: "А з маточним молоком є?"
-	quest.454AC491FDFC3FDB.title: "&6Медові Слимаки"
 	quest.454CA1F8CC198D9D.quest_desc: [
 		"Valid Upgrades:"
 		"- Step Assist"
@@ -4653,7 +4455,6 @@
 	quest.462C1F75A2FB9F02.quest_subtitle: "Where's Willy?"
 	quest.462D173D576A8D91.quest_desc: ["&eAncient Metal&r is a Drop from pretty much everything within the &eCursed Pyramid&r! \\n\\nLike other Ingots it can be Crafted from Nuggets or Blocks and vice versa. \\n\\nYou can use it to make &eBone Reptile Armor&r or the &eAncient Spear&r."]
 	quest.462D173D576A8D91.title: "&eAncient Metal"
-	quest.4646DCF463FD913F.quest_desc: ["Вбийте Візера Жалосписом. \\n\\nСпробуйте використати портал виходу з Краю для легшої перемоги."]
 	quest.464DDEAF167BD0D5.quest_subtitle: "&f9 &cшкоди"
 	quest.46567ED894E9883C.quest_desc: [
 		"Ось тут починається найцікавіше! \\n\\nВикористайте 4 &6Деорумові злитки&r, 4 &bМістичні кристали&r та 1 &9Різьблений полірований темнокамінь&r, щоб покращити кузню з &3&l2 рівня&r до &e&l3 рівня&r. \\n\\nТепер ми можемо зберігати ще більше есенцій, ще більше реліквій і ще більше рецептів!"
@@ -4707,11 +4508,6 @@
 	]
 	quest.46EFCAE81C09368A.quest_subtitle: "Усі машини використовують машинні ядра"
 	quest.46EFCAE81C09368A.title: "Машинні ядра"
-	quest.46FEF3DB6A5B52A0.quest_desc: [
-		"Battle Cubes are a dungeon in the &6&lBumblezone&r! \\n\\nSimilar to Trial Chambers these have multiple rooms with spawners and obviously Loot! \\n\\nIn the rooms are Cobwebs and Wool to represent Spider Eggs, within them lies Spider or Cave Spider Spawners and sometimes valuable Loot like Diamond or Emerald Blocks! \\n\\nThere is also some Honey Cocoons in the last room that can hold some valuable Loot, like a &5Throne Pillar Compass&r!\\n"
-		"{image:atm:textures/questpics/bumblezone/bumble_cube.png width:200 height:100 align:center}"
-	]
-	quest.46FEF3DB6A5B52A0.title: "Бойові Куби"
 	quest.47043AF7D1FABC43.quest_desc: ["&bСтіл роззачарування&r — мабуть, найкорисніша порада тут. \\n\\nПросто покладіть зачарований предмет у лівий слот, а книгу — у середній. Чари перейдуть у правий слот у вигляді книги! \\n\\nМожна також використовувати зачаровані книги замість предмета, щоб розділити чари."]
 	quest.47043AF7D1FABC43.title: "&l&bDis-Enchanting Table"
 	quest.47045A0E8E3457C2.quest_subtitle: "Рівень: &63"
@@ -4727,8 +4523,6 @@
 		"Нарешті, клацніть ПКМ по багатоблочній структурі з &cЧистим Пилом&r, щоб завершити її!"
 	]
 	quest.4707FB01F15F6E1F.title: "&b&lКлібано"
-	quest.4718C2728C0CA40F.quest_desc: ["Коли у другій руці — ви дізнаєтеся стільки нового! \\n\\nВнизу ліворуч буде показано, у якій структурі ви перебуваєте, якщо ви в якійсь. \\n\\nУсі сутності також будуть підсвічені під час використання. Це стосується і блокових сутностей, як-от скрині чи стійки для броні. \\n\\nПісля всіх використань буде 15-хвилинне перезарядження. Але використань багато, тож не хвилюйтеся!"]
-	quest.4718C2728C0CA40F.title: "&5Есенція Знань"
 	quest.47358ADC1470C82A.quest_desc: [
 		"&cDemon's Dream Fruit&r is perfectly healthy for you. There might be some side effects you should know about."
 		""
@@ -4861,7 +4655,6 @@
 	quest.497AE687B7E95DE8.title: "&aРитуал Лісу"
 	quest.497D222F74A52DF5.quest_desc: ["Now this is what I like! Iron is very common and its Armor is incredible for early game. \\n\\nZombies and Skeletons stand just about no chance!"]
 	quest.497D222F74A52DF5.quest_subtitle: "15"
-	quest.497FA7CA04117995.title: "Life"
 	quest.498483750C18FCD6.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_regalium.png width:100 height:150 align:center}"]
 	quest.498483750C18FCD6.title: "&eRegalium&r"
 	quest.499CF9F39CED8899.quest_desc: ["&bIntegrated Dynamics&r (ID) — це логістичний мод, який дозволяє зберігати, передавати предмети/енергію/рідини та багато іншого!\\n\\nДерева менрілу можна знайти у біомах Менеґлін.\\n\\nЦі квести охоплюють основні поняття мода, а якщо хочете дізнатися більше — прочитайте гайдбук, який ви отримаєте як нагороду за цей квест."]
@@ -4921,11 +4714,6 @@
 	quest.4A564E8FE587C7E4.quest_desc: ["Найкращий спосіб отримати душі — це Витягувач душ! \\n\\nЗа кілька предметів і блоків з Незеру та Банку Утрем (для якої потрібен едельвуд) ви отримаєте інструмент для пошуку душ! \\n\\nТримайте його і клацайте ПКМ по піску душ — він витягне душі з нього. \\n\\nЗалишиться просто пісок... ні, це вже Бездушний пісок... що таке Бездушний пісок?!?!?!"]
 	quest.4A5937F6E5D06BE1.quest_desc: ["A simple liquid fuel generator that runs off the liquid fuels added by JDT."]
 	quest.4A5EA948F5DCEB73.quest_desc: ["Swamp Silver can be rarely found within the Nightfall Mud. \\n\\nIt can be used to craft Armor and Tools!"]
-	quest.4A5F84912C755688.quest_desc: [
-		"Венґабус мчить — всі вже стрибають,\\nВ ритм зі мною в танок поринають.\\nВід Нью-Йорка до Сан-Франциско —\\nМіжміське диско!\\nСталеві колеса крутять,\\nСвітлофори палають,\\nЯкщо вечірок ти фанат —\\nСтавай і рухайся, брат!"
-		"{image:atm:textures/questpics/bumblezone/bumble_dance.png width:200 height:100 align:center}"
-	]
-	quest.4A5F84912C755688.title: "Танцмайданчик"
 	quest.4A6B585C2394A89A.quest_desc: ["The two Items we need via &5&lRunic Enchanter&r is &dInfused Dragon's Breath&r and &5Mending Books&r. \\n\\n&dInfused Dragon's Breath&r is pretty simple, just &aFluid XP&r, &dSource&r, and &dDragon's Breath&r! \\n\\n&dDragon's Breath&r can be farmed pretty easily with &b&lHNN&r or even better, an Extractor from &l&9X&cy&aC&8r&aa&cf&9t&r. \\n\\n&5Mending Books&r can be automated with &aFluid XP&r, &dSource&r, &9Lapis Lazuli&r, &4Supremium Enchanting Base&r, and the hardest part the &aExperience Rod&r. \\n\\n&9Lapis&r can be from &2&lMA&r, &6&lBees&r, or even just Quarries. \\n\\n&aExperience Rod&r will need two alloys from &a&lEnderIO&r: Soularium and Energetic Alloy. Both can be made from Alloy Smelter. \\n\\nThe &4Supremium Enchanting Base&r is a new Item made for the &5&lRunic Enchanter&r, you'll need to use tons of &aEXP Essence&r and Tiered Essences to get from a Book and Quill (which can be automated via &b&lHNN&r) to the &4Supremium Enchanting Base&r!"]
 	quest.4A7AEBEB87CEC274.quest_desc: ["Не думаю, що маю право використовувати відомий бренд &cКросівок&r, тож уяви, які це. \\n\\n&cКросівки&r дають прискорення під час бігу, тож ти станеш ще швидшим! А ще — автоприг під час спринту..."]
 	quest.4A7AEBEB87CEC274.quest_subtitle: "Ноги"
@@ -5296,11 +5084,6 @@
 	quest.4F03B152479C4AC0.title: "&bПосох Багатства"
 	quest.4F0DD86CF6E5F1B5.quest_subtitle: "Рівень: &b4"
 	quest.4F137DB561F45306.title: "&2Прудентієві обладунки"
-	quest.4F144E5F70932C7D.quest_desc: [
-		"Ще одна літаюча споруда! (Здається, тут є певна закономірність). \\n\\nТут ви знайдете купу здобичі в Коконах і під Блискучими медовими кристалами. \\n\\nТут також повно фантомів — звідси й назва! Можливо, варто подбати про захист від падіння..."
-		"{image:atm:textures/questpics/bumblezone/bumble_phantasm.png width:200 height:100 align:center}"
-	]
-	quest.4F144E5F70932C7D.title: "Вольєр для Фантомів"
 	quest.4F1FFC02F4EAA2E6.title: "Рівень: &4Нітро"
 	quest.4F35D04721DFC9FF.quest_desc: [
 		"The first type of ritual we'll be performing is the &9Summoning Ritual&r. These rituals are used to summon different types of useful Demons to assist you in crushing, smelting, and more as you get to higher tiers of rituals."
@@ -5381,7 +5164,6 @@
 	quest.4FE7F45C72EF5DC1.title: "Nickel Bee"
 	quest.500BEAD94C97DF96.quest_desc: ["Can be placed in a hive or centrifuge.\\n\\nWhen in a hive, it decreases the amount of time bees spend in the hive by 20%.\\n\\nWhen placed in a Centrifuge, it increases the processing speed.\\n\\nThese do stack."]
 	quest.500BEAD94C97DF96.quest_subtitle: "Sonic Bees"
-	quest.50150380043F97F9.title: "Flight of the Bumblebee"
 	quest.501A0AEEC73C0790.quest_desc: ["&6Piglich&r is a Boss added by &6&lAllthemodium&r which lives in the Ancient Pyramid in &l&bThe Other&r. \\n\\nOn death he'll drop 1 of his Hearts! You'll need 9 of them dead to make a Block of it... \\n\\nThankfully there are ways to farm them!"]
 	quest.501A0AEEC73C0790.title: "&6Piglich Heart Block"
 	quest.501C6B7580453410.quest_desc: ["The &aFluidizer&r is a customizable multiblock that has a minimum size of 3x3x3. Just like the other multiblocks, the frame will need to be made out of Casings, while the faces can be made out of Glass."]
@@ -5450,11 +5232,6 @@
 		"{image:atm:textures/questpics/railcraft/rail_steam_locomotive.png width:100 height:100 align:center}"
 	]
 	quest.5128B119DFFF0C4C.title: "&3Steam Locomotive"
-	quest.513060836057E5B7.quest_desc: [
-		"&e&lЗапилені Поля&r — це... АПЧХИ... це як Рівнини, але повністю вкриті &eПилком&r! АПЧХИ... &eПилок&r розміщується шарами, як сніг, він... АПЧХИ... накопичується один на одному та падає під дією гравітації... АПЧХИ. Він сповільнює рух, коли ви йдете крізь нього, подібно до... АПЧХИ... Сипкого Снігу.\\n"
-		"{image:atm:textures/questpics/bumblezone/bumble_pollenfields.png width:200 height:100 align:center}"
-	]
-	quest.513060836057E5B7.title: "&e&lЗапилені Поля"
 	quest.5134C81D96C55375.quest_desc: ["&5Залізничні спостерігачі&r працюють як круті детекторні рейки. \\n\\nКоли &5потяг&r проїде по &7колії&r, до якої він прив'язаний (вибирається як і &5залізнична станція&r), буде подано &4редстоун&r. \\n\\nМожна також додати фільтри у &5спостерігач&r, щоб подавати &4редстоун&r лише коли у &5потяга&r є певний &eпредмет &fабо &bрідина&r."]
 	quest.5134C81D96C55375.title: "&5Залізничний спостерігач"
 	quest.5149BDF6BC4B3857.quest_desc: ["Or, make a Durability Exchange and toss strong (but not too strong) Items into it. \\n\\nI recommend Items like &5Netherite Shovels&r!"]
@@ -5478,12 +5255,6 @@
 	quest.516AC1F0E0BCAE55.quest_desc: ["Frozen Tubes are dropped from Freezes in the Golem Forge. \\n\\nThey can be thrown like Potions to hurt whoever it hits."]
 	quest.516E66BE01EE5B31.quest_desc: ["&8Tomes of Weaponry&r will give &5Enchantments&r for Swords and Axes. \\n\\nMostly the ones that help with Killing things! Like &5Sharpness &fand &5Fire Aspect&r. \\n&8Tomes of Archery&r will give &5Enchantments&r for ranged Weapons, the Bow and Crossbow. \\n\\n&5Piercing&f, &5Power&f, and &5Knockback&r!"]
 	quest.516E66BE01EE5B31.title: "&8Weapon Tomes"
-	quest.516ECA0396621C32.quest_desc: [
-		"How do we know its &aGreen&r? The Grass is &aGreen&r but it's also in every other Sanctum. The &aAzaela Bushes&r and &aGreen Luminescent Ancient Wax&r show it's the &aGreen one&r. \\n\\nFollow the Windy Air and wet sewers into the main room to find &aGreen Essence&r. \\n\\nGo into it and a Boss fight between a Rootmin will start. Get on the other platform and hit the Dirt Pellets back at him to lower his Boss Bar at the top."
-		"{image:atm:textures/questpics/bumblezone/bumble_green1.png width:200 height:100 align:center}"
-		"{image:atm:textures/questpics/bumblezone/bumble_green2.png width:200 height:100 align:center}"
-	]
-	quest.516ECA0396621C32.title: "&aЗелений Вічний Санктум"
 	quest.517F0135926B15EE.quest_desc: ["All simple machines come with redstone controll, and some come with filtering."]
 	quest.5180CDD196518F64.quest_desc: [
 		"The &6Strap Iron Tracks&r, like the &6Abandoned Tracks&r, are perfect for the cheapskates. They go much slower than the other &6tracks&r but no risk of derailment!"
@@ -5532,10 +5303,6 @@
 	quest.521656D425E2FDBA.quest_desc: ["Goes even faster than Tier II."]
 	quest.521656D425E2FDBA.quest_subtitle: "Max: 1"
 	quest.5218DAE147AC9F44.quest_desc: ["The Blade Quiver allows you to hold more &8Blades&r or &8Blade like Items&r on the &2&lBuzzsaw&r. \\n\\nTo switch between the &8Blades&r (or &8Blade like Items&r) Hold Shift and Scroll. \\n\\nThis is useful for replacing broken &8Blades&r or even switching to &8Grinding Disks&r!"]
-	quest.5219D2F2B13F57F3.quest_desc: [
-		"Один із найважливіших предметів у &6&lBumblezone&r! Гудучий портфель — ідеальний інструмент для догляду за &6Б&8д&6ж&8о&6л&8а&6м&8и&r. \\n\\nВи можете клацнути ПКМ по &6Б&8д&6ж&8о&6л&8і&r з портфелем, щоб зловити її всередину. Потім, якщо натиснути Shift + ПКМ з портфелем, можна переглянути &6Б&8д&6ж&8і&6л&r, які знаходяться всередині. \\n\\nВін може вмістити до 14 будь-яких &6Б&8д&6ж&8і&6л&r, включаючи &lProductive Bees&r. \\n\\nТут ви зможете побачити їхнє здоров'я, ім'я, тип &6Б&8д&6ж&8о&6л&8и&r, чи є жало, чи є &eПилок&r, та іншу інформацію! \\n\\nТакож ви можете випустити &6Б&8д&6ж&8о&6л&8у&r з портфеля."
-		"{image:atm:textures/questpics/bumblezone/bumble_briefcase.png width:200 height:150 align:center}"
-	]
 	quest.521C9B00B1D87DEB.quest_subtitle: "Рівень: &b4"
 	quest.5233A447BAA4593C.quest_desc: ["The &bME Smart Cable&f and &bDense Smart Cable&f function identically to the covered cables in terms of channel distribution, but will also visibly display the amount of channels they are using as coloured lines along themselves."]
 	quest.5233A447BAA4593C.quest_subtitle: "'S.M.R.T.'"
@@ -5581,8 +5348,6 @@
 	quest.52B61FB01D7C12A4.title: "&2Prudentium Armor"
 	quest.52BB58D470560219.quest_subtitle: "Радіус: &c54&r блоків"
 	quest.52BB58D470560219.title: "&6Пробуджений супремієвий прискорювач зростання"
-	quest.52C7FAA044E07628.quest_desc: ["Уявіть Тотем Безсмертя, а тепер уявіть, що він надпотужний. Це і є &fЕсенція Безперервності&r. \\n\\nКоли ви маєте отримати смертельний удар, вас телепортує до точки відродження з повним здоров'ям, ситістю та без негативних ефектів. Рятує життя, очевидно. \\n\\nТакож дає журнал із описом, як і де ви могли загинути. \\n\\nПісля порятунку буде 40-хвилинне перезарядження, а також перезарядка для всіх інших Есенцій, які у вас є. "]
-	quest.52C7FAA044E07628.title: "&fЕсенція Безперервності"
 	quest.52CDB46F6CBF007B.quest_subtitle: "Are you digging this?"
 	quest.52D3697F1F5625C7.quest_desc: ["&3Etching Acid&r is made in the Pressure Chamber with Molten Plastic...and some other stuff. Used in the Etching Tank."]
 	quest.52D3697F1F5625C7.quest_subtitle: "Don't Ask..."
@@ -5665,11 +5430,6 @@
 	quest.53F9E5CE7EE6F852.quest_desc: ["The Creature Catcher allows for the transport of mobs. Mobs can be blacklisted via an entitiy tag."]
 	quest.53FDC6C536E50A1A.quest_desc: ["&bGwiblings&r are friendly fish in the Seas. \\n\\nThey are smaller than &bGwibs&r and act like Vanilla Fish!"]
 	quest.53FDC6C536E50A1A.title: "&bGwibling&r"
-	quest.540895E6C9E724AD.quest_desc: [
-		"&6&lСтовпи&r схожі на &6&lСтіни Вулика&r, тільки менші. Ось і все."
-		"{image:atm:textures/questpics/bumblezone/bumble_hivepillar.png width:200 height:100 align:center}"
-	]
-	quest.540895E6C9E724AD.title: "&6&lВуликові стовпи"
 	quest.540B857F043C24D5.quest_desc: ["The Bioreactor uses Biofuel made from the Biofuel Generator to generate FE."]
 	quest.540B857F043C24D5.title: "Bio Power"
 	quest.541446863A72B96C.title: "&7Common&r Ink"
@@ -5689,7 +5449,6 @@
 	quest.543F00603790AD3E.quest_desc: ["The (Log) Stripper strips Logs automatically using Axes put in the machine."]
 	quest.543F00603790AD3E.quest_subtitle: "Please don't"
 	quest.543F00603790AD3E.title: "Stripping"
-	quest.5443AA65C0D0C599.quest_desc: ["Її можна або вкрасти у &5Бджолиної Матки&r, або заслужити, допомагаючи їй. Рекомендую бути ввічливим із &5Маткою&r, вона ж королівська особа! \\n\\nПісля випиття ви отримаєте багато чудових ефектів, а також зникнуть деякі погані. \\n\\nЇї також можна використовувати на &6Б&8д&6ж&8о&6л&8а&6х&r і Джмелях, щоб дати їм ефекти!"]
 	quest.544791880F315D5A.quest_desc: ["Човни зі скринями — це човни, на яких встановлено скриню. Ви можете відкрити скриню, перебуваючи в човні, або клацнути по ній правою кнопкою миші. В одному човні може їхати лише одна людина."]
 	quest.5466CB622A637DCD.quest_desc: ["Abyssal Fruit technically can spawn in any body of water but its the only one that lives within the Shimmer Rivers. \\n\\nIt grows like Kelp from the floor up, but also works like Glowberries as in Fruit grows and can be collected from it."]
 	quest.54735C5FCD2077B3.quest_desc: ["&aMystical Agriculture&r — це мод для отримання ресурсів, який дозволяє вирощувати безліч ванільних і модових ресурсів за допомогою &aнасіння&r."]
@@ -5709,7 +5468,6 @@
 	quest.54BAF833344F0AAE.title: "&8Dark Tank&r full of &7Eclipse Ember Fuel"
 	quest.54D3D6806C1F33F3.quest_subtitle: "&f5 &cшкоди"
 	quest.54D72C234EA76054.quest_subtitle: "Рівень: &e1"
-	quest.54D80939887B3F7D.quest_desc: ["Обміняйтеся з &5Бджолиною Маткою&r 128 разів! \\n\\nУдачі!"]
 	quest.54DE8AAAE2181F18.quest_desc: ["The Moonring Greatsword needs to be crafted from drops by both Bosses! Obviously making it the hardest to get and the most powerful! \\n\\nIt works like a normal Sword, just before 1.9. It can block attacks like a shield, but it can't be spammed for full damage."]
 	quest.54E4F00AD20D7096.quest_subtitle: "Рівень: &b4"
 	quest.54E6C0D1BB442184.quest_desc: ["In order to get &eSpells&r you'll need Powdered Items. \\n\\nTo get Powdered Items you'll need a &9Mortar and Pestle&r."]
@@ -5768,11 +5526,6 @@
 	quest.558FF21A6BCFE6E8.quest_desc: ["{image:atm:textures/questpics/allthemodium/all_armor_unomage.png width:100 height:175 align:center}"]
 	quest.558FF21A6BCFE6E8.title: "&5Унобтанієві магічні обладунки"
 	quest.55A9EB63F4964FCF.quest_subtitle: "&f7 &cшкоди"
-	quest.55B9B9C3AA01D323.quest_desc: [
-		"Серед величезних &5сяючих кристалів&r у &5&lКристалічному Каньйоні&r прихований &5кристал&r у формі &dквітки&r. \\n\\nВін неймовірно гарний, просто заворожує. Мені аж хочеться виростити цілий сад прекрасних &dквітів&r, але жодна з них ніколи не зрівняється з тією, якою є &5кристалічна&r &dквітка&r... \\n\\nУ будь-якому разі ти знайдеш тут багато &5медових кристалів&r, &6меду&r, а найголовніше — &5кристалічних квітів&r!"
-		"{image:atm:textures/questpics/bumblezone/bumble_overgrown.png width:200 height:100 align:center}"
-	]
-	quest.55B9B9C3AA01D323.title: "&5Переросла Квітка"
 	quest.55BF254B1831359B.quest_desc: ["&5Galadorian Drills&r are the greatest Drills we can attach to our Carts. \\n\\nBecause of its greatness, that also means crafting it will be more difficult... \\nLet's just say you'll need a lot of &3Stabilized Metal&r! Follow the recipes!"]
 	quest.55BF254B1831359B.title: "&5Galadorian Drills"
 	quest.55C4824DAD905512.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
@@ -5794,7 +5547,6 @@
 	quest.56550CD12C681B0F.quest_subtitle: "Flax on, Flax off"
 	quest.565703CBB06CEABF.quest_desc: ["I know why you all are here for, you're here for the &4&lMorgan Sword&r. \\n\\nOne of the powerful Swords of all the &6&lATM Modpacks&r. \\n\\nFollow these Quests and you'll become an unstoppable force!"]
 	quest.565703CBB06CEABF.title: "Getting &4&lMorgan"
-	quest.565EBD340595EAC4.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
 	quest.5660E81BBEED6DC3.quest_desc: ["&dКристал Зв'язування Душі&r — найскладніший для крафту. \\n&3Фрагменти Перлини Енду&r можна зробити з &3Перлин Енду&r, які фармляться з &5Ендерменів&r. За допомогою екстрактора можна отримати нескінченну кількість &5Аметисту&r. Кварц можна фармити через &2&lMA&r. \\n\\nТепер зосередимось на душах. Спочатку потрібні звичайні душі! Зазвичай для цього використовують витягувач душ на піску душ, щоб витягти душу. \\n\\nАле це змінює сам пісок душ... Щоб автоматизувати, можна використати клікер з &3&lJust Dire Things&r! \\n\\nДалі потрібно замінювати бездушний пісок на пісок душ, використовуючи руйнівники та розміщувачі блоків, також з &3&lJust Dire Things&r. \\n\\nПотім можна поєднати душі з &5Пилом спотворення&r і спійманими душами (які добуваються з &5Лунної Потвори&r), щоб отримати зіпсовані душі. \\n\\nНарешті, об'єднай душі з рідким ауреалом і Святою Гранатою, щоб створити зачаровані душі. Свята Ручна Граната — це окрема лінія рецептів з &c&lReliquary&r."]
 	quest.5660E81BBEED6DC3.title: "&dКристал Зв'язування Душі"
 	quest.566C1DBA9829E328.quest_desc: ["&e&lЗмішувач&r може автоматизувати прості рецепти з 2 &eПредметів&r! \\n\\nНаприклад, 2 різних барвники, або бруд і пшениця — отримаємо ущільнений бруд. \\n\\nМоже навіть робити унікальні рецепти: &7Кругляк&f + &0Кремінь&r = &7Гравій&r, або 4 &5Пилу обсидіану &fта &8Глибосланець&f = &5Обсидіан&r!"]
@@ -5822,22 +5574,12 @@
 	quest.57167FE67CFAC255.quest_subtitle: "Used to add Bees to a Filter"
 	quest.5716E84828EC0C23.quest_desc: ["Plastic Construction Bricks are Blocks made through &l&7PneumaticCraft: Repressurized&r. \\n\\nJust like their real life counter parts they hurt to step on! \\n\\nSo either wear Shoes or smooth down the Bricks."]
 	quest.5716E84828EC0C23.title: "Plastic Construction Bricks"
-	quest.571CC5558B87377D.quest_desc: [
-		"Кристалічна гармата — це дуже цікава й небезпечна зброя з &6&lBumblezone&r! \\n\\nАле як і з будь-якою гарматою, краще спочатку потренуватися. Для цього й існує Гарматне Поле! \\n\\nТам ти знайдеш багато гармат, &5кристалів&r і мішеней для стрільби! Влучай у мішені та отримуй нагороди."
-		"{image:atm:textures/questpics/bumblezone/bumble_range.png width:200 height:100 align:center}"
-	]
-	quest.571CC5558B87377D.title: "Гарматне Поле"
 	quest.57282D7E31EE61EE.quest_desc: [
 		"Once you've gathered a few &aRaw Iesnium Ores&r, you'll probably want to use the first few ingots to make an &dIesnium Pickaxe&r. This not only mines Iesnium like the Infused Pickaxe, but lasts a lot longer too."
 		""
 		"Do yourself a favor and make one of these!"
 	]
 	quest.57282D7E31EE61EE.title: "&aThe Otherworld Pickaxe&r"
-	quest.5728D87E3240AF0D.quest_desc: [
-		"Дуже проста споруда — це &eЗапилені Струмки&r. Це &bАкведуки з цукрової води&r!\\n"
-		"{image:atm:textures/questpics/bumblezone/bumble_streams.png width:200 height:100 align:center}"
-	]
-	quest.5728D87E3240AF0D.title: "&eЗапилений Струмок"
 	quest.573885D6EF32B7BC.quest_subtitle: "Рівень: &a2"
 	quest.573C2242EAB85B49.quest_desc: [
 		"&0&lCoke Oven&r is how we make our &0Coal Coke&r, take a guess what it's made of! \\n\\nWe can use the &0&lOven&r to smelt Logs into &0Charcoal&r, or smelt &0Coal&r and &0Coal Blocks&r into &0Coke&r! \\n\\nEither of these will produce Creosote Oil as well as the normal recipe."
@@ -5932,8 +5674,6 @@
 	quest.58C2ABED43B2EA61.quest_desc: ["&9Каркас Моделі&r — це відправна точка для створення Моделей Даних.\\n\\nЩоб почати збирати дані про певного моба, створіть один із них, а потім &9клікніть ПКМ&r по мобу, з якого хочете зібрати дані. Якщо все зроблено правильно, Каркас Моделі перетвориться на Модель Даних цього моба.\\n\\nЩоб збирати дані для цього моба, помістіть новостворену Модель Даних у &aГлибокий Навчальник&r і починайте вбивати цього моба, маючи Глибокий Навчальник у своєму інвентарі."]
 	quest.58C2ABED43B2EA61.quest_subtitle: "«Збір даних»"
 	quest.58C2ABED43B2EA61.title: "&9Моделювання мобів"
-	quest.58CC2E563F92B4C5.quest_desc: ["&cЕсенція Люті&r у другій руці працює як система нагород. \\n\\nВона підсвічує 4 істоти, і коли ви їх вбиваєте, отримуєте Силу, а чим більше вбиваєте — тим сильніший ефект! \\n\\nМаксимум — 16. \\n\\nПісля використання буде 30-хвилинне перезарядження."]
-	quest.58CC2E563F92B4C5.title: "&cЕсенція Люті"
 	quest.58D5BD3106BFD94A.quest_desc: ["Craft the next version of the book. I promise you, it's worth it.\\n\\nI'll even give you a Diamond back."]
 	quest.58D5BD3106BFD94A.quest_subtitle: "This is totally worth it"
 	quest.58D5BD3106BFD94A.title: "Cooking with the power of Diamonds"
@@ -6083,11 +5823,6 @@
 	quest.5B2FD54E425D5C9D.title: "&dVoid &cForge"
 	quest.5B36DE3826F26963.quest_desc: ["&dСила обертання&r — найважливіша і найзаплутаніша частина &6&lCreate&r. \\n\\nУсі механізми потребують певної &dсили обертання&r, але що це і як її використовувати? \\n\\n&dСила обертання&r — це просто рух наших механізмів. Блоки на кшталт валів і шестерень передають &dсилу обертання&r до механізмів. \\n\\nГоворячи про вали — це наш старт &dсили обертання&r. Їх можна розміщувати у лінію, поруч один з одним. \\n\\nКоли один &8вал&r рухається, всі &8вали&r, з'єднані з ним (на одній осі), рухаються разом. \\n\\nСкрафти 2 &8андезитових сплави&r, щоб отримати 8 &8валів&r."]
 	quest.5B36DE3826F26963.title: "&d&lСила обертання"
-	quest.5B4397D4EC23E702.quest_desc: [
-		"Ідеальне місце для всіх &6Б&8д&6ж&8і&6л&r-воїнів! \\n\\nТут ти можеш отримати Жалоспис і зачарування для нього!"
-		"{image:atm:textures/questpics/bumblezone/bumble_stingy.png width:200 height:100 align:center}"
-	]
-	quest.5B4397D4EC23E702.title: "Святиня Жалосписа"
 	quest.5B46B5BF4ADB2BE9.quest_desc: ["Так, вона створює стежки — не хвилюйтеся!"]
 	quest.5B46B5BF4ADB2BE9.title: "&3Лопата&r з &6Усемодієвого &5Сплаву"
 	quest.5B4B5C148D63ACA1.quest_desc: [
@@ -6131,11 +5866,6 @@
 	quest.5BD5737703F3F077.quest_desc: ["Ferricore is a new material added by JDT. Ferricore is aquired by performing Goo Spread on Iron Blocks using tier one goo or higher. Ferricore Ore is affected by fortune."]
 	quest.5BD5737703F3F077.title: "Ferricore"
 	quest.5BE1F2AE0A8926E0.quest_desc: ["These are going to be forming large parts of the machines we are going to building."]
-	quest.5C040191740A53C8.quest_desc: [
-		"Your &5Highness&r, the &5Bee Queen&r.\\n\\nAn absolute unit of a Bee, so big she can't even move on her own.\\n\\nUpon meeting her, she will request of you to get a certain Item for her. If you do you'll be granted a special reward.\\n\\nAlso now that you have met her you can trade with her (check JEI for all trades) and you can do her quest desires.\\n\\nIn order to advance in Bumblezone you will need Bee Essence which you get from doing all 16 of her quests.\\n"
-		"{image:atm:textures/questpics/bumblezone/bumble_queen.png width:200 height:100 align:center}"
-	]
-	quest.5C040191740A53C8.title: "&5Ваша Величність"
 	quest.5C22E3103544B120.quest_desc: ["To connect the vast majority of your ME network together, you will need some cable. &eME Glass Cable&f is the first and most basic kind of cable, and you'll be making this all throughout as the first step towards crafting the other kinds of cable.\\n\\nBoth glass cables and their &ecovered&f counterpart can carry up to 8 channels along a single section of cabling. Unlike glass cables, covered cables can subsequently be crafted into &edense&f covered cables, capable of carrying up to 32 channels. However, most 'multipart' devices such as buses and terminals cannot be directly attached to dense cables, requiring normal-width cables to form a connection instead.\\n\\nAll cables can also be crafted with dye to colour them. Uncoloured ('Fluix') cables can connect to any other colour of cable, but otherwise differently-coloured cables will never connect to one another."]
 	quest.5C22E3103544B120.title: "Basic Cabling"
 	quest.5C26EBA2F58F28F1.quest_subtitle: "Red Delicious Apple + Cherry"
@@ -6271,11 +6001,6 @@
 	quest.5E116409DC7D30BB.quest_desc: ["Ви вже маєте знати логістику! Тепер цей квест — про &3Конфігуратор&r! \\n\\nУтримуйте Shift і прокручуйте, щоб змінити режим &3Конфігуратора&r. \\n\\n&dГайковий ключ&r: знімає &5&lМашини Mekanism&r та блоки. \\n&eПоворот&r: просто повертає блок. \\n&4Порожній&r: працює як Піпетка. \\nІнші режими дозволяють &3Конфігуратору&r змінювати налаштування &5Машин&r! \\n\\nЯкщо використати на трубах — змінює режим (штовхати, тягнути, обидва). На портах — налаштовує вхід/вихід. На кошиках — авто-вивід вниз."]
 	quest.5E116409DC7D30BB.quest_subtitle: "Конфігуратор"
 	quest.5E116409DC7D30BB.title: "Логістика &5&lMekanism"
-	quest.5E180764FBEE666B.quest_desc: [
-		"Дуже унікальний і корисний блок із &6&lBumblezone&r, який рідко можна знайти у деяких структурах, найпростіше — це &5Переросла квітка&r! \\n\\nЦе складний блок, тож уважно слухайте. &5Квітка&r використовується для зачарування книг, вона має рівні, які потрібні для відкриття та використання чарів. \\n\\nЩоб отримати вищі рівні, потрібно «годувати» &5Квітку&r предметами або досвідом. Після цього можна покласти книгу чи зачаровану книгу й обрати чари для накладання."
-		"{image:atm:textures/questpics/bumblezone/bumble_flower.png width:175 height:200 align:center}"
-	]
-	quest.5E180764FBEE666B.title: "&5Кристалічна Квітка"
 	quest.5E1D4169C083ACEF.quest_desc: ["&cПлита займання&r створює вогонь перед собою, якщо подати сигнал редстоуну.\\n\\nЯкщо сигнал зникне — вогонь згасне."]
 	quest.5E1D4169C083ACEF.title: "&cПлита займання"
 	quest.5E228ACA1B13AD04.quest_desc: ["Now it shoots and smacks!"]
@@ -6408,7 +6133,6 @@
 	quest.5F72C0C82F3C0310.quest_subtitle: "Рівень: &c5"
 	quest.5F7F753FD72BFBBF.quest_desc: ["More Blocks added by &l&7Railcraft&r? I'm starting to doubt if it's even about Trains!"]
 	quest.5F7F753FD72BFBBF.title: "&l&7Railcraft&r Colored Blocks"
-	quest.5F834F8C607A8B77.quest_desc: ["Їх можна знайти у структурах у &6&lBumblezone&r або отримати в обмін у &5Бджолиної Матки&r! \\n\\nПоки ви носите це, утримуйте Пробіл, щоб трохи політати. \\n\\nАле, як і у &6Б&8д&6ж&8о&6л&8и&r, крильця замалі, щоб підняти твоє пухке тільце."]
 	quest.5F8363EC8F4499B6.quest_subtitle: "Створення сплавів"
 	quest.5F9B8ACCE0C8389E.quest_desc: ["In order to get more fun, little &4&lMahou Tsukai&r weapons, you'll need a &7Scroll of Strengthening&r. \\n\\nTo get one, place down a &7Spell Cloth&r, then do the Ritual of Strengthening on top of it and pick up the &7Cloth&r."]
 	quest.5F9B8ACCE0C8389E.title: "&7Scroll of Strengthening"
@@ -6433,11 +6157,6 @@
 	quest.600F66B13B29708B.quest_desc: ["Either with the flesh of &aPlayers&r or &dWerewolves&r, you can create an &aInfinite Food Source&r using the power of Garmonbozia!"]
 	quest.6012D6C3253895F0.quest_desc: ["&cMr Crayfish&r is a name synonymous with Modded &2&lMinecraft&r. \\n\\nHis most downloaded Mod is the Furniture Mod of course! \\n\\nTo get started you'll need a Workbench, which needs Energy to work."]
 	quest.6012D6C3253895F0.title: "&cMr Crayfish's Mods&c"
-	quest.6013C6B2E0B81D73.quest_desc: [
-		"Зовні &6&lСтіни Вулика&r та &6&lСтовпів&r ви знайдете те, що я називаю &6Дитсадками для бджіл&r.\\n\\nТут будуть &6Медові блоки&r та Розплідники! У них на певному етапі з'являються &6Б&8д&6ж&8і&6л&8к&6и&r.\\n\\nВи можете погодувати їх: пляшками &bцукрової води&r, &6меду&r або бджолиним хлібом. Є 4 стадії, і після четвертої з'явиться &6Б&8д&6ж&8і&6л&8к&6а&r. Іноді також можуть з'явитися &6медові слимаки&r!\\n\\nПорожній розплідник можна віднести до &5Бджолиної Матки&r, щоб наповнити його знову!\\n\\nЯкщо ви їх достатньо нагодуєте — отримаєте Захист Вулика. Якщо ж заберете їх — отримаєте Гнів Вулика.\\n"
-		"{image:atm:textures/questpics/bumblezone/bumble_daycare.png width:200 height:100 align:center}"
-	]
-	quest.6013C6B2E0B81D73.title: "&6Дитсадки"
 	quest.601C719C8FD513F0.quest_desc: ["3 &cNetherite Ingots&r, 3 Wireless Boosters, and a bunch of &2fancy &eGears&r we can get an Infinity Range Booster! \\n\\nThe most confusing parts are the Gears. We can't make the Ingots directly we need to mix Dusts together then Smelt the result to get the Ingots.\\n\\nThis doesn't work across Dimensions sorry!"]
 	quest.602A6CF9D5B66AD3.quest_desc: ["&5&lХімічний Кристалізатор&r насправді досить простий! Потрібно лише &cХімікат &fта &aЕнергія&r! \n\nІ так, він використовується не лише для &lОбробки Руди&r! Деякі процеси — так, але не всі. \n\nПросто киньте &7Чистий Рудний Суспензій&r у &5&lКристалізатор&r, і він перетворить її на &7Кристали Руди&r. \n\nТакож можна подавати &dАнтиматерію&r для створення &dЧасток антиматерії&r або &6Літій&r для отримання &6Літієвого Пилу&r!"]
 	quest.602A6CF9D5B66AD3.title: "&5&lХімічний кристалізатор"
@@ -6491,17 +6210,11 @@
 		""
 		"Automatically smokes items dropped by kills."
 	]
-	quest.612157986673F815.quest_desc: ["Погодуйте &6Б&8д&6ж&8о&6л&8и&r або &6Б&8д&6ж&8о&6л&8а&r чимось, окрім &dКвітів&r, 48 разів!"]
 	quest.6124C0E9E419694B.quest_desc: ["Upgrade &7Cloggrum&r Tools with &aForgotten Ingots&r and a Smithing Template. \\n\\nThese are the best Tools you can get, they come with Efficiency on them already just for &2&lUndergarden&r Blocks. \\n\\nAnd the Sword and Axe will deal more damage to all &2&lUndergarden&r Mobs but the &cRot Beast&r and &aForgotten Guardian&r!"]
 	quest.6124C0E9E419694B.title: "&aForgotten&r Tools"
 	quest.6134991F25B25B42.quest_desc: ["&lЗбирачі&r не лише дозволяють створювати &aнові предмети&r, а й підвищують вихід для деяких інших предметів."]
 	quest.6134991F25B25B42.quest_subtitle: "Більше, ніж просто верстак"
 	quest.6134991F25B25B42.title: "Збираємо разом"
-	quest.613AC4DF39E5621D.quest_desc: [
-		"Кластер Газебджіл — це скупчення десятків і десятків підвісних, відокремлених кімнат. \\n\\nЯ не зможу перелічити все, що там є, бо це займе цілий день! Але коротко: тут є кімнати з &6медом&r, листям, скарбами й навіть веселими пастками! \\n\\nБудьте обережні з цим, особливо з &6медом&r і картинами..."
-		"{image:atm:textures/questpics/bumblezone/bumble_cluster.png width:200 height:100 align:center}"
-	]
-	quest.613AC4DF39E5621D.title: "Кластер Газебджіл"
 	quest.6140EAA6E042EF7C.quest_desc: ["The &6&lSkyhook&r works both as a Tool and Weapon. \\n\\nYou can just smack Mobs with it as if it were a Sword or you can use it for moving around you base! \\n\\nWhen you get close to a &cWire&r (&6LV&r, &eMV&r, &5HV&r, Insulated, Hemp, &8Steel&r, &4Redstone&r) you can Hold Right Click to attach to them. Then, you can move around to slide down the &cWires&r! \\n\\nIf you want to use it on active &cWires&r, you'll need some Upgrades! Upgrades like: High Torque Motor, Insulated Grip, and Heavy Impact Hooks. \\n\\nIt can hold 2 Upgrades."]
 	quest.6140EAA6E042EF7C.quest_subtitle: "Booker catch!"
 	quest.6140EAA6E042EF7C.title: "&6&lEngineer's Skyhook"
@@ -6511,12 +6224,6 @@
 	quest.6144202A97C6CD1C.title: "Cable Anchor"
 	quest.614937A2F5823F3E.quest_subtitle: "Spawned using a Nether Brick Nest in the Nether"
 	quest.614937A2F5823F3E.title: "Magmatic Bee"
-	quest.61500C8F68509E5D.quest_desc: [
-		"Під час першого візиту до &d&lКвіткових Лук&r ви можете навіть не помітити цих малюків, що ховаються у траві. \\n\\nКореневики прикидаються трав'яними блоками з &dКвіткою&r на голові. \\n\\nЯкщо ви не вдягнені у Бджолині Обладунки, вони можуть стріляти у вас грудками землі, коли ви проходите повз. \\n\\nВи можете змінити &dКвітку&r на їхній голові, клацнувши по них іншою квіткою ПКМ!"
-		"{image:atm:textures/questpics/bumblezone/bumble_rootmin2.png width:100 height:150 align:center}"
-		"{image:atm:textures/questpics/bumblezone/bumble_rootmin1.png width:100 height:100 align:center}"
-	]
-	quest.61500C8F68509E5D.title: "Кореневик"
 	quest.615B9062FE8CCD36.quest_desc: ["Автоматично перемикає на інструмент, який найкраще підходить для блоку, на який ви дивитесь."]
 	quest.615C3E012B2DECD3.quest_desc: ["&eSpellbooks&r! Where else would you put &3Spells&r? \\n\\nYou can add &3Scrolls&r to a &eSpellbook&r by putting both into an Inscription Table. They have a certain amount they can hold but no longer having to worry about Rarity. \\n\\nWhen &3Scrolls&r are added to your &eSpellbook&r they won't be consumed but rather Mana will be consumed."]
 	quest.615C3E012B2DECD3.title: "&eSpellBooks&r!"
@@ -6526,9 +6233,6 @@
 	quest.616ED6C49C37EB91.title: "&b&lMacaw's Paths and Pavings"
 	quest.616F9B78B16B42A5.quest_desc: ["The recipe for the &6Tesla Coil&r might seem complicated, especially in a recipe tree, but we can break it down to be simpler!\\n\\nThe &7Aluminum Plates&r are very simple, just needing to use a Hammer on Ingots or the Metal Press Multiblock.\\n\\nThe &8Iron Mechanical Component&r is simple as well, just a few Iron Plates and a &6Copper Ingot&r.\\n\\n&eElectrum Coil Block&r will need a bunch of &eElectrum Ingots&r cut up into Wires. &eElectrum&r is an alloy of &eGold&r and Silver.\\n\\nThe &6Advanced Electronic Component&r is a whole array of using the Engineers Workbench and &9Blueprints&r. It's Duroplast Sheet requires a lot of refining and fermenting with Multiblock Machines!\\n\\nThe last item, the &cHV Accumulator&r needs some simple Items like &8Steel&r, &7Aluminum Plate&r, &cRedstone Acid&r, and &4Treated Wood&r. It also needs a more complicated Item called &8HOP Graphite Ingot&r."]
 	quest.616F9B78B16B42A5.title: "&6Tesla Coil"
-	quest.61768CFEDA041E4D.quest_desc: ["Потрапивши у &6&lBumblezone&r, можливо, вам захочеться повернутися у &2Зовнішній світ&r. Наприклад, якщо забули вимкнути плиту! \\n\\nЩоб вибратися з &6&lBumblezone&r, копайте вниз або вгору крізь &eБджолиний Віск&r, щоб потрапити у Порожнечу. \\n\\nЦя Порожнеча не вб'є вас, а телепортує назад туди, де ви були у &2Зовнішньому світі&r!"]
-	quest.61768CFEDA041E4D.quest_subtitle: "Випустіть мене звідси!"
-	quest.61768CFEDA041E4D.title: "Втеча"
 	quest.61847F47CCA225D9.quest_desc: ["Following the same pattern, these ones smelt at 140 Ticks or 7 Seconds.\\n\\nThey can be crafted with &6Copper&r or Iron Furnaces and can be used to craft a &eGold Furnace&r."]
 	quest.61847F47CCA225D9.title: "Silver Furnace"
 	quest.618F1434757C8E69.quest_desc: ["&lGenerator's Galore&r adds very simple Generators. The most basic ones act like Furnaces with &3Augment&r: Generator. They'll take Fuel and make it into Energy! \\n \\nYes you have to start with &6Copper Generator&r."]
@@ -6685,18 +6389,12 @@
 		"As an added bonus, it also provides its own small inventory used to hold &eupgrade cards&f, which can be accessed when looking at any upgradeable device's screen for easy replacement. However, it cannot rotate blocks attached to the ME network like a regular wrench, only dismantle them when sneaking."
 	]
 	quest.6431A384DDFBF439.title: "Network Tools"
-	quest.6434796EAAF2A4EC.quest_desc: ["Після виконання всіх цих квестів ви можете натиснути ПКМ на &5Матку&r, щоб отримати Есенцію Бджіл. \\n\\n&lЗ'їжте її!&r \\n\\nТепер ви можете робити тут майже все. Можна безпечно брати &6Мед&r з усіх &eВуликів&r, &6Сот&r та &6Медових Слимаків&r. Можна проходити Лабіринт Комірок без Гніву Вулика, заходити у &5Тронний Стовп&r без Втоми від копання, і ходити по Стародавньому Воску без жахливих ефектів. А коли ви заходите у &6Рідкий Мед&r чи Маточне Молоко — отримуєте чудові ефекти. \\n\\nНайкраще — це залишається навіть після смерті! Тепер ви готові до ендґейму!"]
 	quest.643FB1A3ED0EA9EC.quest_desc: ["Клапан — це серце твого резервуара. Саме сюди ти будеш закачувати або подавати рідини."]
 	quest.643FB1A3ED0EA9EC.quest_subtitle: "Куди надходить і звідки виходить рідина"
 	quest.643FB1A3ED0EA9EC.title: "Клапани"
 	quest.6451D5022BCB5E7E.quest_desc: ["Вічний стейк... ой, не той мод. &cНескінченна шинка&r — це нескінченне джерело їжі. З'їжте все м'ясо з кістки, і воно відновиться з часом. Можна покращити, щоб насичувала ще більше. \\n \\nДруга здібність &cНескінченної шинки&r — маринування у зіллях. Кожного разу, коли ви їсте з &cшинки&r, ви отримуєте ефект цього зілля. Якщо з'їсти все м'ясо — ефект зникне."]
 	quest.6451D5022BCB5E7E.quest_subtitle: "Знаходиться у Шахтах або Фортецях"
 	quest.6451D5022BCB5E7E.title: "&cНескінченна шинка"
-	quest.6474FE12450A4A7D.quest_desc: [
-		"The &5Throne Pillar&r looks similar to a &6&lHive Pillar&r but this one is well decorated with &5Crystals&r, Webs, and &6Honeycombs&r in eloquent designs. \\n\\nIn the middle of the &5Pillar&r is the Throne Room where you will meet..."
-		"{image:atm:textures/questpics/bumblezone/bumble_throne.png width:200 height:100 align:center}"
-	]
-	quest.6474FE12450A4A7D.title: "Тронний Стовп"
 	quest.647A87E800C703C3.quest_desc: [
 		"My favorite Biome by far! \\n\\nA giant Green Jungle with huge Gronglegrowth Trees. \\n\\nOn those Trees you can find &eGronglets&r!"
 		"{image:atm:textures/questpics/undergarden/undergarden_grongle.png width:200 height:100 align:center}"
@@ -6725,7 +6423,6 @@
 	quest.64EC182B81BD8B86.quest_desc: ["To progress, we'll need to create our first &5Dark Power Gem&r.\\n\\nTo do this, you'll need to collect at least 5 buckets worth of blood in your &aBlood Extractor&r. Once collected, make a hole with at least 5 blocks of space, and then fill it with the blood.\\n\\nOnce you've created your pool of blood, toss in a &9Dark Gem&r to infuse it."]
 	quest.64EC182B81BD8B86.title: "&dInfusing Gems with&r &cBlood"
 	quest.64EED65F80A91D9E.quest_subtitle: "Рівень: &b3"
-	quest.64FEF31955CB158D.quest_desc: ["Вдарте &dКвіти&r &eПилковими Кульками&r, щоб з'явилося ще 8 &dКвітів&r."]
 	quest.64FF7118E29931C0.quest_desc: ["Перш ніж перейти до багатьох &eпредметів&r, які можна отримати з &6жорен&r, поговоримо, як ними користуватися! \\n\\nСпочатку потрібна &dсила обертання&r — не хвилюйся, потрібно зовсім трохи. \\n\\nПотім кинь &eпредмет&r, який хочеш &6перемолоти&r, зверху у &6жорна&r. Після помелу просто клацни правою по &6жорнах&r, щоб забрати &eпредмети&r. \\n\\nЯкі &eпредмети&r можна отримати з &6жорен&r? Фарби майже з усіх квітів, можна дробити &7камінь&r у гравій чи інші кам'яні блоки у відповідний гравій. Навіть отримати пшеничне борошно з пшениці!"]
 	quest.64FF7118E29931C0.title: "&6Жорна"
 	quest.6501A410F1543C70.quest_desc: ["Містичне добриво працює як кісткове борошно, але краще. Воно миттєво вирощує будь-яку рослину до повної зрілості."]
@@ -6756,7 +6453,6 @@
 	quest.65A529C8238E89F1.title: "&9Lapis Lazuli Armor"
 	quest.65D89991A45BC042.quest_desc: ["Поставте Інтерфейс Майстрування на верстак і клацніть по ньому ПКМ — це відкриє кілька слотів для &bКарток змінних&r. \\n\\nЗа допомогою Логічного Програматора знайдіть &eRecipe&r у верхньому лівому куті та створіть рецепт для автомайстрування, потім збережіть його на &bКартку змінної&r. Якщо рецепт &c&lпотребує&r предметів, які треба змайструвати, створіть рецепт для кожного з них і покладіть усе у Інтерфейс Майстрування."]
 	quest.65D89991A45BC042.quest_subtitle: "&l&cА&l&6В&l&eТ&l&aО&l&bМ&l&dА&l&9Й&l&3С&l&0Т&l&4Р&l&2У&l&1В&l&5А&l&8Н&l&7Н&l&fЯ"
-	quest.65D993EB95726067.title: "Bee-ware of the Temple"
 	quest.65E2AF881709C896.quest_desc: ["One of the most important materials you'll be needing is &3Reinforced Stone&r, start by making 32 using Compressed Iron and some regular stone."]
 	quest.65E2AF881709C896.quest_subtitle: "You'll need a lot of this"
 	quest.65E2AF881709C896.title: "Reinforced Stone"
@@ -6874,7 +6570,6 @@
 	quest.67940C0774E73217.title: "&eItem Router"
 	quest.679E80EBB9A2AE7E.quest_desc: ["&bFluid Routers&r sort and filter &bFluids&r passing through. \\n\\nYou'll need to set configs within its UI to set the Filters and which Side. Once you do that, it will take all &bFluids&r coming in and send them to where they are set to go!"]
 	quest.679E80EBB9A2AE7E.title: "&bFluid Router"
-	quest.67A0F6661D658A52.quest_desc: ["Це можна знайти у будь-якому з 3 попередніх квестів, але завжди з'являється у Лабіринті Комірок. \\n\\nВоно вкаже шлях до найближчого &5Тронного Стовпа&r. Слідуйте за &5компасом&r!"]
 	quest.67A2347534269528.quest_desc: [
 		"&9Sploogies&r can rarely spawn but when they do they are destined to annoy you. \\n\\nThey will shoot spit at you (and make disgusting sucking noises) but if you hit them they will run away; similar to a baby Piglin. \\n\\nThey only drop Depthrock Pebbles on death."
 		"{image:atm:textures/questpics/undergarden/undergarden_sploogie.png width:125 height:100 align:center}"
@@ -6909,11 +6604,6 @@
 	quest.67E7A9A65B14C933.title: "&4Подрібнення &fта &dЗбагачення &fваших &7Згустків"
 	quest.67FB03BE6685AFE1.quest_desc: ["To start a war we need to first declare it! \\n\\nJust kidding, we just go straight to shooting! No diplomatic crap around here! \\n\\nTo start, shoot a Pillager with a &d&lRevolver&r. \\n\\nThis will start the spawning of new and harder Pillagers!"]
 	quest.67FB03BE6685AFE1.title: "Offense and Defense"
-	quest.680E960554CEE76B.quest_desc: [
-		"Ці прекрасні &5&lканьйони&r, оточені &6&lстінами вулика&r, наповнені... так, ви здогадалися! &5Кристалами&r! \\n\\nПідлога тут зроблена з &eрізьбленого воску&r, а навколо повно маленьких &5медових кристалів&r і величезних &5блискучих медових кристалів&r."
-		"{image:atm:textures/questpics/bumblezone/bumble_canyon.png width:200 height:100 align:center}"
-	]
-	quest.680E960554CEE76B.title: "&5&lКришталеві Каньйони"
 	quest.680ECE3D8DCDC515.quest_subtitle: "&f13 &cшкоди"
 	quest.681A3F31FB242555.quest_desc: ["&3Ethanol&r can be used to make Biodiesel."]
 	quest.681A3F31FB242555.title: "Ethanol"
@@ -7129,7 +6819,6 @@
 	quest.6BA2BC09E23B34A9.title: "&6Кузня &l&94 рівня"
 	quest.6BBC440BD0AD0E93.quest_desc: ["Some people like &9&lSilent Gear&r, while some like &7&lTinker's Construct&r. \\n\\nInstead of choosing between them, we've decided to take the best of both worlds by using &9&lSilent Gear&r and &c&lProductive Metalworks&r! \\n\\n&c&lProductive Metalworks&r will change how we obtain our &9&lSilent&r Items. Instead of using &9Blueprints&r, we'll now need &8Casts&r and a &c&lFoundry&r. \\n\\nTo start making the &c&lFoundry&r, start with &cFire Clay&r."]
 	quest.6BBC440BD0AD0E93.title: "&9&lSilent Gear&r and &c&lProductive Metalworks"
-	quest.6BC0904E03683190.quest_desc: ["Розведіть &6Б&8д&6ж&8о&6л&8и&r, щоб отримати 8 нових &6Б&8д&6ж&8о&6л&8и&r."]
 	quest.6BC3CF8937DEDE89.quest_desc: ["Combine an &cInfernal Forge&r with a &dVoid Core&r to make the &dVoid &cForge&r! \\n\\nIt is still a Pickaxe, with same Mining Tier and Speed. \\n\\nJust now we can Right Click with it, on the ground to summon &dVoid Runes&r in a fan shape, to hurt all Mobs with it. \\n\\nThey really don't focus much on the Pickaxe part do they?"]
 	quest.6BC3CF8937DEDE89.title: "&dVoid &cForge"
 	quest.6BC78AF7C9D93F11.quest_desc: ["Even Glazed versions!"]
@@ -7173,10 +6862,6 @@
 	quest.6C4B93FE64BD418D.title: "The Undergarden"
 	quest.6C57D64518FF22C0.quest_desc: ["The rest of the &5Enchantments&r come from this &8Tome&r. \\n\\n&5Unbreaking&r... I don't really know what else..."]
 	quest.6C57D64518FF22C0.title: "&8ETC. Tomes"
-	quest.6C5D61A704DC125A.quest_desc: [
-		"This ones a funny one; you can either find it, craft it, or trade for it.\\n\\nThen you can dye it whatever color you want and of course wear it on your Head!\\n\\nThe &6B&8e&6e&8s&r will then think that you are a Flower and will follow you.\\n\\nIt also makes you look like Daffy from \"Duck Amuck\"."
-		"{image:atm:textures/questpics/bumblezone/bumble_duckamuck.png width:100 height:100 align:center}"
-	]
 	quest.6C5F9D0D447EFB9C.quest_desc: ["What you think &l&2Vanilla&r was all we got? \\n\\n&6Усемодієві обладунки&r has more Armor Points and Armor Toughness, plus increased Protection against Magic and other buffs you can read about in &6&lAllthemodium&r Quest Page! \\n\\nBTW you will need &cNetherite&r to craft it."]
 	quest.6C5F9D0D447EFB9C.quest_subtitle: "24"
 	quest.6C5F9D0D447EFB9C.title: "&6Усемодієві обладунки"
@@ -7557,11 +7242,6 @@
 	quest.718DABA6C9E5982A.quest_desc: ["Grants the player Night Vision when worn."]
 	quest.718DABA6C9E5982A.quest_subtitle: "Max: 1"
 	quest.7198ED7E97A256A4.quest_desc: ["The first special crafted Divination Rod is the Abundant Material Rod! \\n\\nWhen you craft the Rod with an &eAlchemical Sulfur&r of an Item, the Rod will be attuned to that Item. \\n\\nYou can see the list for Abundant Materials in the Tags, it's too big for me to read off in Quests.  "]
-	quest.719D5CEB4217B734.quest_desc: [
-		"Це будинок у формі &6Б&8д&6ж&8о&6л&8и&6!&r \\n\\n&6Б&8д&6ж&8о&6л&8и&6н&8и&6й&r дім! \\n\\nТут можна знайти просту здобич: &6мед&r, а іноді й мешканця-&6б&8д&6ж&8о&6л&8у&6!&r\\n"
-		"{image:atm:textures/questpics/bumblezone/bumble_house.png width:200 height:100 align:center}"
-	]
-	quest.719D5CEB4217B734.title: "&6Б&8д&6ж&8о&6л&8и&6н&8и&6й&r Дім"
 	quest.71A1FD0772453B51.quest_desc: ["Набридло постійно натискати ПКМ? Від овець із ножицями до корів із відрами? 21 століття — час роботів! Або хоча б роутерів. \\n\\nЗ модулем-активатором він діятиме так, ніби це ви натискаєте ПКМ. \\n\\nМожна налаштувати, по чому натискати, чи атакувати чи використовувати моба/блок, чи натискати з Shift, і на якій відстані."]
 	quest.71AA40CB2948A8D7.quest_subtitle: "Blue Yonder + Soul Tree"
 	quest.71B1B53A03A16296.quest_desc: ["&bПересувні рідинні передавачі&r використовуються з &aпристроями&r, які мають &bрідинні резервуари&r. \\n\\nЩоб отримати доступ до &bрідинних резервуарів&r, потрібно два &bпересувних рідинних передавачі&r: один під'єднаний до &aпристрою&r, інший — до &bрідинних труб&r. \\n\\nМіж ними має бути 1-2 блоки простору для з'єднання. \\n\\nЯкщо все налаштовано, &bпересувний рідинний передавач&r, під'єднаний до &aпристрою&r, зупинить пристрій, щоб забрати або віддати &bрідини&r через другий &bпередавач&r у &bрідинний резервуар&r пристрою."]
@@ -7590,18 +7270,11 @@
 	]
 	quest.71E4FD61787DE299.title: "&6Усемодієвий Ковальський шаблон"
 	quest.71FDF8CD953E46FC.quest_desc: ["ХАХАХА, я налякав тебе креативним предметом у квестах?\\n\\nНе хвилюйся, тобі не знадобиться цей предмет для завершення розділу, я просто хотів налякати тебе\\n\\nЯ теж можу веселитися..."]
-	quest.7208CB011F6E2ACF.quest_desc: ["Можна знайти у структурах &l&6Bumblezone&r або отримати в обмін у &5Бджолиної Матки&r! \\n\\nЦі Чоботи бджоли-тесляра справді неймовірні: ви можете бігати по стінах або далі стрибати з Дощок, Листя та &6Медових Блоків&r. \\n\\nА ще, якщо затиснути Shift, чоботи копатимуть блок під вами."]
 	quest.722978AC0C1B2649.quest_desc: ["Простий спосіб автоматизувати нескінченну &9воду&r. \\n\\nПотрібно більше &9води&r? Зробіть ще одну!"]
 	quest.722978AC0C1B2649.quest_subtitle: "Може використовуватись як охолоджувач реактора"
 	quest.722978AC0C1B2649.title: "Нескінченна &9Вода&r"
-	quest.7231F6177EEF5BF0.quest_desc: [
-		"Купа яскравих труб, ідеальних для транспортування &6Б&8д&6ж&8і&6л&r або навіть тебе! \\n\\nВітряне повітря перенесе тебе будь-куди у Метро, навіть до кімнат, повних скарбів!"
-		"{image:atm:textures/questpics/bumblezone/bumble_subway.png width:200 height:100 align:center}"
-	]
-	quest.7231F6177EEF5BF0.title: "Метро"
 	quest.7242F591DA474B37.quest_desc: ["&bРідини &fта &bрідини&r не завжди найважливіші у &6&lCreate&r, але все одно ти з ними зіткнешся! \\n\\nПотрібно освоїти складний шлях &bлогістики рідин&r, щоб використовувати і переміщати їх. \\n\\nА для початку потрібна &cмідь&r!"]
 	quest.7242F591DA474B37.title: "&b&lЛогістика рідин"
-	quest.72489FB9D9A5A24B.quest_desc: ["Можна знайти у структурах &l&6Bumblezone&r або отримати в обмін у &5Бджолиної Матки&r! \\n\\nЦі Чоботи бджоли-тесляра справді неймовірні: ви можете бігати по стінах або далі стрибати з Дощок, Листя та &6Медових Блоків&r. \\n\\nА ще, якщо затиснути Shift, чоботи копатимуть блок під вами."]
 	quest.72537968598AB884.quest_desc: ["&6Інженерні окуляри — ідеальні для справжніх знавців. \\n\\nКоли вдягнеш — побачиш майже всю інформацію про блок чи &6механізм&r! \\n\\nСтресометри покажуть, скільки навантаження подається і скільки витримує. Спідометри — швидкість у системі. \\n\\n&dПарогенератори&r покажуть розмір, кількість &9води&r і температуру. \\n\\nІнші &6механізми&r, як &6застосовувачі&r чи &6механічні преси&r, покажуть, скільки навантаження використовується."]
 	quest.72537968598AB884.title: "&6Інженерні окуляри"
 	quest.725512C3707E9B46.quest_desc: [
@@ -7609,7 +7282,6 @@
 		""
 		"Once ready to go this will be almost all of the machines you'll need for basic production in MI."
 	]
-	quest.72569275EDE9FA23.quest_desc: ["Розведіть 6 &6Медових Слимаків&r разом із Цукром."]
 	quest.7270A37E31A70C91.quest_desc: ["&6&lHoly&r is for all the Medic/Support players. It's mostly meant for healing and helping. \\n\\n&6&lHoly's&r Focus Material is &6Divine Pearls&r which are crafted. You can make Runes with those or kill the &6&lPriest&r to get &6Holy Runes&r. \\n\\n&6Holy Scrolls&r are &fWhite&r with &6Gold&r texts."]
 	quest.7270A37E31A70C91.title: "&6&lHoly"
 	quest.7270FA5C48AF7280.quest_desc: ["&3Cursium Armor&r is an upgrade to Netherite Armor. Combine Netherite Gear, with a &3Cursium Ingot&r, and a &3Cursium Upgrade Template&r. You can Craft those don't worry! \\n\\nThe &3Cursium Helmet&r can be used with the Key: C to see Mobs through Blocks! Like the Spectral Eye. \\n\\nThe &3Cursium Chestplate&r works as a built in Totem of Undying. After you die you will be saved. It has a 6 minute Cooldown though... \\n\\nThe &3Cursium Leggings&r are working with propability... not sure how that works in &2&lMinecraft&r though! \\n\\nThe &3Cursium Boots&r allow you to get sent backwards in a leap with the Key: V. They also reduce Fall Damage but a lot (but not completely!)"]
@@ -7623,7 +7295,6 @@
 	quest.7279700A93E8630B.title: "&5Unobtainium&r"
 	quest.728BE1816DA23DC0.quest_desc: ["Дракон Енду — це бос, який охороняє Енд. \\n\\nПотрапивши у портал Енду, ви опинитесь на острові, де вона з'являється. \\n\\nУ неї 200 сердець, вона атакує фаєрболами та таранить гравців. \\n\\nЩоб її перемогти, потрібно знищити кристали Енду на стовпах, які її лікують! \\n\\nПісля перемоги випадає: Арканова есенція, Епічні пакунки з шейдерами, луска дракона з трьох модів і багато досвіду! \\n\\nПотім відкриється портал назад у Верхній світ, або можна знайти портал-вихід для дослідження зовнішніх островів. Також на порталі буде яйце дракона."]
 	quest.728BE1816DA23DC0.title: "Вбийте Дракона Енду"
-	quest.72917C96C322A922.title: "La Bee-da Loca"
 	quest.7297391D026EE9A6.quest_desc: ["Want something exciting and new to make Energy? What about using &dPotions&r for it! That's what the &dPotion Generator&r does, it will take your &dPotions&r and make Energy out of it depending on its strength and duration."]
 	quest.7297391D026EE9A6.title: "&dPotion Generator"
 	quest.72989212DD45DC10.quest_desc: ["Щоб знайти це яйце, потрібно розчистити &aПідозрілий пісок&r у Теплих руїнах океану.\\n\\nЯйце можна розмістити у світі, і воно повільно вилупиться у &dСніфлета&r. Зазвичай це займає близько 20 хвилин, але якщо поставити на мох — процес пришвидшиться до 10 хвилин.\\n\\nСніфлет з часом виросте у дорослого &dСніфера&r, який зможе знаходити предмети, як-от &2Насіння факелквітки&r чи &2Паростки глечика&r, коли блукатиме по відповідних блоках.\\n\\nДвох дорослих сніферів можна розводити за допомогою факелквіток."]
@@ -7735,11 +7406,6 @@
 		"It can lure the Ashy Mining Bee, Chocolate Mining Bee, and the Leafcutter Bee."
 	]
 	quest.73C70B15582958A5.quest_subtitle: "Any Overworld Biome"
-	quest.73C7F57B90731010.quest_desc: [
-		"Чудово спроєктована структура Фонтану з потоками &6Меду&r та &bЦукрової води&r."
-		"{image:atm:textures/questpics/bumblezone/bumble_fountain.png width:200 height:100 align:center}"
-	]
-	quest.73C7F57B90731010.title: "&6Медовий&r Фонтан"
 	quest.73D60868024FF907.quest_desc: ["Fluid MK2! \\n\\nБудь-яке джерело рідини поруч можна використовувати з цим модулем, не лише сусіднє."]
 	quest.73D6B980D35082A0.quest_desc: ["This one takes awhile to explain so have patience. \\n\\nFirst, find an &aEvoker Fort&r. \\nNext, find a Research Book hidden in it. Then, have a Trader who's hostage in the &aFort&r translate it. (Like our hostage Quest Translators!) \\nOnce, it's translated bring it to a &6&lPriest&r in a &6Village&r to trade it for the &eSpell Book&r! \\n\\nIt gives a boost to &6Holy Spells&r and don't worry the hostage Traders are very very rare, keep looking!"]
 	quest.73D6B980D35082A0.title: "&6Villager Bible"
@@ -7819,7 +7485,6 @@
 	quest.74B352457BF1541B.quest_desc: ["Якщо ти, як і я, або будь-яка розсудлива людина, ненавидиш порошковий сніг — &l&3Artifacts&r дає нам інструмент для боротьби з ним! Снігоступи! \\n\\nСнігоступи дозволяють безпечно ходити по порошковому снігу, як і шкіряні чоботи. А ще ти отримаєш прискорення, коли ходиш по будь-якому снігу!"]
 	quest.74B352457BF1541B.quest_subtitle: "Ноги"
 	quest.74CD3FC35F245DF2.quest_subtitle: "Blue Yonder + Flickering Sun"
-	quest.74D4E51A6381DB24.title: "Шаблон стяга: Очі"
 	quest.74FC0DDDB91DB172.quest_desc: ["To make life that much easier, AE2 provides a whole suite of devices for the manipulation of ME data, i.e. moving stored items around the world.\\n\\nThe &bME Interface&f is one of these devices. As an input device, the Interface allows any item/fluid/etc to be piped externally through it, which is then automatically stored in the ME Network that the interface is connected to.\\n\\nAs an output device, the Interface can be configured to keep a certain available amount of a stored item in stock, from the ME network to its own internal inventory. This allows items to then be received by some external source like another player or some pipe."]
 	quest.74FC0DDDB91DB172.quest_subtitle: "OI, OI, OI!"
 	quest.74FC0DDDB91DB172.title: "The IO"
@@ -7854,12 +7519,6 @@
 	quest.757B14D08A9A03C4.title: "Configurations"
 	quest.7580037DB8ADEB3C.quest_desc: ["Мяу-мяу, я — корова..."]
 	quest.7580037DB8ADEB3C.quest_subtitle: "Рівень: &a2"
-	quest.75ACC8CF5873F92D.quest_desc: [
-		"The White Luminescent Ancient Wax, White and '&7Light Grey&r' Flowers tell us this is the White Sempiternal Sanctum. \\n\\nThe whole place looks Vanilla and &6Honey&r flavored, making me hungry. \\n\\nFollow the rooms to find the White Essence. \\n\\nYou'll have to fight off 6 Cosmic Crystal Entities. All have 60 Hearts and only take 1 Damage from a hit from any weapon."
-		"{image:atm:textures/questpics/bumblezone/bumble_white1.png width:200 height:100 align:center}"
-		"{image:atm:textures/questpics/bumblezone/bumble_white2.png width:200 height:100 align:center}"
-	]
-	quest.75ACC8CF5873F92D.title: "&fБілий Вічний Санктум&r"
 	quest.75AD0CEBC1335915.quest_desc: ["The &dReactor Controller&r is the heart of the reactor. When a reactor is formed, you can right-click the terminal to open up the reactor interface.\\n\\nDepending on if it is a &9Passively Cooled&r or an &eActively Cooled&r reactor, the interface will change. Passively Cooled reactors are used to produce power directly by burning fuel. Actively Cooled Reactors use the heat created to vaporize the coolant, which is then sent into a Turbine to create power.\\n\\nIn the interface of a passive reactor, you can see and toggle the status and waste ejection. You'll also see the temps, how much FE/t the reactor is producing, and how much fuel the reactor is burning per tick."]
 	quest.75AD0CEBC1335915.quest_subtitle: "The Heart of the Reactor"
 	quest.75B14A09FE39EDDA.quest_desc: ["Любиш, коли твої &aпристрої&r рухаються лише по прямій? Тоді &aпортальний візок&r — саме для тебе! \\n\\nРозмісти &aпортальні вали&r у лінію, куди має їхати &aпристрій&r, і подай &dсилу обертання&r. \\n\\nПотім постав &aпортальний візок&r зверху на &aшасі &fта &aвал&r — і він поїде разом із ними. \\n\\nМожна &aсклеїти&r блоки та &6механізми&r зверху на &aпортальний візок&r, щоб вони теж рухалися! \\n\\n&aПортальні вали&r можна зупинити, подавши &4редстоун&r. До речі, помітив, що вони схожі на ті стовпи у перукарнях?"]
@@ -7952,7 +7611,6 @@
 	quest.770C0975CA61CE46.quest_desc: ["Glacite can be found deep underground in the Permafrost Forests. \\n\\nIt can be used to craft Armor and Tools which help against Freezing damage!"]
 	quest.77145113CD5B26FB.quest_desc: ["Source Berries produce more Source than other sources. \\n\\nThis will also convert grass or dirt into Mycelium in a 3x3 area around it. It will also grow mushrooms around it if the space is empty."]
 	quest.77145113CD5B26FB.quest_subtitle: "Generates Source from Nearby Food"
-	quest.772C65FC32AECD6B.title: "Шаблон стяга: Спокій"
 	quest.77382D4114E901CB.quest_desc: ["&bКрутень зі шлангом&r використовується для забору і розміщення повних джерел &bрідини&r, і не лише &9води&r. \\n\\nСпочатку налаштуй, наскільки глибоко або високо опускається &bшланг&r, використовуючи &8вал&r з одного боку. Це можна зробити &6шестернею&f, &8валом&r або &dручною корбою&r — останнє найпростіше. \\n\\nЗ іншого боку &bкрутня&r можна під'єднати &bрідинні труби&r. За допомогою &bмеханічних помп&r можна вибирати, чи &bкрутень&r забиратиме джерела &bрідини&r, чи розміщуватиме їх. \\n\\n&bКрутень&r має інвентар лише на 1,5 відра або 1500 мБ, але &bрідини&r можна перекачати у інші інвентарі чи &bрезервуари&r! \\n\\nЯкщо джерело &9води&r нескінченне, &bкрутень&r не забиратиме блоки-джерела, а просто братиме &bрідину&r. \\n\\nЦе працює і з &cлавою&r, але вона не нескінченна. Тож, можливо, варто навідатися у &c&lНезер&r — там її майже нескінченно!"]
 	quest.77382D4114E901CB.title: "&bКрутень зі шлангом"
 	quest.7741905EA8380B25.quest_desc: ["&aОрнаменти обладунків&r — це предмети, які дозволяють додавати орнаменти до ваших обладунків! Це можна зробити на ковальському столі.\\n\\nХоча для них є рецепт, більшість оздоб — рідкісна знахідка у скринях або під час археологічних розкопок. Знайшли одну — можете розмножити шаблон за допомогою рецепту!"]
@@ -8014,12 +7672,9 @@
 	quest.78202A1CF5D86B94.quest_desc: ["&9Портативний акумулятор&r Powah.\\n\\nЙого також можна використовувати для збільшення загальної ємності зберігання енергії у вашій бездротовій &7Мережі Енду&r."]
 	quest.782298EB906701A4.quest_desc: ["You will be needing synthetic oil to make rubber sheets, first you need raw synthetic oil. This can be attained by mixing coke dust and water in a mixer."]
 	quest.78311531069807DE.quest_desc: ["In Applied Energistics 2, every ME network has a certain number of &echannels&f available, which simply means how many networked devices can fit on the whole network.\\n\\nAs a rule of thumb, any device that more or less handles ME data directly (items stored within the network) and carries out some form of I/O will take up a channel. Usually components that are only concerned with the internal power storage of the network, like &eEnergy Cells&f and &eInscribers&f, do &onot&r take up channels.\\n\\nNetworks without an &bME Controller&f are known as 'ad-hoc' networks and only support a maximum of 8 channels."]
-	quest.7834734E79E41A3A.quest_desc: ["Будь ласка, подумайте, чи варто грати з модом &l&6Bumblezone&r, якщо у вас є такі фобії: \\n\\nМелісофобія, апіфобія, ентомофобія, арахнофобія, трипофобія, акрофобія, клаустрофобія та кристаллофобія. \\n\\nЯкщо у вас трипофобія, ви можете скористатися ресурс-паком від &l&6Bumblezone&r! Якщо щось інше — співчуваємо."]
-	quest.7834734E79E41A3A.quest_subtitle: "Бережіться бджіл!"
 	quest.784D6D11C4F41215.quest_subtitle: "&f6.5 &cшкоди"
 	quest.785951190FFDAA21.quest_desc: ["Збільшує розмір стосу в ранці на 4."]
 	quest.785951190FFDAA21.title: "&eПокращення «Стос» II"
-	quest.786073B57C901DB7.title: "Шаблон стяга: Плюси"
 	quest.78656C89EEE80DB5.quest_desc: ["&eЛатунні тунелі&r працюють як &eандезитові тунелі&r, але мають набагато більше налаштувань! \\n\\nТепер є фільтри! Вони окремо для кожної сторони: якщо фільтрувати вхід, тільки цей &eпредмет&r зможе пройти через &eтунель&r. Якщо фільтрувати виходи — тільки ці &eпредмети&r вийдуть з відповідної сторони. \\n\\nТепер можна з'єднувати &eлатунні тунелі&r разом. Це дозволяє приймати однакові входи, але розподіляти їх по різних &eстрічках&r! \\n\\nУ верхній частині &eтунелю&r є опція зміни режиму розподілу. Детально не пояснюватиму — місця мало, коротко: \\n\\nSplit: ділить стек предметів порівну між усіма &eстрічками&r. Forced Split: гарантує, що кожна &eстрічка&r отримає рівну кількість, тоді як звичайний Split може пропускати. Round Robin: по черзі між кожною &eстрічкою&r. Forced Round Robin: не пропускає предмети, чекає, поки всі отримають. Prefer Nearest: надсилає до найближчого виходу. Randomize: надсилає предмети випадково. Synchronize Inputs: виводить лише тоді, коли у кожному &eлатунному тунелі&r є предмет для входу."]
 	quest.78656C89EEE80DB5.title: "&eЛатунний тунель"
 	quest.7878F190BC8ADC82.quest_desc: ["The best of the best. From Diamonds, to the Nether Star, to Allthemodium. This Rod finds only the best Items!"]
@@ -8051,7 +7706,6 @@
 	quest.789AF6D0A6321945.title: "&dПодушка-пердушка&r"
 	quest.78AA7BFABBFB9973.quest_desc: ["&2&lNature's&r &eSpell Book&r. \\n\\nIt has 10 &3Spells&r and gives a boost to &2Nature Spells&r! \\n\\nYou need a Rotten Spell Book to craft it though..."]
 	quest.78AA7BFABBFB9973.title: "&2Druidic Tome"
-	quest.78B7FC6A868F5C4D.quest_desc: ["Їх можна знайти у структурах у &6&lBumblezone&r або отримати в обмін у &5Бджолиної Матки&r! \\n\\nПоки ви носите це, утримуйте Пробіл, щоб трохи політати. \\n\\nАле, як і у &6Б&8д&6ж&8о&6л&8и&r, крильця замалі, щоб підняти твоє пухке тільце."]
 	quest.78BB476DE42D7956.quest_desc: [
 		"FINALLY."
 		""
@@ -8070,7 +7724,6 @@
 	quest.78DA970F97002975.title: "Storing &bFluids"
 	quest.78DD2A3DFF6D1613.quest_desc: ["З 2 &2Біо-Палива&r можна зробити 1 &aСубстрат&r у &2&lP.R.C.&r \\n\\nЩоправда, ще потрібні &9Вода&r та водень у &2&lP.R.C.&r, але тоді отримаємо і &aСубстрат&r, і &dХімічний етилен&r. \\n\\nЩоб зробити ПВЩ таблетки, потрібен &aСубстрат&r і перетворити &dХімічний етилен&r на &dРідкий етилен&r. Для цього можна використати &c&lРоторний &bКонденсатор&r! \\n\\nТепер киньте і &dРідкий етилен &fі &aСубстрати&r у &2&lP.R.C.&r — отримаєте ПВЩ таблетки! \\n\\nЗ 4 гранул можна зробити ПВЩ стержень, а якщо &dЗбагачити&r 3 — отримати ПВЩ лист."]
 	quest.78DD2A3DFF6D1613.title: "Використовуємо все, щоб зробити ПВЩ з &2Біо-Палива&r"
-	quest.78E40BDB0E54B638.quest_desc: ["Можна знайти у структурах &6&lBumblezone&r або отримати в обмін у &5Бджолиної Матки&r! \\n\\nДратує, коли застрягаєш у &6Медових Блоках&r? Або коли &eПилок&r сповільнює? Не біда, адже Наголінники медоносної &6Б&8д&6ж&8о&6л&8и&r допоможуть легше рухатися крізь ці блоки. Чим більше бджолиних обладунків — тим легше подорож! \\n\\nТакож можна проходити крізь &eПилок&r із затиснутим Shift, щоб збирати його! "]
 	quest.78E51D22C16C4686.quest_desc: ["Контролер сховищ також може підключатися до інших сховищ бездротово — це можливо за допомогою інструменту сховищ: просто клацніть правою кнопкою по контролеру для прив'язки, а потім по сховищах для з'єднання.\\n\\nДальність бездротового підключення така ж, як і звичайного — 14 блоків."]
 	quest.78E66F1DE42C747A.quest_desc: ["&9Echo Shards&r can be pretty annoying to farm, plus we'll need a lot of them! So why not have an easier way of Farming them. \\n\\nWith &d&lInfusion&r we can make 1 &9Echo Shard&r into 4! \\n\\nWe'll need &a70 Eterna&r, &c50% Quanta&r, and &550% Arcana&r. \\n\\nTo get that, we can use 12 &4Glowing Hellshelves&r and 2 &9Deepshelves&r, that aren't &9Dormant&r!"]
 	quest.78E66F1DE42C747A.title: "Infinite &9Echo Shards&r?"
@@ -8154,9 +7807,6 @@
 		"{image:atm:textures/questpics/undergarden/undergarden_gloomper.png width:100 height:100 align:center}"
 	]
 	quest.79C652E3FCB88550.title: "&5Gloomper&r"
-	quest.79C9875A1A494762.quest_desc: ["Якщо не хочете використовувати &9Зіпсовані душі&r для вирощування едельвуду, можна покластися на удачу! \\n\\nМандрівний крамар іноді продає паростки едельвуду, які можна посадити для вирощування дерева. \\n\\nКрамар дуже випадковий, спробуйте використати килими торговця, щоб знати, де він з'явиться!"]
-	quest.79C9875A1A494762.quest_subtitle: "Від Мандрівного"
-	quest.79C9875A1A494762.title: "Купівля едельвуду"
 	quest.79D2617E01481281.quest_desc: ["To get started with AE2, you will need to mine an important resource for the mod known as &bCertus Quartz&f. You will find Certus Quartz Crystals in Meteroites that you can mine for Certus Quartz &eDust&f and &eCrystals&f."]
 	quest.79D2617E01481281.title: "Certus Quartz"
 	quest.79D3055DE0EEA6B0.quest_desc: ["&d&lArs Elemental&r &cFire Armor&r!"]
@@ -8166,11 +7816,6 @@
 	quest.79D6A251FE3761B3.quest_subtitle: "Lures in a Slimy Bee in a Swamp Biome"
 	quest.79E30114ED8870EE.quest_subtitle: "&f7 &cшкоди"
 	quest.79EF24E396779B9F.quest_subtitle: "Рівень: &f2"
-	quest.79FF12D7A4C8E821.quest_desc: [
-		"Серед 7 &b&lЦукрових морів&r плаває небезпечний &bПіратський корабель&r під проводом грізного Капітана. \\nНа нижній палубі знаходяться Навігатори. \\nПоруч із зброєю в вантажному відсіку чергує Квартирмейстер. \\n\\nПо всьому &bКораблю&r ти знайдеш здобич із численних піратських пригод!"
-		"{image:atm:textures/questpics/bumblezone/bumble_pirates.png width:200 height:100 align:center}"
-	]
-	quest.79FF12D7A4C8E821.title: "&bПіратський Корабель"
 	quest.7A066DD274F970C2.quest_subtitle: "2/5"
 	quest.7A066DD274F970C2.title: "Right &6&lATM Star&r part"
 	quest.7A103577EAE7B3F1.quest_desc: ["Це есенція 5 рівня — Пробуджена, створюється шляхом поєднання 4 Пилу знань, 10 кожної елементальної есенції та 1 Супремієвого блоку на Пробуджувальному вівтарі."]
@@ -8217,9 +7862,6 @@
 	]
 	quest.7AD9DF3FFCB03495.quest_subtitle: "Рівень: &a2"
 	quest.7ADE214373DE135F.quest_subtitle: "Рівень: &63"
-	quest.7ADE27F9398D97F1.quest_desc: ["This ones not any different, why are you checking it?"]
-	quest.7ADE27F9398D97F1.quest_subtitle: "10"
-	quest.7ADE27F9398D97F1.title: "Bee Armor 2"
 	quest.7AE3C8134F5ED726.quest_desc: ["Збільшує розмір стосу в ранці на 16."]
 	quest.7AE3C8134F5ED726.title: "&dПокращення «Стос» IV"
 	quest.7AE502EDB73BD57A.quest_desc: ["&4&lДробарка&r робить саме те, що й очікується! Як і всі &4Дробарки&r інших модів... \n\nМожна отримати пил з злитків, &7Камінь&r з &7Каменю&r, а &2Біопаливо&r з &2Рослин&r! \n\nПил знадобиться для багатьох рецептів, особливо для створення &8Покращень&r!"]
@@ -8338,7 +7980,6 @@
 	quest.7C758209D06ED0E3.title: "&4Glowing Hellshelf"
 	quest.7C79BCE482A06199.quest_desc: ["&b&lIce&r is all about Winter time Spells. Using &bIce&r and &bSnow&r to chill and harm enemies. \\n\\n&b&lIce's&r Focus Material is the &bFrozen Bone&r which are drops from &bStrays&r. You can use those to craft the &bIce Rune&r or kill the &b&lCryomancer&r to get it. \\n\\nIts &bScrolls&r are &bLight Blue&r with a &9Darker Blue&r text."]
 	quest.7C79BCE482A06199.title: "&b&lIce"
-	quest.7C7C0D3D7FCB0297.quest_desc: ["Можна знайти у структурах &6&lBumblezone&r або отримати в обмін у &5Бджолиної Матки&r! \\n\\n&6Б&8д&6ж&8о&6л&8и&r мають дуже цікаві способи знаходити й спілкуватися одне з одним. Не знаю, як саме, але, мабуть, їхні Антени приймають і передають радіосигнали. \\n\\nЯкщо носити Бджолиний шолом без жала, затисніть Shift, щоб підсвітити всіх &6Б&8д&6ж&8і&6л&r навколо. \\n\\nТакож під час носіння отруєння та нудота минають швидше."]
 	quest.7C848C7011726470.quest_desc: ["The &cEye of Monstrous&r will take you to the &cSoul BlackSmith&r to fight the &c&lNetherite Monstrousity&r."]
 	quest.7C848C7011726470.title: "&cEye of Monstrous&r"
 	quest.7C8CDD259495A31A.quest_desc: ["&eАндезитові тунелі&r на базовому рівні накривають &eстрічки&r. Це не дає &eпредметам&r підбиратися, а мобам — виходити. \\n\\nЯкщо розмістити ще одну &eстрічку&r перпендикулярно до тієї, на якій стоїть &eтунель&r, тунель відфільтрує 1 &eпредмет&r зі стека на перпендикулярну &eстрічку&r, залишаючи решту на першій. \\n\\nЯкщо предмет лише один — він пройде через &eтунель&r як звичайно."]
@@ -8563,7 +8204,6 @@
 	reward_table.5832C9BCFDB476AF.title: "Ars Nouveau: Rewards"
 	reward_table.5A138D1EDF8AA0C1.title: "PNC: Plastic Tier"
 	reward_table.5AF0FD7302DEC2B1.title: "MA: Tier 1 Seed Bag"
-	reward_table.611A165B35847A5A.title: "Bumblezone: Rewards"
 	reward_table.617F6D802ED0FD00.title: "Reward: Epic"
 	reward_table.636C0F2A58AD8FC1.title: "MA: Basic Rewards"
 	reward_table.63E11953DD289422.title: "Mekanism: Rewards"
@@ -8587,7 +8227,6 @@
 	task.025A45B704969EAE.title: "Wye Tracks"
 	task.02B26D0D73E5E361.title: "Belts"
 	task.0303CDB18BBD9575.title: "AllRightsReserved"
-	task.030FFC7C0532E7B2.title: "Вбийте 3 Медових Слимаків"
 	task.036759CF4EEFFC7D.title: "AllRightsReserved"
 	task.03982D782B426ABB.title: "AllRightsReserved"
 	task.03ACF4486D706DEE.title: "Вібранієві обладунки"
@@ -8614,7 +8253,6 @@
 	task.0AFA64F1025569A2.title: "Незеритове спорядження"
 	task.0B54EDC9E21F2E77.title: "Logistics Frames"
 	task.0B62C759781950A1.title: "IE Railgun Ammo"
-	task.0B79080463C860ED.title: "Килими мандрівного крамаря"
 	task.0B7F934439806558.title: "AllRightsReserved"
 	task.0BAEC53DD32C9870.title: "Productive Trees Logs"
 	task.0BD1BA7949BB5855.title: "Механічний поршень"
@@ -8623,7 +8261,6 @@
 	task.0CA0B32D52395A39.title: "Дошки"
 	task.0CD67A3D64E9B49B.title: "Decor Wires"
 	task.0CDFF60D581118E3.title: "Neon Cuckoo Bee"
-	task.0D5203048B6E068C.title: "Килимки проти крамарів"
 	task.0D7C60D7BFBD8CF0.title: "AllRightsReserved"
 	task.0E6876A34D1975EB.title: "AllRightsReserved"
 	task.0E7E336483AFA69C.title: "Вібранієві магічні обладунки"
@@ -8641,7 +8278,6 @@
 	task.11741300813AF742.title: "AllRightsReserved"
 	task.11931CBFE67ADBBB.title: "AllRightsReserved"
 	task.11EF7663818B6CC6.title: "Кошики"
-	task.1256A95F7D5C782F.title: "Блоки Сот Productive Bees"
 	task.12A2CE1C3AE8A033.title: "Blue Banded Bee"
 	task.13266875BDB5077D.title: "AllRightsReserved"
 	task.14DEFFB80CC96BC1.title: "ME Dense Covered Cables"
@@ -8666,7 +8302,6 @@
 	task.1809F1F9A3043683.title: "Вбийте 1 Дракона Енду"
 	task.181135E3A83C5B9E.title: "Zinc Comb"
 	task.1869893A4F8E9E9C.title: "Молоти для руди"
-	task.1884D3DA3CCC1439.title: "AllRightsReserved"
 	task.18DA9065596F9097.title: "Моддові залізні кайла"
 	task.194776374F591632.title: "Поштова скринька"
 	task.194C02E800F974D6.title: "Вібранієві арканічні обладунки"
@@ -8783,9 +8418,7 @@
 	task.36E85C17C558F436.title: "Torchmaster"
 	task.37641D5607F6D00A.title: "8x Generators"
 	task.376652638B9221C9.title: "AllRightsReserved"
-	task.37C196344D9FD2C3.title: "Вбийте 1 Джмеля"
 	task.382933BEE2BCBD64.title: "Tunnel Bore Heads"
-	task.386645685E595D4D.title: "УВАГА: ФОБІЇ"
 	task.388545A0E3B4930D.title: "AllRightsReserved"
 	task.389B5B0F35B89FC8.title: "Chipped Concrete"
 	task.38B6F45109CB033A.title: "AllRightsReserved"
@@ -8873,7 +8506,6 @@
 	task.4DA6445DB5F3B85E.title: "Lumium Comb"
 	task.4DFDEAD81868CEF4.title: "Chocolate Mining Bee"
 	task.4E28970476CABACD.title: "Chipped Lights"
-	task.4E6F5A4B1FE8CB23.title: "Вбийте 5 Кореневики"
 	task.4EEF358CAC170CC4.title: "Ксіхорієві самоцвіти"
 	task.4EF5B261BAD2AC7D.title: "Diamond Comb"
 	task.4F13A02FB0055A62.title: "Створення команди"
@@ -8933,7 +8565,6 @@
 	task.5E4B74F97BDED243.title: "AllRightsReserved"
 	task.5E90B977ACB0C900.title: "AllRightsReserved"
 	task.5F45BABFD89DE0EC.title: "AllRightsReserved"
-	task.5F9F725E2AD5FD3C.title: "AllRightsReserved"
 	task.5FB27C61053F7FB5.title: "Ars Nouveau Lights"
 	task.6038387EA35404CD.title: "Майстрування на паличці"
 	task.603A16080675C348.title: "AllRightsReserved"
@@ -8951,7 +8582,6 @@
 	task.63EB4BCA531A9F2A.title: "Дослідницькі незеритові кайла (моди)"
 	task.64248C6FBC867D56.title: "Nomad Bee"
 	task.644EBD9EBC93EB3C.title: "AllRightsReserved"
-	task.646B54EB48AFB6A4.title: "Вбийте 10 Варіантів Бджіл"
 	task.64EAD3DE84E94F02.title: "ME Covered Cables"
 	task.64FADC78A8AD3FE4.title: "Насіння"
 	task.6514595CBD4DE6C6.title: "Відвідайте Потойбіччя"

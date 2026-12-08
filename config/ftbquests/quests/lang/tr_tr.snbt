@@ -294,8 +294,6 @@
 	quest.1348995F64A94396.quest_subtitle: "Daha fazla VRAM indir"
 	quest.13517D17E6BF015F.quest_desc: ["&bElmas Zırh&r ve birkaç &aInferium Eşyası&r ile &aInferium Zırhı&r yapabiliriz! \\n\\nAyrıca Tamirci Masası ile geliştirilebilirler!"]
 	quest.13517D17E6BF015F.title: "&aInferium Zırh"
-	quest.1366B946928C873B.quest_desc: ["Daha fazlasını öğrenmek için &6&lBumblezone&r Görev Sayfasına göz at!"]
-	quest.1366B946928C873B.title: "Arı Zırhı 1"
 	quest.13AFCD3B6F62B986.quest_desc: ["Buz ve Kar tarifleri sunar!"]
 	quest.13AFCD3B6F62B986.title: "Buz Yükseltmesi"
 	quest.13BB75A7E1973488.quest_desc: ["Lunar Monstrosity, Eternal Starlight'a eklenen ilk Patron'dur. \\n\\nBu Cursed Garden'ın ortasında yaşıyor, onu bulma ve onunla savaşma konusunda iyi şanslar!"]
@@ -528,8 +526,6 @@
 	quest.2188C52C1F384DE4.title: "&c&lFilozof'un Yakıtı"
 	quest.219932CB19258C16.quest_desc: ["Depolama bileşeninin üçüncü kademesi, &e16384&f bayt depolama alanı sağlar."]
 	quest.219932CB19258C16.title: "16k Depolama Bileşeni"
-	quest.219AA017149C36E2.quest_desc: ["Trapped Trader Carpet'lar, yakınında beliren Seyyar Tüccarları anında öldürecektir!\\n\\nBunlar tüm paketteki en iyi eşyalar olabilir."]
-	quest.219AA017149C36E2.quest_subtitle: "Artık Sinir Bozucu Tüccarlar Yok!"
 	quest.21AB14A8553896E9.quest_desc: ["Millet, sanırım beni doğru anlamadınız, &e&lProductive Bees&r dedim! Bi' dakika başka bir mod daha var! \\n\\nBu, &e&lProductive Bees&r ile ilgili çünkü Ağaçları çoğaltmak için onlara ihtiyacın olacak. \\n\\nHayır, Ağaçlar çoğalmak için Buğday kullanmazlar, Arıları kullanırlar. \\n\\n&oAğaçlar ve Arılar&r."]
 	quest.21B96130EA516B82.quest_desc: ["\"Ben Basınçlı Demir Adamım!\" \\n\\nBasınçlı Hava ile kullanılabilir ve yükseltilebilir!"]
 	quest.21B96130EA516B82.title: "&8Pneumatic Zırhı"
@@ -1793,8 +1789,6 @@
 	quest.7A579E233C69871F.quest_desc: ["&b&lHostile Neural Networks&r tamamen Yaratıkların ganimetlerini toplamak için simüle etmekle ilgili bir mod! \\n\\nBaşka bir şey yok."]
 	quest.7A9AE63998BB41FF.quest_desc: ["Canavar Çağırıcının ne zaman ortaya çıkaracağını belirlemek için en yüksek ve en düşük ortaya çıkma gecikmesi arasında rastgele bir sayı seçer. En Düşük 20 gibi düşük bir sayıdan 32,767 gibi yüksek bir sayıya kadar çıkabilir. Her bir şeker parçası en düşük gecikmeyi 10 yukarı veya aşağı kaydırır."]
 	quest.7A9AE63998BB41FF.title: "En Düşük Doğma Gecikmesi"
-	quest.7ADE27F9398D97F1.quest_desc: ["Bu da pek farklı değil, neden kontrol ediyorsun?"]
-	quest.7ADE27F9398D97F1.title: "Arı Zırhı 2"
 	quest.7AE3C8134F5ED726.quest_desc: ["Sırt Çantasındaki istif boyutunu 16 artırır."]
 	quest.7AE3C8134F5ED726.title: "&d\\İstif Yükseltmesi Kademe 4"
 	quest.7B1818D2C5C2BB18.quest_desc: ["Soulstrider's Pickaxe, cevher parçalarını “vein-mine” gibi kırmak kullanılabilir."]
@@ -1898,7 +1892,6 @@
 	task.0AFA64F1025569A2.title: "Netherit Ekipman"
 	task.0BAEC53DD32C9870.title: "Productive Trees Kütükleri"
 	task.0BFAF56214875C90.title: "Allthemodium Büyücü Zırhı"
-	task.0D5203048B6E068C.title: "Trapped Trader Carpet'lar"
 	task.0E7E336483AFA69C.title: "Vibranium Büyücü Zırhı"
 	task.0EA4B08DAAFA4287.title: "5 Enderman Öldür"
 	task.0EBE231AB868C868.title: "Bloklar"

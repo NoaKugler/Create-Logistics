@@ -34,9 +34,6 @@
 	quest.13517D17E6BF015F.quest_desc: ["С помощью &bалмазной брони&r и нескольких &aпредметов из инферия&r мы можем создать &aинфериевую бронюа&r! \\n\\nЕё также можно улучшать с помощью модификаций!"]
 	quest.13517D17E6BF015F.quest_subtitle: "21"
 	quest.13517D17E6BF015F.title: "&aБроня из инферия"
-	quest.1366B946928C873B.quest_desc: ["Посмотрите страницу квестов &6&lЖужжилища&r, чтобы узнать больше!"]
-	quest.1366B946928C873B.quest_subtitle: "10"
-	quest.1366B946928C873B.title: "Пчелиная броня 1"
 	quest.140DF670162C68DA.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_steeleaf.png width:100 height:150 align:center}"]
 	quest.140DF670162C68DA.title: "&aСтальной лист"
 	quest.1452D9CF827782B5.quest_desc: ["Меховые доспехи создаются из арктического меха. Арктический мех выпадает с зимних волков и йети! \\n\\nНет, вы не можете их постричь. \\n\\nЭти доспехи можно красить, как &7кожаную броню&r!"]
@@ -312,9 +309,6 @@
 	quest.79D3055DE0EEA6B0.quest_desc: ["&cБроня огня&r из &d&lArs Elemental&r!"]
 	quest.79D3055DE0EEA6B0.quest_subtitle: "15"
 	quest.79D3055DE0EEA6B0.title: "&cОдеяние пироманта"
-	quest.7ADE27F9398D97F1.quest_desc: ["Этот ничем не отличается, зачем ты это проверяешь?"]
-	quest.7ADE27F9398D97F1.quest_subtitle: "10"
-	quest.7ADE27F9398D97F1.title: "Пчелиная броня 2"
 	quest.7B76EC62E3F7E12C.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_aethersent.png width:100 height:150 align:center}"]
 	quest.7B76EC62E3F7E12C.title: "&5Эфиросцент&r"
 	quest.7C1D407CF67786F6.quest_desc: ["Броня воздуха из &d&lArs Elemental&r!"]

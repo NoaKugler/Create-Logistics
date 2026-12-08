@@ -209,9 +209,5 @@
 		"中層の &9Polished Darkstone blocks&r の位置に Hatches を設置します！"
 	]
 	quest.798B592E956AD28C.title: "&b&lRunic Crucible&r"
-	quest.79C9875A1A494762.quest_desc: ["&9Corrupt Souls&r を使わずに Edelwood を育てたい場合は、運に任せることもできます！\n\n行商人は Growing Edelwood を販売する可能性があり、これを植えることで Edelwood を育てることができます。\n\n行商人はとてもランダムですが、Trader Carpets を使用すれば少なくとも彼がどこにスポーンするかわかります！"]
-	quest.79C9875A1A494762.quest_subtitle: "行商人から"
-	quest.79C9875A1A494762.title: "Edelwood を購入"
-	task.0B79080463C860ED.title: "行商人 カーペット"
 	task.6B772FA03562537D.title: "Y座標1に行く"
 }

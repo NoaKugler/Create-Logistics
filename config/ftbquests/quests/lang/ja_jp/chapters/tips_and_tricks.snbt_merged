@@ -12,8 +12,6 @@
 	quest.0E9CE6241CDBC420.quest_desc: ["&9Ranged Pump&r は特別なので独自のModがあります！\n\n&9Pump&r は下にある &9水源&r を収集し、それを石に置き換えます。\n動作にはエネルギーが必要ですが、その価値はあります。とても広い範囲をカバーできます！\n\n収集された &9水&r はパイプで排出する必要があります"]
 	quest.0E9CE6241CDBC420.title: "&l&9Ranged Pump"
 	quest.0F8F37D7E12078F5.quest_subtitle: "すべてのヒントを完了する！"
-	quest.219AA017149C36E2.quest_desc: ["Trapped Trader Carpet の近くで行商人がスポーンすると即座に倒されます！\n\nこれはパック内で最高のアイテムの1つかもしれません"]
-	quest.219AA017149C36E2.quest_subtitle: "もう迷惑な行商人はいない！"
 	quest.28E60192912BEBAD.quest_desc: [
 		"バニラの村人は扱いにくいことが多いですよね。取引をサイクルするのは簡単ではなく、職業も時々厄介です"
 		""
@@ -67,7 +65,6 @@
 	quest.7EC8814940C4C3D7.quest_desc: ["このアイテムを使って縮小しましょう。１マス以下の狭い穴にも潜れます、フツーに楽しいです"]
 	quest.7EC8814940C4C3D7.quest_subtitle: "自分をちっちゃくしちゃった！"
 	quest.7EC8814940C4C3D7.title: "個人用縮小デバイス"
-	task.0D5203048B6E068C.title: "Trapped Trader Carpets"
 	task.3B1F1A7CAC8B7BC7.title: "引き出し"
 	task.3DC008A578A93CCF.title: "ヒントとコツ!"
 	task.42DA8E971B27ACED.title: "Tipped Out"
