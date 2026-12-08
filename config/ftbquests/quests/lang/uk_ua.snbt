@@ -1366,7 +1366,6 @@
 	quest.146AF0937D9C63DE.title: "Strong Bow"
 	quest.148A33CC36B2563A.quest_desc: ["The &dDraconic Shelf&r is the last Shelf we'll need for perfect set up. \\n\\nIt might only give &aEterna&r but it has the max &aEterna&r of &a100&r. \\n\\nTo Craft it we'll need 5 &3Ender Pearls&r and a &dDragon Head&r. That is what makes it &dDraconic&r! \\n\\nTo get them you can either use &a&lMA&r or find them on &dEnd Ships&r. &dEnd Ships&r are Structures in &d&lThe End&r, on the bow (front) is the &dDragon Head&r. "]
 	quest.148A33CC36B2563A.title: "&dDraconic Endshelf"
-	quest.149BD1A9F82FA19A.quest_subtitle: "&f6 &cшкоди"
 	quest.149C260C10B34BB0.quest_subtitle: "5/5"
 	quest.149C260C10B34BB0.title: "Left &6&lATM Star&r part"
 	quest.14B3542ECB59869C.quest_desc: ["&5Фабрикатор Луту&r — це машина, яка дає вам омріяний лут із Прогнозів Мобів.\\n\\nЯкщо подати живлення та використати успішний Прогноз Моба, ви зможете обрати, який предмет отримати з Моделі Даних цього моба. Машина запам'ятає ваш вибір, тож її можна автоматизувати.\\n\\nПриклади Прогнозів Мобів:\\n\\n- &dДракони Енду&r для &dЯєць Дракона\\n - &2Зомбі&r для заліза\\n - &0Візери&r для &5Зірок Незеру"]
@@ -2498,7 +2497,6 @@
 	quest.264BFB8C5F79616F.quest_desc: ["Placing a Snow Nest in a snowy biome will lure in a Sweat Bee."]
 	quest.264BFB8C5F79616F.quest_subtitle: "Lures the Sweat Bee in Cold Biomes"
 	quest.266127E7947CB3D4.quest_desc: ["All the beautiful Builds you see on this Quest Page are from people in the ATM Discord! \\n\\nDon't worry all have given consent to sharing their Builds and have been credited! \\n\\nIf you wish to share your Builds as well, check out the artwork-builds-showoff Channel in the Discord! \\n\\n(I can not assure that all Builds were made in ATM10 only that they were made by fellow Minecraft Players. Same ways that some might use Shaders, so if your Builds aren't exactly the same that could be why!)"]
-	quest.2664388EBA1E8F90.quest_subtitle: "&f8 &cшкоди"
 	quest.268309AF3C0453C9.quest_desc: [
 		"The next thing we will be making is coils for a special type of furnace. "
 		""
@@ -3738,9 +3736,6 @@
 	quest.3AA836E8EDB52097.title: "&9Lapis Lazuli&r"
 	quest.3AAB71E9BDFD4C1E.quest_desc: ["No pressure! Well actually you'll need a lot of Pressure with using &4&lPneumaticCraft&r. \\n\\nThat's kinda what it's all about..."]
 	quest.3AAB71E9BDFD4C1E.title: "&4&lPneumaticCraft"
-	quest.3ABE7074E500494D.quest_desc: ["&7Steel&r is used for most Machines in &5&lMekanism&r... plus Armor which is nice!"]
-	quest.3ABE7074E500494D.quest_subtitle: "20"
-	quest.3ABE7074E500494D.title: "&7Steel Armor"
 	quest.3AC03D1FA5C341A7.quest_desc: ["The Recrystallizer allows you to combine together different crystals to make new crystals to use to make weapons, tools and armor."]
 	quest.3AD4367855B3E595.quest_subtitle: "Рівень: &b4"
 	quest.3ADCAD65EA6900BA.quest_desc: ["&2Археологія&r дозволяє знаходити предмети всередині &aПідозрілих&r блоків, таких як пісок і гравій.\\n\\nЦі блоки можна знайти у різних структурах: Теплі підводні руїни, Храми, Пустельні колодязі та &eРуїни стежки&r.\\n\\nЩоб дістати предмет із підозрілого блоку, створіть &aЩітку&r і обережно розчистіть блок."]
@@ -4579,7 +4574,6 @@
 	quest.47F38E606AD3FF53.quest_desc: ["Деякі рецепти вимагають &7Рудного пилу&r! \\n\\nЗавдяки &6&lAllTheOres&r, &7Рудний пил&r можна отримати мільйоном способів! \\n\\nУ &5&lMekanism&r це &4&lДробарка&r та &d&lКамера збагачення&r. \\n\\nМожна &4Подрібнити&r &7Злитки&f у &7Пил&r. Або &dЗбагачити&r &7Рудні блоки&r — отримаємо 2 &7Пилу&r."]
 	quest.47F38E606AD3FF53.title: "&4Подрібнення &fу пил!"
 	quest.47F734CDD5793F26.title: "&5Арбалет з Унобтанію"
-	quest.480FA9FE57743B66.quest_subtitle: "&f5 &cшкоди"
 	quest.481205F0C9B08200.quest_subtitle: "Teak + Clove"
 	quest.481735FE3164C8D5.quest_desc: ["&bBlue Ice&r- 200 K \\n&bPacked Ice&r- 240 K \\n&bIce&r- 260 K \\nSnow- 273 K \\n&9Water&r- 300"]
 	quest.481735FE3164C8D5.title: "&bCold Items"
@@ -5226,7 +5220,6 @@
 	quest.51236544BFEF487B.quest_desc: ["It is time to find &eMeteorites&f that contain &bSky Stone&f. These can be either on the surface or underground, and contain a &bMysterious Cube&f in its center.\\n\\nThis cube contains all of the different &ePresses&f used in the Inscriber to make AE2's special crafting components.\\n\\nThe easiest way to locate a meteorite is by crafting a &eMeteorite Compass&r by placing a compass inside of a Charger."]
 	quest.51236544BFEF487B.quest_subtitle: "'COMIC #42: shearching 4 bobby [Fischer]'"
 	quest.51236544BFEF487B.title: "Meteorite hunting"
-	quest.512396B331108BAF.quest_subtitle: "Рівень: &e5"
 	quest.5128B119DFFF0C4C.quest_desc: [
 		"The &3Steam Locomotive&r is the most basic &5Locomotive&r. It can be powered by giving it water, furnance fuel, and waiting. It'll need constant water to keep working. \\n\\nDon't worry that just means the smoke coming out of the top of it is Water Vapor, which is safe for the Environment. Well the Coal part isn't the best for the Environment... eh its &2Minecraft&r what do we care!"
 		"{image:atm:textures/questpics/railcraft/rail_steam_locomotive.png width:100 height:100 align:center}"
@@ -5275,7 +5268,6 @@
 	quest.51BC981AB4CFAD95.quest_desc: ["The Mazebreaker is a special pickaxe that is rarely found in Labyrinths.\\n\\nThis pickaxe will take 1 damage when breaking Maze Walls, instead of the 16 damage for all other pickaxes!"]
 	quest.51BC981AB4CFAD95.quest_subtitle: "Trapped Chamber, do not enter?"
 	quest.51C59FDF0BD11FDF.quest_desc: ["I'm pretty sure the only definition of what a Wigglewood Tree is that it has Wigglewood Logs and Leaves. They seem to grow in any direction, size, and shape. \\n\\nYou can find them in Wigglewood Forests and Dense Forests. \\n\\nThey have pretty pink Leaves and brown Logs similar to Spruce!"]
-	quest.51DBE688ED630DB1.quest_subtitle: "Рівень: &54"
 	quest.51DE3157DE3E57B8.quest_desc: [
 		"Storage is nice and all that, but what good is a storage system if it's clogged up with raw materials needing to be crafted and processed into something and you're still stuck with having to do so manually? "
 		""
@@ -5647,9 +5639,6 @@
 	quest.58495CFBF4F20CE9.title: "Even More Storage"
 	quest.58514FDE153FD971.quest_subtitle: "Залізні скрині?"
 	quest.58514FDE153FD971.title: "&fЗалізна скриня"
-	quest.5865951E4F81C91F.quest_desc: ["&7Osmium&r + &6Glowstone&r = &eRefined Glowstone&r!"]
-	quest.5865951E4F81C91F.quest_subtitle: "20"
-	quest.5865951E4F81C91F.title: "&eRefined Glowstone Armor"
 	quest.5869E198DA416346.quest_desc: ["Пізня гра в &5&lMekanism&r — це просто шалено. Щоб отримати 1 &5АЧастку антиматерії&r, потрібно кристалізувати 1 000 мб &5Антиматерії&r. \\n\\nДля 1 мб &5Антиматерії&r потрібно пропустити 1 000 мб &3Полонію&r через НПФ. \\n\\nЩоб отримати 1 мб &3Полонію&r, потрібно активувати нейтрони 5 мб &2Ядерних відходів&r. \\n\\nА &2Ядерні відходи&r отримуються з переробки &9Fissile Fuel&r у Ядерному реакторі!"]
 	quest.5869E198DA416346.title: "2 &5Частки антиматерії&r"
 	quest.586D5DE28EEC8014.quest_desc: ["&cQuanta&r helps to mix up the &5Enchantment&r Pool, making it easier to get a whole bunch of different &5Enchantments&r. \\n\\n&cQuanta&r can work against you though, the more you have it, the more common Bad &5Enchantments&r will get. Bad &5Enchantments&r like &5Curse of Binding&r! \\n\\nBefore we used &eRectification&r, instead we now use &6Geode-Encased Bookshelves of Stability&r! \\n\\nDefault &cQuanta&r is &c15%&r and its max is &c100%&r."]
@@ -6422,7 +6411,6 @@
 	quest.64E2E05B228EA53E.quest_subtitle: "A Whole new Level!"
 	quest.64EC182B81BD8B86.quest_desc: ["To progress, we'll need to create our first &5Dark Power Gem&r.\\n\\nTo do this, you'll need to collect at least 5 buckets worth of blood in your &aBlood Extractor&r. Once collected, make a hole with at least 5 blocks of space, and then fill it with the blood.\\n\\nOnce you've created your pool of blood, toss in a &9Dark Gem&r to infuse it."]
 	quest.64EC182B81BD8B86.title: "&dInfusing Gems with&r &cBlood"
-	quest.64EED65F80A91D9E.quest_subtitle: "Рівень: &b3"
 	quest.64FF7118E29931C0.quest_desc: ["Перш ніж перейти до багатьох &eпредметів&r, які можна отримати з &6жорен&r, поговоримо, як ними користуватися! \\n\\nСпочатку потрібна &dсила обертання&r — не хвилюйся, потрібно зовсім трохи. \\n\\nПотім кинь &eпредмет&r, який хочеш &6перемолоти&r, зверху у &6жорна&r. Після помелу просто клацни правою по &6жорнах&r, щоб забрати &eпредмети&r. \\n\\nЯкі &eпредмети&r можна отримати з &6жорен&r? Фарби майже з усіх квітів, можна дробити &7камінь&r у гравій чи інші кам'яні блоки у відповідний гравій. Навіть отримати пшеничне борошно з пшениці!"]
 	quest.64FF7118E29931C0.title: "&6Жорна"
 	quest.6501A410F1543C70.quest_desc: ["Містичне добриво працює як кісткове борошно, але краще. Воно миттєво вирощує будь-яку рослину до повної зрілості."]
@@ -6448,9 +6436,6 @@
 	quest.6581D4AF1A6DE230.title: "Preparing for a Ritual: &aCandles"
 	quest.659A903F97F93BE2.quest_subtitle: "Quick and Simple"
 	quest.659A903F97F93BE2.title: "The Bread of Life"
-	quest.65A529C8238E89F1.quest_desc: ["Thanks to &5&lMekanism&r we can now make Armor out of &9Lapis Lazuli&r! \\n\\nIt kinda blows though..."]
-	quest.65A529C8238E89F1.quest_subtitle: "9"
-	quest.65A529C8238E89F1.title: "&9Lapis Lazuli Armor"
 	quest.65D89991A45BC042.quest_desc: ["Поставте Інтерфейс Майстрування на верстак і клацніть по ньому ПКМ — це відкриє кілька слотів для &bКарток змінних&r. \\n\\nЗа допомогою Логічного Програматора знайдіть &eRecipe&r у верхньому лівому куті та створіть рецепт для автомайстрування, потім збережіть його на &bКартку змінної&r. Якщо рецепт &c&lпотребує&r предметів, які треба змайструвати, створіть рецепт для кожного з них і покладіть усе у Інтерфейс Майстрування."]
 	quest.65D89991A45BC042.quest_subtitle: "&l&cА&l&6В&l&eТ&l&aО&l&bМ&l&dА&l&9Й&l&3С&l&0Т&l&4Р&l&2У&l&1В&l&5А&l&8Н&l&7Н&l&fЯ"
 	quest.65E2AF881709C896.quest_desc: ["One of the most important materials you'll be needing is &3Reinforced Stone&r, start by making 32 using Compressed Iron and some regular stone."]
@@ -7251,9 +7236,6 @@
 	quest.71B6F013C8A60EB6.title: "Створення аури"
 	quest.71B72958B9F80355.quest_desc: ["Don't worry there's no more dropping at this stage! \\n\\nNow we just need to craft! Craft the Lens of &3Certain Death&r, with a &bDiamond Sword&r, and &5Enchanted Book of Sharpness V&r. \\n\\nYou can get the &5Enchanted Books&r from the &5&lRunic Enchanter&r! Which you can learn more in another Quest!"]
 	quest.71B72958B9F80355.title: "Lens of the &4Killer"
-	quest.71C552678A0F649F.quest_desc: ["&7Osmium&r spawns around Deepslate and only needs Iron to Mine but it gives better stats than &cNetherite&r!"]
-	quest.71C552678A0F649F.quest_subtitle: "21"
-	quest.71C552678A0F649F.title: "&7Osmium Armor"
 	quest.71C58666D4BC2508.quest_desc: ["Works like Flint and Steel!"]
 	quest.71CF9E59F8F0B4A6.quest_desc: ["Ці &5Машини&r ще кращі, ніж &c&lРозширені&r! \\n\\nВикористовуйте &eПредмети&r з &b&lЕлітного рівня&r для створення цих &5Машин&r!"]
 	quest.71CF9E59F8F0B4A6.title: "Ще кращі &5Машини&r!"
@@ -7370,7 +7352,6 @@
 	quest.73350AD668200E99.quest_desc: ["Це есенція 2 рівня, створюється шляхом поєднання 4 Інферію з Наповнюючим кристалом."]
 	quest.73350AD668200E99.quest_subtitle: "Рівень: &a2"
 	quest.73350AD668200E99.title: "&2Прудентій"
-	quest.7338CA23B27B2AF8.quest_subtitle: "&f12 &cшкоди"
 	quest.734411D931A8CDBF.quest_desc: ["Спустошувач — це мінібос, який з'являється лише у складних Набігах. \\n\\nЯкщо ви не знаєте, що таке Набіги, або не розумієте нову систему — не хвилюйтеся, для цього й існують Квести! \\n\\nВбиваючи капітанів Розбійників (тих, що з прапорами), ви можете отримати Зловісну пляшку. Випивши її, ви отримаєте ефект Поганої прикмети. Потім підійдіть до села, щоб розпочати Набіг. \\n\\nПід час Набігу з'являться Розбійники, Поборники, Заклиначі, Відьми та Спустошувачі!"]
 	quest.734411D931A8CDBF.title: "Вбийте Спустошувача"
 	quest.734A72A4C898BDFB.quest_subtitle: "Iron + Nickel"
@@ -7814,8 +7795,6 @@
 	quest.79D3055DE0EEA6B0.title: "&cPyromancer Outfit"
 	quest.79D6A251FE3761B3.quest_desc: ["When placed in a swamp biome, the Slimy Nest will lure in Slimy Bees."]
 	quest.79D6A251FE3761B3.quest_subtitle: "Lures in a Slimy Bee in a Swamp Biome"
-	quest.79E30114ED8870EE.quest_subtitle: "&f7 &cшкоди"
-	quest.79EF24E396779B9F.quest_subtitle: "Рівень: &f2"
 	quest.7A066DD274F970C2.quest_subtitle: "2/5"
 	quest.7A066DD274F970C2.title: "Right &6&lATM Star&r part"
 	quest.7A103577EAE7B3F1.quest_desc: ["Це есенція 5 рівня — Пробуджена, створюється шляхом поєднання 4 Пилу знань, 10 кожної елементальної есенції та 1 Супремієвого блоку на Пробуджувальному вівтарі."]
@@ -7918,9 +7897,6 @@
 	quest.7B4AAC741F0A6073.title: "Reactor Control Rods"
 	quest.7B4AF35313D7D779.quest_subtitle: "Tier: &64"
 	quest.7B4AF35313D7D779.title: "&6Supreme Machine Frame"
-	quest.7B500E0577BDFF8F.quest_desc: ["&6Bronze&r is a combination of &6Copper&r and Tin. \\n\\nThere is a dozen different ways to make the alloy, I won't tell you the right way to do so."]
-	quest.7B500E0577BDFF8F.quest_subtitle: "18"
-	quest.7B500E0577BDFF8F.title: "&6Bronze Armor"
 	quest.7B524DAD8A33BF85.quest_desc: ["Need more blood from your enemies? Of course you do!\\n\\nThe &dVein Sword&r allows you to collect more blood, as well as more drops with Looting attached to it!"]
 	quest.7B5A0BFD47D96BDE.quest_desc: ["Used to catch bees that are flying around it.\\n\\nYou can use a Filter Upgrade to filter out which bees you want to catch, as well as a BaBee Upgrade to only catch baby bees."]
 	quest.7B5A0BFD47D96BDE.quest_subtitle: "Catches Bees"
@@ -8153,9 +8129,6 @@
 	quest.7F8E50FA436DB4E6.title: "&dОблицьований ланцюговий привід"
 	quest.7F990FBC1A691020.quest_desc: ["Скрині-пастки працюють як звичайні скрині, але при відкритті подають сигнал редстоуну і не можуть бути об'єднані в одну."]
 	quest.7F990FBC1A691020.quest_subtitle: "«Цікаво, що ж тут усередині?»"
-	quest.7FABB77A60E7962C.quest_desc: ["By infusing Obsidian with &bDiamonds&r we can get Refined Obsidian Dust! \\n\\nThen, we can compress &7Osmium&r into it to get it in Ingot form. \\n\\nAfter that, we can turn those Ingots into Armor with better stats than even &6Усемодієві обладунки&r!"]
-	quest.7FABB77A60E7962C.quest_subtitle: "31"
-	quest.7FABB77A60E7962C.title: "&5Refined Obsidian Armor"
 	quest.7FB12EC3A5888123.quest_desc: ["The &3Tube Junction&r gives you more control over the transportation of your pressure by allowing you to move your Pressure Tubes in more directions."]
 	quest.7FB12EC3A5888123.quest_subtitle: "No, go this way!"
 	quest.7FBB431AC055FE93.quest_desc: ["The Soulit Spectator is crafted with a Trapped Soul and a Nightfal Spider Eye. \\n\\nIt works similar to a Sticky Camera from Tom Clancy's Splinter Cell. You can Right Click to send the Spectator and after a bit you will be able to see out of it. You can even see yourself with it! \\n\\nIt can't be ended early so careful when you use it. It also has durability and a cooldown."]
@@ -8302,7 +8275,6 @@
 	task.1809F1F9A3043683.title: "Вбийте 1 Дракона Енду"
 	task.181135E3A83C5B9E.title: "Zinc Comb"
 	task.1869893A4F8E9E9C.title: "Молоти для руди"
-	task.18DA9065596F9097.title: "Моддові залізні кайла"
 	task.194776374F591632.title: "Поштова скринька"
 	task.194C02E800F974D6.title: "Вібранієві арканічні обладунки"
 	task.195338A3977C682E.title: "Mystical Agriculture Blocks"
@@ -8357,7 +8329,6 @@
 	task.285A53DB9D54595D.title: "Колоди"
 	task.2905C4386A407A1E.title: "The Turbine Interface"
 	task.293B86458729C26E.title: "AllRightsReserved"
-	task.2962DF63EE602AD6.title: "Залізні кайла Mekanism"
 	task.298EA976A7627731.title: "Знайдіть Стародавнє місто"
 	task.299DE26FF7293F34.title: "Electrum Comb"
 	task.2A2D77813F3127A6.title: "Rails"
@@ -8537,7 +8508,6 @@
 	task.56D7513E9D02F900.title: "Drill Heads"
 	task.57108C994437F25B.title: "Any #ae2:all_nether_quartz"
 	task.57895147416291FE.title: "AllRightsReserved"
-	task.57DD9261905988F3.title: "Залізні мечі Mekanism"
 	task.5805158E69C05AED.title: "AllRightsReserved"
 	task.5860D1574D18BA1A.title: "Expansion Boxes"
 	task.58B9B9D13F4CD1B2.title: "Eternal Starlight Stones"

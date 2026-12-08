@@ -1785,7 +1785,6 @@
 	quest.146AF0937D9C63DE.title: "Strong Bow"
 	quest.148A33CC36B2563A.quest_desc: ["The &dDraconic Shelf&r is the last Shelf we'll need for perfect set up. \\n\\nIt might only give &aEterna&r but it has the max &aEterna&r of &a100&r. \\n\\nTo Craft it we'll need 5 &3Ender Pearls&r and a &dDragon Head&r. That is what makes it &dDraconic&r! \\n\\nTo get them you can either use &a&lMA&r or find them on &dEnd Ships&r. &dEnd Ships&r are Structures in &d&lThe End&r, on the bow (front) is the &dDragon Head&r. "]
 	quest.148A33CC36B2563A.title: "&dDraconic Endshelf"
-	quest.149BD1A9F82FA19A.quest_subtitle: "&f6 &cAttack Damage"
 	quest.149C260C10B34BB0.quest_subtitle: "5/5"
 	quest.149C260C10B34BB0.title: "Left &6&lATM Star&r part"
 	quest.14B3542ECB59869C.quest_desc: ["The &5Loot Fabricator&r is the machine that gets you that sweet, sweet loot from Mob Predictions.\\n\\nWhen given power and a successful Mob Prediction, you will be able to choose which item you'd like to get from that mob's Data Model. The machine will remember your choice, so it can be automated.\\n\\nExamples of Mob Predictions:\\n\\n- &dEnder Dragons&r for &dDragon Eggs\\n - &2Zombies&r for Iron\\n - &0Withers&r for &5Nether Stars"]
@@ -3196,7 +3195,6 @@
 	quest.266127E7947CB3D4.quest_desc: ["All the beautiful Builds you see on this Quest Page are from people in the ATM Discord! \\n\\nDon't worry all have given consent to sharing their Builds and have been credited! \\n\\nIf you wish to share your Builds as well, check out the artwork-builds-showoff Channel in the Discord! \\n\\n(I can not assure that all Builds were made in ATM10 only that they were made by fellow Minecraft Players. Same ways that some might use Shaders, so if your Builds aren't exactly the same that could be why!)"]
 	quest.2664373E8977E7BE.quest_desc: ["Who knows &4Blood&r like Vampires do! Nobody, that's who! \\n\\nThis &eSpellbook&r isn't that hard to make besides the Ruined Book. \\n\\nThe other Items are just &5Arcane Ingots&r and &4Bloody Vellum&r. &4Bloody Vellum&r is made by dipping &dHogskin&r into an Alchemist Cauldron full of &4Blood&r. \\n\\nThe &eSpellbook&r has 10 Spell Slots, and it will give an extra Level to &4Blood Slash&r and &4Blood Step&r!"]
 	quest.2664373E8977E7BE.title: "&4Vampiric Spellbook"
-	quest.2664388EBA1E8F90.quest_subtitle: "&f8 &cAttack Damage"
 	quest.267A357B28228694.quest_desc: ["&#4DB85ERandom Access Memory&r is made in a &#5EC7E6Chemical Reactor&r with &#A1A1A1Styrene-Butadiene Rubber&r, &#D15EE6Argon&r, &7Antimony Dust&r, &#5ED2E6Aluminum Dust&r and &#5D76C2Silicon Wafers&r."]
 	quest.268768465119632A.quest_subtitle: "Aspen + Alder"
 	quest.268EA2DEC8840D13.quest_desc: ["When working on &4Computers&r, especially Quantum ones, the Hammers and Pliers on the Crafting Table won't be able to craft us what we need, we'll need a &bCrystal Assembler&r. \\n\\nFor this one we'll need a whole bunch of &9Singularities&r!"]
@@ -4783,9 +4781,6 @@
 	quest.3AAB71E9BDFD4C1E.quest_desc: ["No pressure! Well actually you'll need a lot of Pressure with using &4&lPneumaticCraft&r. \\n\\nThat's kinda what it's all about..."]
 	quest.3AAB71E9BDFD4C1E.title: "&4&lPneumaticCraft"
 	quest.3AB0822F02350DA3.quest_subtitle: "Infinite Damage"
-	quest.3ABE7074E500494D.quest_desc: ["&7Steel&r is used for most Machines in &5&lMekanism&r... plus Armor which is nice!"]
-	quest.3ABE7074E500494D.quest_subtitle: "20"
-	quest.3ABE7074E500494D.title: "&7Steel Armor"
 	quest.3AC03D1FA5C341A7.quest_desc: ["The Recrystallizer allows you to combine together different crystals to make new crystals to use to make weapons, tools and armor."]
 	quest.3ACC27B786CDCF22.quest_desc: ["An &#3ABEC7Electric Compressor allows you to turn &#CE5ADBTungsten Tiny Dust&r into &#AF22BFTungsten Nuggets&r."]
 	quest.3AD4367855B3E595.quest_subtitle: "Tier: &b4"
@@ -5896,7 +5891,6 @@
 	quest.47F38E606AD3FF53.quest_desc: ["Some Recipes will require &7Ore Dusts&r! \\n\\nThanks to &6&lAllTheOres&r, we can make &7Ore Dusts&r in a million different ways! \\n\\nThe &5&lMekanism&r ways are with the &4&lCrusher&r and &d&lEnrichment Chamber&r. \\n\\nWe can &4Crush&r &7Ingots&f into &7Dust&r. Or &dEnrich&r &7Ore Blocks&r to get 2 &7Dusts&r."]
 	quest.47F38E606AD3FF53.title: "&4Crushed &fto Dust!"
 	quest.47F734CDD5793F26.title: "&5Unobtainium Crossbow"
-	quest.480FA9FE57743B66.quest_subtitle: "&f5 &cAttack Damage"
 	quest.481205F0C9B08200.quest_subtitle: "Teak + Clove"
 	quest.481735FE3164C8D5.quest_desc: ["&bBlue Ice&r- 200 K \\n&bPacked Ice&r- 240 K \\n&bIce&r- 260 K \\nSnow- 273 K \\n&9Water&r- 300"]
 	quest.481735FE3164C8D5.title: "&bCold Items"
@@ -6676,7 +6670,6 @@
 	quest.51236544BFEF487B.quest_desc: ["It is time to find &eMeteorites&f that contain &bSky Stone&f. These can be either on the surface or underground, and contain a &bMysterious Cube&f in its center.\\n\\nThis cube contains all of the different &ePresses&f used in the Inscriber to make AE2's special crafting components.\\n\\nThe easiest way to locate a meteorite is by crafting a &eMeteorite Compass&r by placing a compass inside of a Charger."]
 	quest.51236544BFEF487B.quest_subtitle: "'COMIC #42: shearching 4 bobby [Fischer]'"
 	quest.51236544BFEF487B.title: "Meteorite hunting"
-	quest.512396B331108BAF.quest_subtitle: "Tier: &e5"
 	quest.5128B119DFFF0C4C.quest_desc: [
 		"The &3Steam Locomotive&r is the most basic &5Locomotive&r. It can be powered by giving it water, furnance fuel, and waiting. It'll need constant water to keep working. \\n\\nDon't worry that just means the smoke coming out of the top of it is Water Vapor, which is safe for the Environment. Well the Coal part isn't the best for the Environment... eh its &2Minecraft&r what do we care!"
 		"{image:atm:textures/questpics/railcraft/rail_steam_locomotive.png width:100 height:100 align:center}"
@@ -6731,7 +6724,6 @@
 	quest.51C59FDF0BD11FDF.quest_desc: ["I'm pretty sure the only definition of what a Wigglewood Tree is that it has Wigglewood Logs and Leaves. They seem to grow in any direction, size, and shape. \\n\\nYou can find them in Wigglewood Forests and Dense Forests. \\n\\nThey have pretty pink Leaves and brown Logs similar to Spruce!"]
 	quest.51CF09EC333DB1A3.quest_desc: ["In order to Tier up in Draconic Evolution Fusion Crafting, the needed Injectors for a recipe must be atleast the Tier or higher. Like if you want to make the Wyvern Axe you need atleast 6 Wyvern Injectors, with 3 on each sides. Don't worry the Crafting Core stays the same!"]
 	quest.51CF09EC333DB1A3.title: "Wyvern Tier"
-	quest.51DBE688ED630DB1.quest_subtitle: "Tier: &54"
 	quest.51DE3157DE3E57B8.quest_desc: [
 		"Storage is nice and all that, but what good is a storage system if it's clogged up with raw materials needing to be crafted and processed into something and you're still stuck with having to do so manually? "
 		""
@@ -7250,9 +7242,6 @@
 	quest.58495CFBF4F20CE9.title: "Even More Storage"
 	quest.58514FDE153FD971.quest_subtitle: "Iron Chests?"
 	quest.58514FDE153FD971.title: "&fIron Chest"
-	quest.5865951E4F81C91F.quest_desc: ["&7Osmium&r + &6Glowstone&r = &eRefined Glowstone&r!"]
-	quest.5865951E4F81C91F.quest_subtitle: "20"
-	quest.5865951E4F81C91F.title: "&eRefined Glowstone Armor"
 	quest.5866438E5D19AB69.quest_desc: [
 		"&3Sculk Leeches&r can sometimes spawn from broken Ancient Vases. \\n\\nIt acts as a little surprise for you when 2 spawn out! \\n\\nThey only have 2 &4Hearts&r and will attack you despise that. \\n\\nOn death they will drop &3Soul Dust&r."
 		"{image:atm:textures/questpics/deepndark/dnd_leech.png width:100 height:100 align:center}"
@@ -8207,7 +8196,6 @@
 	quest.64E85274D24FE394.quest_desc: ["When connected to your system, the &9Storage Monitor&r will display the current number of an item within your network."]
 	quest.64EC182B81BD8B86.quest_desc: ["To progress, we'll need to create our first &5Dark Power Gem&r.\\n\\nTo do this, you'll need to collect at least 5 buckets worth of blood in your &aBlood Extractor&r. Once collected, make a hole with at least 5 blocks of space, and then fill it with the blood.\\n\\nOnce you've created your pool of blood, toss in a &9Dark Gem&r to infuse it."]
 	quest.64EC182B81BD8B86.title: "&dInfusing Gems with&r &cBlood"
-	quest.64EED65F80A91D9E.quest_subtitle: "Tier: &b3"
 	quest.64FF7118E29931C0.quest_desc: ["Before we get into the many &eItems&r we can get from the &6Millstone&r, let's talk about how to use it! \\n\\nFirst, it will need some &dRotational Power&r, don't worry it only needs a little. \\n\\nThen, you'll need to Drop the &eItem&r you want &6Milled&r, into the top of the &6Millstone&r. After it gets &6Milled&r, just Right Click the &6Millstone&r to take out your &eItems&r. \\n\\nNow, what &eItems&r can we get from the &6Millstone&r? We can get Dyes from pretty much every Flower, we can crush &7Stone&r into Gravel or other &7Stone&r like Blocks into similar Gravel Items. You can even get Wheat Flour from Wheat!"]
 	quest.64FF7118E29931C0.title: "&6Millstone"
 	quest.6501A410F1543C70.quest_desc: ["Mystical Fertilizer works as Bonemeal, but better. It instantly grows whatever it is used on to full maturity."]
@@ -8244,9 +8232,6 @@
 	quest.658DEAAD1E68E549.title: "Massive Crafting Storage: The Quantum Computer Storage"
 	quest.659A903F97F93BE2.quest_subtitle: "Quick and Simple"
 	quest.659A903F97F93BE2.title: "The Bread of Life"
-	quest.65A529C8238E89F1.quest_desc: ["Thanks to &5&lMekanism&r we can now make Armor out of &9Lapis Lazuli&r! \\n\\nIt kinda blows though..."]
-	quest.65A529C8238E89F1.quest_subtitle: "9"
-	quest.65A529C8238E89F1.title: "&9Lapis Lazuli Armor"
 	quest.65A7307F9858ECB5.quest_desc: ["Affects the bee's aggression and likeliness to sting you. This is one of the less important traits, though it is worth not having an Aggressive bee when you want to work with one in world. There are 4 levels of this: &aPassive&r, &9Normal&r, &cHostile&r, &dAggressive&r. I'll be honest I don't really know what each level of Temper does. All I know is that &dAggressive&r bees WILL sting you, even if otherwise unprovoked. Bees will become less aggressive if you feed them Honey Treats."]
 	quest.65A7307F9858ECB5.quest_subtitle: "Stop stinging me already!"
 	quest.65A7307F9858ECB5.title: "&4&lTemper"
@@ -9308,9 +9293,6 @@
 	quest.71B6F013C8A60EB6.title: "Aura Creation"
 	quest.71B72958B9F80355.quest_desc: ["Don't worry there's no more dropping at this stage! \\n\\nNow we just need to craft! Craft the Lens of &3Certain Death&r, with a &bDiamond Sword&r, and &5Enchanted Book of Sharpness V&r. \\n\\nYou can get the &5Enchanted Books&r from the &5&lRunic Enchanter&r! Which you can learn more in another Quest!"]
 	quest.71B72958B9F80355.title: "Lens of the &4Killer"
-	quest.71C552678A0F649F.quest_desc: ["&7Osmium&r spawns around Deepslate and only needs Iron to Mine but it gives better stats than &cNetherite&r!"]
-	quest.71C552678A0F649F.quest_subtitle: "21"
-	quest.71C552678A0F649F.title: "&7Osmium Armor"
 	quest.71C58666D4BC2508.quest_desc: ["Works like Flint and Steel!"]
 	quest.71CF9E59F8F0B4A6.quest_desc: ["These &5Machines&r are even better than &c&lAdvanced&r! \\n\\nUse &eItems&r from the &b&lElite Tier&r to make these &5Machines&r!"]
 	quest.71CF9E59F8F0B4A6.title: "Even better &5Machines&r!"
@@ -9449,7 +9431,6 @@
 	quest.73350AD668200E99.quest_desc: ["This is the Tier 2 Essence, made by combining 4 Inferium together with an Infusion Crystal."]
 	quest.73350AD668200E99.quest_subtitle: "Tier: &a2"
 	quest.73350AD668200E99.title: "&2Prudentium"
-	quest.7338CA23B27B2AF8.quest_subtitle: "&f12 &cAttack Damage"
 	quest.734411D931A8CDBF.quest_desc: ["The Ravager is a Miniboss that only spawns in harder Raids. \\n\\nIf you don't know what Raids are or don't understand the updated way, that's perfectly fine, that's what Quests are for! \\n\\nBy killing Pillager Captains (ones that are holding Banners) you can get Ominous Potions, when you drink them you'll get Bad Omen Effect. Then, you can walk near a Village and start a Raid. \\n\\nRaids will spawn Pillagers, Vindicators, Evokers, Witches, and Ravagers to fight!"]
 	quest.734411D931A8CDBF.title: "Kill A Ravager"
 	quest.734A72A4C898BDFB.quest_subtitle: "Molten Invar over Tin/Iron Bee Spawn Egg"
@@ -10001,10 +9982,8 @@
 	quest.79D48F8F31B152C3.title: "&bIndustrial Foregoing &#27AEB9Souls"
 	quest.79D6A251FE3761B3.quest_desc: ["When placed in a swamp biome, the Slimy Nest will lure in Slimy Bees."]
 	quest.79D6A251FE3761B3.quest_subtitle: "Lures in a Slimy Bee in a Swamp Biome"
-	quest.79E30114ED8870EE.quest_subtitle: "&f7 &cAttack Damage"
 	quest.79EC8A49368421BF.quest_desc: ["&6Pyrium&r is a confirmed Loot from &cCitadels&r Vaults... \\n\\nExcept these Vaults don't take normal Trials Keys. Wow, it is almost like one Key can't open every Lock! \\n\\nWe'll need the Decrepit Key, which is a Drop from &5Ancient Knights&r at the &cCitadel&r. They spawn in the Towers and lower level of the Library."]
 	quest.79EC8A49368421BF.title: "&6Pyrium"
-	quest.79EF24E396779B9F.quest_subtitle: "Tier: &f2"
 	quest.79FC674836B6340E.title: "Draconic Jump Module"
 	quest.7A066DD274F970C2.quest_subtitle: "2/5"
 	quest.7A066DD274F970C2.title: "Right &6&lATM Star&r part"
@@ -10109,9 +10088,6 @@
 	quest.7B4AAC741F0A6073.title: "Reactor Control Rods"
 	quest.7B4AF35313D7D779.quest_subtitle: "Tier: &64"
 	quest.7B4AF35313D7D779.title: "&6Supreme Machine Frame"
-	quest.7B500E0577BDFF8F.quest_desc: ["&6Bronze&r is a combination of &6Copper&r and Tin. \\n\\nThere is a dozen different ways to make the alloy, I won't tell you the right way to do so."]
-	quest.7B500E0577BDFF8F.quest_subtitle: "18"
-	quest.7B500E0577BDFF8F.title: "&6Bronze Armor"
 	quest.7B524DAD8A33BF85.quest_desc: ["Need more blood from your enemies? Of course you do!\\n\\nThe &dVein Sword&r allows you to collect more blood, as well as more drops with Looting attached to it!"]
 	quest.7B5A0BFD47D96BDE.quest_desc: ["Used to catch bees that are flying around it.\\n\\nYou can use a Filter Upgrade to filter out which bees you want to catch, as well as a BaBee Upgrade to only catch baby bees."]
 	quest.7B5A0BFD47D96BDE.quest_subtitle: "Catches Bees"
@@ -10447,9 +10423,6 @@
 		"{image:atm:textures/questpics/iceandfire/iaf_struct_fireroost.png width:200 height:100 align:center}"
 	]
 	quest.7FA9EA93602A98EC.title: "&cFire Dragon Roost"
-	quest.7FABB77A60E7962C.quest_desc: ["By infusing Obsidian with &bDiamonds&r we can get Refined Obsidian Dust! \\n\\nThen, we can compress &7Osmium&r into it to get it in Ingot form. \\n\\nAfter that, we can turn those Ingots into Armor with better stats than even &6Allthemodium Armor&r!"]
-	quest.7FABB77A60E7962C.quest_subtitle: "31"
-	quest.7FABB77A60E7962C.title: "&5Refined Obsidian Armor"
 	quest.7FB12EC3A5888123.quest_desc: ["The &3Tube Junction&r gives you more control over the transportation of your pressure by allowing you to move your Pressure Tubes in more directions."]
 	quest.7FB12EC3A5888123.quest_subtitle: "No, go this way!"
 	quest.7FBB431AC055FE93.quest_desc: ["The Soulit Spectator is crafted with a Trapped Soul and a Nightfal Spider Eye. \\n\\nIt works similar to a Sticky Camera from Tom Clancy's Splinter Cell. You can Right Click to send the Spectator and after a bit you will be able to see out of it. You can even see yourself with it! \\n\\nIt can't be ended early so careful when you use it. It also has durability and a cooldown."]
@@ -10628,7 +10601,6 @@
 	task.1817E18CF4034F52.title: "Weather Tolerance Genes"
 	task.1854DDA036C8A2BA.title: "Entro Seeds/Combs"
 	task.1869893A4F8E9E9C.title: "Ore Hammers"
-	task.18DA9065596F9097.title: "Modded Metal Iron Pickaxes"
 	task.194776374F591632.title: "Postboxes"
 	task.194C02E800F974D6.title: "Vibranium Arcanist Armor"
 	task.195338A3977C682E.title: "Mystical Agriculture Blocks"
@@ -10696,7 +10668,6 @@
 	task.2923D1E2BEAF94B0.title: "Additional Guides"
 	task.293B86458729C26E.title: "AllRightsReserved"
 	task.293E660E52F15F10.title: "Outdoor Set"
-	task.2962DF63EE602AD6.title: "Mekanism Iron Pickaxes"
 	task.298EA976A7627731.title: "Locate an Ancient City"
 	task.299DE26FF7293F34.title: "Electrum Comb"
 	task.2A2D77813F3127A6.title: "Rails"
@@ -10904,7 +10875,6 @@
 	task.564D0E533237E951.title: "Purifiers"
 	task.56D7513E9D02F900.title: "Drill Heads"
 	task.57895147416291FE.title: "AllRightsReserved"
-	task.57DD9261905988F3.title: "Mekanism Iron Swords"
 	task.5805158E69C05AED.title: "AllRightsReserved"
 	task.5860D1574D18BA1A.title: "Expansion Boxes"
 	task.58B9B9D13F4CD1B2.title: "Eternal Starlight Stones"

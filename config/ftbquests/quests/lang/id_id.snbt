@@ -1750,7 +1750,6 @@
 	quest.146AF0937D9C63DE.title: "Strong Bow"
 	quest.148A33CC36B2563A.quest_desc: ["&dDraconic Shelf&r adalah rak terakhir yang kita butuhkan untuk setup yang sempurna. \\n\\nMeski cuma memberikan &aEterna&r, rak ini punya batas maksimal &aEterna&r hingga &a100&r. \\n\\nUntuk membuatnya, kita butuh 5 &3Ender Pearl&r dan satu &dDragon Head&r. Itulah yang membuatnya jadi &dDraconic&r! \\n\\nUntuk mendapatkannya, kamu bisa pakai &a&lMA&r atau mencarinya di &dEnd Ship&r. &dEnd Ship&r adalah struktur di &d&lThe End&r, dan &dDragon Head&r ada di bagian haluan (depan) kapal."]
 	quest.148A33CC36B2563A.title: "&dDraconic Endshelf"
-	quest.149BD1A9F82FA19A.quest_subtitle: "&f6 &cAttack Damage"
 	quest.149C260C10B34BB0.quest_subtitle: "5/5"
 	quest.149C260C10B34BB0.title: "Bagian Kiri &6&lATM Star&r"
 	quest.14B3542ECB59869C.quest_desc: ["&5Loot Fabricator&r adalah mesin yang menghasilkan loot dari Mob Prediction.\\n\\nKalau diberi power dan Mob Prediction yang berhasil, bisa memilih item mana yang ingin didapat dari Data Model mob tersebut. Mesin akan mengingat pilihan yang dibuat, jadi bisa diotomasi.\\n\\nContoh Mob Prediction:\\n\\n- &dEnder Dragon&r untuk &dDragon Egg\\n - &2Zombie&r untuk Iron\\n - &0Wither&r untuk &5Nether Star"]
@@ -3124,7 +3123,6 @@
 	quest.266127E7947CB3D4.quest_desc: ["Semua bangunan indah yang kamu lihat di halaman Quest ini berasal dari orang-orang di Discord ATM! \\n\\nJangan khawatir, semuanya telah memberikan persetujuan untuk membagikan karya mereka dan telah diberikan kredit! \\n\\nJika kamu ingin membagikan bangunanmu juga, cek channel artwork-builds-showoff di Discord! \\n\\n(Aku tidak bisa menjamin semua bangunan dibuat di ATM10, hanya saja mereka dibuat oleh sesama pemain Minecraft. Beberapa mungkin menggunakan Shader, jadi jika bangunanmu tidak terlihat persis sama, mungkin itu alasannya!)"]
 	quest.2664373E8977E7BE.quest_desc: ["Siapa yang tahu &4Darah&r seperti Vampir! Tidak ada yang lain! \\n\\n&eSpellbook&r ini tidak terlalu sulit dibuat selain Ruined Book. \\n\\nItem lainnya hanya &5Arcane Ingot&r dan &4Bloody Vellum&r. &4Bloody Vellum&r dibuat dengan mencelupkan &dHogskin&r ke dalam Alchemist Cauldron penuh &4Darah&r. \\n\\n&eSpellbook&r ini punya 10 Spell Slot, dan akan memberikan Level ekstra untuk &4Blood Slash&r dan &4Blood Step&r!"]
 	quest.2664373E8977E7BE.title: "&4Vampiric Spellbook"
-	quest.2664388EBA1E8F90.quest_subtitle: "&f8 &cAttack Damage"
 	quest.267A357B28228694.quest_desc: ["&#4DB85ERandom Access Memory (RAM)&r dibuat di dalam &#5EC7E6Chemical Reactor&r menggunakan &#A1A1A1Styrene-Butadiene Rubber&r, &#D15EE6Argon&r, &7Antimony Dust&r, &#5ED2E6Aluminum Dust&r, dan &#5D76C2Silicon Wafer&r."]
 	quest.268768465119632A.quest_subtitle: "Aspen + Alder"
 	quest.268EA2DEC8840D13.quest_desc: ["Waktu kerja di &4Computer&r, terutama yang Quantum, Palu dan Tang di Crafting Table gak bakal bisa craft apa yang kita butuhin, kita butuh &bCrystal Assembler&r. \\n\\nBuat yang ini kita butuh banyak banget &9Singularity&r!"]
@@ -4689,9 +4687,6 @@
 	quest.3AAB71E9BDFD4C1E.quest_desc: ["Gak ada tekanan! Ya sebenernya kamu butuh banyak banget Tekanan pake &4&lPneumaticCraft&r. \\n\\nItu kira-kira tentang apa mod ini..."]
 	quest.3AAB71E9BDFD4C1E.title: "&4&lPneumaticCraft"
 	quest.3AB0822F02350DA3.quest_subtitle: "Damage Tak Terbatas"
-	quest.3ABE7074E500494D.quest_desc: ["&7Steel&r (Baja) digunakan untuk sebagian besar mesin di mod &5&lMekanism&r... plus bisa jadi Armor juga, keren kan!"]
-	quest.3ABE7074E500494D.quest_subtitle: "20"
-	quest.3ABE7074E500494D.title: "&7Steel Armor"
 	quest.3AC03D1FA5C341A7.quest_desc: ["Recrystallizer memungkinkanmu menggabungkan berbagai kristal untuk membuat kristal baru yang digunakan untuk membuat senjata, alat, dan armor."]
 	quest.3AC03D1FA5C341A7.title: "Recrystallizer"
 	quest.3ACC27B786CDCF22.quest_desc: ["Sebuah &#3ABEC7Electric Compressor memungkinkanmu mengubah &#CE5ADBTungsten Tiny Dust&r menjadi &#AF22BFTungsten Nugget&r."]
@@ -5779,7 +5774,6 @@
 	quest.47F38E606AD3FF53.quest_desc: ["Beberapa resep butuh &7Ore Dust&r! \\n\\nBerkat &6&lAllTheOres&r, kita bisa bikin &7Ore Dust&r lewat sejuta cara beda! \\n\\nCara ala &5&lMekanism&r itu pakai &4&lCrusher&r dan &d&lEnrichment Chamber&r. \\n\\nKita bisa &4Crush&r &7Ingot&f jadi &7Dust&r. Atau &dEnrich&r &7Ore Block&r buat dapat 2 &7Dust&r."]
 	quest.47F38E606AD3FF53.title: "&4Crushed &fjadi Dust!"
 	quest.47F734CDD5793F26.title: "&5Unobtainium Crossbow"
-	quest.480FA9FE57743B66.quest_subtitle: "&f5 &cAttack Damage"
 	quest.481205F0C9B08200.quest_subtitle: "Teak + Clove"
 	quest.481735FE3164C8D5.quest_desc: ["&bEs Biru&r- 200 K \\n&bEs Padat&r- 240 K \\n&bEs&r- 260 K \\nSalju- 273 K \\n&9Air&r- 300"]
 	quest.481735FE3164C8D5.title: "&bBarang Dingin"
@@ -6548,7 +6542,6 @@
 	quest.51236544BFEF487B.quest_desc: ["Saatnya mencari &eMeteorit&f yang mengandung &bSky Stone&f. Meteorit ini bisa berada di permukaan atau di bawah tanah, dan memiliki &bMysterious Cube&f di tengahnya.\\n\\nKubus ini berisi berbagai &ePress&r yang digunakan di Inscriber untuk membuat komponen crafting spesial AE2.\\n\\nCara termudah menemukannya adalah dengan membuat &eMeteorite Compass&r dengan menaruh kompas di dalam Charger."]
 	quest.51236544BFEF487B.quest_subtitle: "Berburu Meteorit"
 	quest.51236544BFEF487B.title: "Meteorite Hunting"
-	quest.512396B331108BAF.quest_subtitle: "Tingkat: &e5"
 	quest.5128B119DFFF0C4C.quest_desc: [
 		"&3Steam Locomotive&r adalah &5Lokomotif&r yang paling dasar. Ia ditenagai dengan air dan bahan bakar tungku. Ia butuh air terus-menerus agar tetap berjalan. \\n\\nJangan khawatir, asap yang keluar dari atasnya hanyalah uap air yang aman bagi lingkungan. Yah, bagian batubaranya sih kurang bagus buat lingkungan... tapi ini kan &2Minecraft&r, siapa peduli! "
 		"{image:atm:textures/questpics/railcraft/rail_steam_locomotive.png width:100 height:100 align:center}"
@@ -6597,7 +6590,6 @@
 	quest.51C59FDF0BD11FDF.quest_desc: ["Aku cukup yakin satu-satunya definisi dari Pohon Wigglewood adalah ia punya batang dan daun Wigglewood. Mereka tumbuh ke arah, ukuran, dan bentuk apa pun. \\n\\nKamu bisa menemukannya di Wigglewood Forest dan Dense Forest. \\n\\nPohon ini punya daun pink yang cantik dan batang cokelat mirip Spruce!"]
 	quest.51CF09EC333DB1A3.quest_desc: ["Untuk Tier up di Fusion Crafting Draconic Evolution, Injector yang diperlukan untuk resep harus setidaknya Tier atau lebih tinggi. Seperti kalau kamu mau buat Wyvern Axe kamu butuh setidaknya 6 Wyvern Injector, dengan 3 di setiap sisi. Jangan khawatir Crafting Core tetap sama!"]
 	quest.51CF09EC333DB1A3.title: "Tier Wyvern"
-	quest.51DBE688ED630DB1.quest_subtitle: "Tingkat: &54"
 	quest.51DE3157DE3E57B8.quest_desc: [
 		"Penyimpanan memang bagus, tapi apa gunanya jika sistem penuh dengan bahan mentah yang masih harus diproses secara manual?"
 		""
@@ -7090,9 +7082,6 @@
 	quest.58495CFBF4F20CE9.title: "Storage Lebih Banyak Lagi"
 	quest.58514FDE153FD971.quest_subtitle: "Iron Chest?"
 	quest.58514FDE153FD971.title: "&fIron Chest"
-	quest.5865951E4F81C91F.quest_desc: ["&7Osmium&r + &6Glowstone&r = &eRefined Glowstone&r!"]
-	quest.5865951E4F81C91F.quest_subtitle: "20"
-	quest.5865951E4F81C91F.title: "&eRefined Glowstone Armor"
 	quest.5866438E5D19AB69.quest_desc: [
 		"&3Sculk Leeches&r kadang bisa muncul dari Ancient Vases yang pecah. \\n\\nIni bertindak sebagai kejutan kecil untukmu saat 2 muncul keluar! \\n\\nMereka hanya punya 2 &4Hearts&r dan akan menyerangmu meskipun begitu. \\n\\nSaat mati mereka akan drop &3Soul Dust&r."
 		"{image:atm:textures/questpics/deepndark/dnd_leech.png width:100 height:100 align:center}"
@@ -8045,7 +8034,6 @@
 	quest.64E85274D24FE394.title: "Storage Monitor"
 	quest.64EC182B81BD8B86.quest_desc: ["Buat maju, kita harus bikin &5Dark Power Gem&r pertama.\\n\\nBuat ini, kamu butuh kumpulin minimal 5 bucket darah di &aBlood Extractor&r kamu. Kalau udah dikumpulin, bikin lubang dengan minimal 5 blok ruang, terus isi dengan darah.\\n\\nKalau udah bikin kolam darah, lempar &9Dark Gem&r buat infuse."]
 	quest.64EC182B81BD8B86.title: "&dMeng-infuse Gem dengan&r &cDarah"
-	quest.64EED65F80A91D9E.quest_subtitle: "Tingkat: &b3"
 	quest.64FF7118E29931C0.quest_desc: ["Sebelum membahas berbagai &eItem&r yang bisa dihasilkan dari &6Batu Giling&r, mari bahas cara penggunaannya! \\n\\nPertama, butuh &dTenaga Rotasi&r, tenang saja — hanya sedikit yang dibutuhkan. \\n\\nKemudian, jatuhkan &eItem&r yang ingin di-&6Giling&r ke bagian atas &6Batu Giling&r. Setelah selesai, cukup Klik Kanan &6Batu Giling&r untuk mengambil &eItem&r-mu. \\n\\nLalu, &eItem&r apa saja yang bisa kita dapatkan dari &6Batu Giling&r? Kita bisa mendapat Pewarna dari hampir semua Bunga, menghancurkan &7Batu&r menjadi Kerikil atau Blok &7Batu&r lain menjadi Kerikil serupa. Bahkan bisa mendapatkan Tepung Gandum dari Gandum!"]
 	quest.64FF7118E29931C0.title: "&6Batu Giling"
 	quest.6501A410F1543C70.quest_desc: ["Mystical Fertilizer kerjanya kayak Bonemeal, tapi lebih bagus. Dia langsung ngegedein apapun yang dipake sampe matang penuh."]
@@ -8081,9 +8069,6 @@
 	quest.658DEAAD1E68E549.title: "Crafting Storage Gede: Quantum Computer Storage"
 	quest.659A903F97F93BE2.quest_subtitle: "Cepat dan Simpel"
 	quest.659A903F97F93BE2.title: "Roti Kehidupan"
-	quest.65A529C8238E89F1.quest_desc: ["Berkat &5&lMekanism&r kita sekarang bisa membuat Armor dari &9Lapis Lazuli&r! \\n\\nTapi sejujurnya... armor ini agak ampas."]
-	quest.65A529C8238E89F1.quest_subtitle: "9"
-	quest.65A529C8238E89F1.title: "&9Lapis Lazuli Armor"
 	quest.65A7307F9858ECB5.quest_desc: ["Mempengaruhi kegalakan lebah. Ada 4 tingkat: &aPassive&r, &9Normal&r, &cHostile&r, &dAggressive&r. Lebah &dAggressive&r AKAN menyengatmu tanpa alasan. Lebah akan jadi lebih jinak jika kamu sering memberi mereka Honey Treat."]
 	quest.65A7307F9858ECB5.quest_subtitle: "Berhenti menyengatku!"
 	quest.65A7307F9858ECB5.title: "&4&lSifat Pemarah (Temper)"
@@ -9129,9 +9114,6 @@
 	quest.71B6F013C8A60EB6.title: "Penciptaan Aura"
 	quest.71B72958B9F80355.quest_desc: ["Tenang, di tahap ini udah nggak ada lagi main lempar-lempar item! \\n\\nSekarang tinggal crafting! Buat Lens of &3Certain Death&r bareng sebuah &bDiamond Sword&r dan &5Enchanted Book of Sharpness V&r. \\n\\nKamu bisa dapet &5Enchanted Book&r tersebut dari &5&lRunic Enchanter&r! Penjelasan lebih lanjut ada di quest lainnya."]
 	quest.71B72958B9F80355.title: "Lens of the &4Killer"
-	quest.71C552678A0F649F.quest_desc: ["&7Osmium&r muncul di sekitar lapisan Deepslate dan hanya butuh Besi (Iron) untuk menambangnya, tapi ia memberikan statistik yang lebih baik daripada &cNetherite&r!"]
-	quest.71C552678A0F649F.quest_subtitle: "21"
-	quest.71C552678A0F649F.title: "&7Osmium Armor"
 	quest.71C58666D4BC2508.quest_desc: ["Kerjanya kayak Flint and Steel!"]
 	quest.71CF9E59F8F0B4A6.quest_desc: ["Mesin-mesin ini lebih baik lagi dibanding &c&lAdvanced&r! \\n\\nPakai &eItem&r dari &b&lElite Tier&r buat bikin mesin-mesin ini!"]
 	quest.71CF9E59F8F0B4A6.title: "Mesin yang jauh lebih baik!"
@@ -9268,7 +9250,6 @@
 	quest.73350AD668200E99.quest_desc: ["Ini adalah Essence Tingkat 2, dibuat dengan nggabungin 4 Inferium dengan Kristal Infus."]
 	quest.73350AD668200E99.quest_subtitle: "Tingkat: &a2"
 	quest.73350AD668200E99.title: "&2Prudentium"
-	quest.7338CA23B27B2AF8.quest_subtitle: "&f12 &cAttack Damage"
 	quest.734411D931A8CDBF.quest_desc: ["Ravager adalah Minibos yang hanya muncul di Raid yang lebih sulit. \\n\\nJika kamu tidak tahu apa itu Raid atau tidak mengerti mekanisme terbarunya, jangan khawatir, itulah gunanya Quest! \\n\\nDengan membunuh Kapten Pillager (yang memegang Bendera) kamu bisa mendapatkan Ominous Potion; saat meminumnya kamu akan mendapatkan efek Bad Omen. Kemudian, kamu bisa berjalan di dekat Desa dan memulai Raid. \\n\\nRaid akan memunculkan Pillager, Vindicator, Evoker, Witch, dan Ravager untuk dilawan!"]
 	quest.734411D931A8CDBF.title: "Kalahkan Ravager"
 	quest.734A72A4C898BDFB.quest_subtitle: "Tuangkan Molten Invar ke atas telur lebah Tin/Iron"
@@ -9807,10 +9788,8 @@
 	quest.79D3055DE0EEA6B0.title: "&cPyromancer Outfit"
 	quest.79D6A251FE3761B3.quest_desc: ["Saat diletakkan di biome rawa (swamp), Slimy Nest akan menarik Slimy Bee."]
 	quest.79D6A251FE3761B3.quest_subtitle: "Memancing Slimy Bee di biome rawa"
-	quest.79E30114ED8870EE.quest_subtitle: "&f7 &cAttack Damage"
 	quest.79EC8A49368421BF.quest_desc: ["&6Pyrium&r adalah Loot terkonfirmasi dari Vault &cCitadel&r... \\n\\nKecuali Vault ini tidak mengambil Trial Key normal. Wow, sepertinya satu Kunci tidak bisa membuka setiap Kunci! \\n\\nKita butuh Decrepit Key, yang merupakan Drop dari &5Ancient Knight&r di &cCitadel&r. Mereka spawn di Menara dan level bawah Library."]
 	quest.79EC8A49368421BF.title: "&6Pyrium"
-	quest.79EF24E396779B9F.quest_subtitle: "Tingkat: &f2"
 	quest.79FC674836B6340E.title: "Draconic Jump Module"
 	quest.7A066DD274F970C2.quest_subtitle: "2/5"
 	quest.7A066DD274F970C2.title: "Bagian Kanan &6&lATM Star&r"
@@ -9916,9 +9895,6 @@
 	quest.7B4AAC741F0A6073.title: "Reactor Control Rod"
 	quest.7B4AF35313D7D779.quest_subtitle: "Tier: &64"
 	quest.7B4AF35313D7D779.title: "&6Supreme Machine Frame"
-	quest.7B500E0577BDFF8F.quest_desc: ["&6Bronze&r (Perunggu) adalah kombinasi dari &6Tembaga&r dan Timah (Tin). \\n\\nAda lusinan cara berbeda untuk membuat logam paduan ini, aku nggak akan bilang mana cara yang paling benar."]
-	quest.7B500E0577BDFF8F.quest_subtitle: "18"
-	quest.7B500E0577BDFF8F.title: "&6Bronze Armor"
 	quest.7B524DAD8A33BF85.quest_desc: ["Butuh lebih banyak darah dari musuh kamu? Tentu saja!\\n\\n&dVein Sword&r bikin kamu bisa kumpulin lebih banyak darah, plus lebih banyak drop dengan Looting!"]
 	quest.7B5A0BFD47D96BDE.quest_desc: ["Digunakan untuk menangkap lebah yang terbang di sekitarnya.\\n\\nKamu bisa pakai Filter Upgrade untuk memilih lebah mana yang ingin ditangkap, atau BaBee Upgrade untuk hanya menangkap bayi lebah."]
 	quest.7B5A0BFD47D96BDE.quest_subtitle: "Menangkap Lebah"
@@ -10242,9 +10218,6 @@
 		"{image:atm:textures/questpics/iceandfire/iaf_struct_fireroost.png width:200 height:100 align:center}"
 	]
 	quest.7FA9EA93602A98EC.title: "&cSarang Naga Api"
-	quest.7FABB77A60E7962C.quest_desc: ["Dengan mencampurkan Obsidian dengan &bDiamond&r, kita bisa mendapatkan Refined Obsidian Dust! \\n\\nLalu, kita bisa memadatkan &7Osmium&r ke dalamnya untuk menjadikannya bentuk Ingot. \\n\\nSetelah itu, kita bisa mengubah Ingot tersebut menjadi Armor dengan statistik yang bahkan lebih baik daripada &6Allthemodium Armor&r!"]
-	quest.7FABB77A60E7962C.quest_subtitle: "31"
-	quest.7FABB77A60E7962C.title: "&5Refined Obsidian Armor"
 	quest.7FB12EC3A5888123.quest_desc: ["&3Tube Junction&r memberimu kendali lebih atas distribusi tekanan udara dengan memungkinkanmu mengarahkan Pipa Tekanan ke lebih banyak arah."]
 	quest.7FB12EC3A5888123.quest_subtitle: "Nggak, lewat sini aja!"
 	quest.7FBB431AC055FE93.quest_desc: ["Soulit Spectator di-craft dengan Trapped Soul dan Nightfal Spider Eye. \\n\\nKerjanya mirip kayak Sticky Camera dari Tom Clancy's Splinter Cell. Kamu bisa Right Click buat kirim Spectator dan setelah beberapa saat kamu bakal bisa lihat dari dia. Kamu bahkan bisa lihat diri kamu sendiri! \\n\\nGak bisa dihentiin lebih awal jadi hati-hati kalau pake. Dia juga punya durability dan cooldown."]
@@ -10422,7 +10395,6 @@
 	task.1817E18CF4034F52.title: "Gen Ketahanan Cuaca"
 	task.1854DDA036C8A2BA.title: "Entro Seed/Comb"
 	task.1869893A4F8E9E9C.title: "Ore Hammer"
-	task.18DA9065596F9097.title: "Iron Pickaxes (Logam Modded)"
 	task.194776374F591632.title: "Kotak Pos"
 	task.194C02E800F974D6.title: "Vibranium Arcanist Armor"
 	task.195338A3977C682E.title: "Blok Mystical Agriculture"
@@ -10484,7 +10456,6 @@
 	task.2905C4386A407A1E.title: "Interface Turbine"
 	task.293B86458729C26E.title: "Hak Cipta Di lindungi"
 	task.293E660E52F15F10.title: "Set Luar Ruangan"
-	task.2962DF63EE602AD6.title: "Mekanism Iron Pickaxes"
 	task.298EA976A7627731.title: "Cari Ancient City"
 	task.299DE26FF7293F34.title: "Sarang Lebah Electrum"
 	task.2A2D77813F3127A6.title: "Rel"
@@ -10680,7 +10651,6 @@
 	task.564D0E533237E951.title: "Purifier"
 	task.56D7513E9D02F900.title: "Kepala Bor"
 	task.57895147416291FE.title: "Hak Cipta Dilindungi"
-	task.57DD9261905988F3.title: "Mekanism Iron Swords"
 	task.5805158E69C05AED.title: "Hak Cipta Dilindungi"
 	task.5860D1574D18BA1A.title: "Expansion Box"
 	task.58B9B9D13F4CD1B2.title: "Batu Eternal Starlight"

@@ -1103,7 +1103,6 @@
 	quest.262036FE8E87F50A.title: "Hammer Blueprint"
 	quest.264BFB8C5F79616F.quest_desc: ["Placing a Snow Nest in a snowy biome will lure in a Sweat Bee."]
 	quest.264BFB8C5F79616F.quest_subtitle: "Lures the Sweat Bee in Cold Biomes"
-	quest.2664388EBA1E8F90.quest_subtitle: "&f8&r &4Damage&r"
 	quest.26988E22BD019628.title: "&eAuto-Blasting Upgrade&r"
 	quest.26A7746051A4A079.title: "Skeleton Seeds"
 	quest.26A9F402DAE15EA2.quest_subtitle: "Adds a smoker GUI to the backpack."
@@ -2344,7 +2343,6 @@
 	]
 	quest.51236544BFEF487B.quest_subtitle: "'COMIC #42: shearching 4 bobby [Fischer]'"
 	quest.51236544BFEF487B.title: "Meteorite hunting"
-	quest.512396B331108BAF.quest_subtitle: "&eTier 5&r"
 	quest.5151CDD8FCDE7A07.quest_desc: [
 		"Welcome to Basic Tools! "
 		""
@@ -2371,7 +2369,6 @@
 		"This pick will take 1 damage when breaking Maze walls, instead of the 16 damage for all other picks!"
 	]
 	quest.51BC981AB4CFAD95.quest_subtitle: "Trapped chamber, do not enter?"
-	quest.51DBE688ED630DB1.quest_subtitle: "&5Tier 4&r"
 	quest.51DE3157DE3E57B8.quest_desc: [
 		"Storage is nice and all that, but what good is a storage system if it's clogged up with raw materials needing to be crafted and processed into something and you're still stuck with having to do so manually? "
 		""

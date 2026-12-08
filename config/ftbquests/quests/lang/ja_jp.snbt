@@ -1731,7 +1731,6 @@
 	quest.146AF0937D9C63DE.title: "強化された弓"
 	quest.148A33CC36B2563A.quest_desc: ["&dドラコニックシェルフ&rは、完璧なセットアップに必要な最後の本棚です。&aエテルナ&rしか与えませんが、最大&aエテルナ&r値が&a100&rです。"]
 	quest.148A33CC36B2563A.title: "&dドラコニックエンドシェルフ"
-	quest.149BD1A9F82FA19A.quest_subtitle: "&f6 &c攻撃力"
 	quest.149C260C10B34BB0.quest_subtitle: "5/5"
 	quest.149C260C10B34BB0.title: "左側の &6&lATM Star&r パーツ"
 	quest.14B3542ECB59869C.quest_desc: [
@@ -3131,7 +3130,6 @@
 	quest.264BFB8C5F79616F.quest_desc: ["雪のバイオームにスノーネストを設置すると、スウェットミツバチを引き寄せます"]
 	quest.264BFB8C5F79616F.quest_subtitle: "寒冷バイオームでスウェットミツバチを引き寄せる"
 	quest.266127E7947CB3D4.quest_desc: ["このクエストページで見られるすべての美しい建築物は、ATM Discord のメンバーによるものです！\n\nご安心ください。すべての建築物は共有の同意を得ており、制作者のクレジットも記載されています！\n\nあなたも建築物を共有したい場合は、Discord の artwork-builds-showoff チャンネルをチェックしてください！\n\n（すべての建築物が ATM10 で作られたものとは限りませんが、Minecraft プレイヤーによって作られたものであることは確かです。シェーダーを使用している場合もあるので、あなたの建築物と完全に同じように見えない場合があるかもしれません！）"]
-	quest.2664388EBA1E8F90.quest_subtitle: "&f8&r &4ダメージ&r"
 	quest.268309AF3C0453C9.quest_desc: [
 		"次に作るのは特殊なタイプのかまど用のコイルです。"
 		""
@@ -4669,9 +4667,6 @@
 	quest.3AA836E8EDB52097.title: "&9ラピスラズリ&r"
 	quest.3AAB71E9BDFD4C1E.quest_desc: ["圧力面接はありません！実際には、 &4&lPneumaticCraft&rを使用するには 多くの圧力が必要になります。\n\nそれがこのMODの本質です..."]
 	quest.3AAB71E9BDFD4C1E.title: "&4&lPneumaticCraft"
-	quest.3ABE7074E500494D.quest_desc: ["&7鋼鉄&rは&5&lMekanism&rのほとんどの機械に使用されます...防具にも使えて便利です！"]
-	quest.3ABE7074E500494D.quest_subtitle: "20"
-	quest.3ABE7074E500494D.title: "&7鋼鉄の防具"
 	quest.3AC03D1FA5C341A7.quest_desc: ["Recrystallizer を使用すると、異なるクリスタルを組み合わせて新しいクリスタルを作成し、武器、ツール、防具の作成に使用できます"]
 	quest.3AD4367855B3E595.quest_subtitle: "ティア: &b4"
 	quest.3ADCAD65EA6900BA.quest_desc: [
@@ -5813,7 +5808,6 @@
 	quest.47F38E606AD3FF53.quest_desc: ["いくつかのレシピには&7鉱石ダスト&rが必要です！ \\n\\n&6&l全ての鉱石&rのおかげで、&7鉱石ダスト&rを100万通りの方法で作ることができます！ \\n\\n&5&lメカニズム&rの方法は&4&l粉砕機&rと&d&l濃縮チャンバー&rです。 \\n\\n&7インゴット&fを&4粉砕&rして&7ダスト&rにできます。または&7鉱石ブロック&rを&d濃縮&rして2つの&7ダスト&rを得ることができます。"]
 	quest.47F38E606AD3FF53.title: "&4粉砕&fしてダストに！"
 	quest.47F734CDD5793F26.title: "&5アンオブタニウムのクロスボウ"
-	quest.480FA9FE57743B66.quest_subtitle: "&f5 &c攻撃力"
 	quest.481205F0C9B08200.quest_subtitle: "チーク + クローブ"
 	quest.481735FE3164C8D5.quest_desc: ["&b青氷&r- 200 K\n&b氷塊&r- 240 K\n&b氷&r- 260 K\n雪- 273 K\n&9水&r- 300"]
 	quest.481735FE3164C8D5.title: "&b冷たいアイテム"
@@ -6594,7 +6588,6 @@
 	]
 	quest.51236544BFEF487B.quest_subtitle: "'COMIC #42: ボビーを探して [フィッシャー]'"
 	quest.51236544BFEF487B.title: "隕石ハンティング"
-	quest.512396B331108BAF.quest_subtitle: "&eティア 5&r"
 	quest.5128B119DFFF0C4C.quest_desc: [
 		"&3蒸気機関車&rは最も基本的な&5機関車&rです。水とかまどの燃料を与えて待つことで動力を得ることができます。動作し続けるには常に水が必要です。\n\n心配しないでください。煙突から出る煙は水蒸気なので、環境に安全です。まあ、石炭の部分は環境にとって最適ではありませんが...これは&2Minecraft&rなので気にしないでください！"
 		"{image:atm:textures/questpics/railcraft/rail_steam_locomotive.png width:100 height:100 align:center}"
@@ -6660,7 +6653,6 @@
 	]
 	quest.51BC981AB4CFAD95.quest_subtitle: "罠の部屋、入らないでください？"
 	quest.51C59FDF0BD11FDF.quest_desc: ["Wigglewood Tree の定義は、Wigglewood Logs と Leaves を持っているということだけだと思います。どんな方向にも、大きさにも、形にも成長するようです。\n\nWigglewood Forests と Dense Forests で見つけることができます。\n\nピンク色の葉とトウヒに似た茶色の原木を持っています！"]
-	quest.51DBE688ED630DB1.quest_subtitle: "&5ティア 4&r"
 	quest.51DE3157DE3E57B8.quest_desc: [
 		"ストレージは素晴らしいですが、原材料が溜まっていて手動で加工やクラフトをしなければならない場合、ストレージシステムがどれほど良いものか？"
 		""
@@ -7148,9 +7140,6 @@
 	quest.58495CFBF4F20CE9.title: "より多くの収納"
 	quest.58514FDE153FD971.quest_subtitle: "2つ分のサイズのチェスト"
 	quest.58514FDE153FD971.title: "アイアンチェスト"
-	quest.5865951E4F81C91F.quest_desc: ["&7Osmium&r + &6グロウストーン&r = &eRefined Glowstone&r！"]
-	quest.5865951E4F81C91F.quest_subtitle: "20"
-	quest.5865951E4F81C91F.title: "&eRefined Glowstone 防具"
 	quest.5867713D016143A6.quest_subtitle: "エンチャント装置で作成"
 	quest.5869E198DA416346.quest_desc: ["後半の &5&lMekanism&r は本当に狂気です。1つの &5反物質ペレット&r を作るには、1,000mb の &5反物質&r を結晶化する必要があります。\n\n1mb の &5反物質&r を作るには、1,000mb の &3ポロニウム&r を SPS で処理する必要があります。\n\n1mb の &3ポロニウム&r を得るには、5mb の &2核廃棄物&r の中性子を活性化する必要があります。\n\nそして &2核廃棄物&r は &9核分裂燃料&r を核分裂リアクターで処理することで得られます！"]
 	quest.5869E198DA416346.title: "2つの &5反物質ペレット"
@@ -8164,7 +8153,6 @@
 		"血のプールを作ったら、&9Dark Gem&rを投げ入れて注入します"
 	]
 	quest.64EC182B81BD8B86.title: "&dジェムを&r &c血で&r注入する"
-	quest.64EED65F80A91D9E.quest_subtitle: "ティア: &b3"
 	quest.64FF7118E29931C0.quest_desc: ["&6石臼&rから得られる多くの&eアイテム&rについて説明する前に、使い方について話しましょう！\\n\\nまず、少しの&d回転力&rが必要ですが、心配しないでください、少しだけで大丈夫です。\\n\\n次に、&6粉砕&rしたい&eアイテム&rを&6石臼&rの上部に落とす必要があります。&6粉砕&rされた後、&6石臼&rを右クリックして&eアイテム&rを取り出します。\\n\\nでは、&6石臼&rからどんな&eアイテム&rが得られるでしょうか？ほぼすべての花から染料を得ることができ、&7石&rを砂利に砕いたり、他の&7石&rのようなブロックを同様の砂利アイテムに砕いたりできます。小麦から小麦粉を得ることもできます！"]
 	quest.64FF7118E29931C0.title: "&6石臼"
 	quest.6501A410F1543C70.quest_desc: ["Mystical Fertilizer は骨粉のように機能しますが、より効果的です。使用すると即座に作物を完全に成長させます"]
@@ -8201,9 +8189,6 @@
 	quest.6581D4AF1A6DE230.title: "儀式の準備: &aキャンドル&r"
 	quest.659A903F97F93BE2.quest_subtitle: "素早く簡単に"
 	quest.659A903F97F93BE2.title: "命のパン"
-	quest.65A529C8238E89F1.quest_desc: ["&5&lMekanism&r のおかげで、&9ラピスラズリ&rで防具を作れるようになりました！\n\nでも、あまり良くないですが..."]
-	quest.65A529C8238E89F1.quest_subtitle: "9"
-	quest.65A529C8238E89F1.title: "&9ラピスラズリ防具"
 	quest.65D89991A45BC042.quest_desc: ["作業台にクラフティングインターフェースを置いて右クリックすると、&b変数カード&r用のスロットが表示されます。\\n\\nロジックプログラマーを使用して、左上で&eレシピ&rを検索し、自動クラフト用のレシピを作成し、&b変数カード&rに保存します。レシピがクラフトする必要のあるアイテムを&c&l必要とする&r場合は、それぞれのレシピを作成し、すべてをクラフティングインターフェースに入れます。"]
 	quest.65D89991A45BC042.quest_subtitle: "&l&cA&6U&eT&aO &bC&dR&9A&3F&0T"
 	quest.65E2AF881709C896.quest_desc: ["必要となる最も重要な素材の1つは &3Reinforced Stone&r です。圧縮された鉄と通常の石を使って32個作るところから始めましょう"]
@@ -9238,9 +9223,6 @@
 	quest.71B6F013C8A60EB6.title: "オーラ生成"
 	quest.71B72958B9F80355.quest_desc: ["もうドロップは必要ありません！\n\nここからはクラフトだけです！&bダイアモンド 剣&rと&5アンデッド効果 V の エンチャント本&rを使って、&3確実な死&rのレンズをクラフトしましょう。\n\n&5エンチャント本&rは&5&lルーン エンチャンター&rから入手できます！詳しくは別のクエストで説明します！"]
 	quest.71B72958B9F80355.title: "&4キラー&rのレンズ"
-	quest.71C552678A0F649F.quest_desc: ["&7オスミウム&rは深層岩周辺で生成され、採掘には鉄のツールが必要ですが、&cネザライト&rよりも優れた性能を持っています！"]
-	quest.71C552678A0F649F.quest_subtitle: "21"
-	quest.71C552678A0F649F.title: "&7オスミウム 防具"
 	quest.71C58666D4BC2508.quest_desc: ["火打石と鋼鉄のように使えます！"]
 	quest.71CF9E59F8F0B4A6.quest_desc: ["これらの&5マシン&rは&c&l上級&rよりもさらに優れています！ \\n\\n&b&lエリートティア&rの&eアイテム&rを使用してこれらの&5マシン&rを作ります！"]
 	quest.71CF9E59F8F0B4A6.title: "さらに優れた&5マシン&r！"
@@ -9371,7 +9353,6 @@
 	quest.73350AD668200E99.quest_desc: ["これはティア2のエッセンスで、4つのInferiumとInferium Infusion Crystalを組み合わせて作ります"]
 	quest.73350AD668200E99.quest_subtitle: "&bティア 2&r"
 	quest.73350AD668200E99.title: "プルデンティウム・エッセンス"
-	quest.7338CA23B27B2AF8.quest_subtitle: "&f12 &c攻撃力"
 	quest.734411D931A8CDBF.quest_desc: ["ラヴェジャーは、より難しい襲撃でのみ出現するミニボスです。\n\n襲撃とは何か、または更新された方法を理解していなくても、それは全く問題ありません。それがクエストの目的です！\n\nバナーを持っている略奪者の長を倒すと、不吉なポーションを入手できます。それを飲むと不吉な予感の効果を得られます。その後、村の近くを歩くと襲撃が始まります。\n\n襲撃では、略奪者、ヴィンディケーター、エヴォーカー、魔女、そしてラヴェジャーが戦いに現れます！"]
 	quest.734411D931A8CDBF.title: "ラヴェジャーを倒す"
 	quest.734A72A4C898BDFB.quest_subtitle: "スズ/鉄のミツバチのスポーンエッグに溶融インバーをかける"
@@ -9904,8 +9885,6 @@
 	quest.79D3055DE0EEA6B0.title: "&c炎使いの装備"
 	quest.79D6A251FE3761B3.quest_desc: ["沼地バイオームに設置されたスリミーネストは、スリミーミツバチを引き寄せます"]
 	quest.79D6A251FE3761B3.quest_subtitle: "沼地バイオームでスリミーミツバチを引き寄せる"
-	quest.79E30114ED8870EE.quest_subtitle: "&f7 &c攻撃力"
-	quest.79EF24E396779B9F.quest_subtitle: "ティア: &f2"
 	quest.7A066DD274F970C2.quest_subtitle: "2/5"
 	quest.7A066DD274F970C2.title: "右側の &6&lATM Star&r パーツ"
 	quest.7A103577EAE7B3F1.quest_desc: ["これはティア5の覚醒エッセンスで、4つの認識の粉、各元素エッセンス10個、スプレミウムブロック1個を覚醒の祭壇で組み合わせて作ります"]
@@ -10033,9 +10012,6 @@
 	quest.7B4AAC741F0A6073.title: "リアクターコントロールロッド"
 	quest.7B4AF35313D7D779.quest_subtitle: "ティア: &64"
 	quest.7B4AF35313D7D779.title: "&6Supreme Machine Frame"
-	quest.7B500E0577BDFF8F.quest_desc: ["&6青銅&rは&6銅&rと錫の組み合わせです。\n\n合金を作る方法は十数種類ありますが、正しい方法は教えません"]
-	quest.7B500E0577BDFF8F.quest_subtitle: "18"
-	quest.7B500E0577BDFF8F.title: "&6青銅の防具"
 	quest.7B524DAD8A33BF85.quest_desc: [
 		"敵からもっとブラッドが欲しいですか？ もちろんです！"
 		""
@@ -10387,9 +10363,6 @@
 		"{image:atm:textures/questpics/iceandfire/iaf_struct_fireroost.png width:200 height:100 align:center}"
 	]
 	quest.7FA9EA93602A98EC.title: "&cファイアドラゴンの巣"
-	quest.7FABB77A60E7962C.quest_desc: ["黒曜石に&bダイアモンド&rを注入することで、精製黒曜石の粉を得ることができます！\\n\\nそして、&7オスミウム&rをそれに圧縮してインゴット形式にすることができます。\\n\\nその後、これらのインゴットを&6オールザモディウム防具&rよりも優れたステータスを持つ防具に変えることができます！"]
-	quest.7FABB77A60E7962C.quest_subtitle: "31"
-	quest.7FABB77A60E7962C.title: "&5精製黒曜石の防具"
 	quest.7FB12EC3A5888123.quest_desc: ["&3チューブジャンクション&rを使用すると、圧力チューブをより多くの方向に移動させることができ、圧力の輸送をより細かく制御できます"]
 	quest.7FB12EC3A5888123.quest_subtitle: "いいえ、こっちです！"
 	quest.7FBB431AC055FE93.quest_desc: ["Soulit Spectator は Trapped Soul と Nightfal Spider Eye で作成されます。\n\nTom Clancy's Splinter Cell の Sticky Camera のように動作します。右クリックで Spectator を送り出し、しばらくするとその視点から見ることができます。自分自身も見ることができます！\n\n途中で終了することはできないので、使用する際は注意が必要です。また、耐久値とクールダウンがあります"]
@@ -10542,7 +10515,6 @@
 	task.1809F1F9A3043683.title: "エンダードラゴンを1体倒す"
 	task.181135E3A83C5B9E.title: "亜鉛ハニカム"
 	task.1869893A4F8E9E9C.title: "鉱石ハンマー"
-	task.18DA9065596F9097.title: "Mod 製の鉄のツルハシ"
 	task.194776374F591632.title: "郵便ポスト"
 	task.194C02E800F974D6.title: "ヴィブラニウム アルカニストアーマー"
 	task.195338A3977C682E.title: "Mystical Agriculture のブロック"
@@ -10597,7 +10569,6 @@
 	task.285A53DB9D54595D.title: "原木"
 	task.2905C4386A407A1E.title: "タービンインターフェース"
 	task.293B86458729C26E.title: "AllRightsReserved"
-	task.2962DF63EE602AD6.title: "Mekanism の鉄のツルハシ"
 	task.298EA976A7627731.title: "古代都市を見つける"
 	task.299DE26FF7293F34.title: "エレクトラム ハニカム"
 	task.2A2D77813F3127A6.title: "レール"
@@ -10778,7 +10749,6 @@
 	task.56D7513E9D02F900.title: "ドリルヘッド"
 	task.57108C994437F25B.title: "Any #ae2:all_nether_quartz"
 	task.57895147416291FE.title: "AllRightsReserved"
-	task.57DD9261905988F3.title: "Mekanism の鉄の剣"
 	task.5805158E69C05AED.title: "AllRightsReserved"
 	task.5860D1574D18BA1A.title: "エクスパンション ボックス"
 	task.58B9B9D13F4CD1B2.title: "Eternal Starlight の石材"

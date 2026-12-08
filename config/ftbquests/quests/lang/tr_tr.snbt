@@ -316,7 +316,6 @@
 	quest.145E7D1A88B83DDD.quest_subtitle: "Atkı (Kolye)"
 	quest.146AF0937D9C63DE.quest_desc: ["Diğer elinde Yay ve ana elinde &7Güçleniş Parşomeni&r tut ve Sağ Tıklamayı basılı tut."]
 	quest.146AF0937D9C63DE.title: "Güçlü Yay"
-	quest.149BD1A9F82FA19A.quest_subtitle: "&f6 &cSaldırı Hasarı"
 	quest.149C260C10B34BB0.title: "&6&lATM Yıldızı&r'nın Sol parçası"
 	quest.14B3542ECB59869C.quest_desc: ["&5Ganimet Üreticisi&r sana Yaratık Öngörülerinden, o tatlı mı tatlı ganimeti kazandıran makinedir.\\n\\nGüç verildiğinde ve başarılı bir Yaratık Öngörüsü yapıldığında, o yaratığın Veri Modelinden hangi eşyayı almak istediğini seçebileceksin. Makine seçimini hatırlayacaktır, böylece otomatikleştirebilirsin.\\n\\nYaratık Öngörülerine Örnekler:\\n\\n- &dEjderha Yumurtaları&r için &dEnder Ejderhaları&r\\n - Demir için &2Zombiler&r\\n - &5Nether Yıldızları için &0Witherlar&r"]
 	quest.14B3542ECB59869C.title: "&dGanimet&r Üretimi"
@@ -591,7 +590,6 @@
 	quest.262036FE8E87F50A.quest_subtitle: "3x3 Madencilik"
 	quest.263C9A0FC04472AB.quest_desc: ["Bu, ya &cLav&r'ı eşi benzeri olmayan bir şekilde tüketebilir ya da &6&lYıldız&r için kullanılabilir. \\n\\nBu zor bir seçim. Eşyalarımın &cLav&r'ın içinde kaybolması yerine &cLav&r'ın kaybolduğunu görmek hoşuma gidiyor."]
 	quest.266127E7947CB3D4.quest_desc: ["Bu Görev Sayfasında gördüğün tüm güzel Yapılar ATM Discord'daki insanlardan geliyor! \\n\\nMerak etme, hepsi Yapılarının paylaşılmasına izin verdi ve hepsine atıfta bulunuldu! \\n\\nYapılarını paylaşmak istersen, Discord'daki artwork-builds-showoff Kanalına göz at! \\n\\n(Tüm Yapıların ATM10'da yapıldığını garanti edemem, sadece diğer Minecraft Oyuncuları tarafından yapıldığını garanti edebilirim. Aynı şekilde bazıları Gölgelendiriciler kullanabilir, bu nedenle Yapılarınız tam olarak aynı değilse nedeni bu olabilir!)"]
-	quest.2664388EBA1E8F90.quest_subtitle: "&f8 &cSaldırı Hasarı"
 	quest.268EA2DEC8840D13.quest_desc: ["&4Bilgisayarlarda&r çalışırken, özellikle de Kuantum olanlar üzerinde çalışırken, Çalışma Masasındaki Çekiç ve Penseler bize ihtiyacımız olanı üretemeyecek. Bundan dolayı &bCrystal Assembler&r'a ihtiyacımız olacak. \\n\\nBunun için bir sürü &9Tekillik&r'lere ihtiyacımız olacak!"]
 	quest.268F6E67AA79A7BD.quest_subtitle: "&f69 &cSaldırı Hasarı"
 	quest.26988E22BD019628.quest_desc: ["Sırt Çantasındaki eşyaları oto-erit."]
@@ -891,8 +889,6 @@
 	quest.3A2047CC0F59C6CC.quest_desc: ["&a&lRoots Classic&r için oyun sonu Zırh'tır."]
 	quest.3A2047CC0F59C6CC.title: "&aWildwood Ekipmanları"
 	quest.3AAB71E9BDFD4C1E.quest_desc: ["Basınç yok! Aslında &4&lPneumaticCraft&r kullanırken çok fazla Basınca ihtiyacın olacak. \\n\\nZaten bütün amaç da bu..."]
-	quest.3ABE7074E500494D.quest_desc: ["&7Çelik&r, &5&lMekanism&r'deki çoğu Makine için kullanılır... Ayrıca Zırh'ı da güzeldir!"]
-	quest.3ABE7074E500494D.title: "&7Çelik Zırh"
 	quest.3AC03D1FA5C341A7.quest_desc: ["Recrystallizer; silah, alet ve zırh yapımında kullanmak üzere yeni kristaller yapmak için farklı kristalleri bir araya getirmeni sağlar."]
 	quest.3ADCAD65EA6900BA.quest_desc: ["&2Arkeoloji&r oyuncuların Kum ve Çakıl gibi &aŞüpheli&r blokların içindeki eşyaları bulmalarını sağlar.\\n\\nBu bloklar Sıcak Okyanus Harabeleri, Çöl Piramitleri, Çöl Kuyuları ve &eSınama Harabeleri&r gibi çeşitli yapılarda bulunabilir.\\n\\nŞüpheli bir bloktan bir eşyayı ortaya çıkarmak için bir &aFırça&r oluşturman ve eşyayı ortaya çıkarmak için bloğu fırçalaman gerekir."]
 	quest.3ADCAD65EA6900BA.title: "&2Arkeoloji&r!"
@@ -1061,7 +1057,6 @@
 	quest.47764EFC822E462A.title: "İnekli Kavanoz"
 	quest.47AED7219704EB3E.quest_subtitle: "&f18 &cSaldırı Hasarı"
 	quest.47F734CDD5793F26.title: "&5Unobtainium Arbalet"
-	quest.480FA9FE57743B66.quest_subtitle: "&f5 &cSaldırı Hasarı"
 	quest.485D5664A17E16DF.quest_subtitle: "x8 Depolama Yükseltmesi"
 	quest.485D5664A17E16DF.title: "&6Bakır Yükseltmesi"
 	quest.4869C413646CC4CC.quest_desc: [
@@ -1177,7 +1172,6 @@
 	quest.511562EA5811306B.title: "Elmas Olta"
 	quest.51236544BFEF487B.quest_desc: ["Şimdi &bGökyüzü Taşı&f içeren &eMeteorları&f bulma zamanı. Bunlar yüzeyde veya yeraltında olabilir ve merkezinde bir &bGizemli Küp&f içerir.\\n\\nBu küp, AE2'nin özel üretim bileşenlerini yapmak için Yazıcı'da kullanılan tüm &eBaskıları&r içerir.\\n\\nBir meteorun yerini tespit etmenin en kolay yolu, Şarj Cihazı'nın içine bir pusula yerleştirerek bir &eMeteor Pusulası&r yapmaktır."]
 	quest.51236544BFEF487B.title: "Meteor avcılığı"
-	quest.512396B331108BAF.quest_subtitle: "Kademe: &e5"
 	quest.5149BDF6BC4B3857.quest_desc: ["Ya da bir Dayanıklılık Takası yap ve içine güçlü (ama çok güçlü olmayan) Eşyalar at. \\n\\n&5Netherit Kürek&r gibi eşyaları tavsiye ederim!"]
 	quest.5149BDF6BC4B3857.title: "Dayanıklılık Takası"
 	quest.5151CDD8FCDE7A07.quest_desc: ["Aletlere Hoş Geldin!\\n\\nDaha önce hiç görmediğin veya duymadığın bir alet alıp diğer aletlerin arasında nerede olduğunu öğrenmek istedin mi? O zaman bu görevler senin için mükemmel!\\n\\n(Kılıçlar temel hasara göre sıralanmıştır. Yükseltilebilen veya daha fazla hasar vermek için kullanılabilen kılıçlar dahil edilmemiştir).\\n\\nTüm kazma ve kılıçlar için görevler OPSİYONELDİR!"]
@@ -1186,7 +1180,6 @@
 	quest.51538F4DCE24E3E7.quest_desc: ["&5Multi&f-&2Piston&r Blokları hareket ettirmek için yapılmış kafa karıştırıcı ama yararlı küçük bir Makinedir! \\n\\nGUI'sini açmak için &2Piston&r'a Sağ Tıkla, buradan Tarafları, Spacing'i ve Hızı ayarlayabiliriz. \\n\\nTaraflar Pistonun Renkleridir: &eSarı Yukarı&r, &6Turuncu Aşağı&r, &9Mavi Kuzey&r, &2Yeşil Doğu&r, &4Kırmızı Güney&r ve &5Mor Batı&r. \\n\\nGiriş ve Çıkış Renklerini, Blokların hangi taraftan hangi tarafa hareket etmesini istediğini ayarlaman gerekir!  \\n\\nSpacing, o taraftan kaç Blok taşınmasını istediğini belirtir, eğer 3 yaparsan, bir taraftan diğerine 3 Blok taşınacaktır. Eğer 30 olarak ayarlarsan, 30 Blok taşınacaktır. \\n\\nHız, onları ne kadar çabuk hareket ettirdiğidir. \\n\\nGerçekten çalışması için &cRedstone Sinyaline&r ihtiyaç duyacaktır ve Sandıklar gibi bazı Blokları hareket ettiremez."]
 	quest.51A57E142C686C8F.quest_desc: ["Beşinci ve son MEGA storage component kademesi, &e268435456&f (262144k) bayt depolama alanı sağlar."]
 	quest.51A57E142C686C8F.title: "256M Depolama Bileşeni"
-	quest.51DBE688ED630DB1.quest_subtitle: "Kademe: &54"
 	quest.51DE3157DE3E57B8.quest_desc: [
 		"Depolama iyidir hoştur ama üretilmesi ve bir şeye dönüştürülmesi gereken hammaddelerle tıkanmışsa ve hala bunu elle yapmak zorunda kalıyorsan bir depolama sistemi ne işe yarar? "
 		""
@@ -1285,8 +1278,6 @@
 	quest.58495CFBF4F20CE9.title: "Daha Fazla Depolama Alanı"
 	quest.58514FDE153FD971.quest_subtitle: "Demir Sandıklar?"
 	quest.58514FDE153FD971.title: "&fDemir Sandık"
-	quest.5865951E4F81C91F.quest_desc: ["&7Osmiyum&r + &6Işık Taşı&r = &eİşlenmiş Işık Taşı&r!"]
-	quest.5865951E4F81C91F.title: "&eİşlenmiş Işık Taşı Zırh"
 	quest.5869E198DA416346.quest_desc: ["Oyun Sonu &5&lMekanism&r sadece çılgınlıktır. Sadece 1 &5Antimadde Peleti&r için 1,000mb &5Antimadde&r'yi kristalize etmen gerekir. \\n\\nSadece 1mb &5Antimadde&r için SPS(ya da SFA) aracılığıyla 1,000mb &3Polonyum&r'a güç vermen gerekir. \\n\\n1mb &3Polonyum&r elde etmek için 5mb &2Nükleer Atığın&r Nötronlarını aktive etmen gerekir. \\n\\nVe &2Nükleer Atık&r, bir Fisyon Reaktörü aracılığıyla &9Fisil Yakıt&r'larının işlenmesinden elde edilir!"]
 	quest.5869E198DA416346.title: "2 &5Antimadde Peleti"
 	quest.589F1D502F680075.quest_desc: ["Havuz Partileri için mükemmel! \\n\\nSevimli ve komik görünmesinin yanı sıra &dHelium Flamingo&r, Havada yüzmeni sağlar. Evet beni duydun!  Havada... Yüz... \\n\\nHavadayken, zıplamak gibi. Havada Yüzmeye başlamak için tekrar Zıplamaya basabilirsin. Tıpkı Suda olduğu gibi hareket edebilirsin: yukarı Yüz, aşağı Yüz, her tarafa Yüz!"]
@@ -1441,7 +1432,6 @@
 	quest.6431A384DDFBF439.title: "Ağ Araçları"
 	quest.6451D5022BCB5E7E.quest_desc: ["Eternal Steak, bir dakika yanlış mod. &cInfinity Ham&r sonsuz bir besin kaynağı olarak çalışır. Kemikteki tüm Eti ye. Bittiğinde bir süre sonra Yenilenecektir. Karnını daha fazla doldurmak için onu yükseltebilirsin.  \\n \\n&cInfinity Ham&r'ın İkinci Yeteneği onu İksirlerle marine etmektir. Bunu yaptığında, &cHam&r'dan her yediğinde o İksir Etkisini elde edersin. Ancak tüm Eti yersen Etkiyi kaybedersin."]
 	quest.6451D5022BCB5E7E.quest_subtitle: "Maden Ocaklarında veya Stronghold'larda Bulunur"
-	quest.64EED65F80A91D9E.quest_subtitle: "Kademe: &b3"
 	quest.654F5C84114A31A1.quest_desc: ["Çok basit ve ucuz &e&lIron's Spells&r Zırhı. Oyun başlangıcı için faydalı!"]
 	quest.654F5C84114A31A1.title: "&4Scarecrow Kıyafetleri"
 	quest.6552E301C370D203.quest_subtitle: "&f7 &cSaldırı Hasarı"
@@ -1450,8 +1440,6 @@
 	quest.657B3116A6419420.quest_subtitle: "Kendi Sapın!"
 	quest.659A903F97F93BE2.quest_subtitle: "Hızlı ve Basit"
 	quest.659A903F97F93BE2.title: "Yaşam Ekmeği"
-	quest.65A529C8238E89F1.quest_desc: ["&5&lMekanism&r sayesinde artık &9Lapis Lazuli&r'den Zırh yapabiliyoruz! \\n\\nYine de biraz kötü..."]
-	quest.65A529C8238E89F1.title: "&9Lapis Lazuli Zırh"
 	quest.65E733AACBE62EDB.quest_subtitle: "Antik Şehirler"
 	quest.65E733AACBE62EDB.title: "Koğuş Zırh Süslemesi"
 	quest.6601450C63FEEE61.quest_desc: ["&bKademe 3&r, Demir Kazma seviyesidir. Elmas, Zümrüt ve Altın gibi çoğu cevheri kırar."]
@@ -1643,8 +1631,6 @@
 	quest.7188DC06A28AE30E.quest_desc: ["&eGolden Hook&r takmak, düşmanlardan elde edeceğin deneyimi artırır!"]
 	quest.7188DC06A28AE30E.quest_subtitle: "Eller"
 	quest.71B72958B9F80355.quest_desc: ["Endişelenme, bu aşamada daha fazla eşya düşüşü yok! \\n\\nŞimdi tek yapmamız gereken üretmek! &bElmas Kılıç&r ve &5Keskinlik V Büyüsü olan Kitap&r ile Lens of &3Certain Death&r'i, Lens of the &4Killer&r üretmek için birleştir. \\n\\n&5Büyülü Kitapları&r &5&lRunic Enchanter&r'dan elde edebilirsin! Başka bir Görevde daha fazlasını öğrenebilirsin!"]
-	quest.71C552678A0F649F.quest_desc: ["&7Osmiyum&r, Kayrak Taşı etrafında ortaya çıkar ve Kazmak için sadece Demir Kazma (ya da Demir kademesinde Kazma) gerekir. Ancak &cNetherit&r'den daha iyi özellikler verir!"]
-	quest.71C552678A0F649F.title: "&7Osmiyum Zırh"
 	quest.71E4FD61787DE299.quest_desc: [
 		"Sadece Antik Şehirlerde bulabileceğin bir diğer eşya ise &6Allthemodium Demirci Şablonu&r.\\n\\nOnu elde etmek için Şüpheli Kili Fırçalaman gerekecek.\\n\\nOnu, Antik Kent'in katlarında bulabilirsin.\\n"
 		"{image:atm:textures/questpics/allthemodium/all_clay.png width:200 height:100 align:center}"
@@ -1682,7 +1668,6 @@
 	quest.73201E591C2A40CC.title: "&6Yıldız Parça&r'ları"
 	quest.73325912C84F64A5.quest_desc: ["Başka bir seçenek de Zaman Değişim kullanmaktır; 12 saat boyunca &4Mahou&r kazan, ardından 12 saat boyunca harca. \\n\\nİkinci bir Zaman Değişim çemberi yaparsan, ilki harcamaya başladığında bu bir döngü haline gelir."]
 	quest.73325912C84F64A5.title: "Zaman Değişimi"
-	quest.7338CA23B27B2AF8.quest_subtitle: "&f12 &cSaldırı Hasarı"
 	quest.734411D931A8CDBF.quest_desc: ["Yıkıcı, yalnızca daha zorlu Baskınlarda ortaya çıkan bir Mini Patron'dur. \\n\\nBaskınların ne olduğunu bilmiyorsan veya güncellenmiş şeklini anlamıyorsan, bu tamamen sorun değil, Görevler bunun için var! \\n\\nYağmacı Kaptanları (Sancak tutan) öldürerek Uğursuz İksirler elde edebilirsin, bunları içtiğinde Kötü Alamet Etkisi elde edersin. Sonra, bir Köyün yakınına gidebilir ve bir Baskın başlatabilirsin. \\n\\nBaskınlarda savaşmak için Yağmacılar, İntikamcılar, Uyandırıcılar, Cadılar ve Yıkıcılar ortaya çıkacaktır!"]
 	quest.734411D931A8CDBF.title: "Bir Yıkıcı Öldür"
 	quest.7377C657CED885AC.quest_desc: ["&2&lMystical Agriculture&r tarımla ilgili bir mod, ama ne için tarım yapacaksın?\\n\\nBaldan Çeliğe ve Wither İskeletlere kadar hemen hemen her şey.\\n\\nBu mod ile &6&lATM Yıldızı&r yapmak için çok fazla tarım yapman gerekecek!"]
@@ -1780,8 +1765,6 @@
 	quest.79D2617E01481281.title: "Sertus Kuvars"
 	quest.79D3055DE0EEA6B0.quest_desc: ["&d&lArs Elemental&r &cAteş Zırhı&r!"]
 	quest.79D3055DE0EEA6B0.title: "&cPyromancer Kıyafetleri"
-	quest.79E30114ED8870EE.quest_subtitle: "&f7 &cSaldırı Hasarı"
-	quest.79EF24E396779B9F.quest_subtitle: "Kademe: &f2"
 	quest.7A066DD274F970C2.title: "&6&lATM Yıldızı&r'nın Sağ parçası"
 	quest.7A32C50A6125E566.quest_desc: ["&aSpore Sack&r tamamen şey hakkında... tahmin ettiğin gibi! &aSpore&r'lar!!! İlk Yetenek sana her vurulduğunda bir &aSpore&r salar. &aSpore&r bir Bloğa yapışana kadar etrafta uçacak ve yaratık yaklaştığında patlayacaktır. \\n \\nİkinci Yetenek &aSpore&r biriktirmeni sağlar. Her vurulduğunda 1 &aSpore&r serbest kalır ve 1 &aSpore Sack&r'inde daha sonra kullanılmak üzere saklanır. \\n \\nÜçüncü Yetenek, havada uçuşan &aSpore&r'ların hücreler gibi üremesine, bölünmesine ve çoğalmasına izin verir! \\n \\nSon Yetenek hepsinden daha iyi! Sol Alt tuşunu kullanarak biriken tüm &aSpore&r'ları serbest bırakabilirsin! Boyutları da sağlığına bağlıdır."]
 	quest.7A32C50A6125E566.quest_subtitle: "Orman Piramitlerinde bulunur"
@@ -1797,8 +1780,6 @@
 		"&3Vibranium&r ve &6Allthemodium&r'u birleştirmek için &l&cPowah&r'a girmemiz gerekecek! \\n\\nEnerjilendiren Küre'yi yere yerleştir ve ardından Enerjilendiren Çubukları ona bakacak şekilde yerleştir. Enerjilendiren Çubukların bir Güç Kaynağına yerleştirilmesi gerekir sonrasında Küreye Enerji gönderirler. Her birinin tuttuğu ve gönderdiği miktar Kademesi tarafından belirlenir. \\n\\nKülçeleri, 2 Piglich Kalbi ve Sıkıştırılmış Nitro Kristal Bloğu X1'i Küreye yerleştir (sıra önemli değil). Ardından 1 Milyar FE Çubuklar aracılığıyla Küreye aktarıldığında hazır olacaktır!\\n"
 		"{ \"text\": \"POWAH GÖREV SERİSİ\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2A6EBEEBAB882679\" } }"
 	]
-	quest.7B500E0577BDFF8F.quest_desc: ["&6Bronz&r; &6Bakır&r ve Kalay'ın birleşimidir. \\n\\nBu alaşımı yapmanın onlarca farklı yolu var. Sana bunun yapımı için doğru yolu söylemeyeceğim."]
-	quest.7B500E0577BDFF8F.title: "&6Bronz Zırh"
 	quest.7B7D1F0CB326B28F.quest_desc: ["&bME GÇ Bağlantı Noktası&f, bir ME ağının depolama içeriğinin ME hücreleri ve depolama veriyollarına bağlı harici konteynerler gibi farklı depolama ortamları arasında hızlı bir şekilde yeniden düzenlenmesini sağlar.\\n\\nSoldaki giriş yuvasına bir hücre yerleştirildiğinde, GÇ Bağlantı Noktası, hücreyi diğer ME depolarına boşaltmak veya (ideal olarak bölümlenmiş) hücreyi diğer depolara yayılmış belirli eşyalarla doldurmak için değiştirilebilir."]
 	quest.7B7D1F0CB326B28F.quest_subtitle: "Disk Birleştirme"
 	quest.7BC616DDB5933479.quest_desc: ["Bu, bir &5Blood Vial&r ve Scroll'lar için normal malzemelerle oluşturulabilir. \\nSeviye 10 ve &6Legendary&r olduğundan emin olman gerekecek, bu da onu yükseltebileceğin anlamına gelir."]
@@ -1874,8 +1855,6 @@
 	quest.7F7ED94590B5B857.title: "Hareket halinde &eBüyüler&r!"
 	quest.7F990FBC1A691020.quest_desc: ["Tuzaklı Sandıklar normal Sandıklarla aynıdır. Sadece açıldıklarında Redstone sinyali yayarlar ve bir tane olacak şekilde birleştirilemezler."]
 	quest.7F990FBC1A691020.quest_subtitle: "\"Acaba bunun içinde ne var?\""
-	quest.7FABB77A60E7962C.quest_desc: ["Obsidiyen'i &bElmas&r'lar ile aşılayarak İşlenmiş Obsidyen Tozu elde edebiliriz! \\n\\nSonrasında, &7Osmiyum&r'u içine sıkıştırarak Külçe formunu elde edebiliriz. \\n\\nBundan sonra, bu Külçeleri &6AllTheModium Zırh&r'dan bile daha iyi özelliklere sahip Zırhlara dönüştürebiliriz!"]
-	quest.7FABB77A60E7962C.title: "&5İşlenmiş Obsidyen Zırh"
 	task.00DDA48F9632A5C1.title: "Ana Dünya'yı Ziyaret Et"
 	task.00ED02255105A973.title: "Elmas Sandıklar"
 	task.01EFD73293B10452.title: "Ayarlanmış Soulium Hançerler"
@@ -1911,7 +1890,6 @@
 	task.1809F1F9A3043683.title: "1 Ender Ejderhası Öldür"
 	task.18644A08B73A4B12.title: "5 Örümcek Öldür"
 	task.1869893A4F8E9E9C.title: "Cevher Çekiçleri"
-	task.18DA9065596F9097.title: "Modlu Metal Demir Kazmalar"
 	task.194C02E800F974D6.title: "Vibranium Arcanist Zırhı"
 	task.195338A3977C682E.title: "Mystical Agriculture Blokları"
 	task.1960B985B54B9FBD.title: "Güç Kabloları"
@@ -1935,7 +1913,6 @@
 	task.27BABC4910038807.title: "Vanilla Taşları"
 	task.27DF6EE4B85F1792.title: "AllTheOres Blokları"
 	task.285A53DB9D54595D.title: "Kütükler"
-	task.2962DF63EE602AD6.title: "Mekanism Demir Kazmaları"
 	task.298EA976A7627731.title: "Antik Şehrin Yerini Tespit Et"
 	task.2A7CD3F14D3DC7C5.title: "Unobtainium Zırhı"
 	task.2BECEC3EFA8F6DA3.title: "Chipped Taşları"
@@ -1987,7 +1964,6 @@
 	task.52BB142F044075B4.title: "Görevler"
 	task.539C6F64C251543B.title: "Kömür"
 	task.5457CD8C1ABA0B9E.title: "5 Zombi Öldür"
-	task.57DD9261905988F3.title: "Mekanism Demir Kılıçlar"
 	task.58B9B9D13F4CD1B2.title: "Eternal Starlight Taşları"
 	task.58E3131A3EA2661E.title: "Pusulalar"
 	task.5936B8B8EDE0AE55.title: "Metal ve Değerli Taş Blokları"

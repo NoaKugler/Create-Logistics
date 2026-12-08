@@ -1753,7 +1753,6 @@
 	quest.146AF0937D9C63DE.title: "强化弓"
 	quest.148A33CC36B2563A.quest_desc: ["&d巨龙书架&r是我们完美设置所需的最后一个书架。\\n\\n它可能只提供&a位阶&r，但它的最大&a位阶&r是&a100&r。\\n\\n要制作它，我们需要5个&3末影珍珠&r和一个&d龙首&r。这就是它被称为&d巨龙书架&r的原因！\\n\\n要获得它们，你可以使用&a&lMA&r或在&d末地船&r上找到它们。&d末地船&r是&d&l末地&r中的结构，船头是&d龙首&r。"]
 	quest.148A33CC36B2563A.title: "&d巨龙末地书架"
-	quest.149BD1A9F82FA19A.quest_subtitle: "&f6 &c攻击伤害"
 	quest.149C260C10B34BB0.quest_subtitle: "5/5"
 	quest.149C260C10B34BB0.title: "左侧&6&lATM之星&r部件"
 	quest.14B3542ECB59869C.quest_desc: ["&5战利品制造器&r 是从怪物预测产物中获取战利品的机器。\\n\\n当提供电力和成功的怪物预测产物时，你可以选择从该怪物的数据模型中获取哪个物品。机器会记住你的选择，因此可以自动化。\\n\\n怪物预测产物的例子：\\n\\n- &d末影龙&r 用于 &d龙蛋\\n - &2僵尸&r 用于铁\\n - &0凋零&r 用于 &5下界之星"]
@@ -3123,7 +3122,6 @@
 	quest.266127E7947CB3D4.quest_desc: ["你在本任务页面上看到的所有漂亮建筑都来自ATM Discord社区的成员！\\n\\n别担心，所有人都已同意分享他们的建筑并已获得署名！\\n\\n如果你也想分享你的建筑，请查看Discord中的artwork-builds-showoff频道！\\n\\n（我不能保证所有建筑都是在ATM10中制作的，只能说它们是由Minecraft玩家同伴制作的。同样，有些建筑可能使用了光影，所以如果你的建筑看起来不完全一样，可能就是这个原因！）"]
 	quest.2664373E8977E7BE.quest_desc: ["还有谁比吸血鬼更懂&4血液&r！无人可比！\\n\\n这本&e法术书&r制作不难，除了颓残之书。\\n\\n其他材料仅为&5奥术锭&r和&4血腥羊皮纸&r。&4血腥羊皮纸&r通过将&d疣猪皮&r浸入盛满&4血液&r的炼金锅制成。\\n\\n此&e法术书&r拥有10个法术槽位，并为&4猩红斩击&r和&4血步&r额外提升一级！"]
 	quest.2664373E8977E7BE.title: "&4噬血邪典"
-	quest.2664388EBA1E8F90.quest_subtitle: "&f8 &c攻击伤害"
 	quest.267A357B28228694.quest_desc: ["在 &#5EC7E6化学反应釜&r 中使用 &#A1A1A1苯乙烯-丁二烯橡胶&r、&#D15EE6氩气&r、&7锑粉&r、&#5ED2E6铝粉&r 和 &#5D76C2硅晶圆&r，可以制造出 &#4DB85E随机存取存储器&r。"]
 	quest.268768465119632A.quest_subtitle: "白杨木 + 赤杨"
 	quest.268EA2DEC8840D13.quest_desc: ["在制作&4计算机&r时，尤其是量子计算机，工作台上锤子和钳子无法制作我们需要的东西，我们需要一个&b水晶装配器&r。\\n\\n对于这个，我们需要一大堆&9奇点&r！"]
@@ -4679,9 +4677,6 @@
 	quest.3AAB71E9BDFD4C1E.quest_desc: ["没有压力！好吧，实际上你需要很多压力来使用&4&l气动工艺&r。\\n\\n这正是它所关注的内容……"]
 	quest.3AAB71E9BDFD4C1E.title: "&4&l气动工艺"
 	quest.3AB0822F02350DA3.quest_subtitle: "无限攻击伤害"
-	quest.3ABE7074E500494D.quest_desc: ["&7钢&r用于&5&l通用机械&r中的大多数机器……加上盔甲也不错！"]
-	quest.3ABE7074E500494D.quest_subtitle: "20"
-	quest.3ABE7074E500494D.title: "&7钢甲"
 	quest.3AC03D1FA5C341A7.quest_desc: ["再结晶器允许你将不同的晶体组合在一起，以制作新的晶体，用于制作武器、工具和盔甲。"]
 	quest.3ACC27B786CDCF22.quest_desc: ["一个 &#3ABEC7电动压缩机 允许你将 &#CE5ADB小堆钨粉&r 转化为 &#AF22BF钨粒&r。"]
 	quest.3AD4367855B3E595.quest_subtitle: "等级：&b4"
@@ -5783,7 +5778,6 @@
 	quest.47F38E606AD3FF53.quest_desc: ["有些配方需要&7矿石粉末&r！\\n\\n多亏了&6&lAllTheOres&r，我们可以用无数种方法制作&7矿石粉末&r！\\n\\n&5&l通用机械&r的方法是使用&4&l粉碎机&r和&d&l富集仓&r。\\n\\n我们可以将&7锭&f&4粉碎&r成&7粉末&r。或者将&7矿石方块&r&d富集&r以获得2个&7粉末&r。"]
 	quest.47F38E606AD3FF53.title: "&4粉碎&f成粉！"
 	quest.47F734CDD5793F26.title: "&5难得素弩"
-	quest.480FA9FE57743B66.quest_subtitle: "&f5 &c攻击伤害"
 	quest.481205F0C9B08200.quest_subtitle: "檀木 + 丁香"
 	quest.481735FE3164C8D5.quest_desc: ["&b蓝冰&r- 200 K \\n&b浮冰&r- 240 K \\n&b冰&r- 260 K \\n雪- 273 K \\n&9水&r- 300"]
 	quest.481735FE3164C8D5.title: "&b寒冷物品"
@@ -6553,7 +6547,6 @@
 	quest.51236544BFEF487B.quest_desc: ["现在是时候寻找包含&b赛特斯水晶&f的&e陨石&f了。这些陨石可能在地表或地下，并在其中心包含一个&b神秘立方体&f。\\n\\n这个立方体包含了在刻印器中制作AE2特殊合成组件所需的所有不同的&e压印机&f。\\n\\n找到陨石的最简单方法是通过将指南针放入充电器中制作一个&e陨石指南针&r。"]
 	quest.51236544BFEF487B.quest_subtitle: "'COMIC #42: shearching 4 bobby [Fischer]'"
 	quest.51236544BFEF487B.title: "陨石狩猎"
-	quest.512396B331108BAF.quest_subtitle: "等级：&e5"
 	quest.5128B119DFFF0C4C.quest_desc: [
 		"&3蒸汽机车&r 是最基本的 &5机车&r。它可以通过提供水、熔炉燃料并等待来为其提供动力。它需要持续的水来保持运行。\\n\\n别担心，这意味着从顶部排出的烟是水蒸气，对环境是安全的。嗯，煤的部分对环境不是很好……呃，这是 &2Minecraft&r，我们还关心什么！"
 		"{image:atm:textures/questpics/railcraft/rail_steam_locomotive.png width:100 height:100 align:center}"
@@ -6602,7 +6595,6 @@
 	quest.51C59FDF0BD11FDF.quest_desc: ["我很确定摇蜿树的唯一定义就是它有摇蜿原木和树叶。它们似乎可以朝任何方向、以任何大小和形状生长。\\n\\n你可以在摇蜿森林和茂密森林中找到它们。\\n\\n它们有漂亮的粉红色树叶和类似于云杉木的棕色原木！"]
 	quest.51CF09EC333DB1A3.quest_desc: ["为了在龙之进化融合合成中升级，配方所需的注入器必须至少是该等级或更高。例如，如果你想制作双足飞龙斧，你需要至少6个双足飞龙注入器，每侧3个。别担心，合成核心保持不变！"]
 	quest.51CF09EC333DB1A3.title: "双足飞龙等级"
-	quest.51DBE688ED630DB1.quest_subtitle: "等级：&54"
 	quest.51DE3157DE3E57B8.quest_desc: [
 		"存储很好，但如果存储系统塞满了需要合成和加工成其他东西的原材料，有什么用呢？ "
 		""
@@ -7094,9 +7086,6 @@
 	quest.58495CFBF4F20CE9.title: "更多存储空间"
 	quest.58514FDE153FD971.quest_subtitle: "铁箱子？"
 	quest.58514FDE153FD971.title: "&f铁箱子"
-	quest.5865951E4F81C91F.quest_desc: ["&7锇&r + &6荧石&r = &e强化荧石&r！"]
-	quest.5865951E4F81C91F.quest_subtitle: "20"
-	quest.5865951E4F81C91F.title: "&e强化荧石盔甲"
 	quest.5866438E5D19AB69.quest_desc: [
 		"&3幽匿水蛭&r 有时会从破碎的古代花瓶中生成。\\n\\n它们是你在 2 个生成时的小惊喜。\\n\\n它们只有 2 个 &4心&r，并且会不顾一切地攻击你。\\n\\n死亡时会掉落 &3灵魂尘&r。"
 		"{image:atm:textures/questpics/deepndark/dnd_leech.png width:100 height:100 align:center}"
@@ -8039,7 +8028,6 @@
 	quest.64E85274D24FE394.quest_desc: ["当连接到你的系统时，&9存储监视器&r将显示网络中当前物品的数量。"]
 	quest.64EC182B81BD8B86.quest_desc: ["要推进，我们需要制作我们的第一个 &5暗黑充能宝石&r。\\n\\n要做到这一点，你需要在你的 &a血液提取器&r 中收集至少 5 桶血液。收集后，挖一个至少 5 个方块的空间，并用血液填满。\\n\\n一旦你创建了你的血池，将一个 &9暗黑宝石&r 投入其中以注入它。"]
 	quest.64EC182B81BD8B86.title: "&d用 &c血液注入宝石"
-	quest.64EED65F80A91D9E.quest_subtitle: "等级：&b3"
 	quest.64FF7118E29931C0.quest_desc: ["在我们讨论可以从&6石磨&r获得的许多&e物品&r之前，我们先谈谈如何使用它！\\n\\n首先，它需要一些&d旋转动力&r，别担心，只需要一点点。\\n\\n然后，你需要将你想&6研磨&r的&e物品&r丢进&6石磨&r的顶部。&6研磨&r完成后，只需右击&6石磨&r取出你的&e物品&r。\\n\\n现在，我们可以从&6石磨&r获得哪些&e物品&r？我们可以从几乎所有的花中获得染料，我们可以将&7石头&r粉碎成沙砾，或者其他类似&7石头&r的方块粉碎成类似的沙砾物品。你甚至可以从小麦中得到小麦粉！"]
 	quest.64FF7118E29931C0.title: "&6石磨"
 	quest.6501A410F1543C70.quest_desc: ["魔法肥料的作用类似于骨粉，但效果更好。它可以瞬间使任何使用它的作物生长到完全成熟。"]
@@ -8075,9 +8063,6 @@
 	quest.658DEAAD1E68E549.title: "海量合成存储：量子计算机存储"
 	quest.659A903F97F93BE2.quest_subtitle: "快速且简单"
 	quest.659A903F97F93BE2.title: "生命的面包"
-	quest.65A529C8238E89F1.quest_desc: ["感谢&5&l通用机械&r，我们现在可以用&9青金石&r制作盔甲了！\\n\\n不过它性能一般..."]
-	quest.65A529C8238E89F1.quest_subtitle: "9"
-	quest.65A529C8238E89F1.title: "&9青金石盔甲"
 	quest.65A7307F9858ECB5.quest_desc: ["影响蜜蜂的攻击性和蜇你的可能性。这是一个不太重要的特性，尽管当你想在世界中与蜜蜂一起工作时，不拥有一只好斗的蜜蜂是值得的。共有 4 个等级：&a被动&r、&9普通&r、&c敌对&r、&d好斗&r。老实说，我并不真正知道每个脾气等级的具体作用。我只知道&d好斗&r的蜜蜂会蜇你，即使没有受到挑衅。如果你给蜜蜂喂食蜂蜜小食，它们会变得不那么好斗。"]
 	quest.65A7307F9858ECB5.quest_subtitle: "别再蜇我了！"
 	quest.65A7307F9858ECB5.title: "&4&l脾气"
@@ -9121,9 +9106,6 @@
 	quest.71B6F013C8A60EB6.title: "灵气创造"
 	quest.71B72958B9F80355.quest_desc: ["别担心，这个阶段不再需要丢弃了！\\n\\n现在我们只需要合成！用&b钻石剑&r和&5锋利V附魔书&r合成&3死亡&r镜片。\\n\\n你可以从&5&l符文附魔器&r获得&5附魔书&r！你可以在另一个任务中了解更多！"]
 	quest.71B72958B9F80355.title: "&4杀手透镜"
-	quest.71C552678A0F649F.quest_desc: ["&7锇&r生成在深板岩附近，只需要铁镐即可开采，但它的属性比&c下界合金&r更好！"]
-	quest.71C552678A0F649F.quest_subtitle: "21"
-	quest.71C552678A0F649F.title: "&7锇盔甲"
 	quest.71C58666D4BC2508.quest_desc: ["功能类似于打火石！"]
 	quest.71CF9E59F8F0B4A6.quest_desc: ["这些&5机器&r比&c&l高级&r更好！\\n\\n使用&b&l精英等级&r的&e物品&r来制造这些&5机器&r！"]
 	quest.71CF9E59F8F0B4A6.title: "更好的&5机器&r！"
@@ -9259,7 +9241,6 @@
 	quest.73350AD668200E99.quest_desc: ["这是2级精华，由4个下级精华与1个注魔水晶在注魔祭坛中合成。"]
 	quest.73350AD668200E99.quest_subtitle: "等级：&a2"
 	quest.73350AD668200E99.title: "&2初级精华"
-	quest.7338CA23B27B2AF8.quest_subtitle: "&f12 &c攻击伤害"
 	quest.734411D931A8CDBF.quest_desc: ["劫掠兽是一种小型 Boss，只在更高级的袭击中生成。\\n\\n如果你不了解什么是袭击，或者不理解新的机制，这很正常，这就是任务存在的意义！\\n\\n通过击败劫掠者队长（手持旗帜的劫掠者）你可以获得不祥药水，当你饮用后会获得不祥之兆效果。然后，你可以靠近一个村庄并触发袭击。\\n\\n袭击会生成劫掠者、复仇者、唤魔者、女巫和劫掠兽来与你战斗！"]
 	quest.734411D931A8CDBF.title: "击败劫掠兽"
 	quest.734A72A4C898BDFB.quest_subtitle: "将熔融殷钢倒在锡/铁蜜蜂刷怪蛋上"
@@ -9794,10 +9775,8 @@
 	quest.79D3055DE0EEA6B0.title: "&c炽焰术士套装"
 	quest.79D6A251FE3761B3.quest_desc: ["当放置在沼泽生物群系时，黏液蜂巢会吸引黏液蜜蜂。"]
 	quest.79D6A251FE3761B3.quest_subtitle: "在沼泽生物群系吸引黏液蜜蜂"
-	quest.79E30114ED8870EE.quest_subtitle: "&f7 &c攻击伤害"
 	quest.79EC8A49368421BF.quest_desc: ["&6炽金&r被确认是&c城堡&r宝库中的战利品……\\n\\n只不过这些宝库不接受普通的试炼钥匙。哇，看来一把钥匙不能打开所有的锁！\\n\\n我们需要破败钥匙，它是在&c城堡&r的&5远古骑士&r的掉落物。它们生成在塔楼和图书馆的低层。"]
 	quest.79EC8A49368421BF.title: "&6炽金"
-	quest.79EF24E396779B9F.quest_subtitle: "等级：&f2"
 	quest.79FC674836B6340E.title: "神龙跳跃模块"
 	quest.7A066DD274F970C2.quest_subtitle: "2/5"
 	quest.7A066DD274F970C2.title: "右侧&6&lATM之星&r部件"
@@ -9902,9 +9881,6 @@
 	quest.7B4AAC741F0A6073.title: "反应堆控制棒"
 	quest.7B4AF35313D7D779.quest_subtitle: "等级：&64"
 	quest.7B4AF35313D7D779.title: "&6终极机器框架"
-	quest.7B500E0577BDFF8F.quest_desc: ["&6青铜&r是&6铜&r和锡的合金。\\n\\n制作这种合金的方法有很多种，我不会告诉你正确的方法。"]
-	quest.7B500E0577BDFF8F.quest_subtitle: "18"
-	quest.7B500E0577BDFF8F.title: "&6青铜盔甲"
 	quest.7B524DAD8A33BF85.quest_desc: ["需要从敌人那里获得更多血液？当然你需要！\\n\\n&d静脉剑&r 允许你收集更多血液，并且在使用掠夺时获得更多掉落物！"]
 	quest.7B5A0BFD47D96BDE.quest_desc: ["用于捕捉飞在周围的蜜蜂。\\n\\n你可以使用过滤升级来过滤想要捕捉的蜜蜂，以及使用幼年蜂升级来只捕捉幼年蜜蜂。"]
 	quest.7B5A0BFD47D96BDE.quest_subtitle: "捕捉蜜蜂"
@@ -10225,9 +10201,6 @@
 		"{image:atm:textures/questpics/iceandfire/iaf_struct_fireroost.png width:200 height:100 align:center}"
 	]
 	quest.7FA9EA93602A98EC.title: "&c火龙巢穴"
-	quest.7FABB77A60E7962C.quest_desc: ["通过将黑曜石与&b钻石&r融合，我们可以得到强化黑曜石粉！\\n\\n然后，我们可以将&7锇&r压缩进去，使其成为锭的形式。\\n\\n之后，我们可以将这些锭制成盔甲，其属性甚至比&6ATM盔甲&r更好！"]
-	quest.7FABB77A60E7962C.quest_subtitle: "31"
-	quest.7FABB77A60E7962C.title: "&5强化黑曜石盔甲"
 	quest.7FB12EC3A5888123.quest_desc: ["&3管道跨接点&r通过允许你在更多方向上移动压力管道，让你对压力传输有更多控制。"]
 	quest.7FB12EC3A5888123.quest_subtitle: "不，走这边！"
 	quest.7FBB431AC055FE93.quest_desc: ["移魂之眼由受困灵魂和夜幕蛛眼合成。\\n\\n它的功能类似于《汤姆·克兰西：细胞分裂》中的粘性摄像头。你可以右键点击发射观察器，稍后你将能够通过它观察。你甚至可以用它看到自己！\\n\\n它无法提前结束，所以使用时请小心。它还具有耐久度和冷却时间。"]
@@ -10406,7 +10379,6 @@
 	task.1817E18CF4034F52.title: "天气耐受性基因"
 	task.1854DDA036C8A2BA.title: "恩特罗种子/蜂巢"
 	task.1869893A4F8E9E9C.title: "矿锤"
-	task.18DA9065596F9097.title: "模组金属铁镐"
 	task.194776374F591632.title: "邮箱"
 	task.194C02E800F974D6.title: "振金秘术师护甲"
 	task.195338A3977C682E.title: "神秘农业 方块"
@@ -10468,7 +10440,6 @@
 	task.2905C4386A407A1E.title: "涡轮界面"
 	task.293B86458729C26E.title: "保留所有权利"
 	task.293E660E52F15F10.title: "户外套装"
-	task.2962DF63EE602AD6.title: "机械模组铁镐"
 	task.298EA976A7627731.title: "发现远古城市"
 	task.299DE26FF7293F34.title: "琥珀金蜜脾"
 	task.2A2D77813F3127A6.title: "铁轨"
@@ -10664,7 +10635,6 @@
 	task.564D0E533237E951.title: "净化器"
 	task.56D7513E9D02F900.title: "钻头"
 	task.57895147416291FE.title: "保留所有权利"
-	task.57DD9261905988F3.title: "通用机械钢剑"
 	task.5805158E69C05AED.title: "保留所有权利"
 	task.5860D1574D18BA1A.title: "蜂箱扩容盒"
 	task.58B9B9D13F4CD1B2.title: "永恒星光石头"

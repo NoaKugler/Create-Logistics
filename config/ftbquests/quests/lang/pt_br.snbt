@@ -1834,7 +1834,6 @@
 	quest.146AF0937D9C63DE.title: "Arco Forte"
 	quest.148A33CC36B2563A.quest_desc: ["A &dPrateleira Dracônica&r é a última Prateleira que precisaremos para a configuração perfeita. \\n\\nPode dar apenas &aEterna&r, mas tem o máximo de &aEterna&r de &a100&r. \\n\\nPara criá-la, precisaremos de 5 &3Pérolas do End&r e uma &dCabeça de Dragão&r. É isso que a torna &dDracônica&r! \\n\\nPara obtê-las, você pode usar &a&lMA&r ou encontrá-las em &dNavios do End&r. Os &dNavios do End&r são Estruturas no &d&lO End&r, na proa (frente) fica a &dCabeça de Dragão&r."]
 	quest.148A33CC36B2563A.title: "&dPrateleira do End Dracônica"
-	quest.149BD1A9F82FA19A.quest_subtitle: "&f6 de &cDano de Ataque"
 	quest.149C260C10B34BB0.quest_subtitle: "5/5"
 	quest.149C260C10B34BB0.title: "Parte Esquerda da &6&lEstrela ATM&r"
 	quest.14B3542ECB59869C.quest_desc: ["O &5Fabricante de Tesouros&r é a máquina que te dá aquele saque docinho das Previsões de Mob.\\n\\nQuando recebe energia e uma Previsão de Mob bem-sucedida, você poderá escolher qual item gostaria de obter do Modelo de Dados daquele mob. A máquina lembrará sua escolha, para que possa ser automatizada.\\n\\nExemplos de Previsões de Mob:\\n\\n- &dDragões do End&r para &dOvos de Dragão\\n - &2Zumbis&r para Ferro\\n - &0Withers&r para &5Estrelas do Nether"]
@@ -3303,7 +3302,6 @@
 	quest.266127E7947CB3D4.quest_desc: ["Todas as belas Construções que você vê nesta Página de Missões são de pessoas do Discord do ATM! \\n\\nNão se preocupe, todos deram consentimento para compartilhar suas Construções e foram creditados! \\n\\nSe você também deseja compartilhar suas Construções, confira o canal artwork-builds-showoff no Discord! \\n\\n(Não posso garantir que todas as Construções foram feitas no ATM10, apenas que foram feitas por outros jogadores de Minecraft. Da mesma forma que alguns podem usar Shaders, então se suas Construções não forem exatamente iguais, pode ser por isso!)"]
 	quest.2664373E8977E7BE.quest_desc: ["Quem sabe o que &4Sangue&r como os Vampiros sabem! Ninguém, é quem! \\n\\nEsse &eLivro de Feitiços&r não é tão difícil de fazer, além do Livro Ruinado. \\n\\nOs outros Itens são apenas &5Lingotes Arcanos&r e &4Papel Sanguinolento&r. &4Papel Sanguinolento&r é feito mergulhando &dPele de Javali&r em um Caldeirão de Alquimista cheio de &4Sangue&r. \\n\\nO &eLivro de Feitiços&r tem 10 Slots de Feitiços, e dará um nível extra para o &4Corte de Sangue&r e &4Passo de Sangue&r!"]
 	quest.2664373E8977E7BE.title: "&4Livro de Feitiços Vampírico"
-	quest.2664388EBA1E8F90.quest_subtitle: "&f8 &cDano de Ataque"
 	quest.267A357B28228694.quest_desc: ["A &#4DB85EMemória de Acesso Aleatório&r é feita em um &#5EC7E6Reator Químico&r com &#A1A1A1Borracha de Estireno-Butadieno&r, &#D15EE6Argônio&r, &7Pó de Antimônio&r, &#5ED2E6Pó de Alumínio&r e &#5D76C2Lâminas de Silício&r."]
 	quest.268768465119632A.quest_subtitle: "Aspen + Alder"
 	quest.268EA2DEC8840D13.quest_desc: ["Ao trabalhar com &4Computadores&r, especialmente os Quânticos, os Martelos e Alicates na Bancada de Trabalho não conseguirão fabricar o que precisamos, precisaremos de um &bMontador de Cristal (Crystal Assembler)&r. \\n\\nPara este, precisaremos de um monte de &9Singularidades&r!"]
@@ -4929,9 +4927,6 @@
 	quest.3AAB71E9BDFD4C1E.quest_desc: ["Sem pressão! Bem, na verdade, você precisará de muita Pressão ao usar o &4&lPneumaticCraft&r. \\n\\nÉ meio que sobre isso que ele se trata..."]
 	quest.3AAB71E9BDFD4C1E.title: "&4&lPneumaticCraft"
 	quest.3AB0822F02350DA3.quest_subtitle: "Dano Infinito"
-	quest.3ABE7074E500494D.quest_desc: ["O &7Aço&r é usado na maioria das Máquinas do &5&lMekanism&r... além da Armadura, o que é bom!"]
-	quest.3ABE7074E500494D.quest_subtitle: "20"
-	quest.3ABE7074E500494D.title: "&7Armadura de Aço"
 	quest.3AC03D1FA5C341A7.quest_desc: ["O Recristalizador permite que você combine diferentes cristais para criar novos cristais a serem usados na fabricação de armas, ferramentas e armaduras."]
 	quest.3ACC27B786CDCF22.quest_desc: ["Um &#3ABEC7Compressor Elétrico&r permite transformar &#CE5ADBPó Pequeno de Tungstênio&r em &#AF22BFPepitas de Tungstênio&r."]
 	quest.3AD4367855B3E595.quest_subtitle: "Tier: &b4"
@@ -6083,7 +6078,6 @@
 	quest.47F38E606AD3FF53.quest_desc: ["Algumas Receitas exigirão &7Pós de Minério&r! \\n\\nGraças ao &6&lAllTheOres&r, podemos fazer &7Pós de Minério&r de um milhão de maneiras diferentes! \\n\\nAs maneiras do &5&lMekanism&r são com o &4&lTriturador&r e a &d&lCâmara de Enriquecimento&r. \\n\\nPodemos &4Triturar&r &7Barras&f em &7Pó&r. Ou &dEnriquecer&r &7Blocos de Minério&r para obter 2 &7Pós&r."]
 	quest.47F38E606AD3FF53.title: "&4Triturado &faté Virar Pó!"
 	quest.47F734CDD5793F26.title: "&5Besta de Unobtainium"
-	quest.480FA9FE57743B66.quest_subtitle: "&f5 &cde Dano de Ataque"
 	quest.481205F0C9B08200.quest_subtitle: "Teak + Clove"
 	quest.481735FE3164C8D5.quest_desc: ["&bGelo Azul&r- 200 K \\n&bGelo Compactado&r- 240 K \\n&bGelo&r- 260 K \\nNeve- 273 K \\n&9Água&r- 300"]
 	quest.481735FE3164C8D5.title: "&bItens Frios"
@@ -6879,7 +6873,6 @@
 	quest.51236544BFEF487B.quest_desc: ["É hora de encontrar &eMeteoritos&f que contêm &bPedra do Céu&f. Eles podem estar na superfície ou no subsolo e contêm um &bCubo Misterioso&f em seu centro.\\n\\nEste cubo contém todas as diferentes &ePrensas&f usadas no Inscritor para fazer os componentes de fabricação especiais do AE2.\\n\\nA maneira mais fácil de localizar um meteorito é fabricando uma &eBússola de Meteorito&r, colocando uma bússola dentro de um Carregador."]
 	quest.51236544BFEF487B.quest_subtitle: "'GIBI #42: procurando por bobby [Fischer]'"
 	quest.51236544BFEF487B.title: "&8&lCaça a Meteoritos"
-	quest.512396B331108BAF.quest_subtitle: "Nível: &e5"
 	quest.5128B119DFFF0C4C.quest_desc: [
 		"A &3Locomotiva a Vapor&r é a &5Locomotiva&r mais básica. Ela pode ser alimentada com água, combustível de fornalha e esperando. Precisará de água constante para continuar funcionando. \\n\\nNão se preocupe, isso significa apenas que a fumaça que sai do topo dela é Vapor de Água, que é seguro para o Meio Ambiente. Bem, a parte do Carvão não é a melhor para o Meio Ambiente... eh, é o &2Minecraft&r, o que nos importa!"
 		"{image:atm:textures/questpics/railcraft/rail_steam_locomotive.png width:100 height:100 align:center}"
@@ -6934,7 +6927,6 @@
 	quest.51C59FDF0BD11FDF.quest_desc: ["Tenho quase certeza de que a única definição do que é uma Árvore de Wigglewood é que ela tem Troncos e Folhas de Wigglewood. Elas parecem crescer em qualquer direção, tamanho e forma. \\n\\nVocê pode encontrá-las em Florestas de Wigglewood e Florestas Densas. \\n\\nElas têm folhas rosa bonitas e troncos marrons semelhantes ao Abeto!"]
 	quest.51CF09EC333DB1A3.quest_desc: ["Para subir de Nível na Criação por Fusão do Draconic Evolution, os Injetores necessários para uma receita devem ser pelo menos do Nível ou superior. Por exemplo, se você quiser fazer o Machado Wyvern, você precisa de pelo menos 6 Injetores Wyvern, com 3 de cada lado. Não se preocupe, o Núcleo de Criação permanece o mesmo!"]
 	quest.51CF09EC333DB1A3.title: "Nível Wyvern"
-	quest.51DBE688ED630DB1.quest_subtitle: "Nível: &54"
 	quest.51DE3157DE3E57B8.quest_desc: [
 		"Armazenamento é bom e tudo mais, mas de que adianta um sistema de armazenamento se ele está entupido de matérias-primas que precisam ser fabricadas e processadas em algo e você ainda está preso tendo que fazer isso manualmente?"
 		""
@@ -7462,9 +7454,6 @@
 	quest.58495CFBF4F20CE9.title: "Ainda Mais Armazenamento"
 	quest.58514FDE153FD971.quest_subtitle: "Baús de Ferro?"
 	quest.58514FDE153FD971.title: "&fBaú de Ferro"
-	quest.5865951E4F81C91F.quest_desc: ["&7Ósmio&r + &6Pedra Luminosa&r = &ePedra Luminosa Refinada&r!"]
-	quest.5865951E4F81C91F.quest_subtitle: "20"
-	quest.5865951E4F81C91F.title: "&eArmadura de Pedra Luminosa Refinada"
 	quest.5866438E5D19AB69.quest_desc: [
 		"As &3Sanguessugas de Sculk&r às vezes podem surgir de Vasos Ancestrais quebrados. \\n\\nFunciona como uma pequena surpresa para você quando 2 aparecem! \\n\\nElas têm apenas 2 &4Corações&r e irão te atacar apesar disso. \\n\\nAo morrer, elas droparão &3Pó de Alma&r."
 		"{image:atm:textures/questpics/deepndark/dnd_leech.png width:100 height:100 align:center}"
@@ -8435,7 +8424,6 @@
 	quest.64E85274D24FE394.quest_desc: ["Quando conectado ao seu sistema, o &9Monitor de Armazenamento&r exibirá o número atual de um item dentro da sua rede."]
 	quest.64EC182B81BD8B86.quest_desc: ["Para progredir, precisaremos criar nossa primeira &5Gema de Poder Sombrio&r.\\n\\nPara fazer isso, você precisará coletar pelo menos 5 baldes de sangue em seu &aExtrator de Sangue&r. Uma vez coletado, faça um buraco com pelo menos 5 blocos de espaço e, em seguida, preencha-o com o sangue.\\n\\nDepois de criar sua poça de sangue, jogue uma &9Gema Sombria&r para infundi-la."]
 	quest.64EC182B81BD8B86.title: "&dInfundindo Gemas com&r &cSangue"
-	quest.64EED65F80A91D9E.quest_subtitle: "Nível: &b3"
 	quest.64FF7118E29931C0.quest_desc: ["Antes de entrarmos nos muitos &eItens&r que podemos obter do &6Moinho&r, vamos falar sobre como usá-lo! \\n\\nPrimeiro, ele precisará de um pouco de &dPotência Rotacional&r, não se preocupe, ele só precisa de um pouco. \\n\\nEntão, você precisará Soltar o &eItem&r que deseja &6Moer&r, no topo do &6Moinho&r. Depois que for &6Moído&r, basta Clicar com o Botão Direito no &6Moinho&r para retirar seus &eItens&r. \\n\\nAgora, quais &eItens&r podemos obter do &6Moinho&r? Podemos obter Corantes de praticamente todas as Flores, podemos triturar &7Pedra&r em Cascalho ou outros Blocos de &7Pedra&r em Itens de Cascalho semelhantes. Você pode até obter Farinha de Trigo do Trigo!"]
 	quest.64FF7118E29931C0.title: "&6Moinho"
 	quest.6501A410F1543C70.quest_desc: ["O Fertilizante Místico funciona como Farinha de Osso, mas melhor. Ele faz crescer instantaneamente qualquer coisa em que é usado até a maturidade completa."]
@@ -8472,9 +8460,6 @@
 	quest.658DEAAD1E68E549.title: "Armazenamento de Crafting Massivo: O Armazenamento de Computador Quântico"
 	quest.659A903F97F93BE2.quest_subtitle: "Rápido e Simples"
 	quest.659A903F97F93BE2.title: "O Pão da Vida"
-	quest.65A529C8238E89F1.quest_desc: ["Graças ao &5&lMekanism&r, agora podemos fazer Armadura de &9Lápis-lazúli&r! \\n\\nÉ meio ruim, no entanto..."]
-	quest.65A529C8238E89F1.quest_subtitle: "9"
-	quest.65A529C8238E89F1.title: "&9Armadura de Lápis-lazúli"
 	quest.65A7307F9858ECB5.quest_desc: ["Afeta a agressividade da abelha e a probabilidade de ela te picar. Esta é uma das características menos importantes, embora valha a pena não ter uma abelha agressiva quando você quiser trabalhar com uma no mundo. Existem 4 níveis disso: &aPassiva&r, &9Normal&r, &cHostil&r, &dAgressiva&r. Serei honesto, não sei exatamente o que cada nível de Temperamento faz. Tudo o que sei é que abelhas &dAgressiva&r VÃO te picar, mesmo que não sejam provocadas. Abelhas se tornarão menos agressivas se você alimentá-las com Guloseimas de Mel."]
 	quest.65A7307F9858ECB5.quest_subtitle: "Parem de me picar já!"
 	quest.65A7307F9858ECB5.title: "&4&lTemperamento"
@@ -9576,9 +9561,6 @@
 	quest.71B6F013C8A60EB6.title: "Criação de Aura"
 	quest.71B72958B9F80355.quest_desc: ["Não se preocupe, não há mais drops nesta fase! \\n\\nAgora só precisamos criar! Crie a Lente da &3Morte Certa&r, com uma &bEspada de Diamante&r e um &5Livro Encantado de Afiação V&r. \\n\\nVocê pode obter os &5Livros Encantados&r no &5&lEncantador Rúnico&r! Sobre o qual você pode aprender mais em outra Missão!"]
 	quest.71B72958B9F80355.title: "Lente do &4Assassino"
-	quest.71C552678A0F649F.quest_desc: ["O &7Ósmio&r aparece ao redor da Deepslate e só precisa de Ferro para ser minerado, mas oferece estatísticas melhores que a &cNetherite&r!"]
-	quest.71C552678A0F649F.quest_subtitle: "21"
-	quest.71C552678A0F649F.title: "Armadura de &7Ósmio"
 	quest.71C58666D4BC2508.quest_desc: ["Funciona como Pederneira e Aço!"]
 	quest.71CF9E59F8F0B4A6.quest_desc: ["Estas &5Máquinas&r são ainda melhores que as &c&lAvançadas&r! \\n\\nUse &eItens&r do &b&lTier de Elite&r para fazer estas &5Máquinas&r!"]
 	quest.71CF9E59F8F0B4A6.title: "&5Máquinas&r ainda melhores!"
@@ -9727,7 +9709,6 @@
 	quest.73350AD668200E99.quest_desc: ["Esta é a Essência de Nível 2, feita combinando 4 Inferium com um Cristal de Infusão."]
 	quest.73350AD668200E99.quest_subtitle: "Tier: &a2"
 	quest.73350AD668200E99.title: "&2Prudentium"
-	quest.7338CA23B27B2AF8.quest_subtitle: "&f12 &cde Dano de Ataque"
 	quest.734411D931A8CDBF.quest_desc: ["O Devastador é um Miniboss que só aparece em Invasões mais difíceis. \\n\\nSe você não sabe o que são Invasões ou não entende a maneira atualizada, tudo bem, é para isso que servem as Missões! \\n\\nAo matar Capitães Saqueadores (aqueles que seguram Estandartes), você pode obter Poções Sinistras; quando você as bebe, recebe o Efeito Mau Presságio. Então, você pode andar perto de uma Vila e iniciar uma Invasão. \\n\\nAs Invasões gerarão Saqueadores, Defensores, Evocadores, Bruxas e Devastadores para lutar!"]
 	quest.734411D931A8CDBF.title: "&fMatar um &7Devastador"
 	quest.734A72A4C898BDFB.quest_subtitle: "Despeje Invar Derretido sobre um Ovo de Geração de Abelha de Ferro/Níquel"
@@ -10286,10 +10267,8 @@
 	quest.79D6A251FE3761B3.quest_desc: ["Quando colocado em um bioma de pântano, o Ninho de Slime atrairá Abelhas de Slime."]
 	quest.79D6A251FE3761B3.quest_subtitle: "Atrai uma Abelha de Slime em um Bioma de Pântano"
 	quest.79D6A251FE3761B3.title: "&fNinho de &aSlime"
-	quest.79E30114ED8870EE.quest_subtitle: "&f7 &cde Dano de Ataque"
 	quest.79EC8A49368421BF.quest_desc: ["&6Pyrium&r é um Loot confirmado dos Cofres da &cCidadela&r... \\n\\nExceto que esses Cofres não aceitam as Chaves Normais de Prova. Uau, é quase como se uma chave não pudesse abrir todas as fechaduras! \\n\\nNós precisaremos da Chave Decrépita, que é um Loot dos &5Cavaleiros Antigos&r na &cCidadela&r. Eles nascem nas Torres e no andar inferior da Biblioteca."]
 	quest.79EC8A49368421BF.title: "&6Pyrium"
-	quest.79EF24E396779B9F.quest_subtitle: "Nível: &f2"
 	quest.79FC674836B6340E.title: "Módulo de Salto Dracônico"
 	quest.7A066DD274F970C2.quest_subtitle: "2/5"
 	quest.7A066DD274F970C2.title: "Parte direita da &6&lEstrela ATM&r"
@@ -10407,9 +10386,6 @@
 	quest.7B4AAC741F0A6073.title: "Varas de Controle do Reator"
 	quest.7B4AF35313D7D779.quest_subtitle: "Nível: &64"
 	quest.7B4AF35313D7D779.title: "&6Chassi de Máquina Supremo"
-	quest.7B500E0577BDFF8F.quest_desc: ["&6Bronze&r é uma combinação de &6Cobre&r e Estanho. \\n\\nExistem dezenas de maneiras diferentes de fazer a liga, não vou te dizer a maneira certa de fazer isso."]
-	quest.7B500E0577BDFF8F.quest_subtitle: "18"
-	quest.7B500E0577BDFF8F.title: "&6Armadura de Bronze"
 	quest.7B524DAD8A33BF85.quest_desc: ["Precisa de mais sangue dos seus inimigos? Claro que precisa!\\n\\nA &dEspada de Veia&r permite coletar mais sangue, bem como mais drops com Pilhagem anexada a ela!"]
 	quest.7B5A0BFD47D96BDE.quest_desc: ["Usado para capturar abelhas que estão voando ao redor.\\n\\nVocê pode usar uma &aMelhoria de Filtro&r para filtrar quais abelhas você quer capturar, bem como uma Melhoria de Abelha Bebê para capturar apenas abelhas bebês."]
 	quest.7B5A0BFD47D96BDE.quest_subtitle: "Capture Abelhas"
@@ -10753,9 +10729,6 @@
 		"{image:atm:textures/questpics/iceandfire/iaf_struct_fireroost.png width:200 height:100 align:center}"
 	]
 	quest.7FA9EA93602A98EC.title: "&cNinho de Dragão de Fogo"
-	quest.7FABB77A60E7962C.quest_desc: ["Ao infundir Obsidiana com &bDiamantes&r, podemos obter Pó de Obsidiana Refinada! \\n\\nEntão, podemos comprimir &7Ósmio&r nele para obtê-lo em forma de Barra. \\n\\nDepois disso, podemos transformar essas Barras em Armadura com status melhores do que até mesmo a &6Armadura de Allthemodium&r!"]
-	quest.7FABB77A60E7962C.quest_subtitle: "31"
-	quest.7FABB77A60E7962C.title: "&5Armadura de Obsidiana Refinada"
 	quest.7FB12EC3A5888123.quest_desc: ["A &3Junção de Tubo&r lhe dá mais controle sobre o transporte de sua pressão, permitindo que você mova seus Tubos de Pressão em mais direções."]
 	quest.7FB12EC3A5888123.quest_subtitle: "Não, vá por aqui!"
 	quest.7FBB431AC055FE93.quest_desc: ["O Espectador Soulit é criado com uma Alma Aprisionada e um Olho de Aranha do Anoitecer. \\n\\nFunciona de forma semelhante a uma Câmera Adesiva de Tom Clancy's Splinter Cell. Você pode Clicar com o Botão Direito para enviar o Espectador e, após um tempo, poderá ver através dele. Você pode até se ver com ele! \\n\\nNão pode ser encerrado antes do tempo, então cuidado ao usá-lo. Ele também tem durabilidade e tempo de recarga."]
@@ -10949,7 +10922,6 @@
 	task.181135E3A83C5B9E.title: "Favo de Zinco"
 	task.1817E18CF4034F52.title: "Genes de Tolerância Climática"
 	task.1869893A4F8E9E9C.title: "Martelos de Minério"
-	task.18DA9065596F9097.title: "Picaretas de Ferro de Mods de Metal"
 	task.194776374F591632.title: "Caixas de Correio"
 	task.194C02E800F974D6.title: "Armadura Arcanista de Vibranium"
 	task.195338A3977C682E.title: "Blocos de Mystical Agriculture"
@@ -11022,7 +10994,6 @@
 	task.2923D1E2BEAF94B0.title: "Guias Adicionais"
 	task.293B86458729C26E.title: "TodosOsDireitosReservados"
 	task.293E660E52F15F10.title: "Área Externa"
-	task.2962DF63EE602AD6.title: "Picaretas de Ferro do Mekanism"
 	task.298EA976A7627731.title: "Localize uma Cidade Ancestral"
 	task.299DE26FF7293F34.title: "Favo de Eletro"
 	task.2A2D77813F3127A6.title: "Trilhos"
@@ -11245,7 +11216,6 @@
 	task.564D0E533237E951.title: "Purificação"
 	task.56D7513E9D02F900.title: "Cabeças de Broca"
 	task.57895147416291FE.title: "TodosOsDireitosReservados"
-	task.57DD9261905988F3.title: "Espadas de Ferro do Mekanism"
 	task.5805158E69C05AED.title: "TodosOsDireitosReservados"
 	task.583141D1F71510B3.title: "&fNinho de &eAreia"
 	task.5860D1574D18BA1A.title: "&fCaixas de Expansão"
