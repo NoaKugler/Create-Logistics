@@ -45,30 +45,6 @@
 			y: 3.0d
 		}
 		{
-			id: "7EC8814940C4C3D7"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "6BCF264E89365C5D"
-					table_id: 487623848494439020L
-					type: "random"
-				}
-				{
-					id: "105CF4B42684C297"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "diamond"
-			tasks: [{
-				id: "30C938C85BED7956"
-				item: { count: 1, id: "shrink:shrinking_device" }
-				type: "item"
-			}]
-			x: -1.0d
-			y: 2.5d
-		}
-		{
 			id: "378C95C18798D413"
 			rewards: [
 				{
@@ -97,7 +73,6 @@
 		{
 			dependencies: [
 				"722978AC0C1B2649"
-				"7EC8814940C4C3D7"
 				"378C95C18798D413"
 				"3B4BF42C55C8BBBF"
 				"637981B64BBE0D92"
