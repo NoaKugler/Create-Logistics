@@ -1,0 +1,6 @@
+{
+  "action": "remove",
+  "format": 1,
+  "note": "Changed when removing item alltheores:bronze_ore_hammer",
+  "recipe": "allthemodium:ancient_cracked_stone_bricks_from_crushing"
+}
