@@ -1309,7 +1309,6 @@
 	quest.10E4ADA1D0063EB7.title: "混沌弹射物速度模块"
 	quest.10E8BC20D406D9FB.quest_subtitle: "制造各种下界材料"
 	quest.10EF30B919EBA5C6.quest_desc: ["这是一个附有时运 V 的镐子。仅此而已。\\n\\n绝对不会在你采矿时召唤灵魂。&o&5&l绝对不会&r。"]
-	quest.110BF3A2BE85F911.quest_desc: ["此任务由&6AllTheMods团队&r或&2社区贡献者&r创作，用于AllTheMods整合包。\\n\\n由于所有&6AllTheMods&r整合包均采用&e保留所有权利&r许可，未经明确许可，此任务不允许在任何非&6AllTheMods团队&r发布的公开整合包中使用。\\n\\n此任务默认隐藏，如果你能看到此信息，说明你正处于编辑模式。"]
 	quest.110D27EA86CDA62B.quest_desc: ["将物品磁吸到背包中。"]
 	quest.111649D7E16D869F.quest_desc: ["&9施法魔杖&r 只能接受一个法术，并使用抄写台刻写。\\n\\n魔杖法术总是以弹射物 > 加速开头，并且必须刻写一个没有其他方法（如触碰、自身等）的法术。\\n\\n这允许你施放超过 10 个法术的限制。如果你想使用破坏，只需单独刻写破坏。"]
 	quest.111E4ACF7D570EE8.quest_desc: [
@@ -3273,8 +3272,6 @@
 	]
 	quest.2CC56A4F06E53307.quest_subtitle: "我希望你有一副太阳镜！"
 	quest.2CC56A4F06E53307.title: "用紫外线充电"
-	quest.2CCAA7C0FEDEB573.quest_desc: ["如果你和大多数人一样，这就是你追求的能量。你只需将其放置得尽可能高，就能获得免费的能量。"]
-	quest.2CCAA7C0FEDEB573.title: "风力发电"
 	quest.2CCFEE98FE3B2E97.quest_desc: ["这些机器用于自动化方块放置/破坏。这在自动化乳胶时特别有用。"]
 	quest.2CCFEE98FE3B2E97.title: "方块"
 	quest.2CD58FC229BC0C28.quest_desc: ["&d守卫者护手&r是&d&l末影守卫&r的掉落物。\\n\\n当你将它握在任一只手中时，你可以长按右键将所有靠近你的生物拉得更近！\\n\\n你也可以在主手用它拍击生物造成伤害。\\n\\n试试结合飞行使用拉拽机制来摔落生物！"]
@@ -3747,8 +3744,6 @@
 	quest.3459CAEB59CBD60E.title: "&4徘徊者&r"
 	quest.3466C70EB256026B.quest_subtitle: "使用附魔装置合成"
 	quest.3466C70EB256026B.title: "火之精华蜜蜂"
-	quest.346860B8EBC4C28C.quest_desc: ["现在你有了这么多熔岩，打算用它做什么呢？更多前期游戏的能量！"]
-	quest.346860B8EBC4C28C.title: "熔岩发电"
 	quest.346B9339E3D66478.quest_desc: ["能量几乎被所有东西使用，所以你需要几乎在任何地方发送它。幸运的是，能量模块会帮助你！\\n\\n能量模块会将任何推入其中的能量移动到其他地方！移动到你设置的任何地方！"]
 	quest.3497C2E05DF5A87C.quest_desc: ["&c红石&r、&9青金石&r、石英、&5紫水晶&r、&a绿宝石&r和&b钻石&r都是珍贵的宝石。\\n\\n所以我们当然要把它们变成方块，确切地说是非常漂亮的珍贵方块！"]
 	quest.3497C2E05DF5A87C.title: "&l&b开裂&r宝石方块"
@@ -4054,8 +4049,6 @@
 	quest.377D6CF86BC1C64F.title: "&8高级拆解宝典"
 	quest.378105383747DD48.quest_desc: ["这个比较复杂。\\n\\n要获得&8&l暗夜之影&r，需先准备好5个灵魂、伤害交换和免疫交换。\\n\\n然后，持强化盾牌格挡一次攻击，即可获得&8&l暗夜之影&r！"]
 	quest.378105383747DD48.title: "&8&l暗夜之影"
-	quest.378BF828DC931F0C.quest_desc: ["就个人而言，我讨厌为了合成而跑向一个方块。这就是&2便携工作台&r的用武之地！\\n\\n这个物品可以当作&a便携式工作台&r使用！\\n\\n提示：你也可以将其放入你的&a饰品&r栏位，并设置一个&b快捷键&r来打开它！"]
-	quest.378BF828DC931F0C.title: "便携式合成"
 	quest.378C95C18798D413.quest_desc: ["快速切换工具的方式。\\n\\n在铁砧上使用腰带储物袋升级以增加容量。"]
 	quest.378C95C18798D413.title: "工具腰带"
 	quest.37AD651E91FE3E20.quest_subtitle: "柚木 + 青柠"
@@ -4267,8 +4260,6 @@
 	quest.3AB0822F02350DA3.quest_subtitle: "无限攻击伤害"
 	quest.3ACC27B786CDCF22.quest_desc: ["一个 &#3ABEC7电动压缩机 允许你将 &#CE5ADB小堆钨粉&r 转化为 &#AF22BF钨粒&r。"]
 	quest.3AD4367855B3E595.quest_subtitle: "等级：&b4"
-	quest.3ADCAD65EA6900BA.quest_desc: ["&2考古学&r允许玩家在&a可疑的&r方块（如沙子和沙砾）中找到物品。\\n\\n这些方块可以在各种结构中找到，如温暖的海洋废墟、沙漠金字塔、沙漠水井和&e Trail Ruins&r。\\n\\n要从可疑方块中发掘物品，你需要制作一个&a刷子&r来刷开方块，从而揭示物品。"]
-	quest.3ADCAD65EA6900BA.title: "&2考古学&r！"
 	quest.3AE0198177A8E91B.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_coast.png width:100 height:150 align:center}"]
 	quest.3AE0198177A8E91B.quest_subtitle: "沉船和埋藏的宝藏"
 	quest.3AE0198177A8E91B.title: "海岸盔甲纹饰"
@@ -4335,8 +4326,6 @@
 	]
 	quest.3B5DEB942752B3BF.quest_subtitle: "没有升级，自动化赫菲斯托斯熔炉无法工作"
 	quest.3B5DEB942752B3BF.title: "升级"
-	quest.3B6F1BD64C0C570F.quest_desc: ["就像风力发电一样，这能为你提供大量能量而无需消耗任何资源。唯一的缺点是它只能在白天工作。"]
-	quest.3B6F1BD64C0C570F.title: "太阳能发电"
 	quest.3B6F723B03C4BF55.quest_desc: ["消化（一种非常原始的加工形式）是我们将&3炼金硝&r转换为不同形式的方法。\\n\\n首先我们需要纯化金，这可以通过将金、&b炼金盐&r和&9水&r放入消化釜中并Shift+右键点击来关闭它，就像发酵釜一样。\\n\\n然后我们可以将4个&3炼金硝&r与纯化金和&d盐铵&r结合，以获得更高一级的硝，或者反过来做以获得更低一级的硝。"]
 	quest.3B6F723B03C4BF55.title: "消化釜"
 	quest.3B84215240D9F2CB.quest_desc: ["&3权限管理器&r 允许你为网络中的用户授予访问权限和权限。\\\\n\\\\n当你将它放置在系统中时，你需要为每个你想要配置权限的玩家准备一张 &3权限卡&r。当没有权限卡时，所有人都可以访问所有权限。\\\\n\\\\n要限制未配置玩家的权限和访问权限，配置一张未绑定玩家的权限卡并将其放入管理器中。放置 &3权限管理器&r 的人将始终拥有访问权限。"]
@@ -5314,13 +5303,6 @@
 	quest.484ABFF266C8791E.quest_desc: ["海球花是从海底生长出来的植物。\\n\\n它们可以随时收获，但如果您想要海球花光球，您需要等待！\\n\\n当它们生长到海平面时，会开花。开花后，它们会长出光球！"]
 	quest.485AFAE5BBEF2FC7.title: "动物"
 	quest.486060882E507CF1.quest_subtitle: "生成于泥土蜂巢"
-	quest.4869C413646CC4CC.quest_desc: [
-		"将能量从发电机中传输出来可能是个好主意，但该如何操作呢？"
-		""
-		"首先，你可以使用来自&aPipez&r模组的&c能量管道&r，或者如果你已经开始使用&9Powah&r模组，也可以使用它的&c能量线缆&r。"
-		""
-		"或者，如果你想怀旧一下，这个整合包包含了&6EnderIO&r，你可以使用其中的&6能量导管&r。"
-	]
 	quest.4869D9DBDD1A15CD.quest_desc: ["&c颜&6色&e调&a整&b器&c模&6块&e单&a元&b&7&r允许你改变其所在的&a&lMeka套装部件&r的&c颜&6色&e&r。\\n\\n只需手持该&e物品&r并按(\\\\)键即可访问其配置。\\n\\n我们有多少种&c颜&6色&e&a&b&d色&r可选？我不知道，我们有多少十六进制代码的&c颜&6色&e&a&b&d色&r就有多少种！\\n\\n但这只会影响那个&a&lMeka套装部件&r，每个&a&lMeka套装部件&r都需要自己的&7模块单元&r。"]
 	quest.4869D9DBDD1A15CD.quest_subtitle: "所有盔甲"
 	quest.4869D9DBDD1A15CD.title: "&c颜&6色&e调&a整&b器&c模&6块&e单&a元&b"
@@ -7488,13 +7470,6 @@
 		""
 		"使弓射出的药箭具有滞留效果，在一段时间内对区域施加效果。"
 	]
-	quest.672134A1A620EEAB.quest_desc: [
-		"储存能量的方法有很多！"
-		""
-		"&9Powah&r提供了使用可升级的&a能量电池&r进行优秀存储的方案，或者你也可以选择使用&aRFTools&r的&a能量单元&r的多方块结构！选择权在你。"
-		""
-		"注意：你只需要制作其中一个物品即可完成任务。"
-	]
 	quest.67258590FA14BE44.quest_desc: ["使用250mB的&9水&r和2份&b神秘水晶粉末&r，在&b&l符文坩埚&r中，我们可以得到250mB的&b液态辉光&r！\\n\\n不过你需要1000点&d魔源&r才能启动它……"]
 	quest.67258590FA14BE44.title: "&b液态辉光"
 	quest.672AC964851832EB.quest_desc: ["{极mage:atm:textures/questpics/basicarmor/armor_swamp.png width:100 height:150 align:center}"]
@@ -8361,9 +8336,6 @@
 	quest.728BE1816DA23DC0.title: "击败末影龙"
 	quest.7297391D026EE9A6.quest_desc: ["想要一些刺激和新颖的东西来制造能量？用&d药水&r怎么样！这就是&d药水生成器&r所做的，它会拿走你的&d药水&r并根据其强度和持续时间来制造能量。"]
 	quest.7297391D026EE9A6.title: "&d药水生成器"
-	quest.72989212DD45DC10.quest_desc: ["要找到这个蛋，你需要在温暖的海洋废墟中刷扫&a可疑的沙子&r。\\n\\n你可以将蛋放置在世界中，它会慢慢孵化成&d小嗅探兽&r。正常孵化大约需要20分钟，但如果放置在苔藓块上，孵化速度会加倍，只需10分钟即可孵化。\\n\\n小嗅探兽最终会长成成年&d嗅探兽&r，当它们在可以挖掘的方块上徘徊时，可以嗅出物品，如&2火把花种子&r或&2瓶子草荚果&r。\\n\\n你可以使用火把花繁殖两只成年嗅探兽。"]
-	quest.72989212DD45DC10.quest_subtitle: "Scruff McGruff的远房表亲"
-	quest.72989212DD45DC10.title: "&a&5嗅探兽"
 	quest.729DCB919A92B735.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_bolt.png width:100 height:150 align:center}"]
 	quest.729DCB919A92B735.quest_subtitle: "试炼密室"
 	quest.729DCB919A92B735.title: "镶铆盔甲纹饰"
@@ -8679,8 +8651,6 @@
 	quest.7725CB7D0AE55180.title: "Advanced AE"
 	quest.77382D4114E901CB.quest_desc: ["&b软管滑轮&r用于抽取和放置完整的&b流体&r源方块，是的，不仅仅是&9水&r。\\n\\n首先，用一侧的&8传动杆&r设置&b软管&r实际向下或向上延伸的距离。可以用&6齿轮&f、&8传动杆&r或最简单的&d手摇曲柄&r。\\n\\n然后，在&b软管滑轮&r的另一侧，我们可以放置一些&b流体管道&r。使用&b动力泵&r，我们可以选择&b软管滑轮&r是抽取&b流体&r源还是放置它们。\\n\\n&b软管滑轮&r只有1.5桶或1500mB的容量，但&b流体&r可以被&b管道输送&r到其他容器或&b储罐&r中！\\n\\n如果&9水&r源是无限的，&b软管滑轮&r不会取出源方块，但会持续抽出&b流体&r。\\n\\n这也适用于&c熔岩&r源方块，但它们不是无限的。所以你可能想去&c&l下界&r看看，因为那里几乎是无限的！"]
 	quest.77382D4114E901CB.title: "&b软管滑轮"
-	quest.7741905EA8380B25.quest_desc: ["&a盔甲纹饰&r是用来给你的盔甲添加装饰的物品！这可以在锻造台中完成。\\n\\n虽然它们有合成配方，但大多数纹饰都是在战利品箱或考古挖掘中发现的稀有物品。一旦你找到一个，你可以使用配方复制模板来制作更多！"]
-	quest.7741905EA8380B25.title: "&d盔甲纹饰"
 	quest.7744BEC5CD328262.quest_desc: ["为了在水下挖掘方块，你需要这个升级。\\n\\n它还会赋予你水下速掘效果！（这意味着在&b水中&r不会减慢你的挖掘速度。）"]
 	quest.7749703A10B78AB1.quest_desc: ["&8溺水腰带&r 的第一个技能在名字中，它是一个腰带，可以携带符石。\\n \\n第二个技能与游泳在 &9水&r 中有关。你是否嫉妒溺水者在 &9水&r 中移动的方式，就像他们的家一样？有了这个技能，你也可以获得类似的效果！\\n \\n第三个技能类似于刺伤，你在 &9水&r 中造成的伤害会增加。\\n \\n最后一个技能与三叉戟附魔有关，你现在可以在任何地方使用附魔，不管是否潮湿！"]
 	quest.7749703A10B78AB1.quest_subtitle: "可在沉船和海底废墟中找到"

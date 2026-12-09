@@ -156,8 +156,6 @@
 	quest.106884349C9FF3BA.title: "Światła &l&bChipped&r"
 	quest.10A2E758D7743DD0.quest_desc: ["&5&lEternal Starlight&r to zbiór wielu ciekawych przedmiotów, potworów i bloków. \\n\\nDrzew również! \\n\\nMożesz znaleźć je wszystkie na każdym biomie w specjalnym wymiarze."]
 	quest.10A2E758D7743DD0.title: "Drzewa &5&lEternal Starlight&r"
-	quest.110BF3A2BE85F911.quest_desc: ["Te zadania zostały stworzone przez &6Ekipę AllTheMods&r, a także &2Współtwórcy społeczności&r do użycia w paczce AllTheMods. \\n\\nPodobnie jak inne paczki &6AllTheMods&r zalicencjonowane pod &eAll Rights Reserved&r, nie pozwalamy by nasze zadania były wykorzystane w żadnej innej publicznej paczce nieopublikowanej przez &6Ekipę AllTheMods&r bez uwczesnego pozwolenia. \\n\\nTe zadanie zostało specjalnie ukryte, jeśli to czytasz oznacza to że jesteś w trybie edycji."]
-	quest.110BF3A2BE85F911.title: "WszelkiePrawaZastrzeżone"
 	quest.111E4ACF7D570EE8.quest_desc: [
 		"Najtrudniejsza struktura w &2&lVanilla Minecraft&r. Oczywistym więc jest że to właśnie tutaj znajdziesz &6Allthemodium&r!\\n\\nMożesz znaleźć rudy w ścianach jaskiń wokół pradawnego miasta, świeci się więc nietrudno będzie je dostrzec, jest po prostu bardzo rzadka!\\n"
 		"{image:atm:textures/questpics/allthemodium/all_city.png width:200 height:100 align:center}"
@@ -283,8 +281,6 @@
 	quest.2BD077EFE77B8EBB.title: "Warianty Zombie"
 	quest.2C4299D33D419AA0.quest_desc: ["Połóż Teleport Pad w &2&lNadziemiu&r (alt. Overworld) by wejść do &7&lMining Dimension&r."]
 	quest.2C4299D33D419AA0.title: "&2&lNadziemie"
-	quest.2CCAA7C0FEDEB573.quest_desc: ["Jeśli jesteś jak większość, to jest energia której szukasz. Wszystko co musisz zrobić to postawić ten wiatrak gdzieś wysoko i masz darmową energię."]
-	quest.2CCAA7C0FEDEB573.title: "Energia Wiatrowa"
 	quest.2CF6EA138B53CE1B.quest_desc: ["&3Vibranium&r połączone z &5Unobtainium&r!"]
 	quest.2CF6EA138B53CE1B.title: "Sztabka Stopu &5Unobtainium&r - &3Vibranium&r"
 	quest.2D136FCDA92C92AC.title: "Zabij: 50x Wiedźm"
@@ -308,8 +304,6 @@
 	]
 	quest.32ECD93A8F2FAB8F.title: "&l&6Iron Jetpacks"
 	quest.3371F9248D403664.title: "&l&cZlecenia Piekielne:&r&e Witherowe Szkielety"
-	quest.346860B8EBC4C28C.quest_desc: ["Teraz jak masz już tyle lawy, co powiesz żeby przekształcić ją na trochę energii?"]
-	quest.346860B8EBC4C28C.title: "Energia z lawy"
 	quest.3497C2E05DF5A87C.quest_desc: ["&cRedstone&r, &9Lapis&r, Kwarc, &5Ametyst&r, &aSzmaragd&r i &bDiamenty&r to wspaniałe kryształy. \\n\\nWięc oczywistym jest że zmieniamy je w bloki, bardzo piękne i na dodatek drogie!"]
 	quest.3497C2E05DF5A87C.title: "&l&bChipped&r Kryształowe Bloki"
 	quest.35C46E6E27C9CB1A.quest_desc: ["10 &2Vanillowych&r pni jest wspaniałych, ale mają tak mało stylu! \\n\\nPozwól więc &l&bChipped&r, by mógł nadać im trochę więcej atrakcyjności!"]
@@ -317,8 +311,6 @@
 	quest.35CC1F1DA9530688.title: "Zabij: 100x Płomyków"
 	quest.3708A4780ACEB34E.quest_desc: ["W tej paczce modów, zadania są opcjonalne. Mody w żaden sposób nie są zablokowane wymogiem wykonania jakiegoś zadania!\\n\\nWiele indywidualnych zadań poza &aZadaniami Główne&r mają na celu służyć jako poradniki do modów. Jeśli chcesz podążać za zadaniami, sprawdź &aZadania Główne&r!"]
 	quest.3708A4780ACEB34E.title: "Zadania"
-	quest.378BF828DC931F0C.quest_desc: ["Osobiście nienawidzę kiedy muszę ciągle podbiegać do stołu by coś stworzyć. I to właśnie wtedy z pomocą przychodzi nam &2Crafting Table on a Stick&r!\\n\\nTen przedmiot działa jako &aPodręczny Stół Rzemieślniczy&r!\\n\\nTip: Możesz go też włożyć w swój slot &aCurios&r lub utworzyć &bskrót klawiszowy&r by go otworzyć!"]
-	quest.378BF828DC931F0C.title: "Stół Rzemieślniczy... na patyku?!"
 	quest.378C95C18798D413.quest_desc: ["Szybki sposób na przeskakiwanie między swoimi narzędziami.\\n\\nUlepsz pas dodatkowymi kieszonkami w kowadle by zwiększyć jego pojemność."]
 	quest.378C95C18798D413.title: "Pas na narzędzia"
 	quest.3813F5C1760C3A79.quest_desc: ["Piglin Okrutnik będąc tutaj może być całkiem kontrowersyjny ale ja uznaję go za minibossa. \\n\\Podobnie jak zwykłe Pigliny, pojawiają się w bastionach ale te są zawsze wrogo nastawione. Osobiście mówiąc, nienawidzę tego zwłaszcza, że jeśli uderzysz Okrutnika to reszta Piglinów też się na Ciebie wścieka. \\n\\nMają &c50 serduszek&r i jako broni używają złotej siekiery. Normalnie ta siekiera nie jest taka mocna, jednak w ich rękach jest potężna! \\n\\nNic z nich nie wypada i służą jedynie za przeszkodę w Bastionie!"]
@@ -330,12 +322,8 @@
 	quest.392F34FD4FCC794A.quest_desc: ["Może i są drogie, ale za to jakie stylowe!"]
 	quest.392F34FD4FCC794A.title: "Bloki &2&lMystical Agriculture&r"
 	quest.39B6D9FD21419776.title: "&3Zbroja Vibranium Mage"
-	quest.3ADCAD65EA6900BA.quest_desc: ["&2Archaeologia&r pozwala graczom na znajdywanie różnych przedmiotów w &aPodejrzanych&r blokach jak Piasek czy Żwir.\\n\\nTe bloki mogą zostać znalezione w wielu różnych strukturach takich jak: Warm Ocean Ruins, Desert Pyramids, Desert Wells i &eTrail Ruins&r.\\n\\nBy odkryć przedmioty w podejrzanych blokach, musisz utworzyć &aPędzel&r by oczyścić blok i wyciągnąć nagrodę."]
-	quest.3ADCAD65EA6900BA.title: "&2Archaeologia&r!"
 	quest.3B4BF42C55C8BBBF.quest_desc: ["Czy tylko ja nie lubię jak blok który wykopałem spada na ziemię bo nie mogłem go dosięgnąć?! \\n\\nCóż, nie ma już czym się martwić z &4Magnetem&r! Po prostu kliknij prawy przycisk myszy trzymając &4Magnet&r by go uruchomić. Teraz wszystkie przedmioty w promieniu pięciu kratek będą do Ciebie przylatywać. \\n\\nMożesz także założyć &4Magnet&r do wolnego miejsca Curios jeśli taki posiadasz! \\n\\nJeśli nie chcesz już używać &4Magnetu&r (Najczęściej obok Farm Potworów) To po prostu znów kliknij prawy przycisk myszy aby go wyłączyć. \\n\\nMoże zostać też ulepszony by znacząco zwiększyć jego zasięg!"]
 	quest.3B4BF42C55C8BBBF.title: "&l&9Simple &4Magnets"
-	quest.3B6F1BD64C0C570F.quest_desc: ["Tak jak w przypadku wiatraku, dostajesz masę energii nie dając nic w zamian. Jedynym minusem jest to że musi być dzień."]
-	quest.3B6F1BD64C0C570F.title: "Energia Solarna"
 	quest.3BA4504DEFB87264.quest_desc: ["Działa podobnie do &lSimply Lights&r, Inverted będzie świecić gdy nie będzie posiadać kontaktu z redstonem a zwykłe tylko wtedy gdy otrzyma sygnał redstone. \\n\\W dodatku muszą być położone na ścianie."]
 	quest.3BA4504DEFB87264.title: "Lampy ścienne"
 	quest.3BC0A50886A3222B.quest_desc: ["ATM10 to paczka typu kitchensink (wszystko i nic) która pozwala Ci eksplorować świat Minecrafta na modach po swojemu!\\n\\nJeśli masz jakieś pytania lub problemy, śmiało sprawdź nasz serwer Discord!\\n\\n&o&7Niektóre rzeczy w paczce nie zostaną przetłumaczone w języku Polskim z uwagi na niekompatybilność z niektórymi modyfikacjami.\\nBędę starał się dobierać tak trafne tłumaczenia jak to możliwe, jednak pojedyncze przedmioty, biomy lub potwory mogą zostać w wersji Angielskiej by łatwiej można było je znaleźć w JEI ~fumar&r&r"]
@@ -379,14 +367,6 @@
 	quest.4748831E75A840BE.title: "Zabij: 10x Szkieletów"
 	quest.479A4E778D8D7317.title: "Zabij: 100x Endermanów"
 	quest.47F734CDD5793F26.title: "&5Unobtainiumowa Kusza"
-	quest.4869C413646CC4CC.quest_desc: [
-		"Przenoszenie energii z twoich generatorów to prawdopodobnie dobry pomysł, ale jak to zrobić?"
-		""
-		"Na sam początek - &cEnergy Pipes&r z modyfikacjji &aPipez&r, lub możesz użyć też &cEnergy Cables&r z modyfikacji &9Powah&r o ile już zacząłeś korzystać z tej modyfikacji."
-		""
-		"Możesz też użyć &6Energy Conduits&r z modyfikacji &6EnderIO&r "
-	]
-	quest.4869C413646CC4CC.title: "Kable Energetyczne"
 	quest.48971CE964CF037F.quest_desc: ["Podczas gdy szkła reaktorowe zazwyczaj służą bezpieczeństwu i możliwości podglądu ich zawartości, \\n\\nte szkła mogą zostać aby upiększyć nasze bazy! \\n\\nA teraz szczerze, co jest ważniejsze: Bezpieczne reaktory, czy może jednak ładniejsza baza?"]
 	quest.48971CE964CF037F.title: "Szkła reaktorowe"
 	quest.49EDAA2F57D3BF1D.quest_desc: ["Te zadania zostały stworzone przez &6Ekipę AllTheMods&r, a także &2Współtwórcy społeczności&r do użycia w paczce AllTheMods. \\n\\nPodobnie jak inne paczki &6AllTheMods&r zalicencjonowane pod &eAll Rights Reserved&r, nie pozwalamy by nasze zadania były wykorzystane w żadnej innej publicznej paczce nieopublikowanej przez &6Ekipę AllTheMods&r bez uwczesnego pozwolenia. \\n\\nTe zadanie zostało specjalnie ukryte, jeśli to czytasz oznacza to że jesteś w trybie edycji."]
@@ -520,14 +500,6 @@
 	quest.667CD7C6E87A05F4.title: "Światła &l&9X&cy&aC&8r&aa&cf&9t&r"
 	quest.66BAC2B478F9B119.quest_subtitle: "1/5"
 	quest.66BAC2B478F9B119.title: "Górna Część &6&lATM Star&r"
-	quest.672134A1A620EEAB.quest_desc: [
-		"Jest wiele sposobów na przechowywanie energii."
-		""
-		"&9Powah&r oferuje wiele sposobów na przechowywanie energii, np. &aEnergy Cells&r które później mogą zostać ulepszone, ewentualnie możesz użyć multiblocków z &aRFTools&r używając &aPowercells&r! Wybór należy do Ciebie!"
-		""
-		"PS: Możesz stworzyć tylko jedną z tych rzeczy by ukończyć zadanie."
-	]
-	quest.672134A1A620EEAB.title: "Zbiorniki na energię"
 	quest.6827836C8E675A94.quest_desc: ["Szkielety mają różne warianty, tak jak Zombie! \\n\\nTułacz – wystęuje na biomach zimowych. \\nBagniak- pojawia się na bagnach i w Komnatach Prób. \\nMurk- pojawia się pod wodą w Rafach Koralowych. \\nVerdant- pojawia się na biomach dżunglowych."]
 	quest.6827836C8E675A94.title: "Warianty Szkieletów"
 	quest.68E6AE1B9EBCEFFF.title: "&3Vibraniumowy Buzdygan"
@@ -579,8 +551,6 @@
 	quest.722978AC0C1B2649.title: "Nieskończona &9Woda&r"
 	quest.728BE1816DA23DC0.quest_desc: ["Smok Endu to boss, który chroni Endu. \\n\\nKiedy przejdziesz przez portal Endu Dotrzesz na wyspę, na której się pojawia. \\n\\nMa &cponad 200 serduszek&r i może atakować kulami ognia lub wlatując w Ciebie. \\n\\nTwoim zadaniem będzie zniszczenie kryształów Endu na pilarach, które go leczą, aby go zabić! \\n\\nJeśli zdołasz go pokonać, wypadną z niego następujące nagrody: Arcane Essence, Epic Shaderbags, Dragonskin, Dragon Scales z dwóch różnych modyfikacji oraz ogromna ilość punktów doświadczenia! \\n\\nChwilę po pokonaniu otworzy się portal za pomocą którego możesz wydostać się do Nadziemia lub możesz znaleźć a następnie wejść w bramę Endu by podróżować przez odległe zewnętrzne wyspy. Po pokonaniu smoka na portalu znajdziesz również Smocze Jajo."]
 	quest.728BE1816DA23DC0.title: "Zabij Smoka Endu!"
-	quest.72989212DD45DC10.quest_desc: ["Aby znaleźć to jajo, będziesz potrzebował pogrzebać troche w &aPodejrzanym Piasku&r w Warm Ocean Ruins.\\n\\nKładziesz jajko na lądzie i cierpliwie czekasz aż wykluje się z niego &dNiuchniątko&r. Normalnie zajmuje to około dwudziestu minut, ale jeśli położysz je na bloku mchu to skrócisz czas wykluwania o połowę.\\n\\nNiuchniątko w niedługim odstępie czasu dorasta w &dNiuchacza&r który może wywąchać takie rzeczy jak &2Nasiona Ognistego Kwiatu&r i &2Strąki Dzbanecznika&r gdy tylko przejdą po blokach które są w stanie niuchać.\\n\\nMożesz je rozmnożyć za pomocą Nasion Ognistego Kwiatu."]
-	quest.72989212DD45DC10.title: "&5Niuchacz"
 	quest.72DB967E59EEA729.quest_desc: ["&3&lGlassential&r to bardzo ważny mod w budowaniu! \\nTo nie tylko zwykłe szkło, mają specjalne umiejętności o których dowiesz się więcej nakierowując myszkę na przedmiot! \\n\\nNa przykład Ethereal Glass przez który ty możesz przejść, a potwory nie. (Użyłem tego do mojej pasieki w 9sky!)"]
 	quest.72DB967E59EEA729.title: "&3&lGlassential&r"
 	quest.72E1C19156633391.quest_desc: ["Wiadra i Zbiorniki są idealnym pomysłem na przechowywanie i transport lawy"]
@@ -600,8 +570,6 @@
 	quest.7658C1C663394E85.title: "Przydatne Komendy"
 	quest.766EEB89C6DF3575.quest_desc: ["Wieczna Stella może zostać użyta by dodać do przedmiotu status Unbreakable* łącząc go z przedmiotem w Stole Kowalskim. Możesz też ich użyć do stworzenia narzędzi Alloy! \\n\\nNajpierw, potrzebujesz kuźni na poziomie 3 z dużą ilością wcześniej wspominanych materiałów wewnątrz kuźni. \\n\\nNastępnie będziesz potrzebować 3 Xpetryfikowanych Kul. By je zdobyć będziesz musiał nakarmić czarną dziurę. \\n\\nDodatkowo, konieczny będzie fragment Gwiezdnolitu który będziesz musiał wykopać! Niezapomnijmy też o jednej sztabce &6Allthemodium Ingot&r.\\n\\n&o&7Unbreakable* - Status dodający do przedmiotu bezwzględną niezniszczalność."]
 	quest.76A29816F19E33A2.title: "Zabij: 50x Creeperów"
-	quest.7741905EA8380B25.quest_desc: ["&aSzablony Zbroi&r to przedmioty które pozwolą Ci ozdobić twoją zbroję! Możesz to zrobić z pomocą Stołu Kowalskiego.\\n\\nMimo tego że posiadają recepturę, większość szablonów jest do zdobycia w ukrytych w kopalniach skrzyniach lub za pomocą Pędzla. Jeśli już jakiś znajdziesz, możesz go zduplikować z pomocą receptury!"]
-	quest.7741905EA8380B25.title: "&dArmor Trims"
 	quest.77AD61FCA9BC9AFB.quest_desc: ["14 Miejsc na zaklęcia!"]
 	quest.77AD61FCA9BC9AFB.title: "&3Vibraniumowa Książka Zaklęć"
 	quest.77FC692AC94D2EEF.title: "&l&9Zlecenia Nadziemne:&r&e Creepery"

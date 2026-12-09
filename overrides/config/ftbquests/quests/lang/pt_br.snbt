@@ -1372,7 +1372,6 @@
 	quest.10EF30B919EBA5C6.quest_desc: ["É uma picareta com Fortuna V nela. É só isso.\\n\\nDefinitivamente não vai invocar espíritos quando você estiver minerando. &o&5&lDefinitivamente não vai&r."]
 	quest.1102B27CBF564127.quest_desc: ["Agitadores de Gerador são diferentes dos outros itens de Modificação listados, este é fornecido pelo PneumaticCraft em vez do Apothic Spawners. Sem o mod Apothic Spawners no Modpack, ter um Agitador em um Gerador fará com que ele gere criaturas não importa onde o Jogador esteja. Com o Apothic Spawners, que sim nós temos, isso não mudará, mas sim evitará que os mobs gerados sumam caso você saia das chunks."]
 	quest.1102B27CBF564127.quest_subtitle: "Não sumam de mim, Criaturas"
-	quest.110BF3A2BE85F911.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods.\\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita.\\n\\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição."]
 	quest.110D27EA86CDA62B.quest_desc: ["Puxa itens para dentro da Mochila."]
 	quest.111649D7E16D869F.quest_desc: ["A &9Varinha do Conjurador&r aceita apenas um único feitiço e é inscrita usando a Mesa do Escriba.\\n\\nOs feitiços da varinha sempre começam com Projétil > Acelerar, e DEVEM ser inscritos com um feitiço que não tenha outro método (como toque, si mesmo, etc).\\n\\nIsso permite que você lance feitiços além do limite de 10 feitiços. Se você quiser usar Quebrar, basta inscrever a varinha com Quebrar por si só."]
 	quest.111E4ACF7D570EE8.quest_desc: [
@@ -3464,8 +3463,6 @@
 	]
 	quest.2CC56A4F06E53307.quest_subtitle: "Espero que você tenha óculos de sol!"
 	quest.2CC56A4F06E53307.title: "Carregando com UVs"
-	quest.2CCAA7C0FEDEB573.quest_desc: ["Se você é como a maioria, esta é a energia que você procura. Tudo o que você faz é colocá-la o mais alto que puder e obter energia de graça. "]
-	quest.2CCAA7C0FEDEB573.title: "Energia Eólica"
 	quest.2CCFEE98FE3B2E97.quest_desc: ["Estas máquinas são usadas para automatizar a colocação/quebra de blocos. Isso é especialmente útil ao automatizar o Látex."]
 	quest.2CCFEE98FE3B2E97.title: "Blocos"
 	quest.2CD58FC229BC0C28.quest_desc: ["A &dManopla do Guarda&r é o drop do &d&lGuardião do Ender&r. \\n\\nQuando você a segura em qualquer Mão, pode Segurar o Botão Direito para trazer todos os Mobs perto de você, ainda mais perto! \\n\\nVocê também pode bater em Mobs com ela em sua Mão Principal para causar Dano. \\n\\nTente usar a mecânica de puxar com o voo para derrubar Mobs!"]
@@ -3967,8 +3964,6 @@
 	quest.3459CAEB59CBD60E.title: "&4The Prowler&r"
 	quest.3466C70EB256026B.quest_subtitle: "Fabricado com Aparelho de Encantamento"
 	quest.3466C70EB256026B.title: "&fAbelha de Essência do Fogo"
-	quest.346860B8EBC4C28C.quest_desc: ["Agora que você tem toda essa lava, o que fará com ela? Mais poder de início de jogo! "]
-	quest.346860B8EBC4C28C.title: "Poder da Lava"
 	quest.346B9339E3D66478.quest_desc: ["Energia é algo usado por praticamente tudo, então você precisa enviá-la para quase todos os lugares. Felizmente, o Módulo de Energia ajudará com isso! \\n\\nO Módulo de Energia moverá qualquer energia inserida nele para outro lugar! Para onde quer que você o configure!"]
 	quest.3497C2E05DF5A87C.quest_desc: ["&cRedstone&r, &9Lápis-lazúli&r, Quartzo, &5Ametista&r, &aEsmeralda&r e &bDiamantes&r são todas Gemas preciosas. \\n\\nEntão, é claro que estamos transformando-as em Blocos, Blocos preciosos muito bonitos, para ser exato!"]
 	quest.3497C2E05DF5A87C.title: "&fBlocos de Gemas &l&bChipped&r"
@@ -4291,8 +4286,6 @@
 	quest.377D6CF86BC1C64F.title: "&8Tomo da Desmontagem Superior"
 	quest.378105383747DD48.quest_desc: ["Agora este é complicado. \\n\\nPara obter &8&lRéplica&r, primeiro tenha 5 Almas, Troca de Dano e Troca de Imunidade prontos. \\n\\nEntão, segure seu Escudo Fortalecido para bloquear um ataque, e então você obterá &8&lRéplica&r!"]
 	quest.378105383747DD48.title: "&8&lRéplica"
-	quest.378BF828DC931F0C.quest_desc: ["Pessoalmente, odeio ter que correr até um bloco só para criar. É aí que entra a &2Mesa de Criação em um Graveto&r!\\n\\nEste item funciona como uma &aMesa de Criação Portátil&r!\\n\\nDica: Você também pode colocar isso no seu slot de &aCurios&r e definir uma &bTecla de Atalho&r para abri-lo!"]
-	quest.378BF828DC931F0C.title: "&fCrafting, mas em um Graveto"
 	quest.378C95C18798D413.quest_desc: ["Uma maneira rápida de alternar entre ferramentas.\\n\\nAtualize com bolsas de cinto em uma bigorna para aumentar a capacidade."]
 	quest.378C95C18798D413.title: "Cinto de Ferramentas"
 	quest.37AD651E91FE3E20.quest_subtitle: "Pomelo + Lima Chave"
@@ -4514,8 +4507,6 @@
 	quest.3AB0822F02350DA3.quest_subtitle: "Dano Infinito"
 	quest.3ACC27B786CDCF22.quest_desc: ["Um &#3ABEC7Compressor Elétrico&r permite transformar &#CE5ADBPó Pequeno de Tungstênio&r em &#AF22BFPepitas de Tungstênio&r."]
 	quest.3AD4367855B3E595.quest_subtitle: "Tier: &b4"
-	quest.3ADCAD65EA6900BA.quest_desc: ["A &2Arqueologia&r permite que os jogadores encontrem itens dentro de blocos &aSuspeitos&r como Areia e Cascalho.\\n\\nEsses blocos podem ser encontrados em várias estruturas como Ocean Ruins Quentes, Pirâmides do Deserto, Poços do Deserto e &eRuínas de Trilhas&r.\\n\\nPara descobrir um item de um bloco Suspeito, você precisa criar um &aPincel&r para limpar o bloco e revelar um item."]
-	quest.3ADCAD65EA6900BA.title: "&2Arqueologia&r!"
 	quest.3AE0198177A8E91B.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_coast.png width:100 height:150 align:center}"]
 	quest.3AE0198177A8E91B.quest_subtitle: "Shipwrecks e Tesouros Enterrados"
 	quest.3AE0198177A8E91B.title: "Forro de Armadura Costa"
@@ -4583,8 +4574,6 @@
 	]
 	quest.3B5DEB942752B3BF.quest_subtitle: "A Forja de Hefesto Automática não funciona sem melhorias"
 	quest.3B5DEB942752B3BF.title: "&9Melhorias"
-	quest.3B6F1BD64C0C570F.quest_desc: ["Assim como a geração eólica, isso lhe dará muita energia sem consumir nenhum recurso. A única desvantagem aqui é que precisa ser de dia. "]
-	quest.3B6F1BD64C0C570F.title: "Energia Solar"
 	quest.3B6F723B03C4BF55.quest_desc: ["A Digestão (uma forma muito rudimentar de processamento) é como mudamos os &3Nitratos Alquímicos&r para diferentes formas. \\n\\nPrimeiro, precisaremos de Ouro Purificado, que pode ser feito colocando Ouro, &bSal Alquímico&r e &9Água&r no Tanque de Digestão e clicando com Shift + botão direito para fechá-lo como o Tanque de Fermentação. \\n\\nDepois, podemos combinar 4 de um &3Nitrato Alquímico&r com Ouro Purificado e &dSal Ammoniac&r para obter um Tier superior ou fazer o inverso para um Tier inferior."]
 	quest.3B6F723B03C4BF55.title: "Tanque de Digestão"
 	quest.3B84215240D9F2CB.quest_desc: ["O &3Gerenciador de Segurança&r permite que você conceda acesso e permissões a usuários dentro de sua rede.\\\\n\\\\nQuando colocado em seu sistema, você precisará de um &3Cartão de Segurança&r para cada jogador para o qual deseja configurar permissões. Quando não há cartões presentes, todos têm acesso a todas as permissões.\\\\n\\\\nPara restringir permissões e acesso a todos os jogadores não configurados, configure um cartão que não esteja vinculado a um jogador e coloque-o no gerenciador. A pessoa que colocou o &3Gerenciador de Segurança&r sempre terá acesso a ele."]
@@ -5614,13 +5603,6 @@
 	quest.485AFAE5BBEF2FC7.title: "Animais"
 	quest.486060882E507CF1.quest_subtitle: "Surge de um Ninho de Terra"
 	quest.486060882E507CF1.title: "&fAbelha Mineradora de Chocolate"
-	quest.4869C413646CC4CC.quest_desc: [
-		"Transferir energia para fora dos seus geradores é provavelmente uma boa ideia, mas como você pode fazer isso?"
-		""
-		"Para começar, você pode usar &cCanos de Energia&r do mod &aPipez&r, ou pode usar os &cCabos de Energia&r do &9Powah&r se já começou a usar esse mod."
-		""
-		"Ou se você quiser um retorno ao passado, este pacote tem &6EnderIO&r e você pode usar os &6Condutores de Energia&r dele."
-	]
 	quest.4869D9DBDD1A15CD.quest_desc: ["A &cM&6o&ed&au&bl&ca&6ç&eã&ao&r de &cC&6o&br &7Unidade&r permitirá que você mude a &cC&6o&br&r da &a&lParte da MekaArmadura&r em que ela está. \\n\\nBasta segurar o &eItem&r e pressionar (\\n\\) para acessar suas Configurações. \\n\\nQuantas &cC&6o&br&ae&es&r nós temos disponíveis? Eu não sei, quantas &cC&6o&br&ae&es&r temos com Códigos Hex! \\n\\nIsso afetará apenas aquela &a&lParte da MekaArmadura&r, então cada &a&lParte da MekaArmadura&r precisará de sua própria &7Unidade&r."]
 	quest.4869D9DBDD1A15CD.quest_subtitle: "Toda a Armadura"
 	quest.4869D9DBDD1A15CD.title: "Unidade de &cM&6o&ed&au&bl&ca&6ç&eã&ao &rde &cC&6o&br"
@@ -7885,13 +7867,6 @@
 		""
 		"Faz com que as Flechas de Poção disparadas pelo arco tenham um efeito Duradouro, aplicando efeitos em uma área ao longo do tempo."
 	]
-	quest.672134A1A620EEAB.quest_desc: [
-		"Existem muitas maneiras de armazenar energia! "
-		""
-		"O &9Powah&r oferece um ótimo armazenamento usando &aCélulas de Energia&r que podem ser aprimoradas, ou você sempre pode optar pelo estilo multibloco do &aRFTools&r usando &aPowercells&r! A escolha é sua."
-		""
-		"Nota: Você só precisa fazer um dos itens para completar a missão."
-	]
 	quest.67258590FA14BE44.quest_desc: ["Para 250mB de &9Água&r e 2 &bPó de Cristal Arcano&r, no &b&lCrisol Rúnico&r, podemos obter 250mB de &bLíquido Aureal&r! \\n\\nVocê precisará de 1000 de &dFonte Liquefeita&r para começar, no entanto..."]
 	quest.67258590FA14BE44.title: "&bLíquido Aureal"
 	quest.672AC964851832EB.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_swamp.png width:100 height:150 align:center}"]
@@ -8818,9 +8793,6 @@
 	quest.728BE1816DA23DC0.title: "&fMate o &5Dragão &fdo &eEnd"
 	quest.7297391D026EE9A6.quest_desc: ["Quer algo empolgante e novo para gerar Energia? Que tal usar &dPoções&r para isso! É isso que o &dGerador de Poções&r faz, ele pegará suas &dPoções&r e gerará Energia a partir delas, dependendo de sua força e duração."]
 	quest.7297391D026EE9A6.title: "&dGerador de Poções"
-	quest.72989212DD45DC10.quest_desc: ["Para encontrar este ovo, você precisará escovar a &aAreia Suspeita&r nas Ocean Ruins Quentes.\\n\\nVocê pode colocar o Ovo no mundo e ele chocará lentamente em um &dSnifflet&r. Isso leva cerca de 20 minutos para chocar normalmente, mas pode ser colocado em um bloco de Musgo para dobrar a velocidade de eclosão, levando apenas 10 minutos para chocar.\\n\\nO Snifflet eventualmente crescerá em um &dSniffer&r adulto que pode farejar itens como &2Sementes de Flor-tocha&r ou &2Vagens de Jarro&r quando eles vagueiam sobre blocos em que podem cavar.\\n\\nVocê pode acasalar 2 Sniffers adultos usando Flores-tocha."]
-	quest.72989212DD45DC10.quest_subtitle: "Primo Distante do Scruff McGruff"
-	quest.72989212DD45DC10.title: "&aO &5Sniffer"
 	quest.729DCB919A92B735.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_bolt.png width:100 height:150 align:center}"]
 	quest.729DCB919A92B735.quest_subtitle: "Câmaras de Desafio"
 	quest.729DCB919A92B735.title: "Ornamento de Armadura Bolt"
@@ -9151,8 +9123,6 @@
 	quest.7725CB7D0AE55180.title: "Advanced AE"
 	quest.77382D4114E901CB.quest_desc: ["A &bPolia de Mangueira&r é usada para pegar e colocar Blocos de Fonte cheios de &bFluidos&r, sim, não apenas &9Água&r. \\n\\nPrimeiro, defina até onde a &bMangueira&r realmente desce ou sobe com o &8Eixo&r de um lado. Seja com uma &6Engrenagem&f, &8Eixo&r ou &dManivela&r, que é mais fácil. \\n\\nDepois, do outro lado da &bPolia de Mangueira&r, podemos colocar alguns &bTubos de Fluido&r. Com &bBombas Mecânicas&r, podemos escolher se a &bPolia de Mangueira&r pega Fontes de &bFluido&r ou as coloca. \\n\\nA &bPolia de Mangueira&r só tem um Inventário de 1.5 Baldes ou 1500mB, mas os &bFluidos&r podem ser &bCanalizados&r para outros Inventários ou &bTanques&r! \\n\\nSe a Fonte de &9Água&r for infinita, a &bPolia de Mangueira&r não removerá os Blocos de Fonte, mas continuará a retirar &bFluido&r. \\n\\nIsso também funcionará com Blocos de Fonte de &cLava&r, mas esses não são infinitos. Então você pode querer dar uma olhada no &c&lNether&r para isso, já que é praticamente infinito lá!"]
 	quest.77382D4114E901CB.title: "&bPolia de Mangueira"
-	quest.7741905EA8380B25.quest_desc: ["Os &aOrnamentos de Armadura&r são itens usados para adicionar acabamentos à sua armadura! Isso pode ser feito em Mesas de Ferraria.\\n\\nEmbora tenham uma receita, a maioria dos acabamentos são achados raros em baús de tesouro ou escavações arqueológicas. Depois de encontrar um, você pode duplicar o Modelo usando a receita para criar mais!"]
-	quest.7741905EA8380B25.title: "&dOrnamentos de Armadura"
 	quest.7744BEC5CD328262.quest_desc: ["Para minerar Blocos &bdebaixo d'água&r, você precisará deste Upgrade. \\n\\nEle também lhe dá Afinidade Aquática! (Isso significa que estar na &bÁgua&r não diminui sua Mineração.)"]
 	quest.7749703A10B78AB1.quest_desc: ["A primeira habilidade do &8Cinto de Afogado&r está no nome, é um Cinto, ele guarda Talismãs. \\n \\nA segunda funciona ao nadar na &9Água&r. Já teve inveja de como os Afogados se movem na &9Água&r como se fosse a casa deles? Bem, com esta Habilidade, você pode conseguir algo semelhante! \\n \\nA terceira funciona como Empalamento, você causará dano aumentado na &9Água&r. \\n \\nE a última Habilidade também funciona com Encantamentos de Tridente, agora você pode usar Canalização em qualquer lugar, independentemente de quão molhado!"]
 	quest.7749703A10B78AB1.quest_subtitle: "Encontrado em Naufrágios e Ruínas Oceânicas"

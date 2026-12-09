@@ -613,8 +613,6 @@
 	quest.2C04B3BA507D5673.title: "Şablonlar"
 	quest.2C4299D33D419AA0.quest_desc: ["Işınlanma Pedi'ni &2&lAna Dünya&r'ya yerleştirerek &7&lMadencilik Boyutu&r'na git."]
 	quest.2C4299D33D419AA0.title: "&2&lAna Dünya"
-	quest.2CCAA7C0FEDEB573.quest_desc: ["Eğer sen de çoğu kişi gibiysen, peşinde olduğun güç budur. Tek yapman gereken onu olabildiğince yükseğe yerleştirmek ve bedava güç elde etmek. "]
-	quest.2CCAA7C0FEDEB573.title: "Rüzgar Gücü"
 	quest.2CECCA9D05D3EF12.quest_desc: ["&2Eternal Stella&r oldukça pahalıdır. Önce Tier 3 Forge'a ihtiyacın olacak! \\n\\nArdından, kırarak elde edebileceğin &7Stellarite Piece&r'e ihtiyacın olacak. Ve artık kıramayacağın 3 &aXpetried Orb&r elde etmen gerekecek. Bunun yerine onu elde etmek için Black Hole &aEXP&r beslemen gerekecek! \\n\\nSon olarak, &2Eternal Stella&r elde etmek için &6AllTheModium Külçesi&r'ne ihtiyacın olacak. Neden bu kadar pahalı olduğu anlaşılıyor. Çünkü herhangi bir Aletle birleştirilerek Kırılmaz hale getirilebilir!"]
 	quest.2CF6EA138B53CE1B.quest_desc: ["&3Vibranium&r'un, &5Unobtainium&r ile birleşmiş hâli!"]
 	quest.2CF6EA138B53CE1B.title: "&5Unobtainium&r - &3Vibranium&r Alaşımı Külçesi"
@@ -700,8 +698,6 @@
 	quest.340CDF4357E22A43.quest_desc: ["Iron bizi çok eğlenceli Keşif ve Büyü Modu ile ödüllendirdi! Büyü ile ve Büyü için savaşmak! Hiçbir şey bundan daha havalı olamaz! \\n\\nBakmak istersen Görev Sayfası var."]
 	quest.3446803FB59D8875.quest_desc: ["Sana Dikenli özelliği verir. Zırhına değil, sana! Kirpi balığı gibi!"]
 	quest.3446803FB59D8875.quest_subtitle: "Kolye"
-	quest.346860B8EBC4C28C.quest_desc: ["Şimdi bu kadar lavın olduğuna göre onunla ne yapacaksın? Daha fazla oyun başlarında kullanılabileceğin güç! "]
-	quest.346860B8EBC4C28C.title: "Lav Gücü"
 	quest.3497C2E05DF5A87C.quest_desc: ["&cRedstone&r, &9Lapis&r, Kuvars, &5Ametist&r, &aZümrüt&r ve &bElmaslar&r hepsi Değerli Taşlardır. \\n\\nBu yüzden elbette onları Bloklara dönüştürüyoruz, tam olarak belirtmek gerekirse çok güzel değerli Bloklara!"]
 	quest.3497C2E05DF5A87C.title: "&l&bChipped&r Değerli Taş Blokları"
 	quest.34CD54347E9821B5.quest_desc: ["İlk Veri Modelini oluşturduktan sonra, kullanışlı olması için seviyesini yükseltmen gerekecektir.\\n\\nVeri Modelleri ilk şu kademede başlar: &7Kusurlu&r. Üzerinde bazı simülasyonlar çalıştırmak istiyorsan en azından &aBasit&r seviyesine yükseltmen gerekir!\\n\\nDerin Öğrenicinin içine yerleştirildikten sonra, HUD sana seviye atlamak için kaç öldürme gerektiğini söyleyecektir. Bu bilgiyi Modelin alet ipucunda da görebilirsin."]
@@ -779,8 +775,6 @@
 	quest.372B5BF416CA83A4.quest_desc: ["&5&lMekanism&r en popüler Makine ve Teknoloji Modlarından biri. Açıkçası, içinde çok fazla şey olduğu için özetlemekte zorlanıyorum! \\n\\nO kadar çok şey var ki, bunun için 2 Görev Sayfası bile yapmak zorunda kaldık! \\n\\n&6&lATM Yıldızı&r için ihtiyacımız olan şeyler Reaktörler sayfasında ama oraya ulaşmak için Mekanism sayfasına girmen gerekecek."]
 	quest.378105383747DD48.quest_desc: ["Şimdi, bu biraz karışık. \\n\\n&8&lReplika&r elde etmek için önce 100 Ruh, Hasar Takası ve Bağışıklık Değişimi hazır olsun. \\n\\nArdından, bir saldırıyı engellemek için Güçlendirilmiş Kalkanını tut, ardından &8&lReplika&r'yı elde edeceksin!"]
 	quest.378105383747DD48.title: "&8&lReplika"
-	quest.378BF828DC931F0C.quest_desc: ["Şahsen, üretim yapmak için bir bloğa koşmak zorunda kalmaktan nefret ediyorum. İşte burada &2Crafting Stick&r devreye giriyor!\\n\\nBu &aTaşınabilir Çalışma Masası&r olarak çalışır!\\n\\nİpucu: Bunu &aCurios&r yuvasına da koyabilir ve açmak için &bTuş Ataması&r ayarlayabilirsin!"]
-	quest.378BF828DC931F0C.title: "Üretim, ama Çubuk üzerinde"
 	quest.378C95C18798D413.quest_desc: ["Aletler arasında geçiş yapmanın hızlı bir yolu.\\n\\nKapasiteyi artırmak için örs içinde kemer çantaları ile yükselt."]
 	quest.378C95C18798D413.title: "Alet Kemeri"
 	quest.37B055397B21D936.quest_subtitle: "&f4 &cSaldırı Hasarı"
@@ -816,8 +810,6 @@
 	quest.3A2047CC0F59C6CC.quest_desc: ["&a&lRoots Classic&r için oyun sonu Zırh'tır."]
 	quest.3A2047CC0F59C6CC.title: "&aWildwood Ekipmanları"
 	quest.3AAB71E9BDFD4C1E.quest_desc: ["Basınç yok! Aslında &4&lPneumaticCraft&r kullanırken çok fazla Basınca ihtiyacın olacak. \\n\\nZaten bütün amaç da bu..."]
-	quest.3ADCAD65EA6900BA.quest_desc: ["&2Arkeoloji&r oyuncuların Kum ve Çakıl gibi &aŞüpheli&r blokların içindeki eşyaları bulmalarını sağlar.\\n\\nBu bloklar Sıcak Okyanus Harabeleri, Çöl Piramitleri, Çöl Kuyuları ve &eSınama Harabeleri&r gibi çeşitli yapılarda bulunabilir.\\n\\nŞüpheli bir bloktan bir eşyayı ortaya çıkarmak için bir &aFırça&r oluşturman ve eşyayı ortaya çıkarmak için bloğu fırçalaman gerekir."]
-	quest.3ADCAD65EA6900BA.title: "&2Arkeoloji&r!"
 	quest.3AE0198177A8E91B.quest_subtitle: "Gemi Enkazları ve Gömülü Hazineler"
 	quest.3AE0198177A8E91B.title: "Kıyı Zırh Süslemesi"
 	quest.3B3BD39BA02DCA13.quest_desc: ["&6Pocket Piston&r ile Saldırıların, Düşmanlarını çok daha uzağa fırlatacak! \\n\\nAcaba hangisi kazanır merak ediyorum. &6Pocket Piston&r mı yoksa &7Steadfast Boots&r mu?"]
@@ -826,8 +818,6 @@
 	quest.3B42CCC19D23EC6D.title: "4k Depolama Bileşeni"
 	quest.3B4BF42C55C8BBBF.quest_desc: ["Bir şey kırarken blokların uzanamayacağın bir yere düşmesinden hoşlanmıyor musun? \\n\\nArtık endişelenmene gerek yok çünkü &4Magnet&r'ler var! Etkinleştirmek için &4Magnet&r'i tutarken Sağ Tıklaman yeterli. Ardından, 5 Blok Yarıçapındaki tüm düşen Eşyalar ve Bloklar sana gelecektir. \\n\\nAyrıca &4Magnet&r'i kullanmaya devam etmek için Curios'a da takabilirsin! \\n\\nEğer &4Magnet&r'i kullanmaya devam etmek istemiyorsan (bunun Yaratık Çiftliği yakınlarında olduğunu düşünüyorum), devre dışı bırakmak için tekrar Sağ Tıklaman yeterli olacaktır. \\n\\nAyrıca menzilini artırmak için yükseltilebilir!"]
 	quest.3B542DC05240242C.quest_subtitle: "&f6 &cSaldırı Hasarı"
-	quest.3B6F1BD64C0C570F.quest_desc: ["Tıpkı rüzgar üretimi gibi, bu da sana herhangi bir kaynak vermeden çok fazla güç sağlayacaktır. Buradaki tek dezavantaj gündüz olması gerekliliğidir. "]
-	quest.3B6F1BD64C0C570F.title: "Güneş Enerjisi"
 	quest.3B88D58B11B5DC78.quest_subtitle: "Kademe: &54"
 	quest.3BA4504DEFB87264.quest_desc: ["&lSimply Lights&r'a benzer şekilde çalışır, Inverted, üzerine Redstone uygulanmadığında yanar, normal ise sadece Redstone ile çalışır. \\n\\nBunların yerleştirilebilmesi için bir Duvara bağlı olması gerekir."]
 	quest.3BB0926C4C00BE1D.quest_desc: ["Jetpack'indeki Enerjinin bitmesi seninde hoşuna gitmiyor mu? Artık bu konuda endişelenmene gerek yok! \\n\\nİlk başta bundan önceki her Jetpack'i, bir &6&lATM Yıldızı&r'nı, artı daha pahalı Eşyalar yapman gerekebilir ama hey buna değer! \\n\\nSadece tak ve normal şekilde kullan. Sadece daha az şarjla."]
@@ -970,13 +960,6 @@
 	quest.47764EFC822E462A.title: "İnekli Kavanoz"
 	quest.47AED7219704EB3E.quest_subtitle: "&f18 &cSaldırı Hasarı"
 	quest.47F734CDD5793F26.title: "&5Unobtainium Arbalet"
-	quest.4869C413646CC4CC.quest_desc: [
-		"Jeneratörlerinden güç aktarmak muhtemelen iyi bir fikirdir, ancak bunu nasıl yapabilirsin? "
-		""
-		"Başlamak için &aPipez&r modundaki &cEnerji Kabloları&r'nı kullanabilir veya bu modu kullanmaya başladıysan &9Powah&r'ın &cEnerji Kabloları&r'nı kullanabilirsin."
-		""
-		"Ya da geçmişe dönmek istiyorsan, bu pakette &6EnderIO&r var ve ondaki &6Enerji Oluklarını&r kullanabilirsin."
-	]
 	quest.486B5A605D79EA10.quest_desc: ["Bunların gerçekten üretim yerini yapabiliriz! Öldür o &cPyromancer&r'ı!"]
 	quest.48971CE964CF037F.quest_desc: ["Nükleer Reaktörlerimizi korumak önemli olmakla birlikte, içeriklerini görmek güvenlikle ilgilidir. \\n\\nCam, üslerimizin daha iyi görünmesini sağlamak için de kullanılabilir! \\n\\nVe gerçekten hangisi daha önemli: nükleer reaktörlerimizin güvenliği ve korunması mı? Ya da üslerimizin daha iyi görünmesini sağlamak mı ?!"]
 	quest.4933CF4675E77D50.quest_desc: ["Alev Hasarından darbe aldıktan sonra, &5Obsidian Skull&r etkinleştirilerek sana bir süreliğine Ateş Direnci verir. Umarım alevlerden kaçmaya yetecek kadar uzun bir süredir!"]
@@ -1353,13 +1336,6 @@
 	quest.66C21934DAFFAC7F.title: "Gelgit Zırh Süslemesi"
 	quest.66E88F916B638B3B.quest_desc: ["Bu biraz kafa karıştırıcı olabilir. Oldukça fazla &5Yaratıcı &eBüyü Kitabı&r var! Ama bizim istediğimiz &d&lAllTheArcanist Gear&r'daki büyü kitabı. \\n\\nBunu yapmak için &l&dArs Nouveau&r'dan bir tane üretmemiz gerekiyor. Bu &eBüyü Kitabı&r; &eArchmage Büyü Kitabı&r, &6&lATM Yıldızı&r ve birkaç ekstra Eşyaya ihtiyaç duyar. \\n\\n&eUnobtainium Spell Book&r ile aynı konfigürasyonlara sahip ancak sonsuz Mana'sı var ve tüm Gliflerin kilidi açık! \\n\\nAll the Spell Power BWAHAHAHAHA!"]
 	quest.66ECC26BC81D0093.title: "Kademe: &bBasit"
-	quest.672134A1A620EEAB.quest_desc: [
-		"Güç depolamanın birçok yolu var! "
-		""
-		"&9Powah&r, yükseltilebilen &aEnerji Hücreleri&r kullanarak harika bir depolama sunar veya &aPowercell&r'ler kullanarak &aRFTools&r'un çoklu blok stilini her zaman tercih edebilirsin! Seçim senin. "
-		""
-		"Not: Görevi tamamlamak için eşyalardan yalnızca birini yapman gerekir."
-	]
 	quest.67704F7341EDCC49.title: "&bElmas Sırt Çantası"
 	quest.677365A816994C8B.quest_desc: [
 		"&9Oyuncu Vericisi&r, bir oyuncunun eşyalarını kablosuz olarak şarj eder. Önce bunu &9Bağlantı Kartı&r kullanarak bir oyuncuya bağlamalısın. Bu, vericinin yalnızca aynı boyutta çalışmasını sağlayan temel karttır. Bunun yerine bir &dBağlantı Kartı (Boyutsal)&r kullanarak bunu yükseltebilirsin. "
@@ -1525,9 +1501,6 @@
 	quest.72717D1135486D7F.title: "Çimenleri Yumrukla"
 	quest.728BE1816DA23DC0.quest_desc: ["Ender Ejderhası, End'i koruyan Patron'dur. \\n\\nEnd Geçidine girdiğinde, Ejderha'nın ortaya çıktığı End Adasına varacaksın. \\n\\n200 Kalbi vardır ve Ateş Topları ile saldırabilir veya sana çarpabilir. \\n\\nOnu öldürmek için onu iyileştirirken, sütunlardaki End Kristallerini kırman gerekecek! \\n\\nOnu öldürdüğünde şunları düşürecek: Arcane Essence, Epic Shaderbags, Dragonskin, iki farklı moddan Ejderha Pulları(Dragon Scale) ve tonlarca TP! \\n\\nSonra Geçit açılacak, böylece Ana Dünyaya dönebilir veya dış adaları keşfetmek için bir End Geçidi bulabilirsin. Ayrıca Geçitte bir Ejderha Yumurtası bulacaksın."]
 	quest.728BE1816DA23DC0.title: "Ender Ejderhasını Öldür"
-	quest.72989212DD45DC10.quest_desc: ["Bu yumurtayı bulmak için Sıcak Okyanus Harabelerinde &aŞüpheli Kum&r'u fırçalaman gerekecek.\\n\\nYumurtayı dünyaya yerleştirebilirsin ve o yavaşça &dYavru Koklayıcı&r'ya dönüşecektir. Normalde yumurtadan çıkması yaklaşık 20 dakika sürer, ancak yumurtadan çıkma hızını iki katına çıkarmak için Yosun bloğunun üzerine yerleştirebilirsin ve yumurtadan çıkması böylece yalnızca 10 dakika sürer.\\n\\nYavru Koklayıcı sonunda yetişkin bir &dKoklayıcı&r'ya dönüşecek ve kazabilecekleri blokların üzerinde dolaşırken &2Meşale Çiçeği Tohumu&r veya &2Sürahi Bitkisi Tohum Zarfı&r gibi eşyaları koklayacak.\\n\\nMeşale çiçeklerini kullanarak 2 yetişkin Koklayıcı'yı çiftleştirebilirsin."]
-	quest.72989212DD45DC10.quest_subtitle: "Scruff McGruff'ın Uzak Kuzeni"
-	quest.72989212DD45DC10.title: "&5Koklayıcı"
 	quest.729DCB919A92B735.quest_subtitle: "Sınama Odaları"
 	quest.729DCB919A92B735.title: "Şimşek Zırh Süslemesi"
 	quest.72D6265E35814927.quest_desc: [
@@ -1587,8 +1560,6 @@
 	quest.76C63670624C3C56.quest_desc: ["&c&lGenerator Galore&r bize tonlarca yararlı ve basit Güç Jeneratörleri sunuyor!  \\n\\nHatta bazıları daha güçlü olmak için birbirleriyle birleştirilebilir. \\n\\nOnlar için bir Görev sayfası var. Sadece &7&lIron Furnaces&r ile oda arkadaşları."]
 	quest.76CDF08465700AA2.quest_subtitle: "Antik Şehirler"
 	quest.76CDF08465700AA2.title: "Sessizlik Zırh Süslemesi"
-	quest.7741905EA8380B25.quest_desc: ["&aZırh Süslemeleri&r zırhına süs eklemek için kullanılan eşyalardır! Bu işlem Demirci Masası'nda yapılabilir.\\n\\nBir tarifi olsa da, süslemelerin çoğu ganimet sandıklarından veya arkeoloji kazılarından nadiren bulunur. Bir tane bulduğunda, daha fazlasını oluşturmak için tarifi kullanarak Şablonu çoğaltabilirsin!"]
-	quest.7741905EA8380B25.title: "&dZırh Süslemeleri&r"
 	quest.7749703A10B78AB1.quest_desc: ["İlk Yetenek; &8Drowned Belt&r, adı üstünde bu bir Kemer, Tılsımları tutar. \\n \\nİkincisi ise &9Su&r'da yüzmekle ilgili. Boğukların &9Su&r'da sanki kendi evleriymiş gibi hareket etmelerini hiç kıskandın mı? Bu Yetenek ile sen de benzerini yapabilirsin! \\n \\nÜçüncüsü Saplama gibi çalışır, &9Su&r'da daha fazla Hasar verirsin. \\n \\nVe Son Yetenek, Üçlü Mızrak Büyüsü ile de çalışır. Artık ne kadar ıslak olursa olsun her yerde Yıldırım Yönlendirmesi kullanabilirsin!"]
 	quest.7749703A10B78AB1.quest_subtitle: "Gemi Enkazları ve Okyanus Harabelerinde Bulunur"
 	quest.7766E66A14643F4D.quest_desc: ["&6Uyanış&r, &2&lMystical Agriculture&r'a nispeten yeni bir eklentidir. &6Uyanış Ritüeli&r aracılığıyla &6Uyandırılmış Öz&r yapabilirsin. \\n\\nSonra bunları Külçelerle birleştirerek bu Bloğu elde edebilirsin!"]

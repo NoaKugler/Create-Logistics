@@ -1303,7 +1303,6 @@
 	quest.10E4ADA1D0063EB7.title: "Chaotic Projectile Velocity Module"
 	quest.10E8BC20D406D9FB.quest_subtitle: "Membuat berbagai Material Nether"
 	quest.10EF30B919EBA5C6.quest_desc: ["Ini pickaxe dengan Fortune V. Itu aja.\\n\\nPasti gak bakal manggil spirit kalau kamu lagi nambang. &o&5&lPasti gak bakal&r."]
-	quest.110BF3A2BE85F911.quest_desc: ["Quest ini dibuat oleh &6AllTheMods Staff&r, atau &2Community contributor&r untuk dipakai di AllTheMods Modpack.\\n\\nKarena semua pack &6AllTheMods&r dilisensikan dengan &eAll Rights Reserved&r, Quest ini tidak boleh dipakai di pack publik manapun yang tidak dirilis oleh &6AllTheMods Team&r tanpa izin eksplisit.\\n\\nQuest ini sengaja disembunyikan, kalau terlihat, berarti sedang di editing mode."]
 	quest.110D27EA86CDA62B.quest_desc: ["Menarik item di sekitar (magnet) masuk ke dalam Tas."]
 	quest.111649D7E16D869F.quest_desc: ["&9Caster's Wand&r hanya bisa menampung satu mantra, yang dituliskan menggunakan Scribe's Table. \\n\\nMantra tongkat sihir ini selalu dimulai dengan Projectile > Accelerate, dan WAJIB dituliskan dengan mantra yang tidak memiliki metode lain (seperti touch, self, dll). \\n\\nIni memungkinkanmu merapal mantra di luar batas 10 slot mantra. Jika kamu ingin menggunakan Break, cukup tuliskan mantra Break saja pada tongkat ini."]
 	quest.111E4ACF7D570EE8.quest_desc: [
@@ -3277,8 +3276,6 @@
 	]
 	quest.2CC56A4F06E53307.quest_subtitle: "Semoga kamu punya Kacamata Hitam!"
 	quest.2CC56A4F06E53307.title: "Mengisi Daya dengan UV"
-	quest.2CCAA7C0FEDEB573.quest_desc: ["Kalau seperti kebanyakan orang ini adalah power yang dicari. Cukup letakkan setinggi mungkin dan dapat power gratis. "]
-	quest.2CCAA7C0FEDEB573.title: "Wind Power"
 	quest.2CCFEE98FE3B2E97.quest_desc: ["Mesin ini dipakai untuk mengotomasi penempatan/penghancuran block. Ini sangat berguna saat mengotomasi latex."]
 	quest.2CCFEE98FE3B2E97.title: "Block"
 	quest.2CD58FC229BC0C28.quest_desc: ["&dGauntlet of Guard&r adalah drop dari &d&lEnder Guardian&r. \\n\\nSaat kamu memegangnya di salah satu tangan, kamu bisa Menahan Klik Kanan untuk menarik semua mob di dekatmu agar semakin dekat! \\n\\nKamu juga bisa menghajar mob dengannya di tangan utama untuk memberikan damage. \\n\\nCobalah gunakan mekanik tarikan ini sambil terbang untuk menjatuhkan mob dari ketinggian!"]
@@ -3760,8 +3757,6 @@
 	quest.3459CAEB59CBD60E.title: "&4The Prowler&r"
 	quest.3466C70EB256026B.quest_subtitle: "Dibuat dengan Enchanting Apparatus"
 	quest.3466C70EB256026B.title: "Fire Essence Bee"
-	quest.346860B8EBC4C28C.quest_desc: ["Sekarang punya semua lava ini mau diapakan? Power early game lagi! "]
-	quest.346860B8EBC4C28C.title: "Lava Power"
 	quest.346B9339E3D66478.quest_desc: ["Energi adalah sesuatu yang digunakan hampir oleh segalanya, jadi kamu perlu mengirimnya ke mana-mana. Untungnya Energy Module akan membantu hal itu! \\n\\nEnergy Module akan memindahkan energi apa pun yang masuk ke dalamnya ke tempat lain yang sudah kamu tentukan!"]
 	quest.3497C2E05DF5A87C.quest_desc: ["&cRedstone&r, &9Lapis&r, Quartz, &5Amethyst&r, &aEmerald&r, dan &bDiamond&r semuanya adalah permata berharga. \\n\\nJadi tentu saja kita akan mengubahnya menjadi blok, blok berharga yang sangat cantik tepatnya!"]
 	quest.3497C2E05DF5A87C.title: "Blok Permata &l&bChipped&r"
@@ -4068,8 +4063,6 @@
 	quest.377D6CF86BC1C64F.title: "&8Tome of Superior Scrapping"
 	quest.378105383747DD48.quest_desc: ["Nah yang ini rumit. \\n\\nUntuk mendapat &8&lReplica&r pertama siapkan 5 Soul, Damage Exchange, dan Immunity Exchange. \\n\\nKemudian, pegang Strengthened Shield untuk memblokir serangan, lalu akan dapat &8&lReplica&r!"]
 	quest.378105383747DD48.title: "&8&lReplica"
-	quest.378BF828DC931F0C.quest_desc: ["Secara pribadi, benci harus lari ke block cuma buat craft. Di situlah &2Crafting Table on a Stick&r masuk!\\n\\nItem ini bekerja sebagai &aPortable Crafting Table&r!\\n\\nTip: Bisa juga memasukkan ini di slot &aCurios&r dan mengatur &bKeybind&r untuk membukanya!"]
-	quest.378BF828DC931F0C.title: "Crafting, tapi di Stick"
 	quest.378C95C18798D413.quest_desc: ["Cara cepat untuk berganti-ganti alat.\\n\\nUpgrade dengan kantong sabuk (belt pouch) di Anvil untuk meningkatkan kapasitasnya."]
 	quest.378C95C18798D413.title: "Sabuk Perkakas (Tool Belt)"
 	quest.37AD651E91FE3E20.quest_subtitle: "Pomelo + Key Lime"
@@ -4278,8 +4271,6 @@
 	quest.3AB0822F02350DA3.quest_subtitle: "Damage Tak Terbatas"
 	quest.3ACC27B786CDCF22.quest_desc: ["Sebuah &#3ABEC7Electric Compressor memungkinkanmu mengubah &#CE5ADBTungsten Tiny Dust&r menjadi &#AF22BFTungsten Nugget&r."]
 	quest.3AD4367855B3E595.quest_subtitle: "Tingkat: &b4"
-	quest.3ADCAD65EA6900BA.quest_desc: ["&2Archaeology&r memungkinkan pemain menemukan item di dalam block &aSuspicious&r seperti Sand dan Gravel.\\n\\nBlock ini bisa ditemukan di berbagai struktur seperti Warm Ocean Ruins, Desert Pyramids, Desert Wells, dan &eTrail Ruins&r.\\n\\nUntuk mengungkap item dari block Suspicious, perlu membuat &aBrush&r untuk menyingkirkan block dan mengungkap item."]
-	quest.3ADCAD65EA6900BA.title: "&2Archaeology&r!"
 	quest.3AE0198177A8E91B.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_coast.png width:100 height:150 align:center}"]
 	quest.3AE0198177A8E91B.quest_subtitle: "Shipwrecks dan Buried Treasure"
 	quest.3AE0198177A8E91B.title: "Coast Armor Trim"
@@ -4346,8 +4337,6 @@
 	]
 	quest.3B5DEB942752B3BF.quest_subtitle: "Automatic Hephaestus Forge gak kerja tanpa upgrade"
 	quest.3B5DEB942752B3BF.title: "Upgrade"
-	quest.3B6F1BD64C0C570F.quest_desc: ["Seperti wind generation ini akan memberikan banyak power tanpa memberikan resource apapun. Satu-satunya kekurangan di sini harus siang hari. "]
-	quest.3B6F1BD64C0C570F.title: "Solar Power"
 	quest.3B6F723B03C4BF55.quest_desc: ["Digestion (pencernaan/pengolahan kasar) adalah cara kita mengubah &3Alchemical Niter&r ke bentuk yang berbeda. \\n\\nPertama kita butuh Purified Gold yang dibuat dengan memasukkan Emas, &bAlchemical Salt&r, dan &9Air&r ke dalam Digestion Vat, lalu Shift+Klik Rikan untuk menutupnya (mirip Fermentation Vat). \\n\\nLalu kita bisa menggabungkan 4 buah &3Alchemical Niter&r dengan Purified Gold dan &dSal Ammoniac&r untuk naik ke Tier lebih tinggi, atau sebaliknya untuk turun ke Tier lebih rendah."]
 	quest.3B6F723B03C4BF55.title: "Digestion Vat"
 	quest.3B84215240D9F2CB.quest_desc: ["&3Security Manager&r memungkinkanmu memberikan hak akses dan perizinan kepada pengguna di dalam jaringanmu.\\\\n\\\\nSaat dipasang, kamu akan butuh &3Security Card&r untuk setiap pemain yang ingin kamu atur izinnya. Jika tidak ada kartu, semua orang punya akses penuh.\\\\n\\\\nUntuk membatasi izin bagi pemain yang belum terdaftar, atur sebuah kartu yang tidak terikat ke pemain mana pun dan masukkan ke dalam manager. Orang yang memasang &3Security Manager&r akan selalu memiliki akses penuh."]
@@ -5310,13 +5299,6 @@
 	quest.484ABFF266C8791E.quest_desc: ["Orbflora adalah tanaman yang tumbuh dari dasar Laut. \\n\\nBisa dipanen kapan aja tapi kalau kamu mau Orbflora Light kamu harus nunggu! \\n\\nKalau mereka tumbuh sampai Sea Level mereka bakal berbunga. Setelah berbunga mereka bakal numbuh Light-nya!"]
 	quest.485AFAE5BBEF2FC7.title: "Hewan"
 	quest.486060882E507CF1.quest_subtitle: "Muncul dari Dirt Nest"
-	quest.4869C413646CC4CC.quest_desc: [
-		"Transfer power keluar dari generator mungkin ide bagus, tapi bagaimana caranya? "
-		""
-		"Untuk memulai, bisa pakai &cEnergy Pipe&r dari mod &aPipez&r, atau bisa pakai &cEnergy Cable&r &9Powah&r kalau sudah mulai menggunakan mod itu. "
-		""
-		"Atau kalau mau nostalgia, pack ini punya &6EnderIO&r dan bisa pakai &6Energy Conduit&r dari sana."
-	]
 	quest.4869D9DBDD1A15CD.quest_desc: ["&cC&6o&el&ao&br &cM&6o&ed&au&bl&ca&6t&ei&ao&bn &7Unit&r bakal bikin lo bisa ganti &cC&6o&el&ao&br&r dari &a&lMekaSuit Part&r yang ada di dalemnya. \\n\\nTinggal hold &eItem&r terus pencet (\\\\) buat akses Config-nya. \\n\\nBerapa banyak &cC&6o&el&ao&br&r yang tersedia? Gue gak tau, berapa banyak &cC&6o&el&ao&br&r yang ada dengan Hex Code! \\n\\nIni cuma ngaruh ke &a&lMekaSuit Part&r itu doang, tiap &a&lMekaSuit Part&r butuh &7Unit&r sendiri."]
 	quest.4869D9DBDD1A15CD.quest_subtitle: "Semua Armor"
 	quest.4869D9DBDD1A15CD.title: "&cC&6o&el&ao&br &cM&6o&ed&au&bl&ca&6t&ei&ao&bn &7Unit"
@@ -7494,13 +7476,6 @@
 		""
 		"Membuat Panah Ramuan yang ditembakkan oleh busur punya efek Berkelanjutan, memberikan efek ke area dalam jangka waktu."
 	]
-	quest.672134A1A620EEAB.quest_desc: [
-		"Ada banyak cara untuk menyimpan power! "
-		""
-		"&9Powah&r menawarkan storage hebat menggunakan &aEnergy Cell&r yang bisa di-upgrade, atau selalu bisa pakai gaya multiblock dari &aRFTools&r menggunakan &aPowercell&r! Pilihan ada di tangan. "
-		""
-		"Catatan: Hanya perlu membuat salah satu item untuk menyelesaikan quest."
-	]
 	quest.67258590FA14BE44.quest_desc: ["Untuk 250mB &9Air&r dan 2 &bArcane Crystal Dust&r, di &b&lRunic Crucible&r, kita bisa dapet 250mB &bLiquid Aureal&r! \\n\\nKamu butuh 1000 &dSource&r untuk mulai..."]
 	quest.67258590FA14BE44.title: "&bLiquid Aureal"
 	quest.672AC964851832EB.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_swamp.png width:100 height:150 align:center}"]
@@ -8370,9 +8345,6 @@
 	quest.728BE1816DA23DC0.title: "Kalahkan Ender Dragon"
 	quest.7297391D026EE9A6.quest_desc: ["Mau sesuatu yang seru dan baru buat bikin Energi? Gimana kalau pakai &dPotion&r! Itulah yang dilakukan &dPotion Generator&r, bakal ambil &dPotion&r kamu dan bikin Energi dari itu tergantung kekuatan dan durasinya."]
 	quest.7297391D026EE9A6.title: "&dPotion Generator"
-	quest.72989212DD45DC10.quest_desc: ["Untuk menemukan telur ini, perlu brush &aSuspicious Sand&r di Warm Ocean Ruins.\\n\\nBisa menempatkan Egg ke dunia dan akan perlahan menetas jadi &dSnifflet&r. Ini butuh sekitar 20 menit untuk menetas normal, tapi bisa diletakkan di block Moss untuk menggandakan kecepatan menetas, hanya butuh 10 menit untuk menetas.\\n\\nSnifflet akhirnya akan tumbuh jadi &dSniffer&r dewasa yang bisa sniff item seperti &2Torchflower Seeds&r atau &2Pitcher Pods&r saat berkeliaran di atas block yang bisa mereka gali.\\n\\nBisa breeding 2 Sniffer dewasa dengan menggunakan Torchflower."]
-	quest.72989212DD45DC10.quest_subtitle: "Sepupu Jauh Scruff McGruff"
-	quest.72989212DD45DC10.title: "&aSi &5Sniffer"
 	quest.729DCB919A92B735.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_bolt.png width:100 height:150 align:center}"]
 	quest.729DCB919A92B735.quest_subtitle: "Trial Chambers"
 	quest.729DCB919A92B735.title: "Bolt Armor Trim"
@@ -8692,8 +8664,6 @@
 	quest.7725CB7D0AE55180.title: "Advanced AE"
 	quest.77382D4114E901CB.quest_desc: ["&bKatrol Selang&r digunakan untuk mengambil dan menaruh Blok Sumber &bCairan&r penuh — ya, bukan hanya &9Air&r. \\n\\nPertama, atur seberapa jauh &bSelang&r turun atau naik dengan &8Poros&r di salah satu sisinya. Bisa menggunakan &6Roda Gigi&f, &8Poros&r, atau &dEngkol Tangan&r yang paling mudah. \\n\\nKemudian, di sisi lain &bKatrol Selang&r kita bisa pasang &bPipa Cairan&r. Dengan &bPompa Mekanik&r kita bisa memilih apakah &bKatrol Selang&r mengambil atau menaruh Sumber &bCairan&r. \\n\\n&bKatrol Selang&r hanya punya Inventaris 1,5 Ember atau 1500mB, tapi &bCairan&r bisa di-&bPipa&r-kan ke Inventaris atau &bTangki&r lain! \\n\\nKalau Sumber &9Air&r tidak terbatas, &bKatrol Selang&r tidak akan mengambil Blok Sumber, tapi akan terus mengambil &bCairan&r. \\n\\nIni juga berlaku untuk Blok Sumber &cLava&r, tapi itu tidak tak terbatas. Jadi mungkin cek &c&lThe Nether&r karena di sana hampir tidak terbatas!"]
 	quest.77382D4114E901CB.title: "&bKatrol Selang"
-	quest.7741905EA8380B25.quest_desc: ["&aArmor Trim&r adalah item yang dipakai untuk menambahkan trim ke armor! Ini bisa dilakukan di Smithing Table.\\n\\nMeskipun mereka punya resep, kebanyakan trim adalah temuan langka dari loot chest atau archaeology dig. Setelah menemukan satu, bisa menduplikasi Template dengan menggunakan resep untuk membuat lebih banyak!"]
-	quest.7741905EA8380B25.title: "&dArmor Trim"
 	quest.7744BEC5CD328262.quest_desc: ["Untuk menambang Blok &bdi bawah air&r perlu Upgrade ini. \\n\\nJuga memberi Aqua Affinity! (Itu berarti berada di &bAir&r tidak memperlambat Penambangan.)"]
 	quest.7749703A10B78AB1.quest_desc: ["Kemampuan pertama &8Drowned Belt&r sesuai namanya, ia adalah sabuk untuk menyimpan Talisman. \\n \\nYang kedua berkaitan dengan berenang di &9Air&r. Pernah iri bagaimana Drowned bergerak di dalam &9Air&r seolah itu rumah mereka sendiri? Nah, dengan kemampuan ini kamu bisa mendapatkan hal yang serupa! \\n \\nYang ketiga berfungsi seperti Impaling; kamu akan memberikan damage lebih besar saat di dalam &9Air&r. \\n \\nDan kemampuan terakhir berkaitan dengan mantra Trident; kamu sekarang bisa menggunakan Channeling di mana saja tanpa peduli sedang basah atau tidak!"]
 	quest.7749703A10B78AB1.quest_subtitle: "Ditemukan di Bangkai Kapal dan Reruntuhan Laut"

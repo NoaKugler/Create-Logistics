@@ -1005,7 +1005,6 @@
 	quest.10AB188AC6FB24D3.title: "Starlight Golem"
 	quest.10E8BC20D406D9FB.quest_subtitle: "Створює різні матеріали Незеру"
 	quest.10EF30B919EBA5C6.quest_desc: ["It's a pickaxe with Fortune V on it. That's all.\\n\\nDefinitely won't summon spirits when you are mining. &o&5&lDefinitely won't&r."]
-	quest.110BF3A2BE85F911.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
 	quest.110D27EA86CDA62B.quest_desc: ["Притягує предмети до ранця."]
 	quest.111649D7E16D869F.quest_desc: ["The &9Caster's Wand&r only accepts a single spell, and is inscribed using the Scribe's Table. \\n\\nWand spells always start with Projectile > Accelerate, and MUST be inscribed with a spell that does not have another method (like touch, self, etc). \\n\\nThis allows you to cast spells beyond the 10 spell cap. If you want to use Break, just inscribe the wand with Break by itself."]
 	quest.111E4ACF7D570EE8.quest_desc: [
@@ -2591,8 +2590,6 @@
 	]
 	quest.2CC56A4F06E53307.quest_subtitle: "I hope you have some Sunglasses!"
 	quest.2CC56A4F06E53307.title: "Charging with UVs"
-	quest.2CCAA7C0FEDEB573.quest_desc: ["Як і для більшості, це саме та енергія, яку ви шукаєте. Просто розмістіть вітряк якомога вище — і отримуйте безкоштовну енергію. "]
-	quest.2CCAA7C0FEDEB573.title: "Вітрова енергія"
 	quest.2CCFEE98FE3B2E97.quest_desc: ["These machines are used to automate block placing/breaking. This is especially useful when automating latex."]
 	quest.2CCFEE98FE3B2E97.title: "Blocks"
 	quest.2CD58FC229BC0C28.quest_desc: ["The &dGauntlet of the Guard&r is the drop from the &d&lEnder Guardian&r. \\n\\nWhen you hold it in either Hand, you can Hold Right Click to bring all Mobs near you, even closer! \\n\\nYou can also smack Mobs with it in your Main Hand to deal Damage. \\n\\nTry using the pull mechanic with flying to drop Mobs!"]
@@ -2973,8 +2970,6 @@
 	quest.3458F19FB41C7F0E.quest_subtitle: "Red Crepe Myrtle + Luck"
 	quest.3459CAEB59CBD60E.quest_desc: ["Looks like someone flipped the ON switch this time! \\n\\n&4The Prowler&r is a miniboss guarding the &4Ancient Factory&r. He has 640 &4Hearts&r. \\n\\nHe has 3 attacks. The Saw for close up Enemies. And for farther Enemies he has Shoulder Missiles, similar to the WASW, and a Laser from his eye. \\n\\nOn death he'll drop Redstone and Iron. \\n(Tip he's also weak to the EMP attacks)"]
 	quest.3459CAEB59CBD60E.title: "&4The Prowler&r"
-	quest.346860B8EBC4C28C.quest_desc: ["Тепер, коли у вас стільки лави, що з нею робити? Ще більше енергії на початку гри! "]
-	quest.346860B8EBC4C28C.title: "Лавова енергія"
 	quest.346B9339E3D66478.quest_desc: ["Енергія потрібна майже для всього, тож її треба передавати всюди. На щастя, енергетичний модуль допоможе! \\n\\nВін переміщує будь-яку енергію, що надходить у нього, куди ви вкажете!"]
 	quest.3497C2E05DF5A87C.quest_desc: ["&cRedstone&r, &9Lapis&r, Quartz, &5Amethyst&r, &aEmerald&r, and &bDiamonds&r are all precious Gems. \\n\\nSo of course we are turning them into Blocks, very pretty precious Blocks to be exact!"]
 	quest.3497C2E05DF5A87C.title: "&l&bChipped&r Gem Blocks"
@@ -3184,8 +3179,6 @@
 	quest.377D6CF86BC1C64F.title: "&8Tome of Superior Scrapping"
 	quest.378105383747DD48.quest_desc: ["Now this ones complicated. \\n\\nTo get &8&lReplica&r first have 5 Souls, Damage Exchange, and Immunity Exchange ready. \\n\\nThen, hold your Strengthened Shield to block an attack, then you'll get &8&lReplica&r!"]
 	quest.378105383747DD48.title: "&8&lReplica"
-	quest.378BF828DC931F0C.quest_desc: ["Особисто я не люблю бігати до блоку, щоб щось змайструвати. Саме тут стане у пригоді &2Верстак на паличці&r!\\n\\nЦей предмет працює як &aПортативний верстак&r!\\n\\nПорада: Ви також можете покласти його у слот &aCurios&r і призначити &bгарячу клавішу&r для відкриття!"]
-	quest.378BF828DC931F0C.title: "Майстрування, але на паличці"
 	quest.378C95C18798D413.quest_desc: ["Швидкий спосіб перемикатися між інструментами.\\n\\nПокращуйте за допомогою поясних чохлів на ковадлі, щоб збільшити місткість."]
 	quest.378C95C18798D413.title: "Ремінь з інструментами"
 	quest.37AD651E91FE3E20.quest_subtitle: "Pomelo + Key Lime"
@@ -3339,8 +3332,6 @@
 	quest.3AAB71E9BDFD4C1E.quest_desc: ["No pressure! Well actually you'll need a lot of Pressure with using &4&lPneumaticCraft&r. \\n\\nThat's kinda what it's all about..."]
 	quest.3AAB71E9BDFD4C1E.title: "&4&lPneumaticCraft"
 	quest.3AD4367855B3E595.quest_subtitle: "Рівень: &b4"
-	quest.3ADCAD65EA6900BA.quest_desc: ["&2Археологія&r дозволяє знаходити предмети всередині &aПідозрілих&r блоків, таких як пісок і гравій.\\n\\nЦі блоки можна знайти у різних структурах: Теплі підводні руїни, Храми, Пустельні колодязі та &eРуїни стежки&r.\\n\\nЩоб дістати предмет із підозрілого блоку, створіть &aЩітку&r і обережно розчистіть блок."]
-	quest.3ADCAD65EA6900BA.title: "&2Археологія&r!"
 	quest.3AE0198177A8E91B.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_coast.png width:100 height:150 align:center}"]
 	quest.3AE0198177A8E91B.quest_subtitle: "Shipwrecks and Buried Treasure"
 	quest.3AE0198177A8E91B.title: "Coast Armor Trim"
@@ -3380,8 +3371,6 @@
 	quest.3B542DC05240242C.quest_subtitle: "&f6 &cшкоди"
 	quest.3B577572FA7A413E.quest_desc: ["The &3Wrath of the &eDesert&r is a combination of the &3Cursed Bow&r and &eSandstorm in a Bottle&r. \\n\\nThis Bow doesn't shoot Arrows like normal, instead it will shoot &3Cursed &eSandstorms&r! \\n\\nThree of them to be exact! \\n\\nIt also doesn't need Arrows to shoot, which is also nice."]
 	quest.3B577572FA7A413E.title: "&3Wrath of the &eDesert"
-	quest.3B6F1BD64C0C570F.quest_desc: ["Як і вітрогенерація, це дасть вам багато енергії без витрат ресурсів. Єдиний мінус — працює лише вдень. "]
-	quest.3B6F1BD64C0C570F.title: "Сонячна енергія"
 	quest.3B6F723B03C4BF55.quest_desc: ["Digestion (very crude form of processing) is how we change &3Alchemical Niters&r to different forms. \\n\\nFirst we'll need Purified Gold which can be made from putting Gold, &bAlchemical Salt&r, and &9Water&r into the Digestion Vat and Shift Right Click to close it like the Fermentation Vat. \\n\\nThen we can either combine 4 of one &3Alchemical Niter&r with Purified Gold and &dSal Ammoniac&r to get a higher Tier or do the reverse for a lower Tier."]
 	quest.3B6F723B03C4BF55.title: "Digestion Vat"
 	quest.3B884E05AE2EEBFC.quest_subtitle: "Рівень: &c5"
@@ -4112,13 +4101,6 @@
 	quest.484ABFF266C8791E.quest_desc: ["Orbflora are plants that grow from the Sea floor. \\n\\nThey can be harvested anytime but if you want the Orbflora Lights you'll need to wait! \\n\\nWhen they grow to the Sea Level they will flower. After flowering they will grow the Light!"]
 	quest.485AFAE5BBEF2FC7.title: "Animals"
 	quest.486060882E507CF1.quest_subtitle: "Spawns from a Dirt Nest"
-	quest.4869C413646CC4CC.quest_desc: [
-		"Передавати енергію з ваших генераторів — гарна ідея, але як це зробити?"
-		""
-		"Для початку ви можете скористатися &cТрубами для Енергії&r з мода &aPipez&r, або &cЕнергетичними кабелями&r з мода &9Powah&r, якщо вже користуєтесь цим модом."
-		""
-		"А якщо хочете трохи ностальгії, у цьому паку є &6EnderIO&r, і ви можете використати &6Energy Conduits&r з нього."
-	]
 	quest.486B5A605D79EA10.quest_desc: [""]
 	quest.487C70679535DDDB.quest_desc: ["Дратують обмеження Квантового ловця? Не можна посадити Боронителів у базу друга! \\n\\nТепер це не проблема — можна покращити Квантовий ловець 3 &2Шматками стелариту&r та Зіркою Незеру, щоб отримати Ловця босів. \\n\\nТепер можна переносити босів куди завгодно!"]
 	quest.488DBE69595F38F8.quest_desc: ["Ні, ні, ні, досить використовувати &0Вугілля&r для печей — воно потрібне для &8Сталі&r! \\n\\nВикористовуйте &6&lЕнергетичну плавильню&r! Вона використовує &aЕнергію&r для &6Плавлення&e предметів&r! \\n\\nЇї можна покращити, щоб було більше слотів для &6Плавлення&r, майже як у велетенській печі. \\n\\nРозширені &lРівні&r мають кнопку авто-сортування. Вона дозволяє &6&lМашині&r автоматично рівномірно розподіляти &eПредмети&r по слотах для більшої ефективності!"]
@@ -5830,13 +5812,6 @@
 	quest.66ECC26BC81D0093.title: "Рівень: &bБазовий"
 	quest.66FE4552E09B5EFF.quest_desc: ["Призми важливі для багатьох рецептів &6&lForbidden \\& Arcanus&r та інших модів у майбутньому! \\n\\nЩоб їх створити, потрібен &3Елементаріум&r, який можна знайти у храмі джунглів, пірамідах пустелі та підводних руїнах. \\n\\nМабуть, легше сказати, де його не знайти!"]
 	quest.66FE4552E09B5EFF.title: "&3Елементаріум"
-	quest.672134A1A620EEAB.quest_desc: [
-		"Існує багато способів зберігати енергію! "
-		""
-		"&9Powah&r пропонує чудове зберігання за допомогою &aЕнергетичних батарей&r, які можна покращувати, або ж ви можете обрати багатоблочний варіант від &aRFTools&r з &aPowercells&r! Вибір за вами. "
-		""
-		"Примітка: для виконання квесту достатньо створити лише один із цих предметів."
-	]
 	quest.67258590FA14BE44.quest_desc: ["За 250 мБ &9Води&r та 2 &bПилу містичного кристалу&r у &b&lРунічному тиглі&r можна отримати 250 мБ &bРідкого ауреалу&r! \\n\\nДля запуску потрібно 1000 &dДжерела&r..."]
 	quest.67258590FA14BE44.title: "&bРідкий ауреал"
 	quest.672AC964851832EB.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_swamp.png width:100 height:150 align:center}"]
@@ -6506,9 +6481,6 @@
 	quest.728BE1816DA23DC0.title: "Вбийте Дракона Енду"
 	quest.7297391D026EE9A6.quest_desc: ["Want something exciting and new to make Energy? What about using &dPotions&r for it! That's what the &dPotion Generator&r does, it will take your &dPotions&r and make Energy out of it depending on its strength and duration."]
 	quest.7297391D026EE9A6.title: "&dPotion Generator"
-	quest.72989212DD45DC10.quest_desc: ["Щоб знайти це яйце, потрібно розчистити &aПідозрілий пісок&r у Теплих руїнах океану.\\n\\nЯйце можна розмістити у світі, і воно повільно вилупиться у &dСніфлета&r. Зазвичай це займає близько 20 хвилин, але якщо поставити на мох — процес пришвидшиться до 10 хвилин.\\n\\nСніфлет з часом виросте у дорослого &dСніфера&r, який зможе знаходити предмети, як-от &2Насіння факелквітки&r чи &2Паростки глечика&r, коли блукатиме по відповідних блоках.\\n\\nДвох дорослих сніферів можна розводити за допомогою факелквіток."]
-	quest.72989212DD45DC10.quest_subtitle: "Далекий родич Скраффа Макграфа"
-	quest.72989212DD45DC10.title: "&5Нюхач"
 	quest.729DCB919A92B735.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_bolt.png width:100 height:150 align:center}"]
 	quest.729DCB919A92B735.quest_subtitle: "Trial Chambers"
 	quest.729DCB919A92B735.title: "Bolt Armor Trim"
@@ -6776,8 +6748,6 @@
 	quest.77145113CD5B26FB.quest_subtitle: "Generates Source from Nearby Food"
 	quest.77382D4114E901CB.quest_desc: ["&bКрутень зі шлангом&r використовується для забору і розміщення повних джерел &bрідини&r, і не лише &9води&r. \\n\\nСпочатку налаштуй, наскільки глибоко або високо опускається &bшланг&r, використовуючи &8вал&r з одного боку. Це можна зробити &6шестернею&f, &8валом&r або &dручною корбою&r — останнє найпростіше. \\n\\nЗ іншого боку &bкрутня&r можна під'єднати &bрідинні труби&r. За допомогою &bмеханічних помп&r можна вибирати, чи &bкрутень&r забиратиме джерела &bрідини&r, чи розміщуватиме їх. \\n\\n&bКрутень&r має інвентар лише на 1,5 відра або 1500 мБ, але &bрідини&r можна перекачати у інші інвентарі чи &bрезервуари&r! \\n\\nЯкщо джерело &9води&r нескінченне, &bкрутень&r не забиратиме блоки-джерела, а просто братиме &bрідину&r. \\n\\nЦе працює і з &cлавою&r, але вона не нескінченна. Тож, можливо, варто навідатися у &c&lНезер&r — там її майже нескінченно!"]
 	quest.77382D4114E901CB.title: "&bКрутень зі шлангом"
-	quest.7741905EA8380B25.quest_desc: ["&aОрнаменти обладунків&r — це предмети, які дозволяють додавати орнаменти до ваших обладунків! Це можна зробити на ковальському столі.\\n\\nХоча для них є рецепт, більшість оздоб — рідкісна знахідка у скринях або під час археологічних розкопок. Знайшли одну — можете розмножити шаблон за допомогою рецепту!"]
-	quest.7741905EA8380B25.title: "&dОрнаменти обладунків"
 	quest.7744BEC5CD328262.quest_desc: ["In order to mine Blocks &bunderwater&r you'll need this Upgrade. \\n\\nIt also gives you Aqua Affinity! (That means being in &bWater&r doesn't slow down your Mining.)"]
 	quest.7749703A10B78AB1.quest_desc: ["Перша здібність &8Пояса Потопельника&r — це пояс, він тримає талісмани. \\n \\nДруга — для плавання у &9воді&r. Заздрите, як потопельники рухаються у &9воді&r, наче вдома? З цією здібністю ви зможете так само! \\n \\nТретя — як «Протикання»: ви завдаєте більше шкоди у &9воді&r. \\n \\nОстання здібність працює з зачаруванням тризубця: тепер можна використовувати «Блискавицю» будь-де, незалежно від вологості!"]
 	quest.7749703A10B78AB1.quest_subtitle: "Знаходиться у Затонулих кораблях та Руїнах океану"

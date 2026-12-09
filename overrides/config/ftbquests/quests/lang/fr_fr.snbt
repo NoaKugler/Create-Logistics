@@ -97,7 +97,6 @@
 	quest.0F89BFD4A3F63A48.title: "Ignorer la Lumière"
 	quest.0F8F37D7E12078F5.quest_subtitle: "Terminez tous les conseils!"
 	quest.0F8F37D7E12078F5.title: "Conseils pour être bien équipé"
-	quest.110BF3A2BE85F911.quest_desc: ["Cette quête a été créée par le &6staff AllTheMods&r ou par un &2contributeur de la communauté&r pour les modpacks AllTheMods.\\n\\nLes packs &6AllTheMods&r sont sous licence &eTous droits réservés&r. Cette quête ne peut donc pas être utilisée dans des packs publics non publiés par la &6team AllTheMods&r sans autorisation explicite.\\n\\nCette quête est volontairement cachée. Si tu la vois, c'est que tu es en mode édition."]
 	quest.11D57C768032E3F7.title: "&eModule d'aimant avancée"
 	quest.15CD4BFDC56E9510.title: "&eModule d'échange d'outils avancée"
 	quest.167E1474644C9908.quest_desc: ["Le Quartz fait la même chose que l'autre objet, il fait l'inverse pour le Générateur. Avec le Quartz dans votre main secondaire et l'autre objet de modification du Générateur dans votre main principale, il fera l'inverse de son rôle. Avec du Quartz et des Bâtons de Blaze au lieu d'augmenter la Portée d'Apparition, elle la diminuera. Avec du Quartz et des Larmes de Ghast, elle diminuera le nombre d'Entités Max."]
@@ -125,8 +124,6 @@
 	quest.282CE3A088AE5CFB.title: "Mettre le Craft dans Minecraft"
 	quest.2B05A29C62676EB2.quest_subtitle: "Tuer 5 Zombies"
 	quest.2B05A29C62676EB2.title: "&l&9Prime dans l'Overworld:&r&e Zombies"
-	quest.2CCAA7C0FEDEB573.quest_desc: ["Si tu es comme la plupart des joueurs, c'est ce type d'énergie que tu recherches. Il suffit de le placer le plus haut possible et tu obtiens de l'énergie gratuite."]
-	quest.2CCAA7C0FEDEB573.title: "Énergie du vent"
 	quest.2EC9668ED4EA47CB.quest_desc: ["Cette quête te demande seulement de fabriquer un outil ou une pièce d'armure en diamant, mais c'est probablement une bonne idée de te faire un équipement complet !\\n\\nLes outils en diamant ont une grande durabilité, et l'armure offre globalement une excellente protection.\\n\\nPour fabriquer les meilleurs outils et armures du jeu, tu auras besoin d'équipement en diamant comme base !"]
 	quest.2EC9668ED4EA47CB.title: "&9On s'équipe"
 	quest.2F4458E9921DEB86.title: "&aTuyau de gaz"
@@ -139,8 +136,6 @@
 	quest.33433A443B65D252.title: "&bTuyau de fluide"
 	quest.3371F9248D403664.quest_subtitle: "Tuer 5 Wither Squelettes"
 	quest.3371F9248D403664.title: "&l&cPrime dans le Nether:&r&e Wither Squelettes"
-	quest.346860B8EBC4C28C.quest_desc: ["Maintenant que tu as toute cette lave, qu'est-ce que tu vas en faire ? Encore plus d'énergie en début de partie !"]
-	quest.346860B8EBC4C28C.title: "Énergie de lave"
 	quest.36836AD948F96B9F.title: "&eTuyau d'item"
 	quest.36BCE35215B2B6E9.title: "&eModule du fumoir automatique"
 	quest.3708A4780ACEB34E.quest_desc: [
@@ -150,14 +145,8 @@
 		""
 		"La plupart des quêtes dans le pack sont également créées par &2AlfredGG&r. Les quêtes demandent beaucoup de travail, donc si vous souhaitez le soutenir, vous pouvez cliquer sur son image de joueur ci-dessous!"
 	]
-	quest.378BF828DC931F0C.quest_desc: ["Personnellement, je déteste devoir courir jusqu'à un bloc juste pour crafter. C'est là que l' &2Établi sur un bâton&r entre en jeu !\\n\\nCet objet fonctionne comme une &atable de craft portable&r !\\n\\nAstuce : tu peux aussi la mettre dans ton slot &aCurio&r et définir une &btouche&r pour l'ouvrir !"]
-	quest.378BF828DC931F0C.title: "Le craft, mais sur un bâton"
 	quest.378C95C18798D413.title: "Ceinture à outils"
 	quest.3A1D07AED2A841E4.title: "&eModule du fourneau automatique"
-	quest.3ADCAD65EA6900BA.quest_desc: ["L'&2archéologie&r permet aux joueurs de trouver des objets dans des blocs &asuspects&r comme le sable et le gravier.\\n\\nCes blocs se trouvent dans différentes structures comme les ruines océaniques chaudes, les pyramides du désert, les puits du désert et les &eruines de sentier&r.\\n\\nPour révéler un objet dans un bloc suspect, tu dois fabriquer un &apinceau&r afin de brosser le bloc et faire apparaître l'objet."]
-	quest.3ADCAD65EA6900BA.title: "&2Archéologie&r !"
-	quest.3B6F1BD64C0C570F.quest_desc: ["Comme l’énergie du vent, cela produit beaucoup d’énergie sans consommer de ressources. Le seul inconvénient, c’est que cela ne fonctionne que le jour."]
-	quest.3B6F1BD64C0C570F.title: "Énergie solaire"
 	quest.3BC0A50886A3222B.quest_desc: ["ATM10 est un pack 'kitchensink' qui vous permet d'explorer le monde de Minecraft moddé à votre manière!\\n\\nSi vous avez des questions ou des problèmes, n'hésitez pas à rejoindre le discord d'ATM!"]
 	quest.3BC0A50886A3222B.title: "&dBienvenue dans All The Mods 10!"
 	quest.3E2A411FF5B4B0E7.quest_desc: ["La Portée d'Activation est la distance à laquelle le Joueur (vous) doit être du Générateur pour qu'il fonctionne. Le plus bas qu'il puisse être est de 1 bloc et le plus haut est de 48 blocs. Ils se déplacent en cercle autour du générateur plutôt que d'être placés directement sur des blocs. Le Conduit et l'Œuf de Dragon ignoreront cela."]
@@ -177,13 +166,6 @@
 	quest.45268A619787288F.title: "&eSac à dos en Or"
 	quest.46D756F4DC6CC894.title: "&dSac à dos en Netherite"
 	quest.47358ADC1470C82A.title: "&cFruit du rêve du démon"
-	quest.4869C413646CC4CC.quest_desc: [
-		"Transférer l'énergie depuis tes générateurs est probablement une bonne idée, mais comment faire ? "
-		""
-		"Pour commencer, tu peux utiliser les &cTuyaux d'énergie&r du mod &aPipez&r, ou les &cCables d'énergie&r de &9Powah&r si tu as déjà commencé à utiliser ce mod. "
-		""
-		"Ou si tu veux un petit retour en arrière, ce pack contient &6EnderIO&r et tu peux utiliser ses &6Conduits d'énergie&r."
-	]
 	quest.4A4C71C43519D5FE.quest_desc: [
 		"Pour invoquer le boss du Nether, nous devons d'abord rassembler quelques objets. "
 		""
@@ -226,13 +208,6 @@
 	quest.61C49BC2B384FB80.title: "&aTrouver &dL'End"
 	quest.6501A410F1543C70.title: "&dEngrais Mystique"
 	quest.66ECC26BC81D0093.title: "Tier: &bBasique"
-	quest.672134A1A620EEAB.quest_desc: [
-		"Il existe de nombreuses façons de stocker l'énergie ! "
-		""
-		"&9Powah&r propose un excellent stockage avec ses &aCellules d'énergie&r améliorables, ou tu peux toujours opter pour le style multibloc de &aMekanism&r avec les &aCubes énergétiques&r ! Le choix t'appartient. "
-		""
-		"Remarque : tu n'as besoin de fabriquer qu'un seul des objets pour valider la quête."
-	]
 	quest.67704F7341EDCC49.title: "&bSac à dos en Diamant"
 	quest.698A959C9E449592.quest_desc: ["La prochaine étape de progression consiste à fabriquer une pioche en fer.\\n\\nCette pioche peut miner certains des minerais les plus rares du jeu, y compris le diamant !"]
 	quest.698A959C9E449592.title: "Une pioche en &afer&r"
@@ -256,15 +231,10 @@
 	quest.722978AC0C1B2649.quest_subtitle: "Peut être utilisé comme fluide de refroidissement pour le réacteur"
 	quest.722978AC0C1B2649.title: "Eau infinie"
 	quest.728BE1816DA23DC0.title: "Tuer l'Ender Dragon"
-	quest.72989212DD45DC10.quest_desc: ["Pour trouver cet œuf, tu devras brosser du &aSable suspect&r dans les ruines océaniques chaudes.\\n\\nTu peux placer l'œuf dans le monde, et il éclora lentement en un &dRenifleur&r. L'éclosion prend environ 20 minutes normalement, mais il peut être placé sur un bloc de mousse pour doubler la vitesse d'éclosion et ne prendre que 10 minutes.\\n\\nLe Renifleur finira par devenir un &dRenifleur&r adulte qui pourra déterrer des objets comme les &2Graines de torche-fleur&r ou les &2Gousses de planturne&r lorsqu'il se promène sur des blocs où il peut creuser.\\n\\nTu peux faire se reproduire 2 Renifleurs adultes avec des Graines de torche-fleur."]
-	quest.72989212DD45DC10.quest_subtitle: "Le cousin éloigné de Scruff McGruff"
-	quest.72989212DD45DC10.title: "&aLe &5Renifleur"
 	quest.72E1C19156633391.quest_desc: ["Les seaux et réservoirs sont un excellent moyen, en début de partie, de transporter de la lave."]
 	quest.72E1C19156633391.title: "Seau de lave"
 	quest.76406EFFF8CBA6B4.quest_desc: ["Les diamants sont l'un des meilleurs matériaux pour fabriquer des outils, mais ils te permettent aussi de visiter de nouvelles dimensions comme la Twilight Forest !"]
 	quest.76406EFFF8CBA6B4.title: "On a trouvé des &bDiamants&r !"
-	quest.7741905EA8380B25.quest_desc: ["Les &aModèles de forge&r sont des objets utilisés pour ajouter des ornements à ton armure ! Cela peut être fait dans les tables de forge.\\n\\nMême s'ils ont une recette, la plupart des ornements sont des trouvailles rares dans les coffres de butin ou les fouilles archéologiques. Une fois que tu en trouves un, tu peux dupliquer le modèle en utilisant la recette pour en créer davantage !"]
-	quest.7741905EA8380B25.title: "&dModèle de forge"
 	quest.77FC692AC94D2EEF.quest_subtitle: "Tuer 5 Creepers"
 	quest.77FC692AC94D2EEF.title: "&l&9Prime dans l'Overworld:&r&e Creepers"
 	quest.785951190FFDAA21.title: "&eModule d'empillement Niveau 2"
