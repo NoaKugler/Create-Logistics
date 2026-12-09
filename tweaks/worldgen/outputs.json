@@ -5,6 +5,8 @@
     "overrides/kubejs/data/ars_additions/worldgen/structure_set/nexus_tower.json": "d5ed7e531bbfb14c92dcaa55b32207481663eefa",
     "overrides/kubejs/data/ars_additions/worldgen/structure_set/ruined_portal.json": "681e13faf8891c63102adbc69ead6e6fd8318e12",
     "overrides/kubejs/data/ars_elemental/worldgen/placed_feature/lava_pools.json": "a94fbdd6513d4590cfb80febfe06f2f04a952193",
+    "overrides/kubejs/data/artifacts/worldgen/placed_feature/underground_campsite.json": "d4263cfbb1825a31354bb39e51bba1e5cfc88d0b",
+    "overrides/kubejs/data/artifacts/worldgen/placed_feature/underground_minimalist_campsite.json": "36f27264cf8a5d2a82f2ad6f8a8191d18794e571",
     "overrides/kubejs/data/minecraft/worldgen/placed_feature/lake_lava_surface.json": "70b03299b08a18d668dc921f55f040254621de75",
     "overrides/kubejs/data/minecraft/worldgen/placed_feature/ore_andesite_upper.json": "0c3ef431107c3d656d8a2aead558a2a4d57c609e",
     "overrides/kubejs/data/minecraft/worldgen/placed_feature/ore_diorite_upper.json": "e56de499f44f4fe07977af9c6442c22140ab236a",
