@@ -1,6 +1,7 @@
 name = "cosmeticarmorreworked-1.21.1-v1-neoforge"
 filename = "cosmeticarmorreworked-1.21.1-v1-neoforge.jar"
 side = "both"
+disabled = true
 
 [source]
 type = "local"
