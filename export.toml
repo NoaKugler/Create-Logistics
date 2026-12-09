@@ -1,0 +1,6 @@
+# What the .mrpack export and releases leave out (Silktouch: Settings › Export, Release).
+exclude = [
+  "o:server_banlist_config.json",
+  "o:servers.dat",
+  "o:servers.essential.dat",
+]
