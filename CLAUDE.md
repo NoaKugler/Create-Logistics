@@ -1,6 +1,6 @@
 # Create Logistics
 
-Private NeoForge 1.21.1 modpack, played by the author and one friend. Forked from All The Mods 10 (ATM10). This folder is a **Silktouch project**: the pack's source, kept in git (private GitHub remote). The game runs from the Modrinth App profile `%APPDATA%\ModrinthApp\profiles\Create Logistics`, which Silktouch keeps in sync with this folder. The profile is not a git repo.
+Private NeoForge 1.21.1 modpack, played by the author and one friend. Forked from All The Mods 10 (ATM10). This folder (`%APPDATA%\Silktouch\packs\create-logistics`, Silktouch's own storage) is a **Silktouch project**: the pack's source, kept in git (private GitHub remote). It is also the Orca project, so Claude sessions start here. The game runs from the Modrinth App profile `%APPDATA%\ModrinthApp\profiles\Create Logistics`, which Silktouch keeps in sync with this folder. That profile is only where the game runs. It holds the world, the backups, logs and per-player files, and has no git repo, no CLAUDE.md, and no Claude sessions.
 
 ## The pack's idea
 
@@ -19,6 +19,7 @@ Private NeoForge 1.21.1 modpack, played by the author and one friend. Forked fro
 
 - The author works in Silktouch: adding, updating and removing mods, recipes, configs, quests, commits, pushes and releases all happen there. Explain steps in Silktouch terms.
 - Edit files here, never in the profile: Silktouch copies changes into the profile, and copies configs the game changes back here as uncommitted changes.
+- Mods are added, updated and removed in Silktouch, not in the Modrinth App. Silktouch only copies `config/`, `defaultconfigs/` and `kubejs/` changes back from the profile. A mod added in the Modrinth App never reaches this project or the friend.
 - **Commit every change you make, one logical change per commit**, with a clear message saying what changed in-game terms (e.g. "Restore ATM Star recipe from ATM10 6.x"). **Push to `origin` right after committing** (tags too).
 - Releases are annotated git tags (`v0.2.6`, …) with in-game release notes in the tag message, each also published as a GitHub release (`gh release create vX --verify-tag --notes-from-tag --latest`, no attached files). The pack version shown in-game is `modpackVersion` in `overrides/config/bcc-common.toml`; bump it and `version` in `pack.toml` with each release tag. The friend gets an `.mrpack` from Silktouch's Settings › Export.
 - Testing: `/reload` for `kubejs/server_scripts`, F3+T for `client_scripts`, full restart for `startup_scripts`. Errors show up in the profile's `logs/latest.log` and `logs/kubejs/`.
@@ -32,6 +33,7 @@ Private NeoForge 1.21.1 modpack, played by the author and one friend. Forked fro
 - Changes must stay compatible with the existing world (no breaking item/block IDs or recipes the players' factories depend on) unless the author explicitly agrees.
 - **Minecraft must be closed** before switching branches or reverting mod changes (Windows locks jars), and before copying world folders.
 - Never touch the profile's `saves/`, `simplebackups/` or per-player files.
+- The profile folder holds the only copy of the world, and its backups in `simplebackups/`. Never delete the profile or its Modrinth App instance. When removing it from a tool's list (GitHub Desktop, Orca), never choose an option that also deletes or recycles the folder.
 - Don't rename the profile folder from outside the Modrinth App; the app's database (`ModrinthApp/app.db`, table `instances.path`) points to it.
 
 ## Licensing
