@@ -3016,16 +3016,14 @@
 		{
 			dependencies: ["3F663416E824720C"]
 			id: "39A7619B4C5592BE"
-			rewards: [
-				{
-					id: "6C3E1E23C4D1A9E1"
-					item: {
-						count: 1
-						id: "create:fluid_tank"
-					}
-					type: "item"
+			rewards: [{
+				id: "6C3E1E23C4D1A9E1"
+				item: {
+					count: 1
+					id: "create:fluid_tank"
 				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "59F4EFCCDB445D31"
 				item: { count: 1, id: "create:item_drain" }

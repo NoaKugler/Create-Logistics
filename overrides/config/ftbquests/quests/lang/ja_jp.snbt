@@ -201,13 +201,6 @@
 	]
 	quest.010607466D565B53.quest_subtitle: "足"
 	quest.010607466D565B53.title: "&aRooted Boots"
-	quest.0108F3EFDFD6DFD0.quest_desc: [
-		"Storage Link を使用すると、Storage Controller や接続されたブロックに接続されていない複数のストレージを接続できます"
-		""
-		"つまり、それぞれを右クリックすることなく、ストレージの「マルチブロック」をワイヤレスで接続する方法です"
-		""
-		"14ブロックの範囲制限は依然として適用されます"
-	]
 	quest.010A970FC91BD617.quest_subtitle: "合金製錬炉で作成"
 	quest.01119871B1D5C576.quest_desc: [
 		"ほぼすべての&6村&rには&6&l聖職者&rがいます。これにはMODの&6村&rも含まれます"
@@ -573,13 +566,6 @@
 	quest.067AB3E4C4492F0D.title: "採掘用の Router"
 	quest.068294A7C21DE550.quest_desc: ["&cTrack Kit&rは&6レール&rとクラフトして特殊な&6レール&rを作るために使用されます。\n\nこれらの&6レール&rは&5列車&rの停止、移動、レッドストーン信号の発信など、&5列車&rに関するすべてに役立ちます"]
 	quest.068294A7C21DE550.title: "&c&lTrack&r！"
-	quest.0682DC1F2417DAEB.quest_desc: [
-		"Functional Storageは、同じアイテムのスタックを保存するためのMODです。 "
-		""
-		"これは、丸石や土などのアイテムに便利です"
-	]
-	quest.0682DC1F2417DAEB.quest_subtitle: "ストレージドロワーの親戚"
-	quest.0682DC1F2417DAEB.title: "機能的なストレージ"
 	quest.0691BDE968724213.quest_subtitle: "合金製錬炉で作成"
 	quest.06A7A3FC8634D2DA.quest_subtitle: "ティア: &c5"
 	quest.06AD25DB96F3A1CC.quest_desc: [
@@ -605,13 +591,6 @@
 	quest.07084582F9562740.title: "&cD&ey&ae&bsと顔料"
 	quest.070CAEAD49B8DBA3.quest_desc: ["8スタックの &7圧縮鉄ブロック&r と &6&lATM Star&r で &5クリエイティブ &7圧縮鉄ブロック&r を入手できます！\n\nこれは好きな温度に設定でき、マシンで使用できます。\n\n8スタックの &7圧縮鉄ブロック&r は4,608個の &7圧縮鉄インゴット&r に相当します...がんばって！"]
 	quest.070CAEAD49B8DBA3.title: "&5&lクリエイティブ &7圧縮鉄ブロック"
-	quest.072FBEB0F6F1BC48.quest_desc: [
-		"ドロワーをコントローラーにリンクし、エンダードロワーを接続するために使用されます。 "
-		""
-		"ドロワーをコントローラーにリンクするには、コントローラーブロックを右クリックして設定を開始します。ドロワーを右クリックすると、ネットワークに追加されます。 "
-		""
-		"ツールを持っていると、コントローラーに接続されているドロワーが表示されます"
-	]
 	quest.074EC1E636CD6605.quest_desc: ["&cネザライト防具&r は &l&2バニラ&r で最高の防具です。&bダイアモンド&r と同じ防具ポイントですが、防具の強度が高くなっています。\n\n&bダイアモンド&r が必要なのはそのためでしょう！"]
 	quest.074EC1E636CD6605.quest_subtitle: "20"
 	quest.074EC1E636CD6605.title: "&cネザライト防具"
@@ -956,8 +935,6 @@
 	quest.0CC0632E8276C787.quest_desc: ["&l&cネザー&r に Teleport Pad を設置して &b&lThe Other&r に行きましょう"]
 	quest.0CC0632E8276C787.title: "&c&lネザー"
 	quest.0CC48C2AA553A314.quest_desc: ["&3ドリルビット&r は Pneumatic Jackhammer で使用できます"]
-	quest.0CD04A00529FE1C9.quest_desc: ["銅のチェストは作成できますが、鉄のチェストを作るために必要ではありません。ただし、鉄を節約したい場合は使用できます"]
-	quest.0CD04A00529FE1C9.title: "&6銅のチェスト"
 	quest.0CD6F30BBEE20E15.quest_subtitle: "グロウストーン + オスミウム"
 	quest.0CE1F6DE5FD6A6D9.title: "&aEvocation&r アップグレードオーブ"
 	quest.0CE236731DF15DFF.quest_desc: ["なぜ待つ必要がある？通常、Minecraft でドロップしたアイテムは拾えるようになるまで1秒待つ必要があります。\n\nでも、なぜ待つ必要がある？\n\nこのアップグレードにより、Vacuum Module は待機せずに即座にアイテムを拾うことができます。\n\nラグ軽減に非常に効果的です！"]
@@ -1063,8 +1040,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_outfit_archevoker.png width:60 height:100 align:center}"
 	]
 	quest.0E594BC58CC7476F.title: "&aArchevoker の装備"
-	quest.0E5AE195158CF344.quest_subtitle: "x32 ストレージアップグレード"
-	quest.0E5AE195158CF344.title: "&5ネザライトアップグレード&r"
 	quest.0E65BE9460B74000.quest_desc: [
 		"Logistic Frames を動作させるには &3Logistics Module&r に接続する必要があります"
 		""
@@ -1320,7 +1295,6 @@
 	quest.11C5F17C6BB1237B.title: "Withered Bracelet"
 	quest.11D09E918015355C.quest_desc: ["Mekanismの&c熱発電機&rは基本的な発電方法の異なるアプローチです。発電には2つのモードがあります：\\n\\n&9パッシブ：&r 発電機の周りに溶岩源ブロックや流れるブロックを配置すると、熱によって時間の経過とともに受動的に電力が生成されます。上部に1つの溶岩源ブロックを置き、側面に流れるようにします。最初にエネルギー用のパイプを接続することを忘れないでください！\\n\\n&9アクティブ：&r 石炭や木材などの可燃性材料を発電機に入れると、燃料を燃やして電力を生成します。これはあまり効率的ではありません。"]
 	quest.11D09E918015355C.title: "ヒートジェネレーター"
-	quest.11D4EEAC61C7E530.quest_desc: ["コレクターアップグレードは、ドロワーの片側からアイテムを吸引します"]
 	quest.11D57C768032E3F7.quest_subtitle: "より多くのフィルタリングオプション"
 	quest.11D57C768032E3F7.title: "&eアドバンスドマグネットアップグレード&r"
 	quest.11E957CDEFA0CAAB.quest_desc: ["&5&lThe Beyond&r へようこそ！\n\nここには何もありません！\n\nAngel Block が必要かもしれません"]
@@ -1371,7 +1345,6 @@
 	quest.122EDEC12C9A05D2.quest_desc: ["すべてが爆発する可能性があることを言い忘れていましたか？...\n\n幸運なことに簡単な解決策があります！&3セキュリティアップグレード&r を機械に設置すると爆発しないようになります。これを設置可能なすべての機械に入れてください"]
 	quest.122EDEC12C9A05D2.quest_subtitle: "簡単な解決策があればいいのに..."
 	quest.122EDEC12C9A05D2.title: "爆発の防止？"
-	quest.122FBF5110E4CFF2.quest_desc: ["鉄のダウングレードはドロワーの最大容量をスタック数に制限します。これはアイテムを在庫として保持するのに便利ですが、多すぎないようにします"]
 	quest.123C0417D85B9DB2.quest_desc: ["&eソーラー充電&7ユニット&rは&a&lメカスーツヘルメット&rに入り、&a&lメカスーツ&rを充電します！ \\n\\nより多く追加するほど、より多くのFEが生成されます。 \\n\\nはい、通常の&eソーラー発電機&rと同じように機能します...&e昼間&rで&b空&rに露出している！"]
 	quest.123C0417D85B9DB2.quest_subtitle: "ヘルメット"
 	quest.123C0417D85B9DB2.title: "&eソーラー充電&7ユニット"
@@ -1404,7 +1377,6 @@
 		"植物に使用するためのクワが必要で、収穫物を入れるためにパイロンの上にチェストなどのインベントリが必要です。これらをすべて設定して電源をオンにすると、農作業が始まります！"
 	]
 	quest.12F3A604329EC604.quest_subtitle: "EvilCraftのマシンの効率を上げる"
-	quest.1310C1E14C259807.quest_desc: ["カスタム Drawers が欲しいですか？これ以上探す必要はありません。外側にブロックのテクスチャを模倣し、前面に異なるテクスチャを設定できます。\n\n方法についてはツールチップに従ってください"]
 	quest.131164DA08BB87B3.quest_desc: ["ヒッポグリフはテイムできる！ \\n\\nウサギの足で距離を置いてテイムするだけだ。ウサギの足を近くに投げると、それを食べる。 \\n\\n彼らは食べ物でテイムするほとんどのMobと同じで、どれくらい必要かは分からない！1つのウサギの足だけで済むかもしれないし、別の個体はウサギの足のスタック全体が必要かもしれない！ \\n\\n一度横になったら、それがテイムされたというサインだ。その後、Shiftを押しながら右クリックして在庫を開くことができる。今度はサドルを付けて乗ったり、チェストでアイテムを保存したり、さらには防具も装備できる！ \\n\\n飛行中はスペースバーで上昇でき、これには加速時間が必要だ。WASDで前進、後退、左、右に移動できる。そして(X)で下降する。 \\n\\n&eデスワーム&rのように(G)でMobを攻撃することもできる！"]
 	quest.131164DA08BB87B3.title: "ヒッポグリフで&b空&rを支配せよ"
 	quest.13124A7E22999850.quest_subtitle: "ティア: &e1"
@@ -1994,7 +1966,6 @@
 		""
 		"これにより、ラバリリーも生成されます"
 	]
-	quest.19DFAEB6D88F3580.quest_desc: ["Pusher アップグレードにより、Drawer はどの面にもアイテムを押し出すことができます"]
 	quest.19E356E67EF17E4A.quest_desc: ["歴史上最高のツールです！スイスアーミーナイフのような物ですが、もっと優れています！\n\n最高の採掘ティア、木を切るのがバターのように簡単で、道を作り、もちろん叩くべきものをたくさん叩きます！"]
 	quest.19E356E67EF17E4A.title: "&6オールザモディウム &5合金 &3パクセル"
 	quest.19E6757F04098A0C.quest_desc: [
@@ -2023,14 +1994,6 @@
 		"{image:atm:textures/questpics/theurgy/theurgy_reform_2.png width:100 height:100 align:center}"
 	]
 	quest.1A46A97A00A31C03.title: "ステップ2：Target Pedestal"
-	quest.1A4B1CA7EC15348E.quest_desc: [
-		"ディメンションを超えて機能するチェスト"
-		""
-		"セキュリティのために色分けが可能です！（望む染料でブロックを右クリックしてください）"
-		""
-		"*注意: 他の誰かがあなたの色の組み合わせを使用すると、内容物を取得できます！"
-	]
-	quest.1A4B1CA7EC15348E.quest_subtitle: "ディメンショナルドロワー...と言ってもいいかな"
 	quest.1A4FAE5705B53753.quest_subtitle: "エンチャント装置でクラフト"
 	quest.1A6A383B4EF26B20.quest_desc: ["&4&lマイニングドリル&r には多くの選択肢がありません。&7鉄のドリルヘッド&r か &8鋼鉄のドリルヘッド&r があります。\n\n&7鉄のドリルヘッド&r は &7鉄のツルハシ&r と同じ採掘レベルで2x2エリアを採掘します。また、6ダメージを与え、以下より耐久値が低いです...\n\n&8鋼鉄のドリルヘッド&r は &bダイアモンドのツルハシ&r と同じ採掘レベルで3x3エリアを採掘します。7ダメージを与え、より高い耐久値を持ちます！"]
 	quest.1A6A383B4EF26B20.title: "&8ドリルヘッド"
@@ -2102,8 +2065,6 @@
 	quest.1B686954D34A0F23.quest_subtitle: "期待通りの機能を果たします"
 	quest.1B686954D34A0F23.title: "クォーツレンチ"
 	quest.1B700DB77B970E35.quest_subtitle: "ティア: &b4"
-	quest.1B72E95569B07E18.quest_subtitle: "x24 ストレージアップグレード"
-	quest.1B72E95569B07E18.title: "&bダイアモンドアップグレード&r"
 	quest.1BA11428DF7541AD.quest_desc: ["&eシーケンスギアシフト&rはより高級な&eアイテム&rを使用するため、明らかにより高級な&6機械&rです！\\n\\nそのGUIがどれだけ複雑かを見ると、そう言えるでしょう...分かりやすくするのを手伝いますが、約束はできません。\\n\\n通常の&dギアシフト&rと同様に、設計された動作を行うには&4レッドストーン信号&rが必要です。「スクリプト」を作成するためにGUIを設定する必要があります。\\n\\nまず、指示があります。これは実際に実行するタスクです。ここでは&8シャフト&rを回転させたり、プーリーに影響を与えたり、待機したり、単に停止したりできます。最終的には停止する必要があります、それは避けられません。\\n\\n次に、角度です。&8シャフト&rまたはプーリーが回転する角度。360度から1度まで！\\n\\n最後に、速度と方向です。シャフトやプーリーの動く速さと、&e&o時計回り&rか&9&o反時計回り&rかを変更します。"]
 	quest.1BA11428DF7541AD.title: "&eシーケンスギアシフト"
 	quest.1BA3D15FFE7DBE59.quest_desc: [
@@ -2178,7 +2139,6 @@
 	quest.1C829609915E0012.title: "&cMercury&r でパワー生成"
 	quest.1C87535D3CDCDA5F.quest_desc: ["&4レーザー増幅器&rは独自の内部&aエネルギー&rストレージを持っていますが、ほとんどの&5マシン&rのように充電されません。 \\n\\n&4レーザー増幅器&rの動作方法は、他の&4レーザー&rから撃ち込まれることで充電を取ることです！ \\n\\n他の&4レーザー増幅器&fまたは&4レーザー&rのいずれであっても、それが&aエネルギー&rを得る方法です。 \\n\\nそして、GUI内で設定した設定によって、そのエネルギーをより集中したビームに使用します。遅延、最小、最大。 \\n\\n遅延は最小&aエネルギー&rに達した後、撃つまで待つティック数です。最小ティック数は0で、最大は9,999です！ \\n\\n最小は、より強力な&4レーザー&rを撃つ前に保持する&aエネルギー&rの量です！待つ最小FEは800mFEで、最大は2GFEです。 \\n\\n最大は&4レーザー&rを撃つ前に保持する量と同様に機能します。"]
 	quest.1C87535D3CDCDA5F.title: "&4レーザー増幅"
-	quest.1CACE201C6AA0913.quest_desc: ["このアップグレードは、Drawer が一杯になった時に余分なアイテムを消去します。\n\nこれはオーバーフローを防いだり、ストレージが一杯になることでシステムが詰まるのを防ぐのに役立ちます"]
 	quest.1CAEC4C273EDDB99.quest_desc: ["あっちにもこっちにも！至る所にある腐ったものです！ほとんどのチェストで見つけることができます。\n\n8つの &3Spell&r を保持できますが、Spell Resistance は少なくなります"]
 	quest.1CAEC4C273EDDB99.title: "Rotten Spell Book"
 	quest.1CB063BBEC35712B.quest_desc: [
@@ -2383,7 +2343,6 @@
 	quest.1FDC8725105D822A.title: "キッチンセット"
 	quest.1FE052F643401232.quest_desc: ["バックパックフィルターアップグレードを作るためにこれらが必要になります"]
 	quest.1FE052F643401232.quest_subtitle: "バックパックフィルターの基礎"
-	quest.1FE17B1C7C639F88.quest_desc: ["Storage Controller を使用すると、複数のストレージを1つの大きなストレージマルチブロックとして扱うことができます。\n\nこれにより非常に大きなストレージネットワークが可能になり、Applied Energistics や Integrated Dynamics のようなModと組み合わせることができます。Storage Controller はすべての接続されたストレージの入出力ポイントとして機能します。\n\nストレージを Storage Controller の隣に置くか、すでに Storage Controller に接続されているストレージの隣に置くだけで接続できます（これはコントローラーからすべての方向に14ブロックまで機能します）"]
 	quest.1FE47F03B5DF492D.quest_desc: ["{image:atm:textures/questpics/allthemodium/all_armor_unoarcane.png width:100 height:175 align:center}"]
 	quest.1FE47F03B5DF492D.title: "&5アンオブタニウム Arcanist アーマー"
 	quest.1FE7C52491E7499B.quest_desc: [
@@ -2439,7 +2398,6 @@
 	quest.2077D64428E9C067.title: "言い忘れたこと"
 	quest.2086C73688C8BA51.quest_subtitle: "硫酸のバケツを溶岩ミツバチに与える"
 	quest.2094D1CE4BA66091.quest_desc: ["光はあらゆる拠点において非常に重要な要素です。\n\nモンスターのスポーンを防ぎ、視界を確保し、さらには建築物に色彩と生命感を加えることができます！\n\n暗視効果を使うこともできますが、それではつまらないですよね！"]
-	quest.209DC1E9AD4C5A84.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
 	quest.20B7FCF24B511687.quest_desc: ["これを使用してアイテムを解体し、元のアイテムを取り戻すことができます。すべてのアイテムに使えるわけではありませんが、不要になった MI マシンには使用できます！"]
 	quest.20C3AADEE2D4800D.quest_desc: [
 		"&c水銀&r を使って液体をタンク間で移動することもできます。\n\n液体を取り出したい場所（例：シンク）に Fluid Extractor を取り付け、液体を送りたい場所（例：&dサルアンモニアク&r アキュムレーター）に Fluid Inserter を設置します。両者をワイヤーで接続すれば、液体が移動するはずです！"
@@ -2838,8 +2796,6 @@
 	quest.2738184B6A688D2C.title: "&8ステュムパリアンアロー"
 	quest.2745297337E13E9E.quest_desc: ["&3Advanced Air Compressor&r は Air Compressor と同じように動作しますが、はるかに優れています！"]
 	quest.2745297337E13E9E.quest_subtitle: "もう古い Air Compressor は必要ありません！"
-	quest.2746575C929B6C50.quest_desc: ["1x1のドロワーを自分で作りましょう。このアイテムは1つのアイテムの多くのスタックを保持できます"]
-	quest.2746575C929B6C50.quest_subtitle: "積み重ねの極み"
 	quest.2747AEE1F7F97848.quest_desc: ["ポーションは良いですが、時間制限があることを嫌いませんか？ \\n\\nいいえ、注入パイロンについて黙ってください！ \\n\\nこの&7ユニット&rでより速く走り、より高くジャンプします！（しかし、バスケットボールはまだ下手です）。 \\n\\nより多く持っているほど、より速くより高く行きます！"]
 	quest.2747AEE1F7F97848.quest_subtitle: "パンツ"
 	quest.2747AEE1F7F97848.title: "&e移動ブースト&7ユニット"
@@ -3165,12 +3121,6 @@
 	quest.2B2BB53FA86A07B7.quest_desc: ["&bアイスドラゴンの卵&rは&cファイアドラゴン&rとは正反対です。\\n\\n&cファイア&rの温かい愛に満ちた抱擁ではなく、&bアイス&rの冷たく荒涼とした孤独を必要とします！\\n\\n&bアイスドラゴンの卵&rを&9水&rに投げ込むと、&9水&rが&b凍結&rします。\\n\\n6分後に&b卵&rと&bアイス&rから孵化します！\\n\\n心配しないでください、両方とも支援なしに抜け出すことができます。"]
 	quest.2B2BB53FA86A07B7.title: "アイス・バケツ・チャレンジ！"
 	quest.2B31E6C1707D8195.quest_desc: ["ワイヤレスネットワークアクセスを可能にする次のステップは、&bMEワイヤレスアクセスポイント&fを作成することです。アクセスポイントは、&ewireless terminal&fを介してネットワークへのワイヤレスアクセスを開くために使用され、挿入された&bワイヤレスブースター&fの数に応じて有限の範囲が設定されます"]
-	quest.2B422B7E0CE3590D.quest_desc: [
-		"このアイテムは、内部に置かれたアイテムをそのナゲットまたはブロック形式に変換することができます。 "
-		""
-		"例えば、これに鉄インゴットを置くと、9つのナゲットを引き出すことができ、またはもっと鉄が置かれると、それを鉄ブロックに変換します"
-	]
-	quest.2B422B7E0CE3590D.quest_subtitle: "自動でブロックに変換"
 	quest.2B4801CD3E90BD40.quest_desc: ["&l&3Handcrafted&rはすべての装飾に関するものです。\n\nベッドルーム用のベッド（寝るのに十分な見栄えのするもの、私は睡眠にうるさい人間です！）とナイトスタンドがあります。\n\nリビングルーム用の椅子とテーブルがあります。\n\nキッチン用のオーブン、プレート、ボウルがあります。\n\n見せびらかすためのスタチューまであります！"]
 	quest.2B4801CD3E90BD40.title: "&l&3Handcrafted&r"
 	quest.2B4D4E741D855B5A.quest_desc: ["空の Ingot 2個と Tainted Gold Ingot 2個、そして Netherite Scrap 1個を作業台で組み合わせることで Ingots of the Depths を作ることができます"]
@@ -3699,9 +3649,6 @@
 	quest.340CDF4357E22A43.title: "&e&lIron's Spells and Spellbooks"
 	quest.340F93695FFF8D76.quest_desc: ["これにより&b&lChemical Thrower&rはより Chemical Shooter のようになります。\n\n射程距離は増加しますが、噴射幅は減少します。そのため、より正確になります！"]
 	quest.341486C9F277FEB7.title: "リアクター（スピリテッド）"
-	quest.3416DB9F58D8AA2C.quest_desc: ["&3Neptunium&rは釣りを通じて得られる Neptune's Bounty からの報酬です！\nまた、水中でのバフも付与されます"]
-	quest.3416DB9F58D8AA2C.quest_subtitle: "28"
-	quest.3416DB9F58D8AA2C.title: "&3ネプチュニウムの防具"
 	quest.341BB1353A1E45EA.quest_desc: ["Gun Turret は &d&lリボルバー&r のように動作するコンピューター制御の砲台です！\n\n下から &cエネルギー&r を供給し、&4レッドストーン信号&r で起動する必要があります。または &6Engineer's Screwdriver&r を使用して常時起動にすることもできます。\n\n&d&lリボルバー&r と同じ弾薬を使用し、特殊な弾丸も使えます！弾丸を &9入力&r し、薬莢を &6排出&r するか、薬莢排出ボタンで単に排出することができます。\n\n射撃を開始する前に、ターゲットを設定する必要があります。まず、設置者は攻撃されません。Type Bar にプレイヤーやモブの名前を追加して、それらを攻撃対象から除外することができます！\n\nデフォルトでブラックリストに設定されており、リストに記載されたものを攻撃します。Animals は平和的なモブ、Players はプレイヤー、Neutral は中立的なモブと村人を意味します。敵対的なモブは常に攻撃対象となります！"]
 	quest.342D1FA0BCBB847A.quest_subtitle: "ティア: &b4"
 	quest.342EEB042DEC2B8C.quest_desc: ["マグマと間欠泉は The Abyss の底に生成されます。\n\nマグマは下降を助け、呼吸を維持するのに役立ちます。\n\n間欠泉は見た目がかっこいいだけです！"]
@@ -4050,7 +3997,6 @@
 	quest.38CB5044AB3F859B.quest_desc: ["&a超粘着剤&rはブロック同士を接着するために使用されます！&aからくり&rで動かすためです。\\n\\nブロック同士を&a接着&rするには、2つの異なるブロックを右クリックすると、その間にあるすべてのブロックが&a接着&rされます。もし&a接着を解除&rしたい場合は、&a超粘着剤&rで左クリックするだけです。\\n\\nただし、いくつかの条件があります。各ブロックは他のブロックと接続されている必要があり、斜めに接続することはできません。\\n\\n他の&a接着された&rブロックを別の&a接着された&rブロックと組み合わせることもできます。みんなが&a接着&rできる！\\n\\nさらに、これは元々&a接着された&rブロックの近くにある他のブロックにも影響します。&a接着された&rブロックに隣接するブロックは、それらと一緒に移動します。松明や看板のように&a接着された&rブロックに取り付けられたブロックも同様です。"]
 	quest.38CB5044AB3F859B.title: "&a接着剤"
 	quest.38F01BAEC74D5D68.quest_desc: ["これは他の Preheater と同じですが、対称性を保つために追加しました :D"]
-	quest.38F9E9A830D3EA0C.quest_desc: ["このmodがアイテムを保管するだけのものだと思っていたなら、それは間違いです。液体用の引き出しもあります！\n\n通常の引き出しと同じように機能しますが、液体を保管します"]
 	quest.3907E68572324333.quest_desc: ["伝説の剣&4&lMorgan&rを手にせんとするならば、まずは聖剣&e&lCaliburn&rを得る必要がある。\\n\\n&e&lCaliburn&rを手に入れるには、神秘なる&3Mahou Lake&rが必要となろう。\\n\\n&3Mahou Lake&rを創造するには、力の統合の儀式を執り行わねばならぬ。\\n\\nこの儀式は他の儀式と同様に行えるが、粉末ダイヤモンド2つと粉末エメラルド1つを要する。\\n\\n警告しておこう。この儀式を汝の拠点の近くで行ってはならぬ。儀式の中心が&3湖&rの中央となるのだから！\\n(拠点が穴が空きます)"]
 	quest.3907E68572324333.title: "Power Consolidation Ritual"
 	quest.39107884D6C80D41.quest_desc: ["&a幻想のインゴット&r（と&aエクトプラズム&r）は&a墓場の土&rからスポーンする&a幽霊&rからのみドロップします。\\n\\n&a幻想のインゴット&rを&7ドラゴンボーンソード&rと組み合わせて&a幻想の刃&rをクラフトできます！\\n\\n現在は通常の剣のように攻撃しますが、修正されると、モブに向かって撃ち出してブロックを通してもヒットします！"]
@@ -4195,8 +4141,6 @@
 	quest.3B4BF42C55C8BBBF.title: "&l&9シンプル &4マグネット"
 	quest.3B5095CEDD9FB323.quest_subtitle: "エナジャイザーで作成"
 	quest.3B542DC05240242C.quest_subtitle: "&f6 &c攻撃力"
-	quest.3B570B3DB5F6D2CB.quest_subtitle: "x16 ストレージアップグレード"
-	quest.3B570B3DB5F6D2CB.title: "&e金アップグレード&r"
 	quest.3B577572FA7A413E.quest_desc: ["&3Wrath of the &eDesert&r は &3Cursed Bow&r と &eSandstorm in a Bottle&r の組み合わせです。\n\nこの弓は通常の矢を射るのではなく、代わりに &3Cursed &eSandstorms&r を射ちます！\n\n正確には3つです！\n\n射るのに矢を必要としないのも素晴らしいですね。"]
 	quest.3B577572FA7A413E.title: "&3Wrath of the &eDesert"
 	quest.3B5DEB942752B3BF.quest_desc: [
@@ -4360,7 +4304,6 @@
 		"注意: テーブルは近くのインベントリからアイテムを引き出すことができます"
 	]
 	quest.3D4D88B8BE881351.quest_subtitle: "スペルのアップグレード"
-	quest.3D5852E6D0ADF651.title: "ディメンショナルストレージ"
 	quest.3D5F87F8E6B89C1B.quest_desc: ["&7ファーナトー&rは、石炭や木材のようなアイテムを燃やしてFEを生成します"]
 	quest.3D63868AC4393EBC.quest_subtitle: "ラピスラズリ + エメラルド"
 	quest.3D72E3E53E7306FA.quest_desc: ["&e&lIron's Spells&r &c火のアーマー&r!"]
@@ -4443,7 +4386,6 @@
 	quest.3E301F3EEC8C763A.quest_subtitle: "ベビー ミツバチ デイケア"
 	quest.3E32450DBB7529AA.quest_desc: ["Item Batcher はジェットコースターの列のように動作します。\n\nジェットコースターは全ての席が埋まるまで出発しません！同じように Batcher は設定されたフィルターと数量が一致するまでアイテムを出力しません。\n\n特定の数量のアイテムが必要な Mekanism の鉱石処理のような作業に最適です。そうでないとボトルネックになってしまいます"]
 	quest.3E32450DBB7529AA.title: "Item Batcher"
-	quest.3E33730DC2115D26.title: "金のチェスト"
 	quest.3E3CBDCEAB0FF28F.quest_desc: [
 		"ディープ・ラーナーはHNNの核となるコンポーネントの一つです。 "
 		""
@@ -4589,8 +4531,6 @@
 	quest.3FF61A4D7A250AE1.title: "&l&cエネルギーセル &5(クリエイティブ)"
 	quest.3FF97A4B5029C0E7.quest_desc: ["この巻物には&b粉砕されしダイアモンド&r2つと&e粉砕されし黄金&r1つが必要なり。&c&l爆裂の杖&rとは正反対の組み合わせよ！\\n\\nこれらを&7呪文布&rに施すことで我らが&7巻物&rを得、その&7巻物&rを用いて&b&l弓&rを手にすることができるであろう！"]
 	quest.3FF97A4B5029C0E7.title: "&7Scroll of Weapon Projectiles"
-	quest.4007DFA7CC3A5FF2.quest_desc: ["&oこのクエストセクション全体&rがアップグレードで埋め尽くされるのを避けるために、Sophisticated Backpackのアップグレードを見てみてください\\n\\nSophisticated Storageの同等品を作る必要がありますが、機能はほぼ同じです。"]
-	quest.4007DFA7CC3A5FF2.quest_subtitle: "チェストのユーティリティ"
 	quest.40096ED0B04C3EC5.quest_desc: ["すべてのスポナーに必要なものです。すべての条件を無視すると言うとき、ほとんどの条件を無視します。光レベル、スポーンに必要なブロック、バイオームを無視します。ただし、スライムが3x3のエリアを必要とするなどの空間条件は必要ですし、プレイヤーが近くにいる必要があるのも同様です"]
 	quest.40096ED0B04C3EC5.title: "すべての条件を無視"
 	quest.401BB95B740385B7.title: "&6Holy&r Upgrade Orb"
@@ -5168,8 +5108,6 @@
 	quest.483892F0A0F75B97.title: "&b液体パイプ"
 	quest.484ABFF266C8791E.quest_desc: ["オーブフローラは海底から生える植物です。\n\n収穫はいつでもできますが、オーブフローラライトが欲しい場合は待つ必要があります！\n\n海面まで成長すると花が咲きます。花が咲いた後にライトが成長します！"]
 	quest.485AFAE5BBEF2FC7.title: "動物"
-	quest.485D5664A17E16DF.quest_subtitle: "x8 ストレージアップグレード"
-	quest.485D5664A17E16DF.title: "&6銅アップグレード&r"
 	quest.486060882E507CF1.quest_subtitle: "土のネストからスポーン"
 	quest.4869C413646CC4CC.quest_desc: [
 		"発電機からパワーを転送するのは良い考えですが、どうやって行うのでしょうか？"
@@ -5446,7 +5384,6 @@
 		"詳細はJEIと&9ミツバチの大事典&rを確認してください！"
 	]
 	quest.4C08862F47696F6F.quest_desc: ["すでに青銅の機械を持っている場合、新しい機械を作る代わりに鋼鉄アップグレードを使用してアップグレードできます！余計な手間を省けます"]
-	quest.4C0BDD483CCB40C4.title: "&bダイヤモンドチェスト&r"
 	quest.4C0D00B5305117A1.quest_desc: [
 		"&3セントリータレット&rは設置して、範囲内のモブやプレイヤーを攻撃するように設定できます。ミニガンの弾薬が必要なだけです"
 		""
@@ -5605,8 +5542,6 @@
 		"&l蒸気時代&l"
 	]
 	quest.4E4C4C962753B6AB.title: "ブロンズマシンケーシング"
-	quest.4E4C8BCD45766F03.quest_desc: ["この Storage Drawer は中に置かれたアイテムを自動的に圧縮形式に変換します"]
-	quest.4E4C8BCD45766F03.quest_subtitle: "自動圧縮/解凍"
 	quest.4E5238F00CEED8B2.quest_desc: [
 		"最初は原鉱石を溶かす必要がありますが、追加のリソースを逃しています！"
 		""
@@ -5777,19 +5712,11 @@
 	quest.50674FE3C6BE9990.title: "密集した Starlight Forest"
 	quest.506F20AF8E857559.quest_desc: ["Kinetic Dynamo は運動量を使用してエネルギーを生成する発電機です！\n\nエネルギーの生成を開始するには、大きな穴が開いている側に Waterwheel か Windmill を取り付ける必要があります！\n\nKinetic Dynamo には内部エネルギー貯蔵がありません。代わりに、Connector や Accumulator のような接続されたブロックにエネルギーを供給します"]
 	quest.506F20AF8E857559.title: "動くものからエネルギーを！"
-	quest.508A8366219175FE.quest_desc: [
-		"コンフィグレーションツールは、ドロワーが中にあるアイテムを記憶するようにロックするために使用されます。 "
-		""
-		"これは、ドロワーから引き出しやプッシュを設定するシステムを構築する際に便利です。ロックされたドロワーは、ロックされたアイテムを置き換えません！"
-	]
 	quest.50A286C268F38E09.quest_desc: ["このクエストページでは、プレイヤーの皆さんが参照しているものを理解しやすいように、テキストの色付けに多くの時間を費やしました。しかし、かえって混乱を招くかもしれないと気づいたので、凡例を用意しました！\n\n&5紫色&r は Train や Locomotive を表し、Electric と Steam の両方の Locomotive と接続された Cart を含みます。\n&6金色&r は Tracks と Rails を表し、特殊な Rails も含みますが Track Kits は含みません。\n&cライトレッド&r は Track Kits を表します。\n&4ダークレッド&r は Crowbar を表します。\n&3シアン&r は Steam Locomotive のみを表します。\n&eイエロー&r は Electric Locomotive のみを表します。\n&9青&r は Tunnel Bore を表します。\n&7グレー&r は Minecart と特殊な Cart を表します"]
 	quest.50A286C268F38E09.title: "色の凡例"
 	quest.50A32AC6EDBC5854.quest_desc: ["食べ物だけでは退屈になるかもしれませんが、料理に付け合わせがあるとずっと良くなります！特に &6Onion Ring&r があると！\n\n&6Onion Ring&r を装備している時、食べる全てのものが少しの採掘速度上昇を与えてくれます"]
 	quest.50A32AC6EDBC5854.quest_subtitle: "手"
 	quest.50A32AC6EDBC5854.title: "&6Onion Ring&r"
-	quest.50B127137AA9E660.quest_desc: ["ついに &6銅&r に本当の用途ができました！"]
-	quest.50B127137AA9E660.quest_subtitle: "13"
-	quest.50B127137AA9E660.title: "&6銅の防具"
 	quest.50B62CF314648881.title: "&c&l化学注入器マルチブロック"
 	quest.50C9CB8FB16E453D.quest_desc: ["心配しないでください、これを要塞と間違えることはないでしょう。&b燃える闘技場&rは&b点火されたレヴナント&rと炎の祭壇以外はかなり空っぽです。&b点火されたレヴナント&rを倒して...を手に入れましょう"]
 	quest.50C9CB8FB16E453D.title: "&b燃える闘技場&r：&bイグニス&rの住処"
@@ -6306,8 +6233,6 @@
 	]
 	quest.58495CFBF4F20CE9.quest_subtitle: "活動するスペースがたくさん！"
 	quest.58495CFBF4F20CE9.title: "より多くの収納"
-	quest.58514FDE153FD971.quest_subtitle: "2つ分のサイズのチェスト"
-	quest.58514FDE153FD971.title: "アイアンチェスト"
 	quest.5867713D016143A6.quest_subtitle: "エンチャント装置で作成"
 	quest.5869E198DA416346.quest_desc: ["後半の &5&lMekanism&r は本当に狂気です。1つの &5反物質ペレット&r を作るには、1,000mb の &5反物質&r を結晶化する必要があります。\n\n1mb の &5反物質&r を作るには、1,000mb の &3ポロニウム&r を SPS で処理する必要があります。\n\n1mb の &3ポロニウム&r を得るには、5mb の &2核廃棄物&r の中性子を活性化する必要があります。\n\nそして &2核廃棄物&r は &9核分裂燃料&r を核分裂リアクターで処理することで得られます！"]
 	quest.5869E198DA416346.title: "2つの &5反物質ペレット"
@@ -6762,9 +6687,6 @@
 		"{image:atm:textures/questpics/iceandfire/iaf_struct_pixie.png width:200 height:100 align:center}"
 	]
 	quest.5E45C9C2D72EDBCC.title: "&dピクシー村"
-	quest.5E4BC0F59C90433A.quest_desc: ["Sophisticated Storageを使うと、チェストやバレルを金属でアップグレードして収納量を増やすことができます！また、機能性を高めるためのアップグレードを追加することもできます。\\n\\nこれらのチェストはバニラのチェストやバレルと同じですが、ストレージアップグレード用のスロットがあります！"]
-	quest.5E4BC0F59C90433A.quest_subtitle: "最初のチェスト"
-	quest.5E4BC0F59C90433A.title: "バニラチェスト"
 	quest.5E4FE420B6D2C97F.quest_desc: ["バックパック内のアイテムを3x3レシピで圧縮します"]
 	quest.5E4FE420B6D2C97F.quest_subtitle: "バックパック内のアイテムを3x3レシピで圧縮"
 	quest.5E4FE420B6D2C97F.title: "&eアドバンスドコンパクティングアップグレード&r"
@@ -7011,7 +6933,6 @@
 	]
 	quest.61999669BDE127F9.quest_subtitle: "あなたが壊したら、&mwe&r Demons が修理します！"
 	quest.61999669BDE127F9.title: "Chalk 修理"
-	quest.61A22707DBC83818.quest_desc: ["Storage Access Point は Storage Controller にリンクされると、Storage Controller として機能し、アイテムの出し入れが可能になります。基本的に Drawer のエントリーポイントです"]
 	quest.61A8FAEC4FF18449.quest_desc: ["これらはインベントリ内のアイテムを充電するために使用できるか、エンダーネットワークチャンネルの全体的な電力容量を増やすために使用できます"]
 	quest.61AD2207E770CD7F.quest_desc: ["より遠くからアイテムと経験値を拾うことができます"]
 	quest.61AD2207E770CD7F.quest_subtitle: "最大: 6"
@@ -7946,8 +7867,6 @@
 		"{image:atm:textures/questpics/bees/bottler.png width:100 height:150 align:1}"
 	]
 	quest.6F978C4D561F35EC.quest_subtitle: "ハニー、ミツバチを潰したよ"
-	quest.6FBAE89EE782DABA.quest_desc: ["設置して&aリンキング ツール&rで他の Drawers に接続すると、Controller は「ハブ」として機能します。\n\nこれをダブルクリックすると、インベントリ内の Drawer ネットワークにスロットがあるすべてのアイテムが引き出されます。\n\nコントローラーを空の手でスニーク右クリックすると、アップグレードタブを開き、通常のストレージアップグレードをそれらのスロットに追加して Controller の範囲を増やすことができます。最大範囲はすべての側面で 40 ブロック、または 80x80x80 の立方体です。"]
-	quest.6FBAE89EE782DABA.quest_subtitle: "ドロワーの頭脳"
 	quest.6FBE5B5D5027B32C.quest_desc: ["この&7帽子&rを着用すると、あなたの動物たちが風のように走ります！\n\nとてもかわいいですよ"]
 	quest.6FBE5B5D5027B32C.quest_subtitle: "頭"
 	quest.6FBE5B5D5027B32C.title: "&7カウボーイハット"
@@ -8009,7 +7928,6 @@
 	quest.7040CA41C0A3C2F2.title: "&9PCB Blueprint"
 	quest.7060290E107D92AB.quest_desc: ["多くのものが &cエネルギー&r を必要とします。&5&lRailgun&r のような設置できない &eアイテム&r も含めてです！ではどうやって充電するのでしょうか？\n\nCharging Station がその仕事を担当します！\n\n単純に背面か底面から &cエネルギー&r を &6入力&r するだけで、中に入れたどんな &eアイテム&r も充電できます！\n\nこれには &5&lRailgun&r や &cAccumulator&r、他の Mod のアイテムも含まれます！ただし、近くのブロックは充電できません..."]
 	quest.708129CB530BAC67.quest_subtitle: "Wild Cherry + Cacao"
-	quest.70902EF96F060672.quest_desc: ["このアップグレードは Drawer の全面からレッドストーン信号を出力させ、信号の強さは中身の量を示します。\n\n複数スロットの Drawer の場合、どのスロットを監視するか設定できます。\n\n0 - 空を意味します。\n15 - 満タンを意味します"]
 	quest.70A4E2B0491634FA.quest_subtitle: "Sugar Apple + Banana"
 	quest.70A82A5D17D558FB.quest_desc: ["Energy Sword は Starlight Golem からのみドロップします。\n\n通常の剣のように機能しますが、右クリックで Overwatch の Genji のように剣を振りながら突進することができます！"]
 	quest.70AD088336748892.quest_desc: ["シンプルな石炭発電機です"]
@@ -8420,7 +8338,6 @@
 	quest.76406EFFF8CBA6B4.quest_desc: ["ダイアモンドはツール作成に最適な素材の一つであり、ネザーのような新しいディメンションを訪れることも可能にします！"]
 	quest.76406EFFF8CBA6B4.title: "&bダイアモンドを発見！&r"
 	quest.764609E41957DA69.quest_subtitle: "6,561個のエメラルドブロック"
-	quest.7649D648A3688D4A.quest_desc: ["引き出しアップグレードは、引き出しがどの面からでもアイテムを引き込めるようにします"]
 	quest.76516C997B63905A.quest_subtitle: "ティア: &b4"
 	quest.76558D23A70AFF78.title: "&b氷&r アップグレードオーブ"
 	quest.7655E1C6C5E5469F.quest_subtitle: "範囲: &a18&rブロック"
@@ -8526,9 +8443,6 @@
 	]
 	quest.77D3546953550E39.quest_subtitle: "Bull Pine + マツ"
 	quest.77F2271C45DB49BA.quest_desc: ["このモジュールを &aMekaSuit&r チェストプレートに入れると、クリエイティブ飛行が可能になります。\nクラフトするには、ゲーム内で最も高価なアイテムのいくつかが必要です！"]
-	quest.77F241BEE9902751.quest_desc: ["さらに多くのストレージとアップグレードスロットがあります"]
-	quest.77F241BEE9902751.quest_subtitle: "とても広いスペース！"
-	quest.77F241BEE9902751.title: "&5ネザライトチェスト&r"
 	quest.77FB313845779AED.quest_desc: [
 		"今度は別の&a&lケミカルインフューザー&rを使用して水蒸気と&c三酸化硫黄&rを&a&l注入&rします。今度は&a硫酸&rができました！ \\n\\n&a硫酸&rを&3&lC.D.C.&rにパイプで送り、&7鉱石&fを&a酸&rで&3溶解&rします。これにより&7汚れた鉱石スラリー&r、&7鉱石&rの&cケミカル&r形態が得られます。 \\n\\n3つの&7生鉱石&rは2バケツの&7鉱石スラリー&rを与え、1つの&7鉱石ブロック&rは1バケツの&7鉱石スラリー&rを与えます。 \\n\\n&7汚れた鉱石スラリー&rを持ち歩くことはできません、恥ずかしいです！きれいにする必要があります！&a&lケミカルウォッシャー&rを起動して&9水&r（と洗濯洗剤）を入れます。 \\n\\n5mbの&7汚れたスラリー&rごとに3mbの&7鉱石スラリー&rに変換されます。 \\n\\n&7スラリー&rがすべてきれいになったので、&5&lケミカル結晶化装置&rに入れることができます。これにより&7鉱石クリスタル&rが得られます！はい、&7シャード&fや&7クランプ&rとは異なります。200mbの&7鉱石スラリー&rごとに1つの&7クリスタル&rに等しいです。"
 		"{image:atm:textures/questpics/mek/mek_tier4_2.png width:300 height:50 align:center}"
@@ -8597,7 +8511,6 @@
 	quest.78DA970F97002975.title: "&b液体&rの保管"
 	quest.78DD2A3DFF6D1613.quest_desc: ["2つの&2バイオ燃料&rで&2&lP.R.C.&rを通して1つの&a基質&rを作ることができます。 \\n\\nまあ...&2&lP.R.C.&rには&9水&rと水素も必要ですが、そうすれば&a基質&rと&dケミカルエテン&rも得られます。 \\n\\nHDPEペレットを作るには&a基質&rと&dケミカルエテン&rを&d液体エテン&rに変換する必要があります。&c&lロータリー&b凝縮器&rを使用して&b液体&rにできます！ \\n\\n今度は&d液体エテン&fと&a基質&rの両方を&2&lP.R.C.&rに投げ込んでHDPEペレットを作ります！ \\n\\nそして4つのペレットを一緒にクラフトしてHDPEロッドを作るか、3つを&d濃縮&rしてHDPEシートを作ることができます。"]
 	quest.78DD2A3DFF6D1613.title: "すべてを使用して&2バイオ燃料&rをHDPEに変換"
-	quest.78E51D22C16C4686.quest_desc: ["Storage Controller は他のストレージにワイヤレスで接続することもできます。これは Storage Tool を使用して可能で、Storage Controller を右クリックして結びつけ、ストレージを右クリックしてリンクします。\n\nワイヤレスリンクの範囲は通常と同じ14ブロックです"]
 	quest.78E66F1DE42C747A.quest_desc: ["&9残響の欠片&r を集めるのはかなり面倒で、しかも多くの量が必要です！なので、もっと簡単に集める方法があるといいですよね。\n\n&d&lInfusion&r を使えば、1つの &9残響の欠片&r から4つ作ることができます！\n\nそのためには &a70 Eterna&r、&c50% Quanta&r、そして &550% Arcana&r が必要です。\n\nこれを達成するには、&9Dormant&r ではない 12個の &4Glowing Hellshelves&r と 2個の &9Deepshelves&r を使用できます！"]
 	quest.78E66F1DE42C747A.title: "無限の &9残響の欠片&r？"
 	quest.78ECC28DD4BA9696.quest_desc: [

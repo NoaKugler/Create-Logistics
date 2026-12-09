@@ -813,13 +813,11 @@
 				}
 			]
 			shape: "diamond"
-			tasks: [
-				{
-					id: "0E8994B88ABB9271"
-					item: { count: 1, id: "appflux:charged_redstone_block" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "0E8994B88ABB9271"
+				item: { count: 1, id: "appflux:charged_redstone_block" }
+				type: "item"
+			}]
 			x: -4.5d
 			y: 2.0d
 		}

@@ -1423,9 +1423,7 @@
 			y: 4.0d
 		}
 		{
-			dependencies: [
-				"6F57BE412A7BE84E"
-			]
+			dependencies: ["6F57BE412A7BE84E"]
 			dependency_requirement: "one_completed"
 			id: "5CD0E6F349F2F32D"
 			rewards: [{

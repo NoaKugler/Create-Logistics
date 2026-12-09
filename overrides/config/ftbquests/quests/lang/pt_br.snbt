@@ -195,7 +195,6 @@
 	quest.010607466D565B53.quest_desc: ["Tipo, entre em contato com a Mãe Natureza, cara.\\n\\nCom as &aBotas Enraizadas&r, a natureza é sua melhor amiga! Ao ficar em cima da Grama, você regenerará Corações. Além disso, quando você come comida enquanto está na Grama, agirá como se você tivesse usado Farinha de Osso nela."]
 	quest.010607466D565B53.quest_subtitle: "Pés"
 	quest.010607466D565B53.title: "&aBotas Enraizadas"
-	quest.0108F3EFDFD6DFD0.quest_desc: ["O Link de Armazenamento permite que você conecte múltiplos armazenamentos que não estão ligados a um Controlador de armazenamento ou a quaisquer blocos conectados a ele.\\n\\nEntão é uma maneira de conectar sem fio um \"multibloco\" de armazenamentos sem precisar clicar com o botão direito em cada um deles.\\n\\nO alcance de 14 blocos ainda se aplica."]
 	quest.010A970FC91BD617.quest_subtitle: "Feito na Fundição de Ligas"
 	quest.010A970FC91BD617.title: "&fAbelha de Soularium"
 	quest.01119871B1D5C576.quest_desc: [
@@ -607,9 +606,6 @@
 	quest.068128395837AF4F.title: "&5Misturador Elétrico"
 	quest.068294A7C21DE550.quest_desc: ["&cKits de Trilhos&r são usados para criar com &6trilhos&r para fazer &6trilhos&r especiais.\\n\\nEsses &6trilhos&r serão úteis para tudo relacionado a &5Trens&r, como: parar o &5Trem&r, mover o &5Trem&r e emitir redstone."]
 	quest.068294A7C21DE550.title: "&c&lTrilhos&r!"
-	quest.0682DC1F2417DAEB.quest_desc: ["Functional Storage é um mod de armazenamento que adiciona vários itens úteis para ajudar com o armazenamento e maneiras de armazenar pilhas dos mesmos itens.\\n\\nIsso pode ser útil para itens como Pedregulho, Terra e mais."]
-	quest.0682DC1F2417DAEB.quest_subtitle: "Parente Distante das Gavetas de Armazenamento"
-	quest.0682DC1F2417DAEB.title: "Functional Storage"
 	quest.0691BDE968724213.quest_subtitle: "Feito na Fundição de Ligas"
 	quest.0691BDE968724213.title: "&fAbelha de Liga Vibrante"
 	quest.06A7A3FC8634D2DA.quest_subtitle: "Tier: &c5"
@@ -646,7 +642,6 @@
 	quest.070CAEAD49B8DBA3.quest_desc: ["Por 8 Pilhas de &7Blocos de Ferro Comprimido&r e uma &6&lEstrela ATM&r você pode obter o &5Bloco de Ferro Comprimido &7Criativo&r!\\n\\nEste pode ser definido para qualquer temperatura que você queira, que pode então ser usada em suas Máquinas.\\n\\n8 Pilhas de &7Blocos de Ferro Comprimido&r equivalem a 4.608 &7Barras de Ferro Comprimido&r... boa sorte!"]
 	quest.070CAEAD49B8DBA3.title: "&5&lBlocos de Ferro Comprimido &7Criativos"
 	quest.070F8045CC14B50D.title: "Módulo de Penetração de Projétil Dracônico"
-	quest.072FBEB0F6F1BC48.quest_desc: ["Usado para ligar Gavetas a um Controlador e para ligar Gavetas do End.\\n\\nPara ligar Gavetas ao Controlador, clique com o botão direito no bloco do Controlador para iniciar a configuração. Clicar com o botão direito nas Gavetas as adicionará à rede.\\n\\nSegurar a ferramenta mostrará quais Gavetas estão conectadas ao Controlador."]
 	quest.0741FABE57CA1A7D.quest_desc: ["&9Hippocamtus&r são poderosos guerreiros Cavalo-marinho que guardam &9Acropolis&r. \\n\\nEles usam muita Armadura e seguram uma Lança e um Escudo. \\n\\nEles têm 85 &4Corações&r e 18 Pontos de Armadura. \\n\\nO Escudo deles irá proteger contra Dano e a Lança será usada para te Matar. Eles podem balançar, esfaquear e até fazer um movimento especial em você. Esse movimento vai te prender no lugar onde o &9Hippocamtus&r vai te esfaquear repetidamente. \\n\\nAssim como o &9Cindaria&r, estes vão soltar &9Lacrima&r."]
 	quest.0741FABE57CA1A7D.title: "&9Hippocamtus"
 	quest.074EC1E636CD6605.quest_desc: ["A &cArmadura de Netherita&r é o melhor que o &l&2Vanilla&r pode oferecer. Ela tem os mesmos Pontos de Armadura que a de &bDiamante&r, mas mais Resistência de Armadura.\\n\\nProvavelmente porque você precisa de &bDiamante&r para fazê-la!"]
@@ -1044,8 +1039,6 @@
 	quest.0CC0632E8276C787.quest_desc: ["Coloque a Plataforma de Teleporte no &l&cNether&r para ir para &b&lO Outro&r."]
 	quest.0CC0632E8276C787.title: "&c&lO Nether"
 	quest.0CC48C2AA553A314.quest_desc: ["&3Brocas&r podem ser usadas em uma Britadeira Pneumática."]
-	quest.0CD04A00529FE1C9.quest_desc: ["O Baú de Cobre pode ser feito, mas não é necessário para fazer um Baú de Ferro, pode ser usado se você quiser economizar um pouco de Ferro."]
-	quest.0CD04A00529FE1C9.title: "&6Baú de Cobre"
 	quest.0CD36928116E868E.quest_desc: ["&#F783F3Cloreto de Vinila&r pode ser misturado com &#9683F7Pó Pequeno de Chumbo&r ou &#FEA8FFPó Pequeno de Cromo&r para obter &#F36EF5Policloreto de Vinila&r."]
 	quest.0CD6F30BBEE20E15.quest_subtitle: "Pedra Luminosa + Ósmio"
 	quest.0CD6F30BBEE20E15.title: "&fAbelha de Pedra Luminosa Refinada"
@@ -1178,8 +1171,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_outfit_archevoker.png width:60 height:100 align:center}"
 	]
 	quest.0E594BC58CC7476F.title: "&aTraje de Archevoker"
-	quest.0E5AE195158CF344.quest_subtitle: "Melhoria de Armazenamento x32"
-	quest.0E5AE195158CF344.title: "&dMelhoria de Netherita"
 	quest.0E65BE9460B74000.quest_desc: [
 		"As Estruturas Logísticas precisam se conectar a um &3Módulo de Logística&r para funcionar."
 		""
@@ -1422,7 +1413,6 @@
 	quest.11C5F17C6BB1237B.title: "&5Withered Bracelet&r"
 	quest.11D09E918015355C.quest_desc: ["O Mekanism's &cHeat Generator&r é uma abordagem diferente para a produção de energia básica. Ele tem dois modos de criar energia:\\n\\n&9Passivo:&r Cercar o gerador com blocos de fonte de Lava ou corrente cria energia passiva ao longo do tempo através do calor. Coloque um bloco de fonte de Lava no topo e deixe-o escorrer pelos lados. Certifique-se de ter Canos conectados para energia primeiro!\\n\\n&9Ativo:&r Colocar materiais combustíveis como Carvão ou Madeira no gerador queimará o combustível para criar energia. Isso não é muito eficiente."]
 	quest.11D09E918015355C.title: "&cHeat Generator"
-	quest.11D4EEAC61C7E530.quest_desc: ["A Melhoria de Coletor fará com que a Gaveta aspire itens de um dos lados."]
 	quest.11D57C768032E3F7.quest_subtitle: "Mais Opções de Filtragem"
 	quest.11D57C768032E3F7.title: "&eMelhoria de Ímã Avançado"
 	quest.11E957CDEFA0CAAB.quest_desc: ["Bem-vindo ao &5&lThe Beyond&r!\\n\\nNão há nada aqui!\\n\\nVocê pode querer um Angel Block."]
@@ -1474,7 +1464,6 @@
 	quest.122EDEC12C9A05D2.quest_desc: ["Eu esqueci de mencionar que tudo pode explodir? ...\\n\\nFelizmente, há uma solução fácil! A &3Melhoria de Segurança&r, quando colocada em uma máquina, garante que elas não explodam, coloque-as em todas as máquinas que puderem recebê-las."]
 	quest.122EDEC12C9A05D2.quest_subtitle: "Se ao menos houvesse uma Solução fácil..."
 	quest.122EDEC12C9A05D2.title: "Prevenindo Explosões?"
-	quest.122FBF5110E4CFF2.quest_desc: ["A Pioria de Ferro irá rebaixar o espaço máximo da Gaveta para um pack. Isso pode ser útil para manter itens em estoque, mas não muitos."]
 	quest.123807F4BBE75120.title: "&bParte de Armazenamento de 16384k"
 	quest.123C0417D85B9DB2.quest_desc: ["As &eUnidades de Recarga &7Solar&r vão nos &a&lCapacetes do Meka-Traje&r e carregarão o &a&lMeka-Traje&r! \\n\\nQuanto mais você adicionar, mais FE serão gerados. \\n\\nSim, funciona como um &eGerador Solar&r normal... &eDurante o dia&r e se estiver exposto ao &bCéu&r!"]
 	quest.123C0417D85B9DB2.quest_subtitle: "Capacete"
@@ -1548,7 +1537,6 @@
 		"Para abastecer a &#DBA15ABroca a Vapor&r, segure-a sobre um &6combustível&r no seu inventário e &9Clique com o Botão Direito&r. A &9Água&r pode ser adicionada clicando com o botão direito em uma fonte ou carregando um &9Balde de Água&r."
 	]
 	quest.12FB3990CA1653A4.title: "&fA &#DBA15BBroca a Vapor&r"
-	quest.1310C1E14C259807.quest_desc: ["Quer ter Gavetas personalizadas? Não procure mais, estas podem imitar a textura de um bloco por fora e uma diferente na frente.\\n\\nSiga a dica na descrição para saber como fazer."]
 	quest.131164DA08BB87B3.quest_desc: ["Hipogrifos podem ser domados! \\n\\nBasta usar Pés de Coelho à distância. Jogue alguns Pés de Coelho perto deles e eles irão comer. \\n\\nEles são como a maioria dos mobs que são domados com comida, vai saber quantos eles precisam! Pode ser que um queira só 1 Pé de Coelho enquanto outro precise de uma pilha inteira de Pés de Coelho! \\n\\nQuando eles se deitam, é assim que você sabe que foram domados. Então, você pode Shift + Clique Direito para abrir o inventário deles. Agora podemos dar Selas para montar, Baús para armazenar itens e até Armaduras! \\n\\nAo voar, use a Barra de Espaço para subir, isso leva tempo para acelerar. WASD para mover para frente, trás, esquerda ou direita. E (X) para descer. \\n\\nTambém podemos usar (G) para atacar mobs, assim como com um &eVerme da Morte&r!"]
 	quest.131164DA08BB87B3.title: "Domine os &bCéus&r com o Hipogrifo"
 	quest.13124A7E22999850.quest_subtitle: "Tier: &e1"
@@ -2161,7 +2149,6 @@
 	quest.19B393433FB0C62F.title: "Sapatos de &4Strider&r"
 	quest.19C22C5B247F4D7D.quest_subtitle: "Ébano do Ceilão + Mafumeira"
 	quest.19D02325579F2AA8.quest_desc: ["O Elo de Fonte Vulcânico gera Fonte consumindo itens combustíveis. Troncos de Arcomadeira gerarão Fonte bônus. \\n\\nÀ medida que queima itens, ele converterá pedra próxima em lava. \\n\\nIsso também gera Lírios de Lava."]
-	quest.19DFAEB6D88F3580.quest_desc: ["A Melhoria de Empurrar permite que as Gavetas empurrem itens para qualquer lado."]
 	quest.19E356E67EF17E4A.quest_desc: ["Apenas a melhor Ferramenta da história! Como um canivete suíço, mas melhor! \\n\\nMaior Tier de Mineração, derruba Árvores como manteiga, faz caminhos e, claro, bate muito para ser atingido!"]
 	quest.19E356E67EF17E4A.title: "&6Paxel de &5Liga de &3Allthemodium"
 	quest.19E6757F04098A0C.quest_desc: [
@@ -2199,8 +2186,6 @@
 		"{image:atm:textures/questpics/theurgy/theurgy_reform_2.png width:100 height:100 align:center}"
 	]
 	quest.1A46A97A00A31C03.title: "Passo 2: Target Pedestal"
-	quest.1A4B1CA7EC15348E.quest_desc: ["Usando uma &aFerramenta de Vinculação&r, você pode vincular 2 Gavetas do Ender para sincronizar seus conteúdos.\\n\\nIsso funciona exatamente como um Baú do Ender, mas como uma Gaveta.\\n\\nPara vincular, clique com o botão esquerdo na primeira Gaveta do Ender com a &aFerramenta de Vinculação&r (na parte externa, não na face do item), depois agache/shift + clique com o botão direito na segunda Gaveta do Ender."]
-	quest.1A4B1CA7EC15348E.quest_subtitle: "Drawer Dimensional..."
 	quest.1A4FAE5705B53753.quest_subtitle: "Fabricado com Aparelho de Encantamento"
 	quest.1A4FAE5705B53753.title: "&fAbelha de Essência do Ar"
 	quest.1A53B6544782442E.quest_desc: ["O Controle de Escudo altera o Escudo que você tem e quando ele se regenera."]
@@ -2263,8 +2248,6 @@
 	quest.1B686954D34A0F23.quest_subtitle: "Faz exatamente o que você esperaria"
 	quest.1B686954D34A0F23.title: "Chave de Quartzo"
 	quest.1B700DB77B970E35.quest_subtitle: "Tier: &b4"
-	quest.1B72E95569B07E18.quest_subtitle: "Melhoria de Armazenamento x24"
-	quest.1B72E95569B07E18.title: "Melhoria de &bDiamante"
 	quest.1B79F794EDAA810A.quest_desc: ["A Câmera de Reprodução pode ser usada para fazer duas abelhas se reproduzirem automaticamente. Ela é capaz de reprodução própria, assim como a reprodução de 2 tipos de abelhas para criar um terceiro tipo (Exemplo: Mineração Enfumaçada + Cristalina -> Ferro). Se isso resultar em um conflito (Continuando o exemplo anterior, Mineração de Cinzas + Cristalina -> Alumínio), retire uma das abelhas e depois coloque-a de volta.\\n\\nForneça itens de reprodução em cada slot (geralmente flores, segure SHIFT em uma gaiola de abelha com um determinado tipo de abelha para ver qual item de reprodução ela usa (Abelhas Dracônicas, por exemplo, usam 2 Pó Dracônico)) e algumas gaiolas de abelha.\\n\\nSó...não faça...qualquer coisa para fazer com que a F.Bee.I. venha atrás de você. Eu garantirei que você seja adicionado ao Hall da Vergonha se elas realmente vierem atrás de você."]
 	quest.1B79F794EDAA810A.quest_subtitle: "Fazendo Bebês 2: Beegaloo Elétrico"
 	quest.1B90B94D07BBDD09.quest_desc: [
@@ -2348,7 +2331,6 @@
 	quest.1C87535D3CDCDA5F.title: "&4Amplificando o Laser"
 	quest.1C9D3FC67D58AC02.quest_desc: ["O &#EDD653&nMisturador&r nos permitirá combinar itens e fluidos. Eles podem ser usados para tingir itens ou até mesmo duplicá-los."]
 	quest.1C9D3FC67D58AC02.title: "&fO &#ED9553Misturador de Bronze"
-	quest.1CACE201C6AA0913.quest_desc: ["Esta melhoria anulará itens extras que chegam quando asGavetas estão cheias.\\n\\nIsso pode ser útil para evitar transbordamento ou para impedir que uma configuração fique congestionada devido ao armazenamento estar cheio."]
 	quest.1CAEC4C273EDDB99.quest_desc: ["Está aqui! Está ali! Está em todo lugar e está podre! Você pode encontrá-los na maioria dos Baús. \\n\\nEles podem conter 8 &3Feitiços&r, mas te dão menos Resistência a Feitiços."]
 	quest.1CAEC4C273EDDB99.title: "Livro de Feitiços Podre"
 	quest.1CB063BBEC35712B.quest_desc: [
@@ -2574,7 +2556,6 @@
 	quest.1FDC8725105D822A.title: "&fConjunto de Cozinha"
 	quest.1FE052F643401232.quest_desc: ["Você precisará destes para fazer os Upgrades da Mochila."]
 	quest.1FE052F643401232.quest_subtitle: "A Base para Upgrades"
-	quest.1FE17B1C7C639F88.quest_desc: ["O Controlador de armazenamento permite que você trabalhe com múltiplos armazenamentos como se fossem um grande multibloco de armazenamento.\\n\\nIsso permite uma rede de armazenamento muito grande, que pode ser combinada com mods como Applied Energistics ou Integrated Dynamics, já que o Controlador de armazenamento atua como um ponto de entrada/saída para todos os armazenamentos conectados a ele.\\n\\nConectar qualquer um pode ser feito simplesmente colocando os armazenamentos ao lado do Controlador de armazenamento ou ao lado de outros que já estão conectados ao Controlador de armazenamento (isso funciona até 14 blocos de distância do controlador em todas as direções)."]
 	quest.1FE47F03B5DF492D.quest_desc: ["{image:atm:textures/questpics/allthemodium/all_armor_unoarcane.png width:100 height:175 align:center}"]
 	quest.1FE47F03B5DF492D.title: "&5Armadura Arcanista de Unobtainium"
 	quest.1FE7C52491E7499B.quest_desc: [
@@ -2646,7 +2627,6 @@
 	]
 	quest.208F759905CF7744.quest_subtitle: "Sim, existem drones"
 	quest.2094D1CE4BA66091.quest_desc: ["A luz é uma parte muito importante de qualquer Base. \\n\\nEla impede que Monstros apareçam, ajuda a enxergar e até adiciona mais Cor e vida às suas Construções! \\n\\nOu você pode simplesmente usar Visão Noturna, mas onde está a graça nisso!"]
-	quest.209DC1E9AD4C5A84.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods.\\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita.\\n\\nEsta missão está intencionalmente oculta, se você está vendo isso, você está no modo de edição."]
 	quest.20C3AADEE2D4800D.quest_desc: [
 		"Você também pode mover Fluidos de um Tanque para outro com &cMercúrio&r. \\n\\nConecte o Fluid Extrator de onde você quer que o Fluido seja retirado, como uma Pia. Em seguida, coloque o Fluid Inserter onde você quer que o Fluido vá, como um &dSal Ammoniac&r Accumulator. Conecte ambos com Fios e ele deve estar se movendo!"
 		"{image:atm:textures/questpics/theurgy/theurgy_fluid.png width:200 height:75 align:center}"
@@ -3097,8 +3077,6 @@
 	quest.2738184B6A688D2C.title: "&8Flechas de Stymphalian"
 	quest.2745297337E13E9E.quest_desc: ["O &3Advanced Air Compressor&r funciona da mesma forma que o Air Compressor, só que muito melhor!"]
 	quest.2745297337E13E9E.quest_subtitle: "Não há mais necessidade dos velhos e chatos Compressores de Ar!"
-	quest.2746575C929B6C50.quest_desc: ["As Gavetas (Gavetas) podem ser 1x1, 2x1 ou 2x2. As Gavetas podem conter uma tonelada de pilhas de 1/2/4 itens, dependendo do tipo de Linking Tool."]
-	quest.2746575C929B6C50.quest_subtitle: "Pilhas sobre Pilhas"
 	quest.2747AEE1F7F97848.quest_desc: ["Poções são legais, mas você não odeia que elas tenham limites de tempo? \\n\\nNão, cale a boca sobre o Infusion Pylon! \\n\\nCom esta &7Unidade&r você correrá mais rápido e pulará mais alto! (Mas você ainda não é bom no Basquete). \\n\\nQuanto mais você tiver, mais rápido e mais alto você irá!"]
 	quest.2747AEE1F7F97848.quest_subtitle: "Calças"
 	quest.2747AEE1F7F97848.title: "&eUnidade de Propulsão Locomotiva"
@@ -3422,8 +3400,6 @@
 	quest.2B2BB53FA86A07B7.quest_desc: ["&bOvos de Dragão de Gelo&r são o oposto dos &cDragões de Fogo&r. \\n\\nEm vez de precisar do calor acolhedor do &cFogo&r, eles precisam do frio isolamento do &bGelo&r! \\n\\nJogue um &bOvo de Dragão de Gelo&r em alguma &9Água&r e ele irá &bCongelar &fa &9Água&r. \\n\\nApós 6 minutos ele irá eclodir do &bOvo &fe do &bGelo&r! \\n\\nNão se preocupe, eles conseguem sair de ambos sem ajuda."]
 	quest.2B2BB53FA86A07B7.title: "Desafio do Balde de Gelo!"
 	quest.2B31E6C1707D8195.quest_desc: ["O próximo passo para permitir o acesso à rede sem fio é o &bPonto de Acesso Sem Fio&f. O Ponto de Acesso é usado para abrir a rede para acesso sem fio através de um &eterminal sem fio&f, e tem um alcance definido (finito) dependendo de quantos &bAmplificador de Alcance Sem Fio&f são inseridos no Ponto de Acesso."]
-	quest.2B422B7E0CE3590D.quest_desc: ["O Linking Tool de Compactação pode converter itens colocados dentro em suas formas de pepita ou bloco.\\n\\nPor exemplo: um Lingote de Ferro colocado aqui permitirá que você retire 9 pepitas, ou se mais Ferro for colocado, o converterá em Blocos de Ferro."]
-	quest.2B422B7E0CE3590D.quest_subtitle: "Compacta/Descompacta Automaticamente"
 	quest.2B4801CD3E90BD40.quest_desc: ["&l&3Handcrafted&r é para tudo relacionado à Decoração. \\n\\nHá Camas (que parecem boas o suficiente para dormir, e eu sou um dorminhoco exigente!) e Mesas de Cabeceira para os Quartos. \\n\\nHá Cadeiras e Mesas para a Sala de Estar. \\n\\nHá um Forno, Pratos e Tigelas para a Cozinha. \\n\\nCaramba, há até Estátuas apenas para se exibir!"]
 	quest.2B4801CD3E90BD40.title: "&l&3Handcrafted&r"
 	quest.2B4D4E741D855B5A.quest_desc: ["Combinar 2 &bBarra dos Céus&r, 2 &6Lingote de Ouro Corrompido&r e 1 &5Fragmento de Netherita&r juntos em uma grade de fabricação fará &dBarra das Profundezas&r."]
@@ -3980,9 +3956,6 @@
 	quest.340CDF4357E22A43.title: "&e&lIron's Spells and Spellbooks"
 	quest.340F93695FFF8D76.quest_desc: ["Com isso, o &b&lLançador Químico&r será mais um Atirador Químico. \\n\\nO alcance será aumentado, mas a largura do spray será diminuída. Então é mais preciso!"]
 	quest.341486C9F277FEB7.title: "Reator (Vibrante)"
-	quest.3416DB9F58D8AA2C.quest_desc: ["&3Neptunium&r é uma recompensa da Recompensa de Netuno, que é obtida através da Pesca! \\nTambém concede bônus por estar debaixo d'água."]
-	quest.3416DB9F58D8AA2C.quest_subtitle: "28"
-	quest.3416DB9F58D8AA2C.title: "&3Armadura de Neptunium"
 	quest.341BB1353A1E45EA.quest_desc: ["Torretas de Arma agirão como um &d&lRevólver&r com um cérebro de Computador! \\n\\nElas precisarão de &cEnergia&r por baixo dela, e um &4Sinal de Redstone&r para ligar. Ou use uma &6Chave de Fenda de Engenheiro&r nela para deixá-la sempre ligada. \\n\\nEla usa a mesma Munição que um &d&lRevólver&r, isso inclui Projéteis Especiais! Você pode &9Inserir&r Balas nela e &6Ejetar&r os Cartuchos, ou apenas deixá-los cair com o Botão de Ejetar Cartucho. \\n\\nAntes de começar a atirar, precisaremos definir seu alvo. Primeiro, ela não atacará a pessoa que a colocou. Também temos uma Barra de Tipo que podemos adicionar qualquer nome de Jogador ou Mob para Adicionar. Isso fará com que ela os poupe! \\n\\nEla é automaticamente definida como Lista Negra, se estiver na Lista Negra, significa que atirará no que está listado. Temos também Animais, que significa Mobs Passivos. Jogadores significa apenas Jogadores. Neutro representa quaisquer Mobs Neutros e Aldeões. Não se preocupe, ela sempre mirará em Mobs Hostis!"]
 	quest.342D1FA0BCBB847A.quest_subtitle: "Tier: &b4"
 	quest.342EEB042DEC2B8C.quest_desc: ["Magma e Gêiseres ambos aparecem no fundo do Abismo. \\n\\nMagma ajudará você a descer e a manter sua respiração. \\n\\nGêiseres apenas parecem legais!"]
@@ -4412,7 +4385,6 @@
 	quest.38D0BBD5F699EF41.quest_desc: ["Permite que a peça da Armadura Quântica carregue a partir da energia do seu sistema ME se vinculada a um Ponto de Acesso Sem Fio. Se colocada em um Peitoral Quântico, também recarrega itens em seu inventário. Isso tem uma interação especial com o AppliedFlux, onde, se você tiver Células FE na rede, ela irá extrair energia dessas."]
 	quest.38F01BAEC74D5D68.quest_desc: ["É o mesmo que o outro Preheater, eu só queria que fosse simétrico :D."]
 	quest.38F4448F9603FE68.quest_subtitle: "Mais 2 passos para a grandeza"
-	quest.38F9E9A830D3EA0C.quest_desc: ["Se você achou que este mod era apenas para armazenar itens, você estaria errado, também existem Fluid Gavetas!\\n\\nElas funcionam da mesma forma que as Gavetas normais, mas em vez disso armazenam fluidos."]
 	quest.3907E68572324333.quest_desc: ["Para obter a &4&lMorgan&r, você precisa da &e&lCaliburn&r. \\n\\nPara obter a &e&lCaliburn&r, você precisa do &3Lago Mahou&r. \\n\\nPara obter o &3Lago Mahou&r, você precisará do Ritual de Consolidação de Poder. \\n\\nQue pode ser feito como qualquer outro ritual, apenas com 2 diamantes em pó e 1 esmeralda em pó. \\n\\nA propósito, não faça isso perto da sua base, o Ritual estará no meio do &3Lago&r!"]
 	quest.3907E68572324333.title: "Ritual de Consolidação de Poder"
 	quest.39100B3867E9C01E.quest_desc: ["Os &cGêiseres Sombrios&r são Blocos que você pode encontrar dentro das &cColunas Nubladas&r. \\n\\nQuando você Anda sobre eles, eles te lançarão para o alto! Tenha cuidado, porém, você ainda sofrerá Dano de Queda. \\n\\nVocê pode pegá-los com Toque Suave."]
@@ -4595,8 +4567,6 @@
 	quest.3B5095CEDD9FB323.quest_subtitle: "Feito com Energizador"
 	quest.3B5095CEDD9FB323.title: "&fAbelha de Aço Energizado"
 	quest.3B542DC05240242C.quest_subtitle: "&f6 &cde Dano de Ataque"
-	quest.3B570B3DB5F6D2CB.quest_subtitle: "Aprimoramento de Armazenamento x16"
-	quest.3B570B3DB5F6D2CB.title: "&eAprimoramento de Ouro&r"
 	quest.3B577572FA7A413E.quest_desc: ["A &3Ira do &eDeserto&r é uma combinação do &3Arco Amaldiçoado&r e da &eTempestade de Areia na Garrafa&r. \\n\\nEste Arco não dispara Flechas como o normal, em vez disso, ele dispara &3Tempestades de Areia &eAmaldiçoadas&r! \\n\\nTrês delas, para ser exato! \\n\\nEle também não precisa de Flechas para atirar, o que também é bom."]
 	quest.3B577572FA7A413E.title: "&3Ira do &eDeserto"
 	quest.3B5DEB942752B3BF.quest_desc: [
@@ -4777,7 +4747,6 @@
 		"{image:atm:textures/questpics/gettingstarted/warden_roar.png width:100 height:100 align:center}"
 	]
 	quest.3D579A1F7EFEDD5C.title: "Mate o &9&lWarden&r"
-	quest.3D5852E6D0ADF651.title: "Armazenamento Dimensional"
 	quest.3D5F87F8E6B89C1B.quest_desc: ["O &7Furnator&r queimará itens como carvão e madeira para produzir FE."]
 	quest.3D63868AC4393EBC.quest_desc: ["Uma abelha que dá Fluido de XP do &2Just Dire Things&r."]
 	quest.3D63868AC4393EBC.quest_subtitle: "Lápis + Esmeralda"
@@ -4854,7 +4823,6 @@
 	quest.3E301F3EEC8C763A.title: "&fIncubadora de &6Abelhas Bebê"
 	quest.3E32450DBB7529AA.quest_desc: ["O &eAgrupador de Itens&r funciona meio como a fila de uma Montanha-Russa. \\n\\nA Montanha-Russa não sairá até que todos os assentos estejam preenchidos! Da mesma forma, o &eAgrupador&r não &6Enviará&r &eItens&r até que o Filtro e a Quantidade definidos tenham sido correspondidos. \\n\\nPerfeito para coisas como o Processamento de Minério do &5&lMekanism&r, que precisa de certas quantidades de &eItens&r &9Inseridos&r, ou então irá afunilar."]
 	quest.3E32450DBB7529AA.title: "&eAgrupador de Itens"
-	quest.3E33730DC2115D26.title: "&eBaú de Ouro"
 	quest.3E3CBDCEAB0FF28F.quest_desc: ["O &9Deep Learner&r é um dos componentes principais do HNN.\\n\\nCom este item, você pode clicar com o botão direito para abrir um HUD e armazenar &6Modelos de Dados&r para coletar dados enquanto mata mobs.\\n\\nCada Learner pode conter 4 Modelos de Dados, e contanto que você tenha o Learner em qualquer lugar do seu inventário, ele coletará dados para os modelos colocados dentro!\\n\\nNota: Você pode ter vários Deep Learners em seu inventário, e ele contará as mortes para todos os Modelos de Dados dentro de todos os Learners."]
 	quest.3E3CBDCEAB0FF28F.quest_subtitle: "O HUD de Aprendizagem"
 	quest.3E3CBDCEAB0FF28F.title: "&aAprendendo Mobs"
@@ -5013,8 +4981,6 @@
 	quest.3FF61A4D7A250AE1.title: "&l&cCélula de Energia &5(Criativa)"
 	quest.3FF97A4B5029C0E7.quest_desc: ["Este precisa de 2 &bDiamantes em Pó&r e 1 &eOuro em Pó&r, o oposto do &c&lCajado Explosivo&r! \\n\\nUse-os em um &7Tecido Mágico&r para obter nosso &7Pergaminho&r, então podemos usar o &7Pergaminho&r para obter nosso &b&lArco&r!"]
 	quest.3FF97A4B5029C0E7.title: "&7Pergaminho de Projéteis de Arma"
-	quest.4007DFA7CC3A5FF2.quest_desc: ["Para evitar que esta &oseção de missões inteira&r seja coberta de aprimoramentos, dê uma olhada nos aprimoramentos da Sophisticated Backpack.\\n\\nVocê precisará fazer o equivalente do Sophisticated Storage, mas eles funcionam da mesma forma."]
-	quest.4007DFA7CC3A5FF2.quest_subtitle: "A Base para Aprimoramentos"
 	quest.40096ED0B04C3EC5.quest_desc: [
 		"O item indispensável para todos os &2Geradores&r. Quando diz que ignora todas as condições, significa a maioria.\\n"
 		"Ignora Níveis de Luz, Blocos necessários para a Geração e Biomas.\\n"
@@ -5646,8 +5612,6 @@
 	quest.484ABFF266C8791E.quest_desc: ["Orbflora são plantas que crescem do fundo do mar. \\n\\nElas podem ser colhidas a qualquer momento, mas se você quiser as Luzes de Orbflora, precisará esperar! \\n\\nQuando crescem até o Nível do Mar, elas florescem. Após a floração, elas crescerão a Luz!"]
 	quest.485AFAE5BBEF2FC7.quest_desc: ["O Rancheiro de Animais tosquia &zOvelhas&r e ordenha &8V&ra&8c&ra&8s&r.\\n\\nO Alimentador de Animais alimenta animais para que possam procriar.\\n\\nO Separador de Bebês Animais teletransporta bebês para trás dele.\\n\\nTodas essas máquinas suportam Adicionais de Alcance."]
 	quest.485AFAE5BBEF2FC7.title: "Animais"
-	quest.485D5664A17E16DF.quest_subtitle: "Melhoria de Armazenamento x8"
-	quest.485D5664A17E16DF.title: "&6Melhoria de Cobre"
 	quest.486060882E507CF1.quest_subtitle: "Surge de um Ninho de Terra"
 	quest.486060882E507CF1.title: "&fAbelha Mineradora de Chocolate"
 	quest.4869C413646CC4CC.quest_desc: [
@@ -5940,7 +5904,6 @@
 		"Certifique-se de verificar o JEI e o &9Grande Livro das Abelhas&r para mais informações!"
 	]
 	quest.4C0302FF4F63B52E.title: "&fProgressão &eAllthemodium"
-	quest.4C0BDD483CCB40C4.title: "&bBaú de Diamante"
 	quest.4C0D00B5305117A1.quest_desc: [
 		"A &3Torreta Sentinela&r pode ser colocada em algum lugar e configurada para atacar mobs ou jogadores quando eles estiverem ao alcance. Ela só precisa de um pouco de Munição de Minigun."
 		""
@@ -6112,8 +6075,6 @@
 	quest.4E2C589C7638390F.title: "&3Arco Amaldiçoado"
 	quest.4E3355FDCB65BB63.quest_desc: ["&aEvocadores&r são conhecidos por serem um Miniboss poderoso e mortal do Minecraft. Então, é claro que &lIron&r adicionou uma versão ainda mais poderosa e mortal! E sim, este &eLivro&r é um drop raro de ambos! \\n\\nEle tem 10 Slots de Feitiço, mas 3 estão ocupados. &aAtaque de Presas&r, &aProteção de Presas&r e &aEnxame de Vex&r vêm com o &eLivro&r e não podem ser movidos. \\n\\nTambém dá um impulso à &a&lEvocação&r!"]
 	quest.4E3355FDCB65BB63.title: "&aLivro de Feitiços da Evocação"
-	quest.4E4C8BCD45766F03.quest_desc: ["Esta Gaveta converterá automaticamente o item colocado dentro dela para sua forma compactada."]
-	quest.4E4C8BCD45766F03.quest_subtitle: "Compacta/Descompacta Automaticamente"
 	quest.4E5238F00CEED8B2.quest_desc: ["Fundir minérios brutos no início é necessário, mas você está perdendo recursos extras!\\n\\nExistem várias maneiras de dobrar sua produção por minério bruto, mas uma das maneiras mais fáceis é criando e usando um &eMartelo de Minério&r.\\n\\nEles quebrarão 1 minério bruto em 2 pós de minério, que podem ser fundidos em Barras, dobrando efetivamente sua produção de Barras!\\n\\nQuer mais por minério bruto? Confira o mod &5Occultism&r!"]
 	quest.4E5238F00CEED8B2.title: "&eDuplicação Básica de Minério"
 	quest.4E69C6ABFE467C25.quest_desc: ["O &#65C2A6Fundidor de Ligas&r vem do &#3187C4Extended Industrialization&r. Ele combina as funções do &#4C4BDEMisturador&r e da &#954BDEFornalha&r em um só, tornando o trabalho menos cansativo."]
@@ -6303,15 +6264,11 @@
 	quest.50674FE3C6BE9990.title: "Floresta Starlight Densa"
 	quest.506F20AF8E857559.quest_desc: ["O Dínamo Cinético é um Gerador que usa momento para criar Energia! \\n\\nPara começar a criar Energia, você precisará de uma Roda d'Água ou Moinho de Vento acoplado ao lado com o buraco gigante! \\n\\nO Dínamo Cinético não tem um armazenamento interno de Energia, mas fornece Energia para Blocos conectados como Conectores ou Acumuladores."]
 	quest.506F20AF8E857559.title: "Energia de coisas em movimento!"
-	quest.508A8366219175FE.quest_desc: ["A Ferramenta de Configuração é usada para travar Gavetas para que elas se lembrem do item que têm dentro.\\n\\nIsso pode ser útil sempre que você configurar um sistema para empurrar e puxar de Gavetas. A Gaveta travada não substituirá o item que foi travado nela!"]
 	quest.50A286C268F38E09.quest_desc: ["Nesta página de Missão, dediquei muito tempo colorindo os textos para tentar ajudar você, o Jogador, a entender a que estou me referindo. Só para perceber que pode ser ainda mais confuso, então aqui está uma Legenda! \\n\\n&5Roxo&r é qualquer Trem ou Locomotiva, tanto Locomotivas Elétricas quanto a Vapor e Vagões acoplados. \\n&6Dourado&r é qualquer Trilho e Ferrovia, inclui Trilhos especiais, mas não Kits de Trilhos. \\n&cVermelho Claro&r representa qualquer Kit de Trilhos. \\n&4Vermelho Escuro&r é para Pés de Cabra. \\n&3Ciano&r é apenas para a Locomotiva a Vapor. \\n&eAmarelo&r é apenas para a Locomotiva Elétrica. \\n&9Azul&r é para a Perfuratriz de Túnel. \\n&7Cinza&r é para Carrinhos de Mina e Vagões especiais."]
 	quest.50A286C268F38E09.title: "Legenda de Cores"
 	quest.50A32AC6EDBC5854.quest_desc: ["Comida por si só pode ser bem chata, mas fica muito melhor quando você tem um acompanhamento com seu prato! Mais especificamente, um (a) &6Anel de Cebola&r!\\n\\nAo usar o &6Anel de Cebola&r, tudo que você comer lhe dará um leve efeito de Pressa."]
 	quest.50A32AC6EDBC5854.quest_subtitle: "Mãos"
 	quest.50A32AC6EDBC5854.title: "&6Anel de Cebola&r"
-	quest.50B127137AA9E660.quest_desc: ["Finalmente o &6Cobre&r tem um uso de verdade!"]
-	quest.50B127137AA9E660.quest_subtitle: "13"
-	quest.50B127137AA9E660.title: "Armadura de &6Cobre"
 	quest.50B62CF314648881.quest_desc: ["O &c&lInfusor Químico Multiblocos&r faz exatamente a mesma coisa, só que em maior escala! Ele vai combinar 2 &cQuímicos&r diferentes em 1 novo! \\n\\nVocê só vai precisar de uma Porta de Entrada de &bEnergia&r e Portas de Entrada e Saída de &cQuímicos&r, mas é bom ter bastante Armazenamento para todos os &cQuímicos&r. \\n\\n"]
 	quest.50B62CF314648881.title: "&c&lMultibloco do Infusor Químico"
 	quest.50C9CB8FB16E453D.quest_desc: [
@@ -6883,8 +6840,6 @@
 	quest.58495CFBF4F20CE9.quest_desc: ["Isto funciona como a bancada da cozinha, exceto que no ar.\\n\\nE você não pode colocar coisas em cima."]
 	quest.58495CFBF4F20CE9.quest_subtitle: "Tanto espaço para atividades!"
 	quest.58495CFBF4F20CE9.title: "Ainda Mais Armazenamento"
-	quest.58514FDE153FD971.quest_subtitle: "Baús de Ferro?"
-	quest.58514FDE153FD971.title: "&fBaú de Ferro"
 	quest.5866438E5D19AB69.quest_desc: [
 		"As &3Sanguessugas de Sculk&r às vezes podem surgir de Vasos Ancestrais quebrados. \\n\\nFunciona como uma pequena surpresa para você quando 2 aparecem! \\n\\nElas têm apenas 2 &4Corações&r e irão te atacar apesar disso. \\n\\nAo morrer, elas droparão &3Pó de Alma&r."
 		"{image:atm:textures/questpics/deepndark/dnd_leech.png width:100 height:100 align:center}"
@@ -7363,9 +7318,6 @@
 		"{image:atm:textures/questpics/iceandfire/iaf_struct_pixie.png width:200 height:100 align:center}"
 	]
 	quest.5E45C9C2D72EDBCC.title: "&dVilarejo de Fadas"
-	quest.5E4BC0F59C90433A.quest_desc: ["O Sophisticated Storage permite que você aprimore seus Baús e Barris com metais para aumentar seu armazenamento! Você também pode adicionar melhorias para aumentar sua funcionalidade.\\n\\nEsses baús são como um Baú ou Barril vanilla, mas eles têm um slot para uma Melhoria de Armazenamento!"]
-	quest.5E4BC0F59C90433A.quest_subtitle: "\"Baú Vanilla\""
-	quest.5E4BC0F59C90433A.title: "Sophisticated Storage"
 	quest.5E4FE420B6D2C97F.quest_desc: ["Compacta itens na mochila para sua receita 3x3."]
 	quest.5E4FE420B6D2C97F.quest_subtitle: "Mais Opções de Filtragem"
 	quest.5E4FE420B6D2C97F.title: "&eMelhoria de Compactação Avançada"
@@ -7611,7 +7563,6 @@
 	]
 	quest.61999669BDE127F9.quest_subtitle: "Você quebra, &m_nós_&r Demônios consertamos!"
 	quest.61999669BDE127F9.title: "Reparo de Giz"
-	quest.61A22707DBC83818.quest_desc: ["O Ponto de Aacesso de armazenamento atua como um Controlador de armazenamento quando vinculado a ele, podendo receber ou enviar itens. Basicamente, um ponto de entrada para as Gavetas."]
 	quest.61A8FAEC4FF18449.quest_desc: ["Eles podem ser usados para carregar itens em seu inventário, ou podem ser usados para aumentar a capacidade total de energia de um canal da &7Rede do End&r."]
 	quest.61AD2207E770CD7F.quest_desc: ["Permite que você colete itens e experiência de mais longe."]
 	quest.61AD2207E770CD7F.quest_subtitle: "Máx: 6"
@@ -8593,8 +8544,6 @@
 	]
 	quest.6F978C4D561F35EC.quest_subtitle: "Querida, Esmaguei as Abelhas"
 	quest.6F978C4D561F35EC.title: "&fEngarrafador"
-	quest.6FBAE89EE782DABA.quest_desc: ["Quando colocado e conectado com a &aFerramenta de Vinculação&r a outras Gavetas, o Controlador atua como um \"Hub\".\\n\\nSe você clicar duas vezes com o botão direito nele, todos os itens em seu inventário que têm um slot na rede de Gavetas serão puxados.\\n\\nAo clicar com o botão direito e shift no controlador com a mão vazia, você pode abrir a aba de melhorias, adicionar melhorias de armazenamento normais a esses slots para aumentar o alcance do Controlador. O alcance máximo é de 40 blocos para todos os lados, ou um cubo de 80x80x80."]
-	quest.6FBAE89EE782DABA.quest_subtitle: "O Cérebro das Gavetas"
 	quest.6FBE5B5D5027B32C.quest_desc: ["Usar este &7Chapéu&r faz seus bichos correrem como o vento! \\n\\nE é bem bonito também."]
 	quest.6FBE5B5D5027B32C.quest_subtitle: "Cabeça"
 	quest.6FBE5B5D5027B32C.title: "&7Chapéu de Cowboy"
@@ -8676,7 +8625,6 @@
 	quest.708129CB530BAC67.quest_subtitle: "Wild Cherry + Cacao"
 	quest.7081E9BF44EFBCB0.title: "Módulo Grande de Capacidade de Escudo Caótico"
 	quest.7084E47579D62B52.quest_subtitle: "Um circuito para fazer mais"
-	quest.70902EF96F060672.quest_desc: ["Esta melhoria fará com que as Gavetas emitam um sinal de Redstone em todos os lados, com a força do sinal indicando o quão cheia/vazia ela está.\\n\\nPara Gavetas com múltiplos slots, a melhoria pode ser configurada para qual slot monitorar.\\n\\n0 - significa vazio.\\n15 - significa cheio."]
 	quest.70A4E2B0491634FA.quest_subtitle: "Pinha + Banana"
 	quest.70A82A5D17D558FB.quest_desc: ["A Espada de Energia só pode ser dropada pelo Starlight Golem. \\n\\nEla funciona como uma Espada normal, mas com o Botão Direito você pode avançar em direção a eles enquanto a balança, como o Genji do Overwatch! "]
 	quest.70AD088336748892.quest_desc: ["Apenas um simples gerador a carvão."]
@@ -9150,7 +9098,6 @@
 	quest.76406EFFF8CBA6B4.quest_desc: ["Diamantes são um dos melhores materiais para usar na fabricação de ferramentas, mas eles também permitem que você visite novas dimensões como a Twilight Forest"]
 	quest.76406EFFF8CBA6B4.title: "Encontramos &bDiamantes&r!"
 	quest.764609E41957DA69.quest_subtitle: "6.561 Blocos de Esmeralda"
-	quest.7649D648A3688D4A.quest_desc: ["O Upgrade Puxador permite que as Gavetas puxem itens de qualquer lado."]
 	quest.76516C997B63905A.quest_subtitle: "Tier: &b4"
 	quest.76558D23A70AFF78.title: "Orbe de Melhoria de &bGelo&r"
 	quest.7655E1C6C5E5469F.quest_subtitle: "Alcance: &a18&r Blocos"
@@ -9258,9 +9205,6 @@
 	quest.77C9EE701F72586D.title: "&eArmazenamento Portátil"
 	quest.77D3546953550E39.quest_subtitle: "Pinheiro de Bull + Picea"
 	quest.77F2271C45DB49BA.quest_desc: ["Este Módulo, quando colocado no Peitoral do &aMeka-Traje&r, lhe dará Voo Criativo. \\nVocê só precisa de alguns dos Itens mais caros do jogo para criá-lo!"]
-	quest.77F241BEE9902751.quest_desc: ["O maior dos baús do Sophisticated Storage"]
-	quest.77F241BEE9902751.quest_subtitle: "Tanto espaço para atividades!"
-	quest.77F241BEE9902751.title: "&dBaú de Netherite"
 	quest.77FB313845779AED.quest_desc: [
 		"Agora use outro &a&lInfusor Químico&r para &a&lInfundir&r nosso Vapor d'Água e &cTrióxido de Enxofre&r. Agora temos nosso &aÁcido Sulfúrico&r! \\n\\nCanalize o &aÁcido Sulfúrico&r para um &3&lC.D.Q.&r para &3Derreter&r nossos &7Minérios &fcom &aÁcido&r. Isso nos dará &7Lama de Minério Suja&r, uma forma &cQuímica&r de &7Minérios&r. \\n\\n3 &7Minérios Brutos&r darão 2 Baldes de &7Lama de Minério&r e 1 &7Bloco de Minério&r dará 1 Balde de &7Lama de Minério&r. \\n\\nNão podemos andar por aí com &7Lama de Minério Suja&r, é vergonhoso! Precisaremos limpá-la! Inicie uma &a&lLavadora Química&r e coloque um pouco de &9Água&r (e detergente) nela. \\n\\nCada 5mb de &7Lama Suja&r será transformada em 3mb de &7Lama de Minério&r. \\n\\nAgora que nossa &7Lama&r está toda limpa, podemos colocá-la em um &5&lCristalizador Químico&r. Isso nos dará &7Cristais de Minério&r! Sim, diferentes de &7Fragmentos &fe &7Pedaços&r. Cada 200mb de &7Lama de Minério&r equivale a 1 &7Cristal&r."
 		"{image:atm:textures/questpics/mek/mek_tier4_2.png width:300 height:50 align:center}"
@@ -9323,7 +9267,6 @@
 	quest.78DA970F97002975.title: "Armazenando &bFluidos"
 	quest.78DD2A3DFF6D1613.quest_desc: ["Com 2 &2Biocombustíveis&r, podemos fazer 1 &aSubstrato&r através da &2&lC.R.P.&r. \\n\\nBem... também precisaremos de &9Água&r e Hidrogênio na &2&lC.R.P.&r, mas então obteremos nosso &aSubstrato&r e também &dEthene Químico&r. \\n\\nPara fazer Pastilha de PEAD, precisaremos do nosso &aSubstrato&r, bem como transformar nosso &dEthene Químico&r em &dEthene Líquido&r. Podemos usar um &c&lCondensentrador &bRotativo&r para transformá-lo em &bLíquido&r! \\n\\nAgora jogue nosso &dEthene Líquido &fe nossos &aSubstratos&r na &2&lC.R.P.&r para fazer Pastilha de PEAD! \\n\\nPodemos então Criar 4 Pastilhas juntos para fazer uma Vara de PEAD ou &dEnriquecer&r 3 deles para fazer uma Folha de PEAD."]
 	quest.78DD2A3DFF6D1613.title: "Usando tudo para transformar &2Biocombustível&r em PEAD"
-	quest.78E51D22C16C4686.quest_desc: ["O Controlador de armazenamento também pode se conectar a outros armazenamentos sem fio, isso é possível usando a Ferramenta de Armazenamento, basta clicar com o botão direito no Controlador de armazenamento para vinculá-lo e clicar com o botão direito nos armazenamentos para conectá-los.\\n\\nO alcance para vinculação sem fio é o mesmo que o regular, 14 blocos de espaço."]
 	quest.78E66F1DE42C747A.quest_desc: ["Os &9Fragmentos de Eco&r podem ser bem chatos de farmar, e ainda por cima precisaremos de muitos deles! Então, por que não ter uma maneira mais fácil de Farmá-los. \\n\\nCom a &d&lInfusão&r, podemos transformar 1 &9Fragmento de Eco&r em 4! \\n\\nPrecisaremos de &a70 Eterna&r, &c50% Quanta&r e &550% Arcana&r. \\n\\nPara conseguir isso, podemos usar 12 &4Estante de Livros Infernais Luminosos&r e 2 &9Estante de Livros Profunda&r, que não estejam &9Adormecida&r!"]
 	quest.78E66F1DE42C747A.title: "&fInfinitos &9Fragmentos de Eco&f?"
 	quest.78E94C386B1E7359.quest_desc: ["Geralmente você não consegue obter Ovos de Geração, mas o mesmo acontece com Geradores e aqui estamos nós! Existem algumas maneiras de obter Ovos de Geração, mas assim que conseguir, clique com o botão direito em um Gerador para mudar os mobs que ele gera."]

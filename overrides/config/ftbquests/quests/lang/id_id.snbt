@@ -191,7 +191,6 @@
 	quest.010607466D565B53.quest_desc: ["Ayo menyatu dengan alam, kawan. \\n\\nDengan &aRooted Boots&r, alam adalah sahabat terbaikmu! Saat berdiri di atas rumput (Grass), kamu akan meregenerasi HP. Selain itu, saat kamu makan sambil berdiri di atas rumput, efeknya akan seperti memberikan Bonemeal ke rumput tersebut."]
 	quest.010607466D565B53.quest_subtitle: "Kaki"
 	quest.010607466D565B53.title: "&aRooted Boots"
-	quest.0108F3EFDFD6DFD0.quest_desc: ["Storage Link memungkinkanmu menghubungkan beberapa penyimpanan yang tidak menempel pada Storage Controller atau blok apa pun yang terhubung dengannya.\\n\\nJadi ini adalah cara untuk menghubungkan \"multiblock\" penyimpanan secara nirkabel tanpa perlu mengklik kanan satu per satu.\\n\\nBatas jarak 14 blok masih berlaku."]
 	quest.010A970FC91BD617.quest_subtitle: "Dibuat di Alloy Smelter"
 	quest.010A970FC91BD617.title: "Soularium Bee"
 	quest.01119871B1D5C576.quest_desc: [
@@ -582,9 +581,6 @@
 	quest.068128395837AF4F.quest_subtitle: "Sama seperti versi uap"
 	quest.068294A7C21DE550.quest_desc: ["&cTrack Kit&r digunakan bersama &6rel&r untuk membuat &6rel khusus&r. \\n\\nRel-rel ini akan membantu segala hal terkait &5Kereta&r seperti: menghentikan &5Kereta&r, menggerakkan &5Kereta&r, dan memancarkan sinyal redstone."]
 	quest.068294A7C21DE550.title: "&c&lJalur Rel (Tracks)&r!"
-	quest.0682DC1F2417DAEB.quest_desc: ["Functional Storage adalah mod penyimpanan yang menambahkan berbagai item berguna untuk membantu menyimpan tumpukan (stack) item yang sama.\\n\\nIni sangat berguna untuk item seperti Cobblestone, Tanah, dan lainnya."]
-	quest.0682DC1F2417DAEB.quest_subtitle: "Saudara Jauh Storage Drawers"
-	quest.0682DC1F2417DAEB.title: "Functional Storage"
 	quest.0691BDE968724213.quest_subtitle: "Dibuat di Alloy Smelter"
 	quest.0691BDE968724213.title: "Vibrant Alloy Bee"
 	quest.06A7A3FC8634D2DA.quest_subtitle: "Tingkat: &c5"
@@ -616,7 +612,6 @@
 	quest.070CAEAD49B8DBA3.quest_desc: ["Tukarkan 8 stack &7Compressed Iron Block&r dan satu &6&lATM Star&r untuk dapetin &5Creative &7Compressed Iron Block&r! \\n\\nBlok ini bisa diatur ke suhu berapapun yang kamu mau, yang kemudian bisa dipakai di mesin-mesinmu. \\n\\n8 stack &7Compressed Iron Block&r itu setara dengan 4.608 &7Compressed Iron Ingot&r... semangat ya!"]
 	quest.070CAEAD49B8DBA3.title: "&5&lCreative &7Compressed Iron Blocks"
 	quest.070F8045CC14B50D.title: "Draconic Projectile Penetration Module"
-	quest.072FBEB0F6F1BC48.quest_desc: ["Digunakan untuk menghubungkan Drawer ke Controller dan untuk menghubungkan antar Ender Drawer.\\n\\nUntuk menghubungkan Drawer ke Controller, klik kanan blok Controller untuk memulai konfigurasi. Klik kanan pada Drawer akan menambahkannya ke jaringan.\\n\\nMemegang alat ini akan menunjukkan Drawer mana saja yang sudah terhubung ke Controller."]
 	quest.0741FABE57CA1A7D.quest_desc: ["&9Hippocamtus&r adalah prajurit kuda laut perkasa yang menjaga &9Acropolis&r. \\n\\nMereka mengenakan banyak armor dan memegang Tombak serta Perisai. \\n\\nMereka punya 85 &4HP (Darah)&r dan 18 Poin Armor. \\n\\nPerisai mereka akan menahan serangan dan tombak mereka digunakan untuk menghabisimu. Mereka bisa mengayun, menusuk, bahkan melakukan jurus spesial yang akan mengunci posisimu sementara mereka menusukmu berkali-kali. \\n\\nSama seperti &9Cindaria&r, mereka akan menjatuhkan &9Lacrima&r."]
 	quest.0741FABE57CA1A7D.title: "&9Hippocamtus"
 	quest.074EC1E636CD6605.quest_desc: ["&cNetherite Armor&r adalah set terbaik yang bisa kamu dapatkan di &l&2Vanilla&r. Poin Armor-nya sama dengan &bDiamond&r, tapi memiliki Armor Toughness yang lebih tinggi. \\n\\nMungkin karena kamu butuh &bDiamond&r untuk membuatnya!"]
@@ -999,8 +994,6 @@
 	quest.0CC0632E8276C787.quest_desc: ["Letakkan Teleport Pad di &l&cThe Nether&r untuk pergi ke &b&lThe Other&r."]
 	quest.0CC0632E8276C787.title: "&c&lThe Nether"
 	quest.0CC48C2AA553A314.quest_desc: ["&3Drill Bit&r (Mata Bor) dapat digunakan pada Pneumatic Jackhammer."]
-	quest.0CD04A00529FE1C9.quest_desc: ["Copper Chest bisa dibuat tetapi tidak wajib untuk membuat Iron Chest. Bisa digunakan jika kamu ingin menghemat Besi (Iron)."]
-	quest.0CD04A00529FE1C9.title: "&6Copper Chest"
 	quest.0CD36928116E868E.quest_desc: ["&#F783F3Vinyl Chloride&r dapat dicampur dengan &#9683F7Lead Tiny Dust&r atau &#FEA8FFChromium Tiny Dust&r untuk mendapatkan &#F36EF5PolyVinyl Chloride (PVC)&r."]
 	quest.0CD6F30BBEE20E15.quest_subtitle: "Glowstone + Osmium"
 	quest.0CD6F30BBEE20E15.title: "Refined Glowstone Bee"
@@ -1123,8 +1116,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_outfit_archevoker.png width:60 height:100 align:center}"
 	]
 	quest.0E594BC58CC7476F.title: "&aArchevoker Outfit"
-	quest.0E5AE195158CF344.quest_subtitle: "Upgrade Penyimpanan x32"
-	quest.0E5AE195158CF344.title: "&dNetherite Upgrade"
 	quest.0E65BE9460B74000.quest_desc: [
 		"Logistic Frame harus terhubung ke sebuah &3Logistics Module&r agar bisa berfungsi."
 		""
@@ -1348,7 +1339,6 @@
 	quest.11C5F17C6BB1237B.title: "&5Withered Bracelet&r"
 	quest.11D09E918015355C.quest_desc: ["&cHeat Generator&r dari Mekanism adalah pendekatan berbeda untuk produksi daya dasar. Alat ini memiliki dua mode produksi daya:\\n\\n&9Pasif:&r Mengelilingi generator dengan sumber Lava atau aliran lava akan menghasilkan daya pasif seiring waktu melalui panas. Letakkan satu blok sumber Lava di atas dan biarkan mengalir ke samping. Pastikan kabel energi sudah terhubung terlebih dahulu!\\n\\n&9Aktif:&r Memasukkan bahan bakar seperti Batu Bara atau Kayu ke dalam generator akan membakar bahan bakar tersebut untuk menghasilkan daya. Cara ini tidak terlalu efisien."]
 	quest.11D09E918015355C.title: "&cHeat Generator"
-	quest.11D4EEAC61C7E530.quest_desc: ["Collector Upgrade akan membuat Drawer menyedot item dari salah satu sisinya."]
 	quest.11D57C768032E3F7.quest_subtitle: "Lebih Banyak Opsi Filter"
 	quest.11D57C768032E3F7.title: "&eAdvanced Magnet Upgrade"
 	quest.11E957CDEFA0CAAB.quest_desc: ["Selamat datang di &5&lThe Beyond&r! \\n\\nTidak ada apa-apa di sini! \\n\\nKamu mungkin akan membutuhkan Angel Block."]
@@ -1400,7 +1390,6 @@
 	quest.122EDEC12C9A05D2.quest_desc: ["Apa aku lupa bilang kalau semuanya bisa meledak? ...\\n\\nUntungnya ada solusi mudah! &3Security Upgrade&r saat dipasang di mesin akan memastikan mereka tidak meledak; masukkan ini ke mesin apa pun yang mendukungnya."]
 	quest.122EDEC12C9A05D2.quest_subtitle: "Seandainya ada solusi yang mudah..."
 	quest.122EDEC12C9A05D2.title: "Mencegah Ledakan?"
-	quest.122FBF5110E4CFF2.quest_desc: ["Iron Downgrade akan menurunkan kapasitas maksimal Drawer menjadi hanya satu stack. Ini berguna untuk menjaga stok item agar tidak terlalu banyak."]
 	quest.123807F4BBE75120.title: "&bKomponen Penyimpanan 16384k"
 	quest.123C0417D85B9DB2.quest_desc: ["&eSolar Recharging &7Unit&r masuk ke &a&lMekaSuit Helmet&r dan bakal nge-charge &a&lMekaSuit&r! \\n\\nMakin banyak yang ditambah, makin banyak FE yang dihasilin. \\n\\nIya, kerjanya persis kayak &eSolar Generator&r biasa... &eSiang hari&r dan kena langsung sama &bLangit&r!"]
 	quest.123C0417D85B9DB2.quest_subtitle: "Helmet"
@@ -1470,7 +1459,6 @@
 		""
 		"Untuk mengisi daya &#DBA15ASteam Drill&r, kamu bisa menahan bor di atas &6bahan bakar&r di inventarismu lalu &7Klik Kanan&r. &9Air&r bisa diisi dengan cara &7Klik Kanan&r pada sumber air di dunia atau dengan membawa ember air."
 	]
-	quest.1310C1E14C259807.quest_desc: ["Ingin Drawer dengan tampilan kustom? Rak ini bisa meniru tekstur blok lain di bagian luar dan tekstur berbeda di bagian depan.\\n\\nIkuti instruksi pada tooltip untuk cara melakukannya."]
 	quest.131164DA08BB87B3.quest_desc: ["Hippogryth bisa di-Tame! \\n\\nTinggal dari jarak jauh pake Kaki Kelinci. Lempar beberapa Kaki Kelinci deket mereka dan mereka bakal Makan. \\n\\nMereka kayak kebanyakan Mob yang di-Tame pake Makanan, entah mereka cuma butuh 1 Kaki Kelinci atau mungkin butuh satu Stack penuh Kaki Kelinci! \\n\\nPas mereka rebahan, itu tandanya mereka udah Jinak. Terus, kamu bisa Shift Klik Kanan buat buka Inventory-nya. Sekarang kita bisa kasih Sadel buat Naik dia, Chest buat Nyimpen Barang, dan bahkan Armor! \\n\\nPas Terbang kamu bisa pake Space Bar buat Terbang ke atas, ini butuh waktu buat akselerasi. WASD buat gerak maju, mundur, kiri, atau kanan. Dan (X) buat turun. \\n\\nKita bahkan bisa pake (G) buat Nyerang Mob kayak sama &eCacing Maut&r!"]
 	quest.131164DA08BB87B3.title: "Kuasai &bLangit&r dengan Hippogryth"
 	quest.13124A7E22999850.quest_subtitle: "Tingkat: &e1"
@@ -2050,7 +2038,6 @@
 	quest.19B393433FB0C62F.title: "&4Strider Shoes&r"
 	quest.19C22C5B247F4D7D.quest_subtitle: "Ceylon Ebony + Kapok"
 	quest.19D02325579F2AA8.quest_desc: ["Volcanic Sourcelink menghasilkan Source dengan membakar item yang mudah terbakar. Batang kayu Archwood akan menghasilkan bonus Source. \\n\\nSaat membakar item, alat ini akan mengubah batu di sekitarnya menjadi lava. \\n\\nProses ini juga menghasilkan Lava Lily."]
-	quest.19DFAEB6D88F3580.quest_desc: ["Pusher Upgrade memungkinkan Drawer untuk mendorong item keluar ke sisi mana pun."]
 	quest.19E356E67EF17E4A.quest_desc: ["Peralatan paling hebat dalam sejarah! Seperti pisau lipat (Swiss army knife) tapi jauh lebih baik! \\n\\nTingkat penambangan (Mining Tier) tertinggi, menebang pohon seperti mentega, membuat jalan setapak, dan tentu saja sangat kuat untuk memukul apa pun!"]
 	quest.19E356E67EF17E4A.title: "&6Allthemodium &5Alloy &3Paxel"
 	quest.19E6757F04098A0C.quest_desc: [
@@ -2090,8 +2077,6 @@
 		"{image:atm:textures/questpics/theurgy/theurgy_reform_2.png width:100 height:100 align:center}"
 	]
 	quest.1A46A97A00A31C03.title: "Langkah 2: Target Pedestal"
-	quest.1A4B1CA7EC15348E.quest_desc: ["Menggunakan &aLinking Tool&r, kamu bisa menghubungkan 2 Ender Drawer agar isinya tersinkronisasi.\\n\\nIni bekerja persis seperti Ender Chest, tapi dalam bentuk Drawer.\\n\\nUntuk menghubungkan, klik kiri Ender Drawer pertama dengan &aLinking Tool&r (di bagian luar), lalu shift+klik kanan pada Ender Drawer kedua."]
-	quest.1A4B1CA7EC15348E.quest_subtitle: "Drawer Antar Dimensi..."
 	quest.1A4FAE5705B53753.quest_subtitle: "Dibuat dengan Enchanting Apparatus"
 	quest.1A4FAE5705B53753.title: "Air Essence Bee"
 	quest.1A53B6544782442E.quest_desc: ["Shield Control mengubah Shield yang kamu punya dan kapan regenerasi."]
@@ -2147,8 +2132,6 @@
 	quest.1B686954D34A0F23.quest_subtitle: "Sesuai Fungsinya"
 	quest.1B686954D34A0F23.title: "Quartz Wrench"
 	quest.1B700DB77B970E35.quest_subtitle: "Tingkat: &b4"
-	quest.1B72E95569B07E18.quest_subtitle: "Upgrade Penyimpanan x24"
-	quest.1B72E95569B07E18.title: "&bDiamond Upgrade"
 	quest.1B79F794EDAA810A.quest_desc: ["Breeding Chamber bisa digunakan untuk mengawinkan dua lebah secara otomatis. Alat ini mampu melakukan perkawinan mandiri (self breeding), maupun mengawinkan 2 jenis lebah untuk menghasilkan jenis ketiga (Contoh: Ashy Mining + Crystalline -> Iron).\\n\\nSediakan item makanan di setiap slot (biasanya bunga, tahan SHIFT pada kandang lebah untuk melihat item apa yang ia gunakan) dan beberapa kandang lebah (bee cage).\\n\\nPokoknya... jangan lakukan apa pun yang bisa bikin intel 'lebah' (F.Bee.I) mengejarmu. Aku bakal pastikan namamu masuk Hall of Shame kalau sampai ketahuan!"]
 	quest.1B79F794EDAA810A.quest_subtitle: "Membuat Bayi 2: Electric Beegaloo"
 	quest.1B90B94D07BBDD09.quest_desc: [
@@ -2228,7 +2211,6 @@
 	quest.1C87535D3CDCDA5F.quest_desc: ["&4Laser Amplifier&r punya Internal &aEnergi&r Storage sendiri, tapi mereka gak di-charge kayak kebanyakan &5Mesin&r. \\n\\nCara kerja &4Laser Amplifier&r adalah dengan ngambil Charge dari &4Laser&r lain yang nembak ke mereka! \\n\\nEntah itu &4Laser Amplifier&f lain atau &4Laser&r, begitulah cara mereka dapet &aEnergi&r. \\n\\nMereka terus pake &aEnergi&r itu jadi sinar yang lebih fokus lewat Config yang lo set di GUI-nya. Delay, Minimum, sama Maximum. \\n\\nDelay adalah berapa banyak Tick yang ditunggu setelah mencapai &aEnergi&r Minimum sebelum nembak. Paling sedikit 0 Tick dan paling banyak 9,999! \\n\\nMinimum adalah jumlah &aEnergi&r yang ditahan sebelum nembak &4Laser&r yang lebih kuat! Paling sedikit FE yang ditunggu adalah 800mFE sedangkan paling banyak 2GFE. \\n\\nMaximum kerjanya mirip dengan berapa banyak yang ditahan sebelum nembak &4Laser&r. "]
 	quest.1C87535D3CDCDA5F.title: "&4Laser Amplifying"
 	quest.1C9D3FC67D58AC02.quest_desc: ["&#EDD653&nMixer&r memungkinkan kita untuk menggabungkan item dan cairan. Alat ini bisa digunakan untuk mewarnai item atau bahkan menggandakannya."]
-	quest.1CACE201C6AA0913.quest_desc: ["Upgrade ini akan memusnahkan item berlebih yang masuk saat Drawer sudah penuh.\\n\\nSangat berguna untuk mencegah sistem macet karena penyimpanan penuh."]
 	quest.1CAEC4C273EDDB99.quest_desc: ["Ada di sini! Ada di sana! Ada di mana-mana dan busuk! Kamu bisa menemukan ini di kebanyakan Chest. \\n\\nIni bisa menampung 8 &3Spell&r tapi memberimu Spell Resistance yang lebih sedikit."]
 	quest.1CAEC4C273EDDB99.title: "Rotten Spell Book"
 	quest.1CB063BBEC35712B.quest_desc: [
@@ -2444,7 +2426,6 @@
 	quest.1FDC8725105D822A.title: "Set Dapur"
 	quest.1FE052F643401232.quest_desc: ["Kamu akan membutuhkan item ini untuk membuat berbagai Upgrade Tas."]
 	quest.1FE052F643401232.quest_subtitle: "Bahan Dasar Upgrade"
-	quest.1FE17B1C7C639F88.quest_desc: ["Storage Controller memungkinkanmu mengelola banyak penyimpanan seolah-olah mereka adalah satu kesatuan besar.\\n\\nIni memungkinkan jaringan penyimpanan yang sangat luas, yang bisa digabung dengan mod seperti Applied Energistics atau Integrated Dynamics, karena Storage Controller bertindak sebagai titik masuk/keluar untuk semua penyimpanan yang terhubung.\\n\\nMenghubungkannya cukup dengan menaruh penyimpanan di sebelah Storage Controller atau di sebelah penyimpanan lain yang sudah terhubung (berlaku hingga jarak 14 blok)."]
 	quest.1FE47F03B5DF492D.quest_desc: ["{image:atm:textures/questpics/allthemodium/all_armor_unoarcane.png width:100 height:175 align:center}"]
 	quest.1FE47F03B5DF492D.title: "&5Unobtainium Arcanist Armor"
 	quest.1FE7C52491E7499B.quest_desc: [
@@ -2508,7 +2489,6 @@
 	quest.2086C73688C8BA51.quest_subtitle: "Berikan satu ember Sulfuric Acid ke Lava Bee"
 	quest.2086C73688C8BA51.title: "Sulfuric Acid Bee"
 	quest.2094D1CE4BA66091.quest_desc: ["Cahaya adalah bagian yang sangat penting dari setiap markas. \\n\\nIa menjaga agar monster tidak muncul, membantumu melihat, dan bahkan menambah lebih banyak warna dan kehidupan pada bangunanmu! \\n\\nAtau kamu bisa saja pakai Night Vision, tapi di mana serunya kalau begitu!"]
-	quest.209DC1E9AD4C5A84.quest_desc: ["Quest ini ditulis oleh &6Staf AllTheMods&r, atau &2Kontributor Komunitas&r untuk digunakan dalam Modpack AllTheMods.\\n\\nKarena semua pack &6AllTheMods&r dilisensikan di bawah &eAll Rights Reserved&r, quest ini tidak diperbolehkan untuk digunakan dalam pack publik mana pun yang tidak dirilis oleh &6Tim AllTheMods&r tanpa izin eksplisit.\\n\\nQuest ini sengaja disembunyikan; jika kamu melihat ini, berarti kamu sedang dalam mode pengeditan."]
 	quest.20C3AADEE2D4800D.quest_desc: [
 		"Kamu juga bisa memindahkan Cairan dari satu tangki ke tangki lain dengan &cMercury&r. \\n\\nPasang Fluid Extractor di tempat asal cairan, seperti wastafel (Sink). Kemudian pasang Fluid Inserter di tempat tujuan, seperti &dSal Ammoniac&r Accumulator. Hubungkan keduanya dengan Kabel dan cairan akan mulai mengalir!"
 		"{image:atm:textures/questpics/theurgy/theurgy_fluid.png width:200 height:75 align:center}"
@@ -2921,8 +2901,6 @@
 	quest.2738184B6A688D2C.title: "&8Anak Panah Stymphalian"
 	quest.2745297337E13E9E.quest_desc: ["&3Advanced Air Compressor&r bekerja sama seperti Air Compressor biasa, hanya saja jauh lebih hebat!"]
 	quest.2745297337E13E9E.quest_subtitle: "Nggak butuh Air Compressor lama yang membosankan lagi!"
-	quest.2746575C929B6C50.quest_desc: ["Drawer bisa berukuran 1x1, 2x1, atau 2x2. Drawer dapat menampung sangat banyak stack item tergantung pada tipenya."]
-	quest.2746575C929B6C50.quest_subtitle: "Tumpukan demi Tumpukan"
 	quest.2747AEE1F7F97848.quest_desc: ["Potion bagus tapi lo gak benci mereka punya batas waktu? \\n\\nGak, diem dulu soal Infusion Pylon! \\n\\nPake &7Unit&r ini lo bakal lari lebih cepet dan lompat lebih tinggi! (Tapi lo masih gak jago main Basket). \\n\\nMakin banyak yang lo punya, makin cepet dan tinggi lo!"]
 	quest.2747AEE1F7F97848.quest_subtitle: "Celana"
 	quest.2747AEE1F7F97848.title: "&eLocomotive Boosting &7Unit"
@@ -3238,8 +3216,6 @@
 	quest.2B2BB53FA86A07B7.title: "Ice Bucket Challenge!"
 	quest.2B31E6C1707D8195.quest_desc: ["Langkah selanjutnya untuk memungkinkan akses jaringan nirkabel adalah &bME Wireless Access Point&f. Access Point ini digunakan untuk membuka jaringan agar bisa diakses secara nirkabel melalui &ewireless terminal&f, dan memiliki jangkauan terbatas tergantung pada berapa banyak &bWireless Booster&f yang dimasukkan."]
 	quest.2B31E6C1707D8195.title: "Wireless Access Point"
-	quest.2B422B7E0CE3590D.quest_desc: ["Compacting Drawer dapat mengubah item di dalamnya ke bentuk nugget atau blok secara otomatis.\\n\\nContoh: Memasukkan Iron Ingot akan membuatmu bisa mengambil 9 nugget, atau jika Besi ditambah, akan berubah menjadi Iron Block."]
-	quest.2B422B7E0CE3590D.quest_subtitle: "Otomatis Memadatkan/Menguraikan"
 	quest.2B4801CD3E90BD40.quest_desc: ["&l&3Handcrafted&r adalah untuk segala hal yang berhubungan dengan dekorasi. \\n\\nAda tempat tidur (yang terlihat cukup nyaman untuk ditiduri, dan aku pemilih soal tidur!) dan nakas untuk Kamar Tidur. \\n\\nAda kursi dan meja untuk Ruang Tamu. \\n\\nAda oven, piring, dan mangkuk untuk Dapur. \\n\\nBahkan ada patung hanya untuk pamer!"]
 	quest.2B4801CD3E90BD40.title: "&l&3Handcrafted&r"
 	quest.2B4D4E741D855B5A.quest_desc: ["Menggabungkan 2 &bIngot of the Skies&r, 2 &6Tainted Gold Ingot&r, dan 1 &5Netherite Scrap&r di meja crafting akan menghasilkan &dIngot of the Depths&r."]
@@ -3773,9 +3749,6 @@
 	quest.340CDF4357E22A43.title: "&e&lIron's Spells and Spellbooks"
 	quest.340F93695FFF8D76.quest_desc: ["Dengan ini &b&lPelempar Kimia&r akan lebih seperti Penembak Kimia. \\n\\nJangkauan akan meningkat tetapi lebar semprot akan berkurang. Jadi lebih akurat!"]
 	quest.341486C9F277FEB7.title: "Reaktor (Spirited)"
-	quest.3416DB9F58D8AA2C.quest_desc: ["&3Neptunium&r adalah hadiah dari Neptune's Bounty yang didapat melalui memancing! \\nArmor ini memberikan buff saat berada di dalam air."]
-	quest.3416DB9F58D8AA2C.quest_subtitle: "28"
-	quest.3416DB9F58D8AA2C.title: "&3Neptunium Armor"
 	quest.341BB1353A1E45EA.quest_desc: ["Menara Senjata akan bertindak sebagai &d&lRevolver&r dengan otak Komputer! \\n\\nMereka memerlukan &cEnergi&r dari bawahnya, dan &4Sinyal Redstone&r untuk menyala. Atau gunakan &6Obeng Insinyur&r untuk membuatnya selalu menyala. \\n\\nMenggunakan Ammo yang sama dengan &d&lRevolver&r, termasuk Proyektil Khusus! Bisa &9Memasukkan&r Peluru dan &6Mengeluarkan&r Selongsong, atau menjatuhkannya dengan Tombol Keluarkan Selongsong. \\n\\nSebelum mulai menembak, perlu mengatur targetingnya. Pertama, tidak akan menyerang orang yang menempatkannya. Kita juga memiliki Bilah Jenis yang bisa menambahkan nama Pemain atau Mob untuk Ditambahkan. Ini akan membuatnya mengampuni mereka! \\n\\nSecara otomatis diatur ke Daftar Hitam, jika Daftar Hitam berarti akan Menembak apa yang terdaftar. Kemudian kita memiliki Hewan yang berarti Mob Pasif. Pemain berarti hanya Pemain. Netral berarti Mob Netral dan Penduduk Desa. Jangan khawatir selalu menargetkan Mob Bermusuhan!"]
 	quest.342D1FA0BCBB847A.quest_subtitle: "Tingkat: &b4"
 	quest.342EEB042DEC2B8C.quest_desc: ["Magma dan Geyser sama-sama spawn di dasar The Abyss. \\n\\nMagma bakal bantu kamu turun ke bawah dan bantu jaga nafas kamu. \\n\\nGeyser cuma keliatan keren!"]
@@ -4188,7 +4161,6 @@
 	quest.38CB5044AB3F859B.title: "&aLem Super"
 	quest.38D0BBD5F699EF41.quest_desc: ["Memungkinkan Quantum Armor charge dari energi ME system kalau dilink ke Wireless Access Point. Kalau dipasang di Quantum Chestplate, juga recharge item di inventory. Ada interaksi khusus dengan AppliedFlux, dimana kalau ada FE Cell di network, akan extract energi dari sana."]
 	quest.38F01BAEC74D5D68.quest_desc: ["Sama dengan Preheater lainnya, hanya ingin simetris :D."]
-	quest.38F9E9A830D3EA0C.quest_desc: ["Jika kamu mengira mod ini hanya untuk item padat, kamu salah. Ada juga Fluid Drawer!\\n\\nCara kerjanya sama dengan Drawer biasa, namun digunakan untuk menyimpan cairan."]
 	quest.3907E68572324333.quest_desc: ["Untuk mendapat &4&lMorgan&r butuh &e&lCaliburn&r. \\n\\nUntuk mendapat &e&lCaliburn&r butuh &3Mahou Lake&r. \\n\\nUntuk mendapat &3Mahou Lake&r butuh Power Consolidation Ritual. \\n\\nYang bisa dilakukan seperti ritual lainnya dengan 2 powdered diamond dan 1 powdered emerald. \\n\\nFYI jangan lakukan dekat base, Ritual akan menjadi tengah &3Lake&r!"]
 	quest.3907E68572324333.title: "Power Consolidation Ritual"
 	quest.39100B3867E9C01E.quest_desc: ["&cGloomy Geysers&r adalah Block yang bisa kamu temukan di &cOvercast Columns&r. \\n\\nSaat kamu Berjalan di atasnya mereka akan melemparmu tinggi ke Udara! Hati-hati ya, kamu masih kena Fall Damage. \\n\\nKamu bisa ambil dengan Silk Touch."]
@@ -4358,8 +4330,6 @@
 	quest.3B5095CEDD9FB323.quest_subtitle: "Dibuat dengan Energizer"
 	quest.3B5095CEDD9FB323.title: "Energized Steel Bee"
 	quest.3B542DC05240242C.quest_subtitle: "&f6 &cAttack Damage"
-	quest.3B570B3DB5F6D2CB.quest_subtitle: "Upgrade Penyimpanan x16"
-	quest.3B570B3DB5F6D2CB.title: "&eGold Upgrade&r"
 	quest.3B577572FA7A413E.quest_desc: ["&3Wrath of the &eDesert&r adalah gabungan dari &3Cursed Bow&r dan &eSandstorm in a Bottle&r. \\n\\nBusur ini tidak menembakkan anak panah biasa, melainkan &3Cursed &eSandstorm&r! \\n\\nTepatnya tiga buah badai pasir sekaligus! \\n\\nIa juga tidak butuh anak panah untuk menembak, yang tentu saja sangat praktis."]
 	quest.3B577572FA7A413E.title: "&3Wrath of the &eDesert"
 	quest.3B5DEB942752B3BF.quest_desc: [
@@ -4543,7 +4513,6 @@
 		"{image:atm:textures/questpics/gettingstarted/warden_roar.png width:100 height:100 align:center}"
 	]
 	quest.3D579A1F7EFEDD5C.title: "Kalahkan &9&lWarden&r"
-	quest.3D5852E6D0ADF651.title: "Penyimpanan Antar Dimensi"
 	quest.3D5F87F8E6B89C1B.quest_desc: ["&7Furnator&r akan membakar item seperti batu bara dan kayu untuk menghasilkan FE."]
 	quest.3D63868AC4393EBC.quest_subtitle: "Lapis + Emerald"
 	quest.3D63868AC4393EBC.title: "Experience Bee"
@@ -4612,7 +4581,6 @@
 	quest.3E301F3EEC8C763A.quest_subtitle: "Tempat Penitipan Bayi Lebah"
 	quest.3E32450DBB7529AA.quest_desc: ["&ePembuat Batch Barang&r bekerja seperti antrian untuk Roller Coaster. \\n\\nRoller Coaster tidak akan berangkat sampai semua kursi terisi! Cara yang sama &ePembuat Batch&r tidak akan &6Mengeluarkan &eBarang&r sampai Filter dan Jumlah yang ditetapkan cocok. \\n\\nSempurna untuk hal-hal seperti Pemrosesan Bijih &5&lMekanism&r yang memerlukan jumlah tertentu &eBarang&r &9Dimasukkan&r atau akan macet."]
 	quest.3E32450DBB7529AA.title: "&ePembuat Batch Barang"
-	quest.3E33730DC2115D26.title: "&eGold Chest"
 	quest.3E3CBDCEAB0FF28F.quest_desc: ["&9Deep Learner&r adalah salah satu komponen inti HNN.\\n\\nDengan item ini, bisa klik kanan untuk membuka HUD dan menyimpan &6Data Model&r untuk mengumpulkan data saat membunuh mob.\\n\\nSetiap Learner bisa menampung 4 Data Model, dan selama Learner ada di inventory, akan mengumpulkan data untuk model yang dimasukkan!\\n\\nCatatan: Bisa memiliki beberapa Deep Learner di inventory, dan akan menghitung kill untuk semua Data Model di dalam semua Learner."]
 	quest.3E3CBDCEAB0FF28F.quest_subtitle: "HUD Pembelajaran"
 	quest.3E3CBDCEAB0FF28F.title: "&aMempelajari Mob"
@@ -4759,8 +4727,6 @@
 	quest.3FF61A4D7A250AE1.title: "&l&cEnergy Cell &5(Creative)"
 	quest.3FF97A4B5029C0E7.quest_desc: ["Yang ini butuh 2 &bPowdered Diamond&r dan 1 &ePowdered Gold&r, kebalikan dari &c&lExplosive Staff&r! \\n\\nGunakan ini pada &7Spell Cloth&r untuk mendapat &7Scroll&r, lalu bisa gunakan &7Scroll&r untuk mendapat &b&lBow&r!"]
 	quest.3FF97A4B5029C0E7.title: "&7Scroll of Weapon Projectiles"
-	quest.4007DFA7CC3A5FF2.quest_desc: ["Agar &oseleuruh bagian quest&r ini tidak penuh dengan daftar upgrade, silakan lihat upgrade Sophisticated Backpack.\\n\\nKamu perlu membuat versi Sophisticated Storage-nya, tapi fungsinya hampir sama."]
-	quest.4007DFA7CC3A5FF2.quest_subtitle: "Bahan Dasar Upgrade"
 	quest.40096ED0B04C3EC5.quest_desc: ["Modifikasi wajib untuk semua Spawner. Saat deskripsinya bilang 'mengabaikan semua syarat', itu artinya hampir semua. Mengabaikan tingkat cahaya, blok yang dibutuhkan untuk spawn, hingga biome. Syarat ruang tetap dibutuhkan, seperti Slime yang butuh area 3x3 untuk muncul, begitu juga pemain yang tetap harus berada di dekatnya (kecuali pakai modifikasi lain)."]
 	quest.40096ED0B04C3EC5.title: "Abaikan Semua Syarat"
 	quest.401A3FD6A3511870.quest_subtitle: "Simsalabim"
@@ -5343,8 +5309,6 @@
 	quest.483892F0A0F75B97.title: "&bPipa Cairan"
 	quest.484ABFF266C8791E.quest_desc: ["Orbflora adalah tanaman yang tumbuh dari dasar Laut. \\n\\nBisa dipanen kapan aja tapi kalau kamu mau Orbflora Light kamu harus nunggu! \\n\\nKalau mereka tumbuh sampai Sea Level mereka bakal berbunga. Setelah berbunga mereka bakal numbuh Light-nya!"]
 	quest.485AFAE5BBEF2FC7.title: "Hewan"
-	quest.485D5664A17E16DF.quest_subtitle: "Upgrade Penyimpanan x8"
-	quest.485D5664A17E16DF.title: "&6Copper Upgrade"
 	quest.486060882E507CF1.quest_subtitle: "Muncul dari Dirt Nest"
 	quest.4869C413646CC4CC.quest_desc: [
 		"Transfer power keluar dari generator mungkin ide bagus, tapi bagaimana caranya? "
@@ -5630,7 +5594,6 @@
 		""
 		"Pastikan cek JEI dan buku &9Big Book of Bees&r untuk info lebih lengkap!"
 	]
-	quest.4C0BDD483CCB40C4.title: "&bDiamond Chest"
 	quest.4C0D00B5305117A1.quest_desc: [
 		"&3Sentry Turret&r dapat diletakkan di suatu tempat dan diatur untuk menyerang mob atau pemain saat berada dalam jangkauan. Ia hanya butuh Minigun Ammo."
 		""
@@ -5794,8 +5757,6 @@
 	quest.4E2C589C7638390F.title: "&3Cursed Bow"
 	quest.4E3355FDCB65BB63.quest_desc: ["&aEvoker&r dikenal sebagai Miniboss Minecraft yang kuat dan mematikan. Jadi tentu saja &lIron&r menambahkan versi yang lebih kuat dan mematikan! Dan ya &eBook&r ini adalah drop langka dari keduanya! \\n\\nIni punya 10 Spell Slot tapi 3 terisi. &aFang Strike&r, &aFang Ward&r, dan &aVex Swarm&r semua datang dengan &eBook&r dan tidak bisa dipindahkan. \\n\\nJuga memberikan boost untuk &a&lEvocation&r!"]
 	quest.4E3355FDCB65BB63.title: "&aGrimoire of Evokation"
-	quest.4E4C8BCD45766F03.quest_desc: ["Drawer ini akan otomatis mengubah item di dalamnya ke bentuk yang dipadatkan (contoh: Ingot ke Blok)."]
-	quest.4E4C8BCD45766F03.quest_subtitle: "Otomatis Memadatkan/Menguraikan"
 	quest.4E5238F00CEED8B2.quest_desc: ["Smelt raw ore di awal memang perlu, tapi kehilangan extra resource!\\n\\nAda beberapa cara untuk menggandakan output per raw ore, tapi salah satu cara termudah adalah dengan membuat dan menggunakan &eOre Hammer&r.\\n\\nIni akan memecah 1 raw ore menjadi 2 ore dust, yang bisa di-smelt jadi ingot, efektif menggandakan output ingot!\\n\\nMau lebih banyak per raw ore? Lihat mod &5Occultism&r!"]
 	quest.4E5238F00CEED8B2.title: "&eOre Doubling Dasar"
 	quest.4E69C6ABFE467C25.quest_desc: ["&#65C2A6Alloy Smelter&r berasal dari mod &#3187C4Extended Industrialization&r. Alat ini menggabungkan tugas &#4C4BDEMixer&r dan &#954BDEFurnace&r menjadi satu, sehingga membuat pekerjaan jadi tidak terlalu membosankan."]
@@ -5974,15 +5935,11 @@
 	quest.50674FE3C6BE9990.title: "Dense Starlight Forest"
 	quest.506F20AF8E857559.quest_desc: ["Dinamo Kinetik adalah Generator yang menggunakan momentum untuk membuat Energi! \\n\\nUntuk mulai membuat Energi, diperlukan Kincir Air atau Kincir Angin terpasang di sisi dengan lubang besar yang menganga! \\n\\nDinamo Kinetik tidak memiliki penyimpanan Energi internal, melainkan menyediakan Energi ke Blok yang terhubung seperti Konektor atau Akumulator."]
 	quest.506F20AF8E857559.title: "Energi dari benda bergerak!"
-	quest.508A8366219175FE.quest_desc: ["Configuration Tool digunakan untuk mengunci Drawer agar ia mengingat item yang ada di dalamnya.\\n\\nIni sangat berguna jika kamu memasang sistem otomatisasi. Drawer yang dikunci tidak akan membiarkan item lain masuk menggantikan item yang sudah disetel!"]
 	quest.50A286C268F38E09.quest_desc: ["Di halaman Quest ini, aku meluangkan banyak waktu memberi warna pada teks untuk membantu kamu memahami apa yang sedang dibahas. Tapi mungkin ini malah bikin bingung, jadi ini Legendanya! \\n\\n&5Ungu&r adalah Kereta atau Lokomotif (Elektrik, Uap, dan Cart yang tersambung). \\n&6Emas&r adalah Jalur dan Rel, termasuk rel khusus tapi bukan Track Kit. \\n&cMerah Muda&r adalah Track Kit. \\n&4Merah Tua&r adalah Crowbar. \\n&3Sian&r khusus untuk Steam Locomotive. \\n&eKuning&r khusus untuk Electric Locomotive. \\n&9Biru&r untuk Tunnel Bore. \\n&7Abu-abu&r untuk Minecart dan Cart khusus."]
 	quest.50A286C268F38E09.title: "Legenda Warna"
 	quest.50A32AC6EDBC5854.quest_desc: ["Makan cuma nasi doang mah bosen, bakal lebih enak kalau ada sampingannya! Contohnya (sebuah) &6Onion Ring&r!\\n\\nSaat memakai &6Onion Ring&r, apa pun yang kamu makan akan memberimu sedikit efek Haste."]
 	quest.50A32AC6EDBC5854.quest_subtitle: "Tangan"
 	quest.50A32AC6EDBC5854.title: "&6Onion Ring&r"
-	quest.50B127137AA9E660.quest_desc: ["Akhirnya &6Copper&r (Tembaga) punya kegunaan nyata!"]
-	quest.50B127137AA9E660.quest_subtitle: "13"
-	quest.50B127137AA9E660.title: "&6Copper Armor"
 	quest.50B62CF314648881.quest_desc: ["&c&lChemical Infuser Multiblock&r lakuin hal yang persis sama, cuma lebih banyak! Bakal gabungin 2 &cChemical&r yang beda jadi 1 yang baru! \\n\\nLo cuma butuh &bEnergi&r Input Hatch sama &cChemical&r Input dan Output Hatch, tapi lo pengen banyak Storage buat semua &cChemical&r. \\n\\n"]
 	quest.50B62CF314648881.title: "&c&lChemical Infuser Multiblock"
 	quest.50C9CB8FB16E453D.quest_desc: [
@@ -6514,8 +6471,6 @@
 	quest.58495CFBF4F20CE9.quest_desc: ["Ini kerja sama kayak kitchen counter, tapi di udara.\\n\\nDan kamu gak bisa taruh sesuatu di atasnya."]
 	quest.58495CFBF4F20CE9.quest_subtitle: "Banyak ruang untuk aktivitas!"
 	quest.58495CFBF4F20CE9.title: "Storage Lebih Banyak Lagi"
-	quest.58514FDE153FD971.quest_subtitle: "Iron Chest?"
-	quest.58514FDE153FD971.title: "&fIron Chest"
 	quest.5866438E5D19AB69.quest_desc: [
 		"&3Sculk Leeches&r kadang bisa muncul dari Ancient Vases yang pecah. \\n\\nIni bertindak sebagai kejutan kecil untukmu saat 2 muncul keluar! \\n\\nMereka hanya punya 2 &4Hearts&r dan akan menyerangmu meskipun begitu. \\n\\nSaat mati mereka akan drop &3Soul Dust&r."
 		"{image:atm:textures/questpics/deepndark/dnd_leech.png width:100 height:100 align:center}"
@@ -6984,9 +6939,6 @@
 		"{image:atm:textures/questpics/iceandfire/iaf_struct_pixie.png width:200 height:100 align:center}"
 	]
 	quest.5E45C9C2D72EDBCC.title: "&dDesa Pixie"
-	quest.5E4BC0F59C90433A.quest_desc: ["Sophisticated Storage memungkinkanmu meng-upgrade Peti dan Barrel menggunakan logam untuk meningkatkan kapasitasnya! Kamu juga bisa menambah upgrade untuk fungsi tambahan.\\n\\nPeti ini mirip seperti versi Vanilla, tapi memiliki slot khusus untuk Upgrade Penyimpanan!"]
-	quest.5E4BC0F59C90433A.quest_subtitle: "\"Peti Vanilla Plus\""
-	quest.5E4BC0F59C90433A.title: "Sophisticated Storage"
 	quest.5E4FE420B6D2C97F.quest_desc: ["Memadatkan item di dalam Tas ke resep 3x3 (contoh: Blok Besi)."]
 	quest.5E4FE420B6D2C97F.quest_subtitle: "Lebih Banyak Opsi Filter"
 	quest.5E4FE420B6D2C97F.title: "&eAdvanced Compacting Upgrade"
@@ -7224,7 +7176,6 @@
 	]
 	quest.61999669BDE127F9.quest_subtitle: "Kamu merusaknya, &mpara&r Setan memperbaikinya!"
 	quest.61999669BDE127F9.title: "Perbaikan Kapur"
-	quest.61A22707DBC83818.quest_desc: ["Storage Access Point bertindak sebagai perpanjangan Storage Controller. Bisa digunakan untuk memasukkan atau menarik item. Intinya adalah titik akses untuk jaringan Drawer."]
 	quest.61A8FAEC4FF18449.quest_desc: ["Item ini bisa digunakan untuk mengisi daya item di inventarismu, atau digunakan untuk meningkatkan kapasitas daya total dari saluran &7Ender Network&r."]
 	quest.61AD2207E770CD7F.quest_desc: ["Memungkinkanmu mengambil item dan experience dari jarak yang lebih jauh."]
 	quest.61AD2207E770CD7F.quest_subtitle: "Maks: 6"
@@ -8168,8 +8119,6 @@
 		"{image:atm:textures/questpics/bees/bottler.png width:100 height:150 align:1}"
 	]
 	quest.6F978C4D561F35EC.quest_subtitle: "Sayang, Aku Melumatkan Lebahnya"
-	quest.6FBAE89EE782DABA.quest_desc: ["Saat diletakkan dan dihubungkan dengan &aLinking Tool&r ke Drawer lain, Controller bertindak sebagai \"Pusat\".\\n\\nJika kamu klik kanan dua kali pada blok ini, semua item di inventarismu yang sudah memiliki slot di jaringan Drawer akan ditarik otomatis.\\n\\nDengan shift+klik kanan pada controller menggunakan tangan kosong, kamu bisa membuka tab upgrade. Masukkan upgrade penyimpanan untuk memperluas jangkauan Controller. Jangkauan maksimal adalah 40 blok ke setiap sisi."]
-	quest.6FBAE89EE782DABA.quest_subtitle: "Otak dari Jaringan Drawer"
 	quest.6FBE5B5D5027B32C.quest_desc: ["Pake &7Topi&r ini biar hewan ternakmu lari sekencang angin! \\n\\nKelihatan keren juga kok."]
 	quest.6FBE5B5D5027B32C.quest_subtitle: "Kepala"
 	quest.6FBE5B5D5027B32C.title: "&7Cowboy Hat"
@@ -8232,7 +8181,6 @@
 	quest.7080F026A37F1832.quest_desc: ["Quest ini ditulis oleh &6Staf AllTheMods&r, atau &2Kontributor Komunitas&r untuk digunakan dalam Modpack AllTheMods.\\n\\nKarena semua pack &6AllTheMods&r dilisensikan di bawah &eAll Rights Reserved&r, quest ini tidak diperbolehkan untuk digunakan dalam pack publik mana pun yang tidak dirilis oleh &6Tim AllTheMods&r tanpa izin eksplisit.\\n\\nQuest ini sengaja disembunyikan; jika kamu melihat ini, berarti kamu sedang dalam mode pengeditan."]
 	quest.708129CB530BAC67.quest_subtitle: "Wild Cherry + Cacao"
 	quest.7081E9BF44EFBCB0.title: "Chaotic Large Shield Capacity Module"
-	quest.70902EF96F060672.quest_desc: ["Upgrade ini membuat Drawer mengeluarkan sinyal Redstone ke semua sisi. Kekuatan sinyal menunjukkan seberapa penuh isi Drawer tersebut.\\n\\nUntuk Drawer dengan banyak slot, upgrade ini bisa diatur untuk memantau slot spesifik.\\n\\n0 - artinya kosong.\\n15 - artinya penuh."]
 	quest.70A4E2B0491634FA.quest_subtitle: "Sugar Apple + Banana"
 	quest.70A82A5D17D558FB.quest_desc: ["Energy Sword cuma bisa di-drop dari Starlight Golem. \\n\\nKerjanya kayak Sword biasa tapi dengan Right Click kamu bisa dash ke mereka sambil ngayunin dia, kayak Genji dari Overwatch! "]
 	quest.70AD088336748892.quest_desc: ["Generator batu bara sederhana."]
@@ -8695,7 +8643,6 @@
 	quest.76406EFFF8CBA6B4.quest_desc: ["Diamond adalah salah satu material terbaik untuk crafting tool, tapi juga memungkinkan mengunjungi dimensi baru seperti Twilight Forest!"]
 	quest.76406EFFF8CBA6B4.title: "Dapat &bDiamond&r!"
 	quest.764609E41957DA69.quest_subtitle: "6,561 Emerald Block"
-	quest.7649D648A3688D4A.quest_desc: ["Puller Upgrade memungkinkan Drawer untuk menarik item masuk dari sisi mana pun."]
 	quest.76516C997B63905A.quest_subtitle: "Tingkat: &b4"
 	quest.76558D23A70AFF78.title: "&bIce&r Upgrade Orb"
 	quest.7655E1C6C5E5469F.quest_subtitle: "Jangkauan: &a18&r Blok"
@@ -8797,9 +8744,6 @@
 	quest.77C9EE701F72586D.title: "Portable Cell"
 	quest.77D3546953550E39.quest_subtitle: "Bull Pine + Spruce"
 	quest.77F2271C45DB49BA.quest_desc: ["Module ini, waktu dimasukin ke Chestplate &aMekaSuit&r, bakal kasih kamu Creative Flight. \\nKamu cuma butuh beberapa Item termahal di game buat craft!"]
-	quest.77F241BEE9902751.quest_desc: ["Peti terbesar dari mod Sophisticated Storage."]
-	quest.77F241BEE9902751.quest_subtitle: "Sangat luas untuk segala kebutuhan!"
-	quest.77F241BEE9902751.title: "&dNetherite Chest"
 	quest.77FB313845779AED.quest_desc: [
 		"Sekarang pakai &a&lChemical Infuser&r lain buat &a&lInfuse&r Water Vapor kita sama &cSulfur Trioxide&r. Sekarang kita punya &aSulfuric Acid&r! \\n\\nAlirkan &aSulfuric Acid&r itu ke &3&lC.D.C.&r buat &3Melelehkan&r Ore kita pakai &aAsam&r. Ini bakal kasih kita &7Dirty Ore Slurry&r, bentuk &cChemical&r dari Ore. \\n\\n3 &7Raw Ore&r bakal kasih 2 Bucket &7Ore Slurry&r dan 1 &7Ore Block&r bakal kasih 1 Bucket &7Ore Slurry&r. \\n\\nKita nggak bisa bawa-bawa &7Dirty Ore Slurry&r, malu-maluin! Kita harus bersihin! Nyalain &a&lChemical Washer&r terus masukin &9Air&r (dan sabun cuci) ke dalamnya. \\n\\nTiap 5mb &7Dirty Slurry&r bakal diubah jadi 3mb &7Ore Slurry&r. \\n\\nSekarang pas &7Slurry&r kita sudah bersih, kita bisa masukin ke &5&lChemical Crystallizer&r. Ini bakal kasih kita &7Ore Crystal&r! Iya, beda sama &7Shard &fdan &7Clump&r. Tiap 200mb &7Ore Slurry&r itu setara 1 &7Crystal&r."
 		"{image:atm:textures/questpics/mek/mek_tier4_2.png width:300 height:50 align:center}"
@@ -8866,7 +8810,6 @@
 	quest.78DA970F97002975.title: "Menyimpan &bCairan"
 	quest.78DD2A3DFF6D1613.quest_desc: ["Dengan 2 &2Bio Fuel&r kita bisa bikin 1 &aSubstrate&r lewat &2&lP.R.C.&r. \\n\\nYah... kita juga butuh &9Air&r dan Hydrogen di &2&lP.R.C.&r tapi nanti kita dapat &aSubstrate&r dan juga &dChemical Ethene&r. \\n\\nBiar bisa bikin HDPE Pellet kita butuh &aSubstrate&r tadi dan ngerubah &dChemical Ethene&r tadi jadi &dLiquid Ethene&r. Kita bisa pakai &c&lRotary &bCondensator&r buat bikin dia jadi &bCair&r! \\n\\nTerus masukin &dLiquid Ethene &fdan &aSubstrate&r tadi ke &2&lP.R.C.&r buat bikin HDPE Pellet! \\n\\nKita bisa Craft 4 Pellet bareng-bareng buat bikin HDPE Rod atau &dEnrich&r 3 biji buat bikin HDPE Sheet."]
 	quest.78DD2A3DFF6D1613.title: "Pakai semuanya buat ubah &2Bio Fuel&r jadi HDPE"
-	quest.78E51D22C16C4686.quest_desc: ["Storage Controller juga bisa terhubung ke penyimpanan lain secara nirkabel menggunakan Storage Tool. Cukup klik kanan Storage Controller untuk menyetelnya, lalu klik kanan pada penyimpanan yang ingin dihubungkan.\\n\\nJarak maksimal nirkabel sama seperti biasa, yaitu 14 blok."]
 	quest.78E66F1DE42C747A.quest_desc: ["&9Echo Shard&r mungkin sangat menjengkelkan untuk di-farm, padahal kita butuh banyak! Jadi kenapa tidak mencari cara yang lebih mudah untuk menggandakannya. \\n\\nDengan &d&lInfusion&r, kita bisa mengubah 1 &9Echo Shard&r menjadi 4 buah! \\n\\nKita butuh &a70 Eterna&r, &c50% Quanta&r, dan &550% Arcana&r. \\n\\nUntuk mencapainya, kita bisa menggunakan 12 &4Glowing Hellshelves&r dan 2 &9Deepshelf&r (yang bukan versi &9Dormant&r)!"]
 	quest.78E66F1DE42C747A.title: "Echo Shard Tak Terbatas?"
 	quest.78EC7D19BE24FE06.quest_subtitle: "Sumpah nggak meledak"

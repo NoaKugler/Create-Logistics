@@ -152,7 +152,6 @@
 	quest.010607466D565B53.quest_desc: ["Відчуй єднання з Матір'ю-Природою! \\n\\nЗ &aУкоріненими чоботами&r природа — твій найкращий друг! Стоячи на траві, ти регенеруєш серця. А якщо їси їжу на траві — вона діє, ніби ти використав кісткове борошно."]
 	quest.010607466D565B53.quest_subtitle: "Ноги"
 	quest.010607466D565B53.title: "&aУкорінені чоботи"
-	quest.0108F3EFDFD6DFD0.quest_desc: ["З'єднувач сховищ дозволяє об'єднувати кілька сховищ, які не підключені до контролера сховищ або до блоків, що з ним з'єднані.\\n\\nТобто це спосіб бездротово з'єднати «мультиблок» сховищ без необхідності натискати ПКМ на кожному з них.\\n\\nДіапазон у 14 блоків залишається актуальним."]
 	quest.01119871B1D5C576.quest_desc: [
 		"Just about every &6Village&r can have &6&lPriests&r in them. This includes modded &6Villages&r. \\n\\nUsually they hang in the middle of the &6Village&r like by the Markets. Not every &6Village&r will have one."
 		"{image:atm:textures/questpics/iron_spells/spells_village.png width:200 height:100 align:center}"
@@ -446,9 +445,6 @@
 	quest.067AB3E4C4492F0D.title: "Роутери для видобутку"
 	quest.068294A7C21DE550.quest_desc: ["&cTrack Kits&r are used to craft with &6rails&r to make special &6rails&r. \\n\\nThese &6rails&r will be helpful for everything &5Train&r wise like: stopping the &5Train&r, moving the &5Train&r, and emitting redstone."]
 	quest.068294A7C21DE550.title: "&c&lTracks&r!"
-	quest.0682DC1F2417DAEB.quest_desc: ["Functional Storage — це мод на зберігання, який додає різні корисні предмети для організації сховищ і способи зберігати великі об'єми однакових предметів.\\n\\nЦе особливо зручно для таких речей, як бруківка, земля тощо."]
-	quest.0682DC1F2417DAEB.quest_subtitle: "Далекий родич шухляд"
-	quest.0682DC1F2417DAEB.title: "Functional Storage"
 	quest.06A7A3FC8634D2DA.quest_subtitle: "Рівень: &c5"
 	quest.06AD25DB96F3A1CC.quest_desc: [
 		"Like a Thermometer these hold &cMercury&r! \\n\\nEither &cMercury Crystals&r or &cShards&r it holds &cMercury&r."
@@ -470,7 +466,6 @@
 	quest.07084582F9562740.title: "&cЗабарвлення&r і пігменти"
 	quest.070CAEAD49B8DBA3.quest_desc: ["For 8 Stacks of &7Compressed Iron Blocks&r and an &6&lATM Star&r you can get the &5Creative &7Compressed Iron Block&r! \\n\\nThis can be set to any temperature you want it to be set to, which can then be used in your Machines. \\n\\n8 Stacks of &7Compressed Iron Blocks&r equals 4,608 &7Compressed Iron Ingots&r... good luck!"]
 	quest.070CAEAD49B8DBA3.title: "&5&lCreative &7Compressed Iron Blocks"
-	quest.072FBEB0F6F1BC48.quest_desc: ["Використовується для підключення шухляд до контролера та для з'єднання Шухляд Енду.\\n\\nЩоб підключити шухляди до контролера, клацніть правою кнопкою по контролеру для початку налаштування. Клацання по шухлядах додасть їх у мережу.\\n\\nТримаючи інструмент, ви побачите, які шухляди підключені до контролера."]
 	quest.074EC1E636CD6605.quest_desc: ["&cNetherite Armor&r is the best &l&2Vanilla&r can get. It has same Armor Points as &bDiamond&r but more Armor Toughness. \\n\\nProbably because you need &bDiamond&r to make it!"]
 	quest.074EC1E636CD6605.quest_subtitle: "20"
 	quest.074EC1E636CD6605.title: "&cNetherite Armor"
@@ -783,8 +778,6 @@
 	quest.0CC0632E8276C787.quest_desc: ["Поставте Телепорт-плиту в &l&cНезері&r, щоб потрапити до &bІншого світу&r."]
 	quest.0CC0632E8276C787.title: "&c&lНезер"
 	quest.0CC48C2AA553A314.quest_desc: ["&3Drill Bits&r can be used in a Pneumatic Jackhammer."]
-	quest.0CD04A00529FE1C9.quest_desc: ["Мідну скриню можна створити, але вона не потрібна для створення залізної скрині. Проте це гарний спосіб зекономити залізо."]
-	quest.0CD04A00529FE1C9.title: "&6Мідна скриня"
 	quest.0CE1F6DE5FD6A6D9.title: "&aEvocation&r Upgrade Orb"
 	quest.0CE236731DF15DFF.quest_desc: ["Навіщо чекати? Зазвичай предмети, що випали в Minecraft, мають секунду, щоб впасти на землю, перш ніж їх можна підняти. \\n\\nАле навіщо чекати?\\n\\nЦе покращення дозволяє Vacuum Module підбирати предмети миттєво. \\n\\nДуже добре для зменшення лагів!"]
 	quest.0CF69DBA9573A7B3.quest_desc: [
@@ -867,8 +860,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_outfit_archevoker.png width:60 height:100 align:center}"
 	]
 	quest.0E594BC58CC7476F.title: "&aArchevoker Outfit"
-	quest.0E5AE195158CF344.quest_subtitle: "x32 Покращення сховища"
-	quest.0E5AE195158CF344.title: "&dНезеритове покращення"
 	quest.0E65BE9460B74000.quest_desc: [
 		"The Logistic Frames need to connect to a &3Logistics Module&r to work."
 		""
@@ -1049,7 +1040,6 @@
 	quest.11C5F17C6BB1237B.title: "&5Браслет висушування&r"
 	quest.11D09E918015355C.quest_desc: ["&cТеплогенератор&r Mekanism — це інший підхід до базового виробництва енергії. Він має два режими роботи:\\n\\n&9Пасивний:&r Оточення генератора джерелами або потоками лави створює пасивну енергію з часом через тепло. Поставте один блок лави зверху, щоб вона розтікалася по боках. Спочатку підключіть труби для енергії!\\n\\n&9Активний:&r Поміщення пального, наприклад, вугілля чи дерева, у генератор спалює паливо для отримання енергії. Це не дуже ефективно."]
 	quest.11D09E918015355C.title: "&cТеплогенератор"
-	quest.11D4EEAC61C7E530.quest_desc: ["Покращення-колектор дозволяє шухляді затягувати предмети з одного з боків."]
 	quest.11D57C768032E3F7.quest_subtitle: "Більше варіантів фільтрації"
 	quest.11D57C768032E3F7.title: "&eПросунуте покращення «Магніт»"
 	quest.11E957CDEFA0CAAB.quest_desc: ["Ласкаво просимо до &5&lПотойбіччя&r! \\n\\nТут нічого немає! \\n\\nМожливо, вам знадобиться Блок Ангела."]
@@ -1095,7 +1085,6 @@
 	quest.122EDEC12C9A05D2.quest_desc: ["Did I forget to mention everything can blow up? ...\\n\\nLuckily there's an easy solution! The &3Security Upgrade&r when placed in a machine makes sure they don't explode, put these into any machines they can go into."]
 	quest.122EDEC12C9A05D2.quest_subtitle: "If only there was an easy Solution..."
 	quest.122EDEC12C9A05D2.title: "Preventing Explosions?"
-	quest.122FBF5110E4CFF2.quest_desc: ["Залізне зменшення зменшує максимальний об'єм шухляди до одного стосу. Це корисно для підтримки запасу, але не надто великого."]
 	quest.12449D23295CF9ED.quest_desc: ["Навіть якщо у &2Minecraft&r немає &9медуз&r, ми можемо отримати їхню силу! Завдяки &9Ожереллю Медузи&r! Першою та пасивною здібністю є те, що ви не тонете у воді, а ходите по ній. \\n \\nДруга пасивна здібність — жалити мобів, які наближаються до вас. Її можна покращити для більшої шкоди. \\n \\nОстання здібність дає ефект другій: будь-який моб, якого вразить друга здібність, буде паралізований! Добре, що у &2Minecraft&r немає &9медуз&r..."]
 	quest.12449D23295CF9ED.quest_subtitle: "Знаходиться у Затонулих кораблях та Руїнах океану"
 	quest.12449D23295CF9ED.title: "&9Ожерелля медузи"
@@ -1127,7 +1116,6 @@
 		"Для роботи йому потрібна мотика для обробки рослин і скриня або інший інвентар зверху для зберігання врожаю. Зробіть усе це, і якщо він увімкнений — ферма почне працювати!"
 	]
 	quest.12F3A604329EC604.quest_subtitle: "Increases the Efficiency of Machines"
-	quest.1310C1E14C259807.quest_desc: ["Хочете мати власні шухляди? Ці можуть імітувати текстуру будь-якого блоку зовні, а спереду — іншу.\\n\\nДотримуйтесь підказки, щоб дізнатися як це зробити."]
 	quest.13124A7E22999850.quest_subtitle: "Рівень: &e1"
 	quest.131EC039435B8878.quest_desc: [
 		"In Productive Bees, you don't spend most of your time flying around trying to find certain bees."
@@ -1579,7 +1567,6 @@
 	quest.19B393433FB0C62F.title: "&4Черевики Блукача&r"
 	quest.19C22C5B247F4D7D.quest_subtitle: "Ceylon Ebony + Kapok"
 	quest.19D02325579F2AA8.quest_desc: ["The Volcanic Sourcelink generates Source by consuming burnable items. Archwood logs will generate bonus Source. \\n\\nAs it burns items, it will convert nearby stone into lava. \\n\\nThis also generates Lava Lilys."]
-	quest.19DFAEB6D88F3580.quest_desc: ["Покращення-виштовхувач дозволяє шухлядам виштовхувати предмети в будь-який бік."]
 	quest.19E356E67EF17E4A.quest_desc: ["Найкращий інструмент в історії! Як швейцарський ніж, тільки краще! \\n\\nНайвищий рівень добування, дерева рубає як масло, створює стежки, і, звісно, завдає багато ударів!"]
 	quest.19E356E67EF17E4A.title: "&3Паксель&r з &6Усемодієвого &5Сплаву"
 	quest.19E6757F04098A0C.quest_desc: [
@@ -1607,8 +1594,6 @@
 		"{image:atm:textures/questpics/theurgy/theurgy_reform_2.png width:100 height:100 align:center}"
 	]
 	quest.1A46A97A00A31C03.title: "Step 2: Target Pedestal"
-	quest.1A4B1CA7EC15348E.quest_desc: ["Використовуючи &aінструмент з'єднання&r, ви можете з'єднати 2 Шухляди Енду для синхронізації їхнього вмісту.\\n\\nПрацює так само, як Скриня Енду, але у вигляді шухляди.\\n\\nЩоб з'єднати, клацніть правою кнопкою по першій Шухляді Енду з &aінструментом з'єднання&r, потім лівою по другій."]
-	quest.1A4B1CA7EC15348E.quest_subtitle: "Вимірна шухляда..."
 	quest.1A6A383B4EF26B20.quest_desc: ["The &4&lMining Drill&r doesn't have many choices, we have an &7Iron Drill Head&r or a &8Steel Drill Head&r. \\n\\n&7Iron Drill Heads&r Mine in a 2x2 Area at the Tier of an &7Iron Pickaxe&r. It also does 6 Damage and has less Durability than the... \\n\\n&8Steel Drill Heads&r Mine in a 3x3 Area at the same Tier of a &bDiamond Pickaxe&r. These do 7 Damage and have more Durability!"]
 	quest.1A6A383B4EF26B20.title: "&8Drill Heads"
 	quest.1A739D36D5E3B1AD.quest_subtitle: "Більше варіантів фільтрації"
@@ -1655,8 +1640,6 @@
 	quest.1B686954D34A0F23.quest_subtitle: "Does exactly what you'd expect"
 	quest.1B686954D34A0F23.title: "Quartz Wrench"
 	quest.1B700DB77B970E35.quest_subtitle: "Рівень: &b4"
-	quest.1B72E95569B07E18.quest_subtitle: "x24 Покращення сховища"
-	quest.1B72E95569B07E18.title: "&bДіамантове покращення"
 	quest.1BA11428DF7541AD.quest_desc: ["Оскільки &eПослідовне перемикання передач&r використовує значно крутіші &eпредмети&r, це, безумовно, значно крутіший &6механізм&r! \\n\\nСудячи з того, наскільки заплутаний його інтерфейс, так воно і є... Сподіваюся, я допоможу зробити його менш заплутаним! Але нічого не обіцяю. \\n\\nЯк і звичайне &dперемикання передач&r, йому потрібен &4сигнал редстоуну&r, щоб виконати запрограмоване. Потрібно налаштувати його інтерфейс, щоб створити «скрипт». \\n\\nСпочатку — Інструкції. Це фактичні завдання, які він виконуватиме: обертати &8вал&r, керувати лебідкою, чекати або просто зупинитися. В кінці обов'язково має бути зупинка — це неминуче. \\n\\nДалі — Кут. Кут, на який обертатиметься &8вал&r або лебідка. Від 360 до 1 градуса! \\n\\nОстаннє — Швидкість і напрямок. Вони визначають, наскільки швидко і в який бік рухатиметься вал або лебідка: &e&oза годинниковою&r або &9&oпроти годинникової&r стрілки."]
 	quest.1BA11428DF7541AD.title: "&eПослідовне перемикання передач"
 	quest.1BA3D15FFE7DBE59.quest_desc: ["In &bIndustrial Foregoing&r, one of the main resources is &fLatex.&r Its used to craft Machine Frames, needed to make machines and upgrades.\\n\\nMaking Latex is pretty simple, &aFluid Extractor&r extracts Latex from &6Logs&r (Acacia gives the most).\\n\\n------------------------\\n\\nNow about making Plastic: Plastic results from smelting Dry Rubber - which is made in the &aLatex Processing Unit&r, that transforms Latex into Dry Rubber.\\n\\n&bSo basically Latex -> Dry Rubber -> Plastic."]
@@ -1715,7 +1698,6 @@
 		"{image:atm:textures/questpics/theurgy/theurgy_mercuryflux.png width:100 height:100 align:center}"
 	]
 	quest.1C829609915E0012.title: "Making Power with &cMercury"
-	quest.1CACE201C6AA0913.quest_desc: ["Це покращення буде знищувати зайві предмети, якщо шухляди заповнені.\\n\\nКорисно для запобігання переповнення або блокування системи через повне сховище."]
 	quest.1CAEC4C273EDDB99.quest_desc: ["It's here! It's there! It's everywhere and it's rotten! You can find these in most Chests. \\n\\nThey can hold 8 &3Spells&r but give you less Spell Resistance."]
 	quest.1CAEC4C273EDDB99.title: "Rotten Spell Book"
 	quest.1CBA0D7DA0558EBC.quest_desc: [
@@ -1890,7 +1872,6 @@
 	quest.1FDC8725105D822A.title: "Kitchen Set"
 	quest.1FE052F643401232.quest_desc: ["Вам знадобляться ці предмети для створення покращень ранця."]
 	quest.1FE052F643401232.quest_subtitle: "Основа для покращень"
-	quest.1FE17B1C7C639F88.quest_desc: ["Контролер сховищ дозволяє працювати з кількома сховищами так, ніби це один великий багатоблочний склад.\\n\\nЦе дає змогу створити дуже велику мережу зберігання, яку можна поєднувати з модами на кшталт Applied Energistics чи Integrated Dynamics, адже контролер виступає точкою входу/виходу для всіх підключених сховищ.\\n\\nПідключення здійснюється простим розміщенням сховищ поруч із контролером або з іншими вже підключеними сховищами (працює на відстані до 14 блоків у будь-якому напрямку)."]
 	quest.1FE47F03B5DF492D.quest_desc: ["{image:atm:textures/questpics/allthemodium/all_armor_unoarcane.png width:100 height:175 align:center}"]
 	quest.1FE47F03B5DF492D.title: "&5Унобтанієві арканічні обладунки"
 	quest.1FE7C52491E7499B.quest_desc: [
@@ -1950,7 +1931,6 @@
 	]
 	quest.208F759905CF7744.quest_subtitle: "Так, тут є дрони"
 	quest.2094D1CE4BA66091.quest_desc: ["Light is a very important part of any Base. \\n\\nIt keeps Monsters from Spawning, helps to see, and even adds more Color and life to your Builds! \\n\\nOr you can just use Night Vision but where's the fun in that!"]
-	quest.209DC1E9AD4C5A84.quest_desc: ["Цей квест був створений &6командою AllTheMods&r або &2учасником спільноти&r для використання у збірках AllTheMods.\\n\\nОскільки всі збірки &6AllTheMods&r ліцензовані як &eВсі права захищено&r, цей квест не дозволяється використовувати у жодних публічних збірках, які не випущені командою &6AllTheMods Team&r без явного дозволу.\\n\\nЦей квест навмисно прихований, якщо ви його бачите — ви перебуваєте в режимі редагування."]
 	quest.20B7FCF24B511687.quest_desc: ["You can use this to unpack items, receiving their items back. It doesn't work for everything, but you can do it with your MI machines you don't need any more!"]
 	quest.20C3AADEE2D4800D.quest_desc: [
 		"You can also move Fluids from one Tank to another with &cMercury&r. \\n\\nAttach Fluid Extrator from where you want the Fluid to be taken from, like a Sink. Then put the Fluid Inserter on where you want the Fluid to go, like a &dSal Ammoniac&r Accumulator. Attach both with Wires and it should be moving!"
@@ -2294,8 +2274,6 @@
 	quest.272CF280BAE6870E.title: "&6Усемодієві магічні обладунки"
 	quest.2745297337E13E9E.quest_desc: ["The &3Advanced Air Compressor&r works the same way as the Air Compressor, only way better!"]
 	quest.2745297337E13E9E.quest_subtitle: "No need for boring old Air Compressors now!"
-	quest.2746575C929B6C50.quest_desc: ["Шухляди бувають 1x1, 2x1 або 2x2. Вони можуть зберігати багато стосів 1/2/4 предметів залежно від типу."]
-	quest.2746575C929B6C50.quest_subtitle: "Стос на стосі"
 	quest.27512B0434531195.quest_desc: ["&c&lКамера хімічної ін'єкції&r — ще одна &5Машина&r, що поєднує &eПредмети &fта &cХімікати&r, але тут це 1 &eПредмет&r + 1 &cХімікат&r = 1 новий &eПредмет&r! \\n\\n&bВодяну пару&r можна отримати, подавши &9Воду&r у &c&lРоторний &bКонденсентратор&r, а потім ін'єктувати її у мертві корали для відновлення. \\n\\n&bКисень&r можна отримати з &9&lЕлектролітичного сепаратора&r і ін'єктувати у &6Мідь&r для окислення. \\n\\nІ найважливіше — використовувати &3Хлороводень&r для рудних блоків, щоб отримати уламки руди для обробки!"]
 	quest.27512B0434531195.title: "&c&lКамера хімічної ін'єкції"
 	quest.275D97BF0CE9DCD4.quest_subtitle: "Рівень: &b3"
@@ -2553,8 +2531,6 @@
 		"{image:atm:textures/questpics/theurgy/theurgy_incubator.png width:200 height:200 align:center}"
 	]
 	quest.2B31E6C1707D8195.quest_desc: ["The next thing to make to allow for wireless network access is the &bME Wireless Access Point&f. The Access Point is used to open the network to wireless access via a &ewireless terminal&f, and has a set (finite) range depending on how many &bWireless Boosters&f are inserted into the access point."]
-	quest.2B422B7E0CE3590D.quest_desc: ["Компактуюча шухляда може перетворювати предмети всередині на їхні самородки або блоки.\\n\\nНаприклад: залізний злиток у цій шухляді дозволить вам дістати 9 самородків, а якщо покласти більше заліза — перетворить на залізні блоки."]
-	quest.2B422B7E0CE3590D.quest_subtitle: "Автоматичне стиснення/розпакування"
 	quest.2B4801CD3E90BD40.quest_desc: ["&l&3Handcrafted&r is for everything Decoration wise. \\n\\nThere's Beds (that look good enough to sleep in, and I'm a picky sleeper!) and Nightstands for the Bedrooms. \\n\\nThere's Chairs and Tables for Living Room. \\n\\nThere's an Oven, Plates, and Bowls for the Kitchen. \\n\\nHeck there's even Statues just for showing off!"]
 	quest.2B4801CD3E90BD40.title: "&l&3Handcrafted&r"
 	quest.2B4D4E741D855B5A.quest_desc: ["Об'єднайте 2 &bНебесних Злитки&r, 2 &6Зіпсовані Злитки&r та 1 &5Незеритовий уламок&r у сітці майстрування, щоб отримати &dГлибинні Злитки&r."]
@@ -2988,9 +2964,6 @@
 	quest.340CDF4357E22A43.title: "&e&lIron's Spells and Spellbooks"
 	quest.340F93695FFF8D76.quest_desc: ["With this the &b&lChemical Thrower&r will be more of a Chemical Shooter. \\n\\nThe range will be increased but the spray width will be decreased. So it is more accurate!"]
 	quest.341486C9F277FEB7.title: "Реактор (Надзаряджений)"
-	quest.3416DB9F58D8AA2C.quest_desc: ["&3Neptunium&r is a reward from Neptune's Bounty which is gotten through Fishing! \\nIt also grants buffs to being Underwater."]
-	quest.3416DB9F58D8AA2C.quest_subtitle: "28"
-	quest.3416DB9F58D8AA2C.title: "&3Neptunium Armor"
 	quest.341BB1353A1E45EA.quest_desc: ["Gun Turrets will act as a &d&lRevolver&r with a Computer brain! \\n\\nThey'll need &cEnergy&r from below it, and a &4Redstone Signal&r to turn on. Or use an &6Engineer's Screwdriver&r on it to make it always on. \\n\\nIt uses the same Ammo as a &d&lRevolver&r, that includes Speciality Projectiles! You can &9Input&r Bullets into it and &6Output&r the Casings, or just have them dropped out with the Expel Casing Button. \\n\\nBefore it starts shooting, we'll need to set its targeting. First, it won't attack the person who placed it. We also have a Type Bar we can add any Player or Mob name to Add in. These will make it so it spares them! \\n\\nIt is automatically set to Blacklist, if it is Blacklisted that means it'll Shoot what is listed. We then have Animals which means Passive Mobs. Players means just Players. Neutral stands for any Neutral Mobs and Villagers. Don't worry it was always target Hostile Mobs!"]
 	quest.342D1FA0BCBB847A.quest_subtitle: "Рівень: &b4"
 	quest.342EEB042DEC2B8C.quest_desc: ["Magma and Geysers both spawn on the bottom of The Abyss. \\n\\nMagma will help you get down below and help keep your breath. \\n\\nGeysers just look cool!"]
@@ -3272,7 +3245,6 @@
 	quest.38CB5044AB3F859B.title: "&aСуперклей"
 	quest.38F01BAEC74D5D68.quest_desc: ["It's the same as the other Preheater I just wanted it to be symmetrical :D."]
 	quest.38F4448F9603FE68.quest_subtitle: "Ще 2 кроки до величі"
-	quest.38F9E9A830D3EA0C.quest_desc: ["Якщо ви думали, що цей мод лише для зберігання предметів — ви помиляєтесь, тут є й рідинні шухляди!\\n\\nВони працюють так само, як і звичайні, але зберігають рідини."]
 	quest.3907E68572324333.quest_desc: ["In order to get &4&lMorgan&r you need &e&lCaliburn&r. \\n\\nIn order to get &e&lCaliburn&r you need the &3Mahou Lake&r. \\n\\nIn order to get the &3Mahou Lake&r you'll need the Power Consolidation Ritual. \\n\\nWhich can be done like any other ritual just with 2 powdered diamonds and 1 powdered emerald. \\n\\nFYI don't do it near your base, the Ritual will be the middle of the &3Lake&r!"]
 	quest.3907E68572324333.title: "Power Consolidation Ritual"
 	quest.3917DECAEF56A06A.quest_desc: ["&fРівень 2&r — це рівень кам'яного кайла. Він майже виключно для видобутку залізних блоків."]
@@ -3406,8 +3378,6 @@
 	quest.3B4BF42C55C8BBBF.quest_desc: ["Набридло, коли ламаєш блоки, а вони падають поза досяжністю? \\n\\nТепер це не проблема, адже у нас є &4Магніти&r! Просто клацніть ПКМ, тримаючи &4Магніт&r, щоб увімкнути його. Тепер усі предмети та блоки в радіусі 5 блоків притягнуться до вас. \\n\\nМожна також одягнути &4Магніт&r у Curios, щоб користуватися ним постійно! \\n\\nЯкщо не хочете більше користуватися &4Магнітом&r (особливо біля ферми мобів), просто клацніть ПКМ ще раз, щоб вимкнути. \\n\\nЙого можна покращити для збільшення радіусу дії!"]
 	quest.3B4BF42C55C8BBBF.title: "&l&9Прості &4Магніти"
 	quest.3B542DC05240242C.quest_subtitle: "&f6 &cшкоди"
-	quest.3B570B3DB5F6D2CB.quest_subtitle: "x16 Покращення сховища"
-	quest.3B570B3DB5F6D2CB.title: "&eЗолоте покращення&r"
 	quest.3B577572FA7A413E.quest_desc: ["The &3Wrath of the &eDesert&r is a combination of the &3Cursed Bow&r and &eSandstorm in a Bottle&r. \\n\\nThis Bow doesn't shoot Arrows like normal, instead it will shoot &3Cursed &eSandstorms&r! \\n\\nThree of them to be exact! \\n\\nIt also doesn't need Arrows to shoot, which is also nice."]
 	quest.3B577572FA7A413E.title: "&3Wrath of the &eDesert"
 	quest.3B6F1BD64C0C570F.quest_desc: ["Як і вітрогенерація, це дасть вам багато енергії без витрат ресурсів. Єдиний мінус — працює лише вдень. "]
@@ -3513,7 +3483,6 @@
 	quest.3D41D0092D94636B.title: "The Flames of &9The Otherworld"
 	quest.3D4D88B8BE881351.quest_desc: ["If you want to cast better spells, you'll need a &6Scribe's Table&r to unlock new glyphs for your spellbook. \\n\\nThere are 3 tiers of glyphs to unlock, and each one requires some experience and items. \\n\\nThe Scribe's Table is also used to attach spells to Spell Parchments. To do this, place a Spell Parchment on the table, select the spell in your Spellbook, then sneak right-click the book on the table. \\n\\nTo create a Glyph, right-click on the Scribe's Table with your spellbook. Search for the glyph you want to make, then click Select at the bottom. Right-click the table with the items required, and the glyph will be created. Use the glyph to learn it. \\n\\nNote: The table can pull items from nearby inventories."]
 	quest.3D4D88B8BE881351.quest_subtitle: "Upgrading Spells"
-	quest.3D5852E6D0ADF651.title: "Вимірний склад"
 	quest.3D5F87F8E6B89C1B.quest_desc: ["&7Генерапіч&r спалює предмети, такі як вугілля та дерево, щоб виробляти FE."]
 	quest.3D72E3E53E7306FA.quest_desc: ["&e&lIron's Spells&r &cFire Armor&r!"]
 	quest.3D72E3E53E7306FA.quest_subtitle: "20"
@@ -3581,7 +3550,6 @@
 	quest.3E301F3EEC8C763A.quest_subtitle: "Baby Bee Daycare"
 	quest.3E32450DBB7529AA.quest_desc: ["&eItem Batcher&r works kinda like the line for a Roller Coaster. \\n\\nThe Roller Coaster won't leave until all seats are filled! The same way the &eBatcher&r won't &6Output&r &eItems&r until the set Filter and Amount has been matched. \\n\\nPerfect for stuff like &5&lMekanism&r Ore Processing which needs certain amounts of &eItems&r &9Inputed&r or else it will bottleneck."]
 	quest.3E32450DBB7529AA.title: "&eItem Batcher"
-	quest.3E33730DC2115D26.title: "&eЗолота скриня"
 	quest.3E3CBDCEAB0FF28F.quest_desc: ["&9Глибокий Навчальник&r — один із ключових компонентів HNN.\\n\\nЗ цим предметом ви можете клікнути ПКМ, щоб відкрити HUD і зберігати &6Моделі Даних&r для збору даних під час вбивства мобів.\\n\\nКожен Навчальник може містити 4 Моделі Даних, і поки він є у вашому інвентарі, дані будуть збиратися для всіх моделей усередині!\\n\\nПримітка: Ви можете мати кілька Глибоких Навчальників у своєму інвентарі, і вбивства будуть рахуватися для всіх Моделей Даних у кожному з них."]
 	quest.3E3CBDCEAB0FF28F.quest_subtitle: "Навчальний HUD"
 	quest.3E3CBDCEAB0FF28F.title: "&aВивчення мобів"
@@ -3699,8 +3667,6 @@
 	quest.3FF61A4D7A250AE1.title: "&l&cEnergy Cell &5(Creative)"
 	quest.3FF97A4B5029C0E7.quest_desc: ["This one needs 2 &bPowdered Diamonds&r and 1 &ePowdered Gold&r, opposite of the &c&lExplosive Staff&r! \\n\\nUse these onto a &7Spell Cloth&r to get our &7Scroll&r, then we can use the &7Scroll&r to get our &b&lBow&r!"]
 	quest.3FF97A4B5029C0E7.title: "&7Scroll of Weapon Projectiles"
-	quest.4007DFA7CC3A5FF2.quest_desc: ["Щоб не завалювати цей &oрозділ квестів&r покращеннями, зверніть увагу на покращення Sophisticated Backpack\\n\\nВам потрібно буде зробити аналогічне покращення для Sophisticated Storage, але працюють вони майже однаково."]
-	quest.4007DFA7CC3A5FF2.quest_subtitle: "Основа для покращень"
 	quest.40096ED0B04C3EC5.quest_desc: ["Обов'язковий елемент для всіх спавнерів. Якщо написано, що ігнорує всі умови — це означає майже всі. Ігнорує рівень освітлення, блоки для спавну та біоми. Але простір все одно потрібен: наприклад, слаймам — 3×3, а гравці мають бути поруч."]
 	quest.40096ED0B04C3EC5.title: "Ігнорувати всі умови"
 	quest.401BB95B740385B7.title: "&6Holy&r Upgrade Orb"
@@ -4145,8 +4111,6 @@
 	quest.483892F0A0F75B97.title: "&bРідинна труба"
 	quest.484ABFF266C8791E.quest_desc: ["Orbflora are plants that grow from the Sea floor. \\n\\nThey can be harvested anytime but if you want the Orbflora Lights you'll need to wait! \\n\\nWhen they grow to the Sea Level they will flower. After flowering they will grow the Light!"]
 	quest.485AFAE5BBEF2FC7.title: "Animals"
-	quest.485D5664A17E16DF.quest_subtitle: "x8 Покращення сховища"
-	quest.485D5664A17E16DF.title: "&6Мідне покращення"
 	quest.486060882E507CF1.quest_subtitle: "Spawns from a Dirt Nest"
 	quest.4869C413646CC4CC.quest_desc: [
 		"Передавати енергію з ваших генераторів — гарна ідея, але як це зробити?"
@@ -4371,7 +4335,6 @@
 		"Make sure to check JEI and the &9Big Book of Bees&r for more info!"
 	]
 	quest.4C08862F47696F6F.quest_desc: ["If you've already got Bronze machines then you can use the Steel Upgrade to upgrade them, instead of having to craft a whole new machine! Saves you some extra headache."]
-	quest.4C0BDD483CCB40C4.title: "&bДіамантова скриня"
 	quest.4C0D00B5305117A1.quest_desc: [
 		"The &3Sentry Turret&r can be placed somewhere and set to attack mobs or players when they are in range. It just needs some Minigun Ammo."
 		""
@@ -4528,8 +4491,6 @@
 		"&lSteam Age&l"
 	]
 	quest.4E4C4C962753B6AB.title: "Bronze Machine Casing"
-	quest.4E4C8BCD45766F03.quest_desc: ["Ця шухляда автоматично перетворює предмет всередині на його стиснену форму."]
-	quest.4E4C8BCD45766F03.quest_subtitle: "Автоматичне стиснення/розпакування"
 	quest.4E5238F00CEED8B2.quest_desc: ["На початку гри переплавка руди необхідна, але ви втрачаєте додаткові ресурси!\\n\\nЄ кілька способів подвоїти вихід з кожної руди, але найпростіший — створити та використовувати &eМолот для руди&r.\\n\\nВін розбиває 1 необроблену руду на 2 пилки, які можна переплавити у злитки, фактично подвоюючи вихід!\\n\\nХочете ще більше? Спробуйте мод &5Occultism&r!"]
 	quest.4E5238F00CEED8B2.title: "&eБазове подвоєння руди"
 	quest.4E737C490DCC5D6C.quest_desc: [
@@ -4677,15 +4638,11 @@
 	quest.50674FE3C6BE9990.title: "Dense Starlight Forest"
 	quest.506F20AF8E857559.quest_desc: ["The Kinetic Dynamo is a Generator which uses momentum to make Energy! \\n\\nTo start making Energy you'll need either a Waterwheel or Windmill attached to the side with the giant gaping hole in it! \\n\\nThe Kinetic Dynamo doesn't have an internal Energy storage, rather it provides Energy to connected Blocks like Connectors or Accumulators."]
 	quest.506F20AF8E857559.title: "Energy from moving things!"
-	quest.508A8366219175FE.quest_desc: ["Інструмент налаштування використовується для блокування шухляд, щоб вони запам'ятовували предмет всередині.\\n\\nЦе корисно, якщо ви налаштовуєте систему для переміщення предметів у шухляди та з них. Заблокована шухляда не замінить предмет, який був у ній заблокований!"]
 	quest.50A286C268F38E09.quest_desc: ["With this Quest page I took a lot of time coloring the texts to try and help you the Player understand what I am referencing. Only for me to realize it might be even more confusing, so here's a Legend! \\n\\n&5Purple&r is any Train or Locomotive, so both Electric and Steam Locomotives and Carts attached. \\n&6Gold&r is any Tracks and Rails, includes special Rails but not Track Kits. \\n&cLight Red&r stands for any Track Kits. \\n&4Dark Red&r is for Crowbars. \\n&3Cyan&r is for the Steam Locomotive only. \\n&eYellow&r is for only the Electric Locomotive. \\n&9Blue&r is for the Tunnel Bore. \\n&7Grey&r is for Minecarts and special Carts."]
 	quest.50A286C268F38E09.title: "Color Legend"
 	quest.50A32AC6EDBC5854.quest_desc: ["Їжа сама по собі може бути нудною, але з гарніром усе стає цікавіше! Особливо, якщо це &6Цибулеве кільце&r!\\n\\nКоли носиш &6Цибулеве кільце&r, будь-яка їжа дає тобі невелике прискорення копання."]
 	quest.50A32AC6EDBC5854.quest_subtitle: "Руки"
 	quest.50A32AC6EDBC5854.title: "&6Цибулеве кільце&r"
-	quest.50B127137AA9E660.quest_desc: ["Finally &6Copper&r has a real use!"]
-	quest.50B127137AA9E660.quest_subtitle: "13"
-	quest.50B127137AA9E660.title: "&6Copper Armor"
 	quest.50C9CB8FB16E453D.quest_desc: [
 		"The &bBurning Arena&r is a giant Colosseum-esque Arena within the &4Nether&r. \\nYou'll arrive at the peaceful but hot 1st floor, on the 2nd floor you'll find &b|gnited Revenants&r which you'll need to kill for &bBurning Ashes&r. \\n\\nWhich can then be used on the 3rd floor, in the Altar to summon the &b&lIgnis&r! \\n\\nOh yeah and if you're looking for Loot, check above the 3rd floor!"
 		"{image:atm:textures/questpics/cataclysm/cataclysm_arena.png width:200 height:100 align:center}"
@@ -5089,8 +5046,6 @@
 	quest.58495CFBF4F20CE9.quest_desc: ["This works just like the kitchen counter, except in the air.\\n\\nAnd you can't put things on top of it."]
 	quest.58495CFBF4F20CE9.quest_subtitle: "So much room for activities!"
 	quest.58495CFBF4F20CE9.title: "Even More Storage"
-	quest.58514FDE153FD971.quest_subtitle: "Залізні скрині?"
-	quest.58514FDE153FD971.title: "&fЗалізна скриня"
 	quest.5869E198DA416346.quest_desc: ["Пізня гра в &5&lMekanism&r — це просто шалено. Щоб отримати 1 &5АЧастку антиматерії&r, потрібно кристалізувати 1 000 мб &5Антиматерії&r. \\n\\nДля 1 мб &5Антиматерії&r потрібно пропустити 1 000 мб &3Полонію&r через НПФ. \\n\\nЩоб отримати 1 мб &3Полонію&r, потрібно активувати нейтрони 5 мб &2Ядерних відходів&r. \\n\\nА &2Ядерні відходи&r отримуються з переробки &9Fissile Fuel&r у Ядерному реакторі!"]
 	quest.5869E198DA416346.title: "2 &5Частки антиматерії&r"
 	quest.586D5DE28EEC8014.quest_desc: ["&cQuanta&r helps to mix up the &5Enchantment&r Pool, making it easier to get a whole bunch of different &5Enchantments&r. \\n\\n&cQuanta&r can work against you though, the more you have it, the more common Bad &5Enchantments&r will get. Bad &5Enchantments&r like &5Curse of Binding&r! \\n\\nBefore we used &eRectification&r, instead we now use &6Geode-Encased Bookshelves of Stability&r! \\n\\nDefault &cQuanta&r is &c15%&r and its max is &c100%&r."]
@@ -5433,9 +5388,6 @@
 	quest.5E3263ACE170A8E3.title: "&dGauntlet of &eMaelstorm"
 	quest.5E41363F9AE243F3.quest_desc: ["Ви не зможете живити свою базу лише вугіллям вічно! Якщо у вас вже є достатньо ресурсів, час оновити свою енергосистему!\\n\\nЦі варіанти зазвичай потребують трохи налаштувань, але виробляють достатньо енергії, щоб просунутися далеко у грі."]
 	quest.5E41363F9AE243F3.title: "&b&lВаріанти енергії для середньої гри"
-	quest.5E4BC0F59C90433A.quest_desc: ["Sophisticated Storage дозволяє покращувати скрині та діжки металами для збільшення місткості! Також можна додавати покращення для нових функцій.\\n\\nЦі скрині працюють як звичайні, але мають слот для покращення сховища!"]
-	quest.5E4BC0F59C90433A.quest_subtitle: "«Ванільна скриня»"
-	quest.5E4BC0F59C90433A.title: "Sophisticated Storage"
 	quest.5E4FE420B6D2C97F.quest_desc: ["Стискає предмети в ранці за рецептом 3x3."]
 	quest.5E4FE420B6D2C97F.quest_subtitle: "Більше варіантів фільтрації"
 	quest.5E4FE420B6D2C97F.title: "&eПросунуте покращення «Компактність»"
@@ -5640,7 +5592,6 @@
 	]
 	quest.61999669BDE127F9.quest_subtitle: "You break it, &mwe&r Demons fix it!"
 	quest.61999669BDE127F9.title: "Chalk Repair"
-	quest.61A22707DBC83818.quest_desc: ["Точка доступу до сховища працює як контролер сховища, якщо її підключити, і дозволяє закачувати або викачувати предмети. По суті, це точка входу для шухляд."]
 	quest.61A8FAEC4FF18449.quest_desc: ["Їх можна використовувати для заряджання предметів у вашому інвентарі або для збільшення загальної ємності енергії каналу &7Мережі Енду&r."]
 	quest.61AD2207E770CD7F.quest_desc: ["Allows you to pickup items and experience from furthur away."]
 	quest.61AD2207E770CD7F.quest_subtitle: "Max: 6"
@@ -6364,8 +6315,6 @@
 		"{image:atm:textures/questpics/bees/bottler.png width:100 height:150 align:1}"
 	]
 	quest.6F978C4D561F35EC.quest_subtitle: "Honey I Squished The Bees"
-	quest.6FBAE89EE782DABA.quest_desc: ["Коли контролер встановлено та підключено за допомогою &aLinking Tool&r до інших шухляд, він працює як «хаб».\\n\\nЯкщо двічі клацнути правою кнопкою миші по ньому, всі предмети з вашого інвентаря, для яких є місце в мережі шухляд, автоматично перемістяться туди.\\n\\nЯкщо присісти та клацнути по контролеру порожньою рукою, відкриється вкладка покращень — сюди можна додати звичайні покращення для збільшення радіусу дії контролера. Максимальна дальність — 40 блоків у кожен бік, тобто куб 80x80x80."]
-	quest.6FBAE89EE782DABA.quest_subtitle: "Мозок шухляд"
 	quest.6FBE5B5D5027B32C.quest_desc: ["З цим &7Капелюхом&r твої тварини бігатимуть, як вітер! \\n\\nІ виглядає він дуже круто."]
 	quest.6FBE5B5D5027B32C.quest_subtitle: "Голова"
 	quest.6FBE5B5D5027B32C.title: "&7Ковбойський капелюх"
@@ -6421,7 +6370,6 @@
 	quest.7060290E107D92AB.quest_desc: ["A lot of things will need &cEnergy&r, including some &eItems&r that can't be placed down, like the &5&lRailgun&r! So how do we charge them? \\n\\nThe Charging Station is our man for that job! \\n\\nSimply &6Input &cEnergy&r from either the Back or Bottom, and it will be ready to charge any &eItem&r put within it! \\n\\nThis includes &5&lRailguns&r, &cAccumulators&r, and stuff from other Mods! It can't charge Blocks near it though..."]
 	quest.708129CB530BAC67.quest_subtitle: "Wild Cherry + Cacao"
 	quest.7084E47579D62B52.quest_subtitle: "Схема для розширення можливостей"
-	quest.70902EF96F060672.quest_desc: ["Це покращення дозволяє шухлядам видавати сигнал редстоуну з усіх боків, сила сигналу показує, наскільки вона заповнена.\\n\\nДля багатослотових шухляд можна налаштувати, який слот відстежувати.\\n\\n0 — порожньо.\\n15 — повна."]
 	quest.70A4E2B0491634FA.quest_subtitle: "Sugar Apple + Banana"
 	quest.70A82A5D17D558FB.quest_desc: ["The Energy Sword can only be dropped from the Starlight Golem. \\n\\nIt works like a normal Sword but with Right Click you can dash at them while swinging it, like Genji from Overwatch! "]
 	quest.70AD088336748892.quest_desc: ["Just a simple coal generator."]
@@ -6793,7 +6741,6 @@
 	quest.76406EFFF8CBA6B4.quest_desc: ["Діаманти — один із найкращих матеріалів для створення інструментів, а ще вони відкривають шлях у нові виміри, наприклад, у Незер!"]
 	quest.76406EFFF8CBA6B4.title: "Ми знайшли &bДіаманти&r!"
 	quest.764609E41957DA69.quest_subtitle: "6,561 Emerald Blocks"
-	quest.7649D648A3688D4A.quest_desc: ["Покращення-затягувач дозволяє шухлядам затягувати предмети з будь-якого боку."]
 	quest.76516C997B63905A.quest_subtitle: "Рівень: &b4"
 	quest.76558D23A70AFF78.title: "&bIce&r Upgrade Orb"
 	quest.7655E1C6C5E5469F.quest_subtitle: "Радіус: &a18&r блоків"
@@ -6870,9 +6817,6 @@
 	]
 	quest.77D3546953550E39.quest_subtitle: "Bull Pine + Spruce"
 	quest.77F2271C45DB49BA.quest_desc: ["This Module, when put into the &aMekaSuit&r Chestplate, will give you Creative Flight. \\nYou only need some of the most expensive Items in the game to craft it!"]
-	quest.77F241BEE9902751.quest_desc: ["Найбільша скриня з мода Sophisticated Storage"]
-	quest.77F241BEE9902751.quest_subtitle: "Стільки місця для всього!"
-	quest.77F241BEE9902751.title: "&dНезеритова скриня"
 	quest.77FB313845779AED.quest_desc: [
 		"Тепер використайте ще один &a&lХімічний наповнювач&r, щоб &a&lзмішати&r нашу Водяну Пару та &cСірчистий Триоксид&r. Тепер у нас є &aСірчана Кислота&r! \\n\\nПерекачайте &aСірчану Кислоту&r у &3&lC.D.C.&r, щоб &3розчинити&r наші &7Руди &fза допомогою &aКислоти&r. Це дасть нам &7Брудну Рудну Суспензію&r — &cхімічну&r форму &7Руди&r. \\n\\n3 &7Сирі Руди&r дадуть 2 відра &7Рудної Суспензії&r, а 1 &7Блок Руди&r — 1 відро &7Рудної Суспензії&r. \\n\\nНе можна ходити з &7Брудною Рудною Суспензією&r — це соромно! Треба її очистити! Запустіть &a&lХімічний промивач&r і залийте туди трохи &9Води&r (і прального порошку). \\n\\nКожні 5мб &7Брудної Суспензії&r перетворюються на 3мб &7Рудної Суспензії&r. \\n\\nКоли наша &7Суспензія&r вже чиста, помістіть її у &5&lХімічний кристалізатор&r. Це дасть нам &7Кристали Руди&r! Так, це інше, ніж &7Уламки &fчи &7Згустки&r. Кожні 200мб &7Рудної Суспензії&r дорівнюють 1 &7Кристалу&r."
 		"{image:atm:textures/questpics/mek/mek_tier4_2.png width:300 height:50 align:center}"
@@ -6926,7 +6870,6 @@
 	quest.78DA970F97002975.title: "Storing &bFluids"
 	quest.78DD2A3DFF6D1613.quest_desc: ["З 2 &2Біо-Палива&r можна зробити 1 &aСубстрат&r у &2&lP.R.C.&r \\n\\nЩоправда, ще потрібні &9Вода&r та водень у &2&lP.R.C.&r, але тоді отримаємо і &aСубстрат&r, і &dХімічний етилен&r. \\n\\nЩоб зробити ПВЩ таблетки, потрібен &aСубстрат&r і перетворити &dХімічний етилен&r на &dРідкий етилен&r. Для цього можна використати &c&lРоторний &bКонденсатор&r! \\n\\nТепер киньте і &dРідкий етилен &fі &aСубстрати&r у &2&lP.R.C.&r — отримаєте ПВЩ таблетки! \\n\\nЗ 4 гранул можна зробити ПВЩ стержень, а якщо &dЗбагачити&r 3 — отримати ПВЩ лист."]
 	quest.78DD2A3DFF6D1613.title: "Використовуємо все, щоб зробити ПВЩ з &2Біо-Палива&r"
-	quest.78E51D22C16C4686.quest_desc: ["Контролер сховищ також може підключатися до інших сховищ бездротово — це можливо за допомогою інструменту сховищ: просто клацніть правою кнопкою по контролеру для прив'язки, а потім по сховищах для з'єднання.\\n\\nДальність бездротового підключення така ж, як і звичайного — 14 блоків."]
 	quest.78E66F1DE42C747A.quest_desc: ["&9Echo Shards&r can be pretty annoying to farm, plus we'll need a lot of them! So why not have an easier way of Farming them. \\n\\nWith &d&lInfusion&r we can make 1 &9Echo Shard&r into 4! \\n\\nWe'll need &a70 Eterna&r, &c50% Quanta&r, and &550% Arcana&r. \\n\\nTo get that, we can use 12 &4Glowing Hellshelves&r and 2 &9Deepshelves&r, that aren't &9Dormant&r!"]
 	quest.78E66F1DE42C747A.title: "Infinite &9Echo Shards&r?"
 	quest.78ECC28DD4BA9696.quest_desc: [

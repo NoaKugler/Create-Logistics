@@ -191,7 +191,6 @@
 	quest.010607466D565B53.quest_desc: ["与大自然母亲亲密接触吧，兄弟。\\n\\n穿上&a生长之靴&r，大自然就是你最好的朋友！当你站在草地上时将再生生命值。此外，当你在草地上吃食物时，会像你对其使用了骨粉一样催熟周围的植物。"]
 	quest.010607466D565B53.quest_subtitle: "靴子"
 	quest.010607466D565B53.title: "&a生长之靴"
-	quest.0108F3EFDFD6DFD0.quest_desc: ["存储链接允许你将多个未连接到存储控制器或任何连接到它的方块的存储器连接起来。\\n\\n因此，这是一种无需右键点击每一个存储器即可无线连接存储多方块的方法。\\n\\n14格的范围限制仍然适用。"]
 	quest.010A970FC91BD617.quest_subtitle: "在合金熔炉中制作"
 	quest.010A970FC91BD617.title: "魂金蜜蜂"
 	quest.01119871B1D5C576.quest_desc: [
@@ -582,9 +581,6 @@
 	quest.068128395837AF4F.quest_subtitle: "与蒸汽合一无异"
 	quest.068294A7C21DE550.quest_desc: ["&c轨道套件&r 用于与 &6轨道&r 一起制作特殊的 &6轨道&r。\\n\\n这些 &6轨道&r 将对一切 &5火车&r 相关功能有帮助，例如：停止 &5火车&r，移动 &5火车&r，以及发射红石信号。"]
 	quest.068294A7C21DE550.title: "&c&l轨道套件&r!"
-	quest.0682DC1F2417DAEB.quest_desc: ["功能性存储是一个存储模组，添加了各种有用的物品，以帮助存储和存储相同物品的堆叠。\\n\\n这对于圆石、泥土等物品很有用。"]
-	quest.0682DC1F2417DAEB.quest_subtitle: "存储抽屉的远亲"
-	quest.0682DC1F2417DAEB.title: "功能性存储"
 	quest.0691BDE968724213.quest_subtitle: "在合金熔炉中制作"
 	quest.0691BDE968724213.title: "振动合金蜜蜂"
 	quest.06A7A3FC8634D2DA.quest_subtitle: "等级：&c5"
@@ -616,7 +612,6 @@
 	quest.070CAEAD49B8DBA3.quest_desc: ["用8组&7压缩铁块&r和一个&6&lATM之星&r，你可以获得&5创造模式&7压缩铁块&r！\\n\\n这可以设置为任何你想要的温度，然后可以在你的机器中使用。\\n\\n8组&7压缩铁块&r等于4,608个&7压缩铁锭&r……祝你好运！"]
 	quest.070CAEAD49B8DBA3.title: "&5&l创造模式&7压缩铁块"
 	quest.070F8045CC14B50D.title: "神龙弹射物穿透模块"
-	quest.072FBEB0F6F1BC48.quest_desc: ["用于将抽屉连接到控制器，并连接末影抽屉。\\n\\n要将抽屉连接到控制器，请右键点击控制器方块以开始配置。右键点击抽屉会将它们添加到网络中。\\n\\n持有工具会显示哪些抽屉连接到了控制器。"]
 	quest.0741FABE57CA1A7D.quest_desc: ["&9沧溟巡守&r是守护&9卫城&r的强大海马战士。\\n\\n他们身披重甲，手持长矛和盾牌。\\n\\n他们拥有85&4颗红心&r和18点护甲值。\\n\\n他们的盾牌能格挡伤害，长矛则用于击杀你。他们能挥砍、刺击，甚至对你使用特殊招式。此招式会将你定在原地，&9沧溟巡守&r会反复刺击你。\\n\\n与&9水母莉亚&r类似，他们也会掉落&9泪宝石&r。"]
 	quest.0741FABE57CA1A7D.title: "&9沧溟巡守"
 	quest.074EC1E636CD6605.quest_desc: ["&c下界合金盔甲&r是&l&2原版&r中最顶级的护甲。它拥有与&b钻石甲&r相同的护甲值，但具有更高的盔甲韧性。\\n\\n这可能是因为你需要&b钻石甲&r才能合成它！"]
@@ -1002,8 +997,6 @@
 	quest.0CC0632E8276C787.quest_desc: ["将传送垫放置在&l&c下界&r中，以前往&b&l异界&r。"]
 	quest.0CC0632E8276C787.title: "&c&l下界"
 	quest.0CC48C2AA553A314.quest_desc: ["&3钻头&r可用于气动凿岩锤。"]
-	quest.0CD04A00529FE1C9.quest_desc: ["铜箱可以制作，但不是制作铁箱所必需的，如果你想节省一些铁的话，可以使用它。"]
-	quest.0CD04A00529FE1C9.title: "&6铜箱"
 	quest.0CD36928116E868E.quest_desc: ["&#F783F3氯乙烯&r 可以与 &#9683F7小堆铅粉&r 或 &#FEA8FF小堆铬粉&r 混合，以获得 &#F36EF5聚氯乙烯&r。"]
 	quest.0CD6F30BBEE20E15.quest_subtitle: "荧石 + 锇"
 	quest.0CD6F30BBEE20E15.title: "强化荧石蜜蜂"
@@ -1126,8 +1119,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_outfit_archevoker.png width:60 height:100 align:center}"
 	]
 	quest.0E594BC58CC7476F.title: "&a高位唤魔者套装"
-	quest.0E5AE195158CF344.quest_subtitle: "x32 存储升级"
-	quest.0E5AE195158CF344.title: "&d下界合金升级"
 	quest.0E65BE9460B74000.quest_desc: [
 		"物流框架需要连接到&3物流管道模块&r才能工作。"
 		""
@@ -1354,7 +1345,6 @@
 	quest.11C5F17C6BB1237B.title: "&5凋零腕带&r"
 	quest.11D09E918015355C.quest_desc: ["通用机械的 &c热力发电机&r 是对基础发电的不同尝试。它有两种发电模式：\\n\\n&9被动：&r 用岩浆源方块或流动方块包围发电机会随着时间的推移通过热量产生被动能量。在顶部放置一个岩浆源方块并让它流到侧面。首先确保连接了管道来传输能量！\\n\\n&9主动：&r 将可燃材料如煤炭或木头放入发电机中会燃烧燃料来产生能量。这效率不高。"]
 	quest.11D09E918015355C.title: "&c热力发电机"
-	quest.11D4EEAC61C7E530.quest_desc: ["收集器升级将使抽屉从一侧吸走物品。"]
 	quest.11D57C768032E3F7.quest_subtitle: "更多的过滤选项"
 	quest.11D57C768032E3F7.title: "&e高级磁铁升级"
 	quest.11E957CDEFA0CAAB.quest_desc: ["欢迎来到&5&l彼界&r！\\n\\n这里什么都没有！\\n\\n你可能需要一个天使方块。"]
@@ -1406,7 +1396,6 @@
 	quest.122EDEC12C9A05D2.quest_desc: ["我是不是忘了提所有东西都可能爆炸？……\\n\\n幸运的是有一个简单的解决方案！将&3安全升级&r放入机器中，确保它们不会爆炸，把这些放入任何可以放入的机器中。"]
 	quest.122EDEC12C9A05D2.quest_subtitle: "要是有个简单的解决方案就好了……"
 	quest.122EDEC12C9A05D2.title: "防止爆炸？"
-	quest.122FBF5110E4CFF2.quest_desc: ["铁降级将抽屉的最大空间降级为一个堆叠。这对于保持库存，但又不想太多很有用。"]
 	quest.123807F4BBE75120.title: "&b16384k 存储元件"
 	quest.123C0417D85B9DB2.quest_desc: ["&e太阳能充能&7单元&r可安装到&a&lMekaSuit头盔&r中，并为&a&lMekaSuit&r充电！\\n\\n安装的单元越多，产生的FE就越多。\\n\\n是的，它的工作原理就像普通的&e太阳能发电机&r一样...需要&e白天&r且暴露在&b天空&r下！"]
 	quest.123C0417D85B9DB2.quest_subtitle: "头盔"
@@ -1475,7 +1464,6 @@
 		""
 		"要填充&a蒸汽钻探机&r，你可以将钻探机悬停在背包中的&6燃料&r上并&7右键点击&r。&9水&r可以通过在世界中&7右键点击&r或携带一个水桶来获得。"
 	]
-	quest.1310C1E14C259807.quest_desc: ["想要自定义抽屉吗？请看这里，这些抽屉可以在外部模仿一个方块的纹理，在前面则可以是另一种纹理。\\n\\n按照提示说明操作。"]
 	quest.131164DA08BB87B3.quest_desc: ["骏鹰可以被驯服！\\n\\n只需从远处用兔子脚。将一些兔子脚扔到它们附近，它们就会吃掉。\\n\\n它们就像大多数通过食物驯服的生物一样，谁知道它们需要多少！可能有的只需要1个兔子脚，而另一个可能需要一整组兔子脚！\\n\\n一旦它们趴下，你就知道它们被驯服了。然后，你可以Shift+右键点击它打开其物品栏。现在我们可以给它鞍来骑乘，箱子来存储物品，甚至盔甲！\\n\\n飞行时，你可以使用空格键向上飞，这需要时间加速。WASD键向前、后、左、右移动。按下(X)键下降。\\n\\我们甚至可以使用(G)键攻击生物，就像骑乘&e死亡蠕虫&r一样！"]
 	quest.131164DA08BB87B3.title: "驾驭骏鹰统治&b天空&r"
 	quest.13124A7E22999850.quest_subtitle: "等级：&e1"
@@ -2049,7 +2037,6 @@
 	quest.19B393433FB0C62F.title: "&4炽足兽之鞋&r"
 	quest.19C22C5B247F4D7D.quest_subtitle: "锡兰乌木 + 木棉木"
 	quest.19D02325579F2AA8.quest_desc: ["火山魔源通道通过消耗可燃物品生成魔源。至高木原木会生成额外魔源。\\n\\n随着它燃烧物品，它会将附近的石头转化为熔岩。\\n\\n这还会生成熔岩百合。"]
-	quest.19DFAEB6D88F3580.quest_desc: ["推送器升级允许抽屉将物品推出到任何一侧。"]
 	quest.19E356E67EF17E4A.quest_desc: ["历史上最伟大的工具！就像瑞士军刀，但更好！\\n\\n最高挖掘等级，像黄油一样轻松砍伐树木，开辟路径，当然还能造成大量伤害！"]
 	quest.19E356E67EF17E4A.title: "&6Allthemodium &5合金 &3多功能工具"
 	quest.19E6757F04098A0C.quest_desc: [
@@ -2089,8 +2076,6 @@
 		"{image:atm:textures/questpics/theurgy/theurgy_reform_2.png width:100 height:100 align:center}"
 	]
 	quest.1A46A97A00A31C03.title: "步骤2：目标基座"
-	quest.1A4B1CA7EC15348E.quest_desc: ["使用 &a链接工具&r，你可以将两个末影抽屉链接起来，以同步它们的内容。\\n\\n这就像末影箱一样，但作为抽屉。\\n\\n要链接，请用 &a链接工具&r 左键点击第一个末影抽屉（点击外侧，而非物品面），然后潜行/Shift + 右键点击第二个末影抽屉。"]
-	quest.1A4B1CA7EC15348E.quest_subtitle: "维度抽屉..."
 	quest.1A4FAE5705B53753.quest_subtitle: "使用附魔装置制作"
 	quest.1A4FAE5705B53753.title: "气之精华蜜蜂"
 	quest.1A53B6544782442E.quest_desc: ["护盾控制会改变你实际拥有的护盾以及它的再生方式。"]
@@ -2146,8 +2131,6 @@
 	quest.1B686954D34A0F23.quest_subtitle: "做你期望的事情"
 	quest.1B686954D34A0F23.title: "石英扳手"
 	quest.1B700DB77B970E35.quest_subtitle: "等级：&b4"
-	quest.1B72E95569B07E18.quest_subtitle: "x24 存储升级"
-	quest.1B72E95569B07E18.title: "&b钻石升级"
 	quest.1B79F794EDAA810A.quest_desc: ["繁殖箱可以自动繁殖两只蜜蜂。它可以进行自我繁殖，也可以繁殖 2 种类型的蜜蜂来制造第三种类型（例如：灰烬穴居 + 水晶 -> 铁）。如果这会导致冲突（继续前面的例子，灰烬穴居 + 水晶 -> 铝），取出其中一只蜜蜂，然后再放回去。\\n\\n在每个槽中提供繁殖物品（通常是花，在装有特定蜂种的蜜蜂笼上按住 SHIFT 查看它使用什么繁殖物品（例如龙蜜蜂使用 2 个龙粉尘））和一些蜜蜂笼。\\n\\n只是……不要做……任何会让联邦蜜蜂调查局盯上你的事。如果他们真的盯上你，我会确保把你添加到耻辱殿堂。"]
 	quest.1B79F794EDAA810A.quest_subtitle: "造蜂宝宝 2：电气蜂加卢"
 	quest.1B90B94D07BBDD09.quest_desc: [
@@ -2230,7 +2213,6 @@
 	quest.1C87535D3CDCDA5F.quest_desc: ["&4激光增幅器&r有自己的内部&a能量&r存储，但它们不像大多数&5机器&r那样充电。\\n\\n&4激光增幅器&r的工作方式是通过吸收其他射向它们的&4激光&r的能量来充电！\\n\\n无论是其他&4激光增幅器&r还是&4激光&r，这就是它们获取&a能量&r的方式。\\n\\n然后，它们会使用这些&a能量&r，根据你在其GUI中设置的配置（延迟、最小值和最大值）形成更聚焦的光束。\\n\\n延迟是指在达到最小&a能量&r后，发射更强力&4激光&r前等待的游戏刻数。最少等待0刻，最多等待9,999刻！\\n\\n最小值是在发射更强大&4激光&r之前它将储存的&a能量&r量。它等待的最小FE是800mFE，最大是2GFE。\\n\\n最大值的工作原理类似，指的是在发射&4激光&r前它将储存的能量上限。"]
 	quest.1C87535D3CDCDA5F.title: "&4激光放大"
 	quest.1C9D3FC67D58AC02.quest_desc: ["&a&n混合机&r将允许我们组合物品和流体。它们可以用于染色物品，甚至复制它们。"]
-	quest.1CACE201C6AA0913.quest_desc: ["这个升级会在抽屉满时销毁多余的物品。\\n\\n这在防止溢出或防止存储满时导致系统堵塞时非常有用。"]
 	quest.1CAEC4C273EDDB99.quest_desc: ["它在这里！在那里！无处不在且已腐烂！你可在多数箱子中找到它们。\\n\\n它们能容纳8个&3法术&r，但提供较少的法术抗性。"]
 	quest.1CAEC4C273EDDB99.title: "破败法术书"
 	quest.1CB063BBEC35712B.quest_desc: [
@@ -2445,7 +2427,6 @@
 	quest.1FDC8725105D822A.title: "厨房套装"
 	quest.1FE052F643401232.quest_desc: ["你需要这些来制作背包升级。"]
 	quest.1FE052F643401232.quest_subtitle: "升级的基础"
-	quest.1FE17B1C7C639F88.quest_desc: ["存储控制器允许你将多个存储器当作一个大的存储多方块来使用。\\n\\n这可以创建一个非常大的存储网络，可以与Applied Energistics或Integrated Dynamics等模组结合使用，因为存储控制器作为所有连接到它的存储器的输入/输出点。\\n\\n连接可以通过将存储器放在存储控制器旁边或放在已经连接到存储控制器的其他存储器旁边来完成（这在控制器周围14格范围内所有方向都适用）。"]
 	quest.1FE47F03B5DF492D.quest_desc: ["{image:atm:textures/questpics/allthemodium/all_armor_unoarcane.png width:100 height:175 align:center}"]
 	quest.1FE47F03B5DF492D.title: "&难得素秘术师护甲"
 	quest.1FE7C52491E7499B.quest_desc: [
@@ -2509,7 +2490,6 @@
 	quest.2086C73688C8BA51.quest_subtitle: "喂食一桶硫酸给熔岩蜜蜂"
 	quest.2086C73688C8BA51.title: "硫酸蜜蜂"
 	quest.2094D1CE4BA66091.quest_desc: ["光线是任何基地非常重要的一部分。\\n\\n它可以防止怪物生成，帮助照明，甚至可以为你的建筑增添更多色彩和活力！\\n\\n或者你可以直接使用夜视药水，但那有什么乐趣呢！"]
-	quest.209DC1E9AD4C5A84.quest_desc: ["这个任务由 &6AllTheMods 团队&r 或 &2社区贡献者&r 为 AllTheMods 模组包编写。\\n\\n由于所有 &6AllTheMods&r 包都采用 &e保留所有权利&r 许可，这个任务不允许在没有 &6AllTheMods 团队&r 明确许可的情况下用于任何公共包。\\n\\n这个任务是故意隐藏的，如果你看到这个，你正在编辑模式。"]
 	quest.20C3AADEE2D4800D.quest_desc: [
 		"你也可以通过&c水银&r将流体从一个储罐转移到另一个储罐。\\n\\n在你想提取流体的地方连接流体提取器，比如水槽。然后在你想放置流体的地方连接流体插入器，比如&d盐铵&r蓄积器。用线缆连接两者，它应该会开始移动！"
 		"{image:atm:textures/questpics/theurgy/theurgy_fluid.png width:200 height:75 align:center}"
@@ -2920,8 +2900,6 @@
 	quest.2738184B6A688D2C.title: "&8铜鹗羽箭"
 	quest.2745297337E13E9E.quest_desc: ["&3高级空气压缩机&r与空气压缩机工作原理相同，只是效果更好！"]
 	quest.2745297337E13E9E.quest_subtitle: "现在不再需要无聊的旧空气压缩机了！"
-	quest.2746575C929B6C50.quest_desc: ["抽屉可以是1x1、2x1或2x2。抽屉可以容纳大量1/2/4物品的堆叠，具体取决于抽屉的类型。"]
-	quest.2746575C929B6C50.quest_subtitle: "堆叠上的堆叠"
 	quest.2747AEE1F7F97848.quest_desc: ["药水很好，但你不讨厌它们有时间限制吗？\\n\\n不，别提灌注塔！\\n\\n有了这个&7单元&r，你会跑得更快，跳得更高！（但你仍然不擅长篮球）。\\n\\n你拥有的单元越多，速度和高度就越高！"]
 	quest.2747AEE1F7F97848.quest_subtitle: "护腿"
 	quest.2747AEE1F7F97848.title: "&e动力助推&7单元"
@@ -3234,8 +3212,6 @@
 	quest.2B2BB53FA86A07B7.quest_desc: ["&b冰龙蛋&r与&c火龙蛋&r相反。\\n\\n它们不需要&c火焰&r温暖的爱抚，而是需要&b冰&r的寒冷与隔绝！\\n\\n将&b冰龙蛋&r扔进一些&9水&r中，它会&b冻结&f&9水&r。\\n\\n6分钟后，它会从&b龙蛋&f和&b冰&r中孵化出来！\\n\\n别担心，它们可以自行从两者中脱身。"]
 	quest.2B2BB53FA86A07B7.title: "冰桶挑战！"
 	quest.2B31E6C1707D8195.quest_desc: ["允许无线网络访问的下一个设备是&bME无线接入点&f。接入点用于通过&ewireless终端&f打开网络的无线访问，并且接入点中插入的无线增强器数量决定了接入点的范围。"]
-	quest.2B422B7E0CE3590D.quest_desc: ["压缩抽屉可以将放入其中的物品转换成它们的碎屑或方块形式。\\n\\n例如：将一个铁锭放入其中，你可以拉出9个碎屑，或者如果放入更多的铁，会将其转换成铁块。"]
-	quest.2B422B7E0CE3590D.quest_subtitle: "自动压缩/解压"
 	quest.2B4801CD3E90BD40.quest_desc: ["&l&3精巧手艺&r涵盖所有装饰方面。\\n\\n有卧室的床（看起来好到想睡进去，而且我是个挑剔的睡眠者！）和床头柜。\\n\\n有客厅的椅子和桌子。\\n\\n有厨房的烤箱、盘子和碗。\\n\\n甚至还有专门用来炫耀的雕像！"]
 	quest.2B4801CD3E90BD40.title: "&l&3精巧手艺&r"
 	quest.2B4D4E741D855B5A.quest_desc: ["在工作台中组合2个&b苍穹锭&r、2个&6污染黄金&r和1个&5下界合金碎片&r将制作出&d深渊锭&r。"]
@@ -3760,9 +3736,6 @@
 	quest.340CDF4357E22A43.title: "&e&l铁的法术与法术书"
 	quest.340F93695FFF8D76.quest_desc: ["有了这个，&b&l化学喷射器&r将更像一个化学射击器。\\n\\n射程会增加，但喷射宽度会减小。所以它更精准！"]
 	quest.341486C9F277FEB7.title: "反应堆（富生）"
-	quest.3416DB9F58D8AA2C.quest_desc: ["&3海王锭&r是通过钓鱼获得的海王恩惠奖励！\\n它还能提供水下活动的增益效果。"]
-	quest.3416DB9F58D8AA2C.quest_subtitle: "28"
-	quest.3416DB9F58D8AA2C.title: "&3海王盔甲"
 	quest.341BB1353A1E45EA.quest_desc: ["机枪炮塔将像一个带有计算机大脑的&d&l左轮手枪&r一样工作！\\n\\n它们需要从下方输入&c能量&r，以及一个&4红石信号&r来开启。或者使用&6工程师螺丝刀&r右键点击它使其始终保持开启。\\n\\n它使用与&d&l左轮手枪&r相同的弹药，包括特种子弹！你可以向它&9输入&r子弹，并&6输出&r弹壳，或者按下排出弹壳按钮让弹壳掉落出来。\\n\\n在开始射击之前，我们需要设置其目标。首先，它不会攻击放置它的玩家。我们还有一个类型栏，可以添加任何玩家或生物名称到“添加”列表。这些将使它放过它们！\\n\\n它自动设置为黑名单模式，如果是黑名单模式，意味着它会射击列表中的目标。然后我们有“动物”选项，指的是被动生物。“玩家”选项仅指玩家。“中立”选项代表任何中立生物和村民。别担心，它总是会以敌对生物为目标！"]
 	quest.342D1FA0BCBB847A.quest_subtitle: "等级：&b4"
 	quest.342EEB042DEC2B8C.quest_desc: ["岩浆和间歇泉都生成在深渊的底部。\\n\\n岩浆将帮助您下潜并帮助维持呼吸。\\n\\n间歇泉只是看起来很酷！"]
@@ -4174,7 +4147,6 @@
 	quest.38CB5044AB3F859B.title: "&a强力胶"
 	quest.38D0BBD5F699EF41.quest_desc: ["如果连接到无线访问点，允许量子盔甲部件从你的ME系统能量中充电。如果放入量子胸甲，它还会为物品栏中的物品充电。这与应用通量有特殊交互，如果网络中有FE元件，它将从这些元件中提取能量。"]
 	quest.38F01BAEC74D5D68.quest_desc: ["它和另一个预热器一样，我只是想让它们对称 :D。"]
-	quest.38F9E9A830D3EA0C.quest_desc: ["如果你认为这个模组只是用来存储物品，那你就错了，还有流体抽屉！\\n\\n它们的工作方式与普通抽屉相同，但存储的是流体。"]
 	quest.3907E68572324333.quest_desc: ["要获得&4&l摩根&r，你需要&e&l石中剑&r。\\n\\n要获得&e&l石中剑&r，你需要&3魔法湖&r。\\n\\n要获得&3魔法湖&r，需进行力量固结仪式。\\n\\n仪式类似其他仪式，只需2份钻石粉和1份绿宝石粉。\\n\\n注意：勿在基地附近进行，仪式中心将成为&3湖&r！"]
 	quest.3907E68572324333.title: "力量固结仪式"
 	quest.39100B3867E9C01E.quest_desc: ["&c幽暗涌泉&r 是可以在 &c阴云柱&r 中找到的方块。\\n\\n当你踩上去时，它们会把你高高抛向空中！但要小心，你仍然会受到坠落伤害。\\n\\n你可以用精准采集来收集它们。"]
@@ -4347,8 +4319,6 @@
 	quest.3B5095CEDD9FB323.quest_subtitle: "使用储能库制造"
 	quest.3B5095CEDD9FB323.title: "充能钢蜜蜂"
 	quest.3B542DC05240242C.quest_subtitle: "&f6 &c攻击伤害"
-	quest.3B570B3DB5F6D2CB.quest_subtitle: "x16 存储升级"
-	quest.3B570B3DB5F6D2CB.title: "&e金升级"
 	quest.3B577572FA7A413E.quest_desc: ["&3沙暴之怒&r是&3咒魂弓&r和&e瓶中沙暴&r的结合体。\\n\\n这把弓不像普通弓那样射箭，而是会发射&3诅咒&e沙尘暴&r！\\n\\n准确地说，是三个！\\n\\n它也不需要箭来射击，这也很不错。"]
 	quest.3B577572FA7A413E.title: "&3沙暴之怒"
 	quest.3B5DEB942752B3BF.quest_desc: [
@@ -4532,7 +4502,6 @@
 		"{image:atm:textures/questpics/gettingstarted/warden_roar.png width:100 height:100 align:center}"
 	]
 	quest.3D579A1F7EFEDD5C.title: "击杀 &9&l监守者&r"
-	quest.3D5852E6D0ADF651.title: "维度存储"
 	quest.3D5F87F8E6B89C1B.quest_desc: ["&7Furnator&r 会通过燃烧煤炭和木材产生 FE。"]
 	quest.3D63868AC4393EBC.quest_subtitle: "青金石 + 绿宝石"
 	quest.3D63868AC4393EBC.title: "经验蜜蜂"
@@ -4603,7 +4572,6 @@
 	quest.3E301F3EEC8C763A.quest_subtitle: "幼蜂托儿所"
 	quest.3E32450DBB7529AA.quest_desc: ["&e物品计量器&r的工作原理就像过山车的排队队列。\\n\\n过山车要等所有座位都坐满才会出发！同样地，&e计量器&r也要等到设定的过滤器和数量都匹配后才会&6输出&r&e物品&r。\\n\\n这对于像&5&l通用机械&r矿石处理这类需要特定数量&e物品&r&9输入&r，否则会造成瓶颈的情况非常完美。"]
 	quest.3E32450DBB7529AA.title: "&e物品计量器"
-	quest.3E33730DC2115D26.title: "&e金箱"
 	quest.3E3CBDCEAB0FF28F.quest_desc: ["&9深度学习器&r 是 HNN 的核心组件之一。\\n\\n使用此物品，你可以右键点击以打开 HUD 并存储 &6数据模型&r，以在击杀怪物时收集数据。\\n\\n每个学习器可以容纳 4 个数据模型，只要你将学习器放在背包中的任何位置，它就会为放入其中的模型收集数据！\\n\\n注意：你可以在背包中拥有多个深度学习器，它会为所有学习器中的所有数据模型收集击杀数据。"]
 	quest.3E3CBDCEAB0FF28F.quest_subtitle: "学习 HUD"
 	quest.3E3CBDCEAB0FF28F.title: "&a学习怪物"
@@ -4750,8 +4718,6 @@
 	quest.3FF61A4D7A250AE1.title: "&l&c能源单元&5(创造模式)"
 	quest.3FF97A4B5029C0E7.quest_desc: ["这个需要2份&b钻石粉&r和1份&e金粉&r，与&c&l爆裂法杖&r相反！\\n\\n将它们用于&7魔法布料&r得到&7卷轴&r，然后用&7卷轴&r获得&b&l弓&r！"]
 	quest.3FF97A4B5029C0E7.title: "&7武器投影卷轴"
-	quest.4007DFA7CC3A5FF2.quest_desc: ["为了避免这个 &o整个任务部分&r 被升级覆盖，请查看精妙背包的升级\\n\\n你需要制作精妙存储的等效升级，但它们的功能大致相同。"]
-	quest.4007DFA7CC3A5FF2.quest_subtitle: "升级的基础"
 	quest.40096ED0B04C3EC5.quest_desc: ["所有刷怪笼都必须满足的条件。当它说忽略所有条件时，实际上是指大多数条件。它会忽略光照等级、生成所需的方块和生物群系。但空间条件仍然需要，例如史莱姆需要3x3的区域才能生成，玩家也需要在附近。"]
 	quest.40096ED0B04C3EC5.title: "忽略所有条件"
 	quest.401A3FD6A3511870.quest_subtitle: "芝麻开门"
@@ -5347,8 +5313,6 @@
 	quest.483892F0A0F75B97.title: "&b流体管道"
 	quest.484ABFF266C8791E.quest_desc: ["海球花是从海底生长出来的植物。\\n\\n它们可以随时收获，但如果您想要海球花光球，您需要等待！\\n\\n当它们生长到海平面时，会开花。开花后，它们会长出光球！"]
 	quest.485AFAE5BBEF2FC7.title: "动物"
-	quest.485D5664A17E16DF.quest_subtitle: "x8 存储升级"
-	quest.485D5664A17E16DF.title: "&6铜升级"
 	quest.486060882E507CF1.quest_subtitle: "生成于泥土蜂巢"
 	quest.4869C413646CC4CC.quest_desc: [
 		"将能量从发电机中传输出来可能是个好主意，但该如何操作呢？"
@@ -5638,7 +5602,6 @@
 		""
 		"记得查看JEI和&9养蜂大全书&r获取更多信息！"
 	]
-	quest.4C0BDD483CCB40C4.title: "&b钻石箱"
 	quest.4C0D00B5305117A1.quest_desc: [
 		"&3哨戒炮&r可以放置在某处，并设置为在范围内的生物或玩家出现时攻击。它只需要一些机枪弹药。"
 		""
@@ -5801,8 +5764,6 @@
 	quest.4E2C589C7638390F.title: "&3咒魂弓"
 	quest.4E3355FDCB65BB63.quest_desc: ["&a唤魔者&r是 Minecraft 中众所周知强大且致命的小Boss。所以&lIron&r当然也添加了一个更强大、更致命的版本！是的，这本&e典籍&r是两者都可能掉落的稀有物品！\\n\\n它有10个法术槽位，但已有3个被占用。&a唤魔尖牙&r、&a尖牙之环&r和&a恼鬼蜂群&r都随&e典籍&r一同出现，并且无法移动。\\n\\n同时也会提升&a&l唤魔&r法术的强度！"]
 	quest.4E3355FDCB65BB63.title: "&a唤魔典籍"
-	quest.4E4C8BCD45766F03.quest_desc: ["这个抽屉会自动将放入其中的物品转换成其压缩形式。"]
-	quest.4E4C8BCD45766F03.quest_subtitle: "自动压缩/解压"
 	quest.4E5238F00CEED8B2.quest_desc: ["初期烧炼粗矿是必要的，但你会错过额外的资源！\\n\\n有几种方法可以使每块粗矿的产出翻倍，但最简单的方法之一是制作并使用&e矿锤&r。\\n\\n这些矿锤可以将1块粗矿粉碎成2份矿粉，然后可以烧炼成锭，有效地使你的锭产出翻倍！\\n\\n想要从每块粗矿中获得更多？去看看&5神秘学&r模组吧！"]
 	quest.4E5238F00CEED8B2.title: "&e基础矿石翻倍"
 	quest.4E69C6ABFE467C25.quest_desc: ["&a合金熔炉&r来自&a扩展工业化&r。它将&a混合机&r和&a熔炉&r的任务合并为一个，因此使工作更轻松。"]
@@ -5980,15 +5941,11 @@
 	quest.50674FE3C6BE9990.title: "茂密星光森林"
 	quest.506F20AF8E857559.quest_desc: ["动能发电机是一种利用动量产生能量的发电机！\\n\\n要开始产生能量，你需要在侧面那个巨大的缺口处连接一个水车或风车！\\n\\n动能发电机没有内部能量存储，而是为连接的方块（如连接器或蓄电池）提供能量。"]
 	quest.506F20AF8E857559.title: "从运动中获取能量！"
-	quest.508A8366219175FE.quest_desc: ["配置工具用于锁定抽屉，让它们记住内部的物品。\\n\\n当你设置一个从抽屉中推拉物品的系统时，这会很有用。锁定的抽屉不会替换掉锁定在上面的物品！"]
 	quest.50A286C268F38E09.quest_desc: ["在本任务页面中，我花了很多时间来为文字上色，以帮助你理解我所引用的内容。但后来我意识到这可能会更加令人困惑，所以这里有一个图例！\\n\\n&5紫色&r 代表任何火车或机车，包括电力机车和蒸汽机车以及连接的矿车。\\n&6金色&r 代表任何轨道和铁轨，包括特殊铁轨但不包括轨道套件。\\n&c浅红色&r 代表任何轨道套件。\\n&4深红色&r 代表撬棍。\\n&3青色&r 仅代表蒸汽机车。\\n&e黄色&r 仅代表电力机车。\\n&9蓝色&r 代表隧道掘进机。\\n&7灰色&r 代表矿车和特殊矿车。"]
 	quest.50A286C268F38E09.title: "颜色图例"
 	quest.50A32AC6EDBC5854.quest_desc: ["食物本身可能很无聊，但如果你在用餐时有点配菜就好多了！更具体地说，是些（一个）&6洋葱指环&r！\\n\\n佩戴&6洋葱指环&r时，你吃的所有食物都会给予你轻微的急迫效果。"]
 	quest.50A32AC6EDBC5854.quest_subtitle: "手部"
 	quest.50A32AC6EDBC5854.title: "&6洋葱指环&r"
-	quest.50B127137AA9E660.quest_desc: ["终于&6铜&r有了真正的用途！"]
-	quest.50B127137AA9E660.quest_subtitle: "13"
-	quest.50B127137AA9E660.title: "&6铜盔甲"
 	quest.50B62CF314648881.quest_desc: ["&c&l化学灌注器多方块结构&r做完全相同的事情，只是规模更大！它将两种不同的&c化学品&r结合成一种全新的化学品！\\n\\n你只需要一个&b能量&r输入仓和&c化学品&r输入输出仓，但你需要大量存储空间来存放所有&c化学品&r。\\n\\n"]
 	quest.50B62CF314648881.title: "&c&l化学灌注器多方块结构"
 	quest.50C9CB8FB16E453D.quest_desc: [
@@ -6518,8 +6475,6 @@
 	quest.58495CFBF4F20CE9.quest_desc: ["这个方块就像厨房柜台，只不过在空中。\\n\\n而且你不能在上面放东西。"]
 	quest.58495CFBF4F20CE9.quest_subtitle: "有这么多活动空间！"
 	quest.58495CFBF4F20CE9.title: "更多存储空间"
-	quest.58514FDE153FD971.quest_subtitle: "铁箱子？"
-	quest.58514FDE153FD971.title: "&f铁箱子"
 	quest.5866438E5D19AB69.quest_desc: [
 		"&3幽匿水蛭&r 有时会从破碎的古代花瓶中生成。\\n\\n它们是你在 2 个生成时的小惊喜。\\n\\n它们只有 2 个 &4心&r，并且会不顾一切地攻击你。\\n\\n死亡时会掉落 &3灵魂尘&r。"
 		"{image:atm:textures/questpics/deepndark/dnd_leech.png width:100 height:100 align:center}"
@@ -6983,9 +6938,6 @@
 		"{image:atm:textures/questpics/iceandfire/iaf_struct_pixie.png width:200 height:100 align:center}"
 	]
 	quest.5E45C9C2D72EDBCC.title: "&d精灵村庄"
-	quest.5E4BC0F59C90433A.quest_desc: ["精妙存储允许你用金属升级箱子和桶以增加存储空间！你还可以添加升级以增强其功能。\\n\\n这些箱子就像原版箱子或桶一样，但它们有一个存储升级插槽！"]
-	quest.5E4BC0F59C90433A.quest_subtitle: "\"原版箱子\""
-	quest.5E4BC0F59C90433A.title: "精妙存储"
 	quest.5E4FE420B6D2C97F.quest_desc: ["将背包中的物品压缩成3x3配方。"]
 	quest.5E4FE420B6D2C97F.quest_subtitle: "更多过滤选项"
 	quest.5E4FE420B6D2C97F.title: "&e高级压缩升级"
@@ -7220,7 +7172,6 @@
 	]
 	quest.61999669BDE127F9.quest_subtitle: "你弄坏了，&m我们&r恶魔来修！"
 	quest.61999669BDE127F9.title: "粉笔修复"
-	quest.61A22707DBC83818.quest_desc: ["存储访问点在连接时充当存储控制器，可以被推入或拉出。基本上是抽屉的入口。"]
 	quest.61A8FAEC4FF18449.quest_desc: ["这些可以用于为物品充电，或用于增加 &7末影网络&r 通道的整体电力容量。"]
 	quest.61AD2207E770CD7F.quest_desc: ["让你可以从更远的地方拾取物品和经验。"]
 	quest.61AD2207E770CD7F.quest_subtitle: "最大：6"
@@ -8158,8 +8109,6 @@
 		"{image:atm:textures/questpics/bees/bottler.png width:100 height:150 align:1}"
 	]
 	quest.6F978C4D561F35EC.quest_subtitle: "蜂蜜，我压扁了蜜蜂"
-	quest.6FBAE89EE782DABA.quest_desc: ["当放置并使用 &a链接工具&r 连接到其他抽屉时，控制器充当\"中心枢纽\"。\\n\\n如果你双击右键此控制器，所有在抽屉网络中有插槽的物品都会被拉入。\\n\\n通过潜行右键点击控制器并手持空物品，你可以打开升级标签页，为这些插槽添加普通存储升级以增加控制器的范围。最大范围为所有方向40个方块，或80x80x80的立方体。"]
-	quest.6FBAE89EE782DABA.quest_subtitle: "抽屉的大脑"
 	quest.6FBE5B5D5027B32C.quest_desc: ["戴上这顶&7帽子&r能让你的牲口跑得像风一样快！\\n\\n它还挺漂亮的。"]
 	quest.6FBE5B5D5027B32C.quest_subtitle: "头部"
 	quest.6FBE5B5D5027B32C.title: "&7牛仔帽"
@@ -8226,7 +8175,6 @@
 	quest.7080F026A37F1832.quest_desc: ["此任务由&6AllTheMods Staff&r或&2社区贡献者&r编写，用于AllTheMods整合包。\\n\\n由于所有&6AllTheMods&r整合包均根据&e保留所有权利&r授权，未经明确许可，此任务不允许在任何非&6AllTheMods Team&r发布的公开整合包中使用。\\n\\n此任务被故意隐藏，如果你看到这个，说明你正处于编辑模式。"]
 	quest.708129CB530BAC67.quest_subtitle: "野生樱桃 + 可可"
 	quest.7081E9BF44EFBCB0.title: "混沌大型护盾容量模块"
-	quest.70902EF96F060672.quest_desc: ["此升级将使抽屉在所有方向上输出红石信号，信号强度表示抽屉的满/空程度。\\n\\n对于多插槽抽屉，升级可以配置要监控的插槽。\\n\\n0 - 表示空。\\n15 - 表示满。"]
 	quest.70A4E2B0491634FA.quest_subtitle: "糖苹果 + 香蕉"
 	quest.70A82A5D17D558FB.quest_desc: ["能量剑只能从星光傀儡处掉落。\\n\\n它像普通的剑一样工作，但右键点击时你可以挥舞着它向前冲刺，就像《守望先锋》中的源氏一样！"]
 	quest.70AD088336748892.quest_desc: ["只是一个简单的煤炭发电机。"]
@@ -8679,7 +8627,6 @@
 	quest.76406EFFF8CBA6B4.quest_desc: ["钻石是制作工具的最佳材料之一，但它们也让你能够访问新的维度，比如暮色森林！"]
 	quest.76406EFFF8CBA6B4.title: "我们挖到&b钻石&r了！"
 	quest.764609E41957DA69.quest_subtitle: "6,561 个绿宝石块"
-	quest.7649D648A3688D4A.quest_desc: ["拉取升级允许抽屉从任何方向拉入物品。"]
 	quest.76516C997B63905A.quest_subtitle: "等级：&b4"
 	quest.76558D23A70AFF78.title: "&b冰霜&r升级法球"
 	quest.7655E1C6C5E5469F.quest_subtitle: "范围：&a18&r格"
@@ -8783,9 +8730,6 @@
 	]
 	quest.77D3546953550E39.quest_subtitle: "牛松 + 云杉"
 	quest.77F2271C45DB49BA.quest_desc: ["当这个模块放入 &aMekaSuit&r 胸甲中时，它将赋予你创造飞行能力。\\n你只需要游戏中最昂贵的一些物品来制作它！"]
-	quest.77F241BEE9902751.quest_desc: ["精妙存储中最大的箱子"]
-	quest.77F241BEE9902751.quest_subtitle: "如此多的空间，可以做很多活动！"
-	quest.77F241BEE9902751.title: "&d下界合金箱子"
 	quest.77FB313845779AED.quest_desc: [
 		"现在使用另一个&a&l化学灌注器&r来&a&l灌注&r我们的水蒸气和&c三氧化硫&r。现在我们有了&a硫酸&r！\\n\\n将&a硫酸&r通过管道输送到&3&lC.D.C.&r，用&a酸&r&3溶解&f我们的&7矿石&r。这将给我们&7污浊矿石浆液&r，即&7矿石&r的&c化学品&r形式。\\n\\n3个&7粗矿&r将给出2桶&7矿石浆液&r，1个&7矿石方块&r将给出1桶&7矿石浆液&r。\\n\\n我们不能带着&7污浊矿石浆液&r到处走，太尴尬了！我们需要清洗它！启动一台&a&l化学清洗机&r，放入一些&9水&r（和洗衣粉）。\\n\\n每5mb的&7污浊浆液&r将被转化为3mb的&7矿石浆液&r。\\n\\n现在我们的&7浆液&r都干净了，我们可以将其放入&5&l化学结晶器&r。这将给我们&7矿石晶体&r！是的，不同于&7碎片&f和&7块&r。每200mb的&7矿石浆液&r等于1个&7晶体&r。"
 		"{image:atm:textures/questpics/mek/mek_tier4_2.png width:300 height:50 align:center}"
@@ -8850,7 +8794,6 @@
 	quest.78DA970F97002975.title: "存储&b流体"
 	quest.78DD2A3DFF6D1613.quest_desc: ["用2个&2生物燃料&r，我们可以通过&2&lP.R.C.&r制造1个&a基片&r。\\n\\n嗯……我们还需要&9水&r和氢气在&2&lP.R.C.&r中，但然后我们会得到我们的&a基片&r以及&d化学乙烯&r。\\n\\n为了制造HDPE球，我们需要我们的&a基片&r，同时将我们的&d化学乙烯&r转化为&d液态乙烯&r。我们可以使用&c&l回旋式&b气液转换机&r将其转化为&b液体&r！\\n\\n现在将我们的&d液态乙烯&f和&a基片&r都扔进&2&lP.R.C.&r来制造HDPE球！\\n\\n然后我们可以将4个球合在一起制作一个HDPE棒，或者&d富集&r其中的3个来制作一个HDPE片。"]
 	quest.78DD2A3DFF6D1613.title: "使用一切将&2生物燃料&r转化为HDPE"
-	quest.78E51D22C16C4686.quest_desc: ["存储控制器还可以通过无线方式连接到其他存储，这可以通过存储工具实现，只需右键点击存储控制器以绑定它，然后右键点击存储以连接它们。\\n\\n无线连接的范围与普通连接相同，14个方块。"]
 	quest.78E66F1DE42C747A.quest_desc: ["&9回响碎片&r可能很难种植，而且我们需要很多！所以为什么不有一个更容易种植它们的方法。\\n\\n通过&d&l灌注&r，我们可以将1个&9回响碎片&r变成4个！\\n\\n我们需要&a70 位阶&r、&c50% 量子化&r和&550% 阿卡那&r。\\n\\n要获得这些，我们可以使用12个&4发光下界书架&r和2个&9深暗书架&r，这些不是&9休眠&r的！"]
 	quest.78E66F1DE42C747A.title: "无限&9回响碎片&r？"
 	quest.78EC7D19BE24FE06.quest_subtitle: "它不会爆炸"

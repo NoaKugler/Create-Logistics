@@ -142,7 +142,6 @@
 	quest.010607466D565B53.quest_desc: ["Como conectar con la Madre Naturaleza, tío. \\n\\n¡Con las &aBotas Enraizadas&r la naturaleza es tu Mejor Amiga! Cuando estás sobre Hierba regenerarás Corazones. También cuando Comes Alimentos estando sobre Hierba actuará como si le hubieras echado Polvo de Hueso."]
 	quest.010607466D565B53.quest_subtitle: "Pies"
 	quest.010607466D565B53.title: "&aBotas Enraizadas"
-	quest.0108F3EFDFD6DFD0.quest_desc: ["El Enlace de Almacenamiento te permite conectar múltiples almacenamientos que no están conectados a un Controlador de Almacenamiento o a ningún bloque que esté conectado a él.\\n\\nAsí que es una forma de conectar inalámbricamente un \"multiblock\" de almacenamientos sin necesidad de hacer clic derecho en cada uno de ellos.\\n\\nSigue aplicando el rango de 14 bloques."]
 	quest.01119871B1D5C576.quest_desc: [
 		"Casi todas las &6Aldeas&r pueden tener &6&lSacerdotes&r en ellas. Esto incluye &6Aldeas&r moddeadas. \\n\\nUsualmente se encuentran en el medio de la &6Aldea&r como por los Mercados. No todas las &6Aldeas&r tendrán uno."
 		"{image:atm:textures/questpics/iron_spells/spells_village.png width:200 height:100 align:center}"
@@ -428,9 +427,6 @@
 	quest.067AB3E4C4492F0D.title: "Routers para Minería"
 	quest.068294A7C21DE550.quest_desc: ["Los &cKits de Vía&r se usan para fabricar con &6raíles&r para hacer &6raíles&r especiales. \\n\\nEstos &6raíles&r serán útiles para todo lo relacionado con los &5Trenes&r como: detener el &5Tren&r, mover el &5Tren&r, y emitir redstone."]
 	quest.068294A7C21DE550.title: "&c&l¡Vías&r!"
-	quest.0682DC1F2417DAEB.quest_desc: ["Functional Storage es un mod de almacenamiento que añade varios objetos útiles para ayudar con el almacenamiento y formas de almacenar stacks del mismo objeto.\\n\\nEsto puede ser útil para objetos como Adoquín, Tierra y más."]
-	quest.0682DC1F2417DAEB.quest_subtitle: "Pariente Lejano de Storage Drawers"
-	quest.0682DC1F2417DAEB.title: "Functional Storage"
 	quest.06A7A3FC8634D2DA.quest_subtitle: "Tier: &c5"
 	quest.06AD25DB96F3A1CC.quest_desc: [
 		"¡Como un Termómetro, estos contienen &cMercurio&r! \\n\\nYa sean &cCristales de Mercurio&r o &cFragmentos&r, contiene &cMercurio&r."
@@ -450,7 +446,6 @@
 	quest.06FFBB12CFA87815.title: "Troncos de &2Vainilla&r"
 	quest.070CAEAD49B8DBA3.quest_desc: ["¡Por 8 Stacks de &7Bloques de Hierro Comprimido&r y una &6&lEstrella ATM&r puedes obtener el &5Bloque de Hierro Comprimido &7Creativo&r! \\n\\nEste puede ajustarse a cualquier temperatura que desees, lo que luego puede usarse en tus Máquinas. \\n\\n8 Stacks de &7Bloques de Hierro Comprimido&r equivalen a 4,608 &7Lingotes de Hierro Comprimido&r... ¡buena suerte!"]
 	quest.070CAEAD49B8DBA3.title: "&5&lBloques de Hierro Comprimido &7Creativos"
-	quest.072FBEB0F6F1BC48.quest_desc: ["Se usa para enlazar Cajones a un Controlador y para enlazar Cajones Ender.\\n\\nPara enlazar Cajones al Controlador, haz clic derecho en el bloque Controlador para iniciar la configuración. Hacer clic derecho en los Cajones los añadirá a la red.\\n\\nSostener la herramienta te mostrará qué Cajones están conectados al Controlador."]
 	quest.074EC1E636CD6605.quest_desc: ["La &cArmadura de Netherita&r es lo mejor que &l&2Vainilla&r puede ofrecer. Tiene los mismos Puntos de Armadura que la de &bDiamante&r pero más Resistencia de Armadura. \\n\\n¡Probablemente porque necesitas &bDiamante&r para hacerla!"]
 	quest.074EC1E636CD6605.quest_subtitle: "20"
 	quest.074EC1E636CD6605.title: "&cArmadura de Netherita"
@@ -750,8 +745,6 @@
 	quest.0CC0632E8276C787.quest_desc: ["Coloca la Plataforma de Teletransporte en el &l&cNether&r para ir a &b&lEl Otro&r."]
 	quest.0CC0632E8276C787.title: "&c&lEl Nether"
 	quest.0CC48C2AA553A314.quest_desc: ["Las &3Brocas&r pueden usarse en un Martillo Neumático."]
-	quest.0CD04A00529FE1C9.quest_desc: ["El Cofre de Cobre puede fabricarse pero no es necesario para hacer un Cofre de Hierro, aunque puede usarse si quieres ahorrar algo de Hierro."]
-	quest.0CD04A00529FE1C9.title: "&6Cofre de Cobre"
 	quest.0CE1F6DE5FD6A6D9.title: "Orbe de Mejora de &aEvocación&r"
 	quest.0CE236731DF15DFF.quest_desc: ["¿Por qué esperar? Normalmente los objetos caídos en Minecraft necesitan un segundo para tocar el suelo para poder ser recogidos de nuevo. \\n\\nPero, ¿por qué esperar?\\n\\nEsta mejora permite que el Módulo de Vacío no espere e inmediatamente recoja los objetos. \\n\\n¡Muy bueno para menos lag!"]
 	quest.0CF69DBA9573A7B3.quest_desc: [
@@ -828,8 +821,6 @@
 		"{image:atm:textures/questpics/iron_spells/spells_outfit_archevoker.png width:60 height:100 align:center}"
 	]
 	quest.0E594BC58CC7476F.title: "&aAtuendo de Archievocador"
-	quest.0E5AE195158CF344.quest_subtitle: "Mejora de Almacenamiento x32"
-	quest.0E5AE195158CF344.title: "&dMejora de Netherita"
 	quest.0E65BE9460B74000.quest_desc: [
 		"Los Marcos Logísticos necesitan conectarse a un &3Módulo Logístico&r para funcionar."
 		""
@@ -997,7 +988,6 @@
 	quest.11C5F17C6BB1237B.title: "&5Brazalete Marchito&r"
 	quest.11D09E918015355C.quest_desc: ["El &cGenerador de Calor&r de Mekanism es una visión diferente de la producción básica de energía. Tiene dos modos de crear energía:\\n\\n&9Pasivo:&r Rodear el generador con bloques de Lava fuente o fluidos crea energía pasiva con el tiempo a través del calor. Coloca un bloque de Lava fuente encima y deja que fluya por los lados. ¡Asegúrate de tener Tuberías conectadas para la energía primero!\\n\\n&9Activo:&r Colocar materiales combustibles como Carbón o Madera en el generador quemará el combustible para crear energía. Esto no es muy eficiente."]
 	quest.11D09E918015355C.title: "&cGenerador de Calor"
-	quest.11D4EEAC61C7E530.quest_desc: ["La Mejora de Colector hará que el Cajón aspire objetos desde uno de los lados."]
 	quest.11D57C768032E3F7.quest_subtitle: "Más Opciones de Filtrado"
 	quest.11D57C768032E3F7.title: "&eMejora de Imán Avanzada"
 	quest.11E957CDEFA0CAAB.quest_desc: ["¡Bienvenido a &5&lEl Más Allá&r! \\n\\n¡No hay nada aquí! \\n\\nPuede que quieras un Bloque Ángel."]
@@ -1030,7 +1020,6 @@
 	quest.122EDEC12C9A05D2.quest_desc: ["¿Olvidé mencionar que todo puede explotar? ...\\n\\n¡Afortunadamente hay una solución fácil! La &3Mejora de Seguridad&r cuando se coloca en una máquina asegura que no exploten, ¡ponlas en cualquier máquina en la que puedan ir."]
 	quest.122EDEC12C9A05D2.quest_subtitle: "Si tan solo hubiera una Solución fácil..."
 	quest.122EDEC12C9A05D2.title: "¿Previniendo Explosiones?"
-	quest.122FBF5110E4CFF2.quest_desc: ["La Degradación de Hierro degradará el espacio máximo del Cajón a un stack. Esto puede ser útil para mantener objetos en stock, pero no demasiados."]
 	quest.12449D23295CF9ED.quest_desc: ["Aunque no haya &9Medusas&r en &2Minecraft&r ¡podemos obtener su poder! ¡Con el &9Collar de Medusa&r! Mientras lo llevas puesto, su Primera habilidad pasiva te permite no hundirte en el agua, caminar sobre ella. \\n \\nLa Segunda Habilidad que también es pasiva hace que piques a los mobs que se acerquen a ti. Puede mejorarse para hacer más daño. \\n \\nLa Última Habilidad otorga un Efecto a la Segunda Habilidad. ¡Cualquier mob golpeado con la Segunda Habilidad quedará paralizado! Me alegro de que no haya &9Medusas&r en &2Minecraft&r ahora..."]
 	quest.12449D23295CF9ED.quest_subtitle: "Encontrado en Naufragios y Ruinas Oceánicas"
 	quest.12449D23295CF9ED.title: "&9Collar de Medusa"
@@ -1060,7 +1049,6 @@
 		"Necesitará una Azada para usar en las Plantas y necesitará un Inventario como un cofre encima para poner los Cultivos. ¡Haz todo eso y si está Encendido comenzará a cultivar!"
 	]
 	quest.12F3A604329EC604.quest_subtitle: "Aumenta la Eficiencia de las Máquinas"
-	quest.1310C1E14C259807.quest_desc: ["¿Quieres tener Cajones personalizados? No busques más, estos pueden imitar la textura de un bloque en el exterior, y una diferente en el frente.\\n\\nSigue la descripción emergente sobre cómo hacerlo."]
 	quest.13124A7E22999850.quest_subtitle: "Tier: &e1"
 	quest.131EC039435B8878.quest_desc: [
 		"En Productive Bees, no pasas la mayor parte del tiempo volando tratando de encontrar ciertas abejas."
@@ -1497,7 +1485,6 @@
 	quest.19B393433FB0C62F.title: "&4Zapatos de Strider&r"
 	quest.19C22C5B247F4D7D.quest_subtitle: "Ébano de Ceilán + Kapok"
 	quest.19D02325579F2AA8.quest_desc: ["El Vínculo de Fuente Volcánico genera Source consumiendo objetos quemables. Los troncos de Archwood generarán Source adicional. \\n\\nA medida que quema objetos, convertirá la piedra cercana en lava. \\n\\nEsto también genera Lirios de Lava."]
-	quest.19DFAEB6D88F3580.quest_desc: ["La Mejora Empujadora permite a los Cajones empujar objetos hacia cualquier lado."]
 	quest.19E356E67EF17E4A.quest_desc: ["¡Solo la mejor Herramienta de la historia! ¡Como una navaja suiza pero mejor! \\n\\n¡El Tier de Minería más alto, tala Árboles como mantequilla, hace caminos, y por supuesto golpea mucho para ser golpeado!"]
 	quest.19E356E67EF17E4A.title: "&6Paxel de &5Aleación de &3Allthemodium"
 	quest.19E6757F04098A0C.quest_desc: [
@@ -1525,8 +1512,6 @@
 		"{image:atm:textures/questpics/theurgy/theurgy_reform_2.png width:100 height:100 align:center}"
 	]
 	quest.1A46A97A00A31C03.title: "Paso 2: Pedestal Objetivo"
-	quest.1A4B1CA7EC15348E.quest_desc: ["Usando una &aHerramienta de Enlace&r, puedes enlazar 2 Cajones Ender para sincronizar sus contenidos.\\n\\nEsto funciona igual que un Cofre Ender, pero como un Cajón.\\n\\nPara enlazar, haz clic derecho en el primer Cajón Ender con la &aHerramienta de Enlace&r, luego haz clic izquierdo en el segundo Cajón Ender."]
-	quest.1A4B1CA7EC15348E.quest_subtitle: "Cajón Dimensional..."
 	quest.1A6A383B4EF26B20.quest_desc: ["El &4&lTaladro Minero&r no tiene muchas opciones, tenemos una &7Cabeza de Taladro de Hierro&r o una &8Cabeza de Taladro de Acero&r. \\n\\nLas &7Cabezas de Taladro de Hierro&r Minan en un Área de 2x2 al Tier de un &7Pico de Hierro&r. También hace 6 de Daño y tiene menos Durabilidad que las... \\n\\nLas &8Cabezas de Taladro de Acero&r Minan en un Área de 3x3 al mismo Tier que un &bPico de Diamante&r. ¡Estas hacen 7 de Daño y tienen más Durabilidad!"]
 	quest.1A6A383B4EF26B20.title: "&8Cabezas de Taladro"
 	quest.1A739D36D5E3B1AD.quest_subtitle: "Más Opciones de Filtrado"
@@ -1568,8 +1553,6 @@
 	quest.1B686954D34A0F23.quest_subtitle: "Hace exactamente lo que esperarías"
 	quest.1B686954D34A0F23.title: "Llave Inglesa de Cuarzo"
 	quest.1B700DB77B970E35.quest_subtitle: "Tier: &b4"
-	quest.1B72E95569B07E18.quest_subtitle: "Mejora de Almacenamiento x24"
-	quest.1B72E95569B07E18.title: "&bMejora de Diamante"
 	quest.1BA11428DF7541AD.quest_desc: ["¡Como el &eCambio de Marchas Secuenciado&r usa &eObjetos&r mucho más elegantes, es claramente una &6Máquina&r mucho más elegante! \\n\\nA juzgar por lo confusa que es su GUI, diría que sí... ¡Espero poder ayudar a hacerlo menos confuso! Sin embargo, no prometo nada. \\n\\nComo el &dCambio de Marchas&r normal, necesitará una &4Señal de Redstone&r para hacer lo que esté diseñado. Necesitaremos configurar su GUI para hacer un \"script\". \\n\\nPrimero, están las Instrucciones, estas son las tareas reales que realizará. Aquí puede girar su &8Eje&r, afectar una Polea, esperar o simplemente detenerse. Necesitará detenerse al final, es inevitable. \\n\\nA continuación, está el Ángulo. El Ángulo que girará ya sea el &8Eje&r o la Polea. ¡De 360 a 1 grado! \\n\\nPor último está la Velocidad y Dirección. Cambia qué tan rápido se mueven el Eje o la Polea y ya sea en &e&oSentido Horario&r o &9&oSentido Antihorario&r."]
 	quest.1BA11428DF7541AD.title: "&eCambio de Marchas Secuenciado"
 	quest.1BA3D15FFE7DBE59.quest_desc: ["En &bIndustrial Foregoing&r, uno de los recursos principales es el &fLátex.&r Se usa para fabricar Marcos de Máquina, necesarios para hacer máquinas y mejoras.\\n\\nLa fabricación de Látex es bastante simple, el &aExtractor de Fluidos&r extrae Látex de los &6Troncos&r (Acacia da la mayor cantidad).\\n\\n------------------------\\n\\nAhora sobre la fabricación de Plástico: El Plástico resulta de fundir Caucho Seco - que se hace en la &aUnidad de Procesamiento de Látex&r, que transforma el Látex en Caucho Seco.\\n\\n&bBásicamente Látex -> Caucho Seco -> Plástico."]
@@ -1628,7 +1611,6 @@
 		"{image:atm:textures/questpics/theurgy/theurgy_mercuryflux.png width:100 height:100 align:center}"
 	]
 	quest.1C829609915E0012.title: "Generando Energía con &cMercurio"
-	quest.1CACE201C6AA0913.quest_desc: ["Esta mejora anulará los objetos extra que lleguen cuando los Cajones estén llenos.\\n\\nEsto puede ser útil para prevenir el desbordamiento o para evitar que una configuración se atasque debido a que el almacenamiento está lleno."]
 	quest.1CAEC4C273EDDB99.quest_desc: ["¡Está aquí! ¡Está allá! ¡Está en todas partes y está podrido! Puedes encontrar estos en la mayoría de los Cofres. \\n\\nPueden contener 8 &3Hechizos&r pero te dan menos Resistencia a Hechizos."]
 	quest.1CAEC4C273EDDB99.title: "Libro de Hechizos Podrido"
 	quest.1CBA0D7DA0558EBC.quest_desc: [
@@ -1798,7 +1780,6 @@
 	quest.1FDC8725105D822A.title: "Conjunto de Cocina"
 	quest.1FE052F643401232.quest_desc: ["Necesitarás estos para hacer Mejoras de Mochila."]
 	quest.1FE052F643401232.quest_subtitle: "La Base para Mejoras"
-	quest.1FE17B1C7C639F88.quest_desc: ["El Controlador de Almacenamiento te permite trabajar con múltiples almacenamientos como si fueran un gran multiblock de almacenamiento.\\n\\nEsto permite una red de almacenamiento muy grande, que puede combinarse con mods como Applied Energistics o Integrated Dynamics, ya que el Controlador de Almacenamiento actúa como un punto de entrada/salida para todos los almacenamientos conectados a él.\\n\\nConectar cualquiera de ellos puede hacerse simplemente colocando almacenamientos junto al Controlador de Almacenamiento o junto a otros que ya estén conectados al Controlador de Almacenamiento (esto funciona hasta 14 bloques de distancia del controlador en todas las direcciones)."]
 	quest.1FE47F03B5DF492D.quest_desc: ["{image:atm:textures/questpics/allthemodium/all_armor_unoarcane.png width:100 height:175 align:center}"]
 	quest.1FE47F03B5DF492D.title: "&5Armadura Arcanista de Unobtainium"
 	quest.1FE7C52491E7499B.quest_desc: [
@@ -1850,7 +1831,6 @@
 	quest.2077D64428E9C067.quest_subtitle: "Esto tiene un uso más allá de fabricar cables."
 	quest.2077D64428E9C067.title: "Olvidé Mencionar"
 	quest.2094D1CE4BA66091.quest_desc: ["La luz es una parte muy importante de cualquier Base. \\n\\n¡Evita que aparezcan Monstruos, ayuda a ver e incluso añade más Color y vida a tus Construcciones! \\n\\n¡O simplemente puedes usar Visión Nocturna pero dónde está la diversión en eso!"]
-	quest.209DC1E9AD4C5A84.quest_desc: ["Esta Misión ha sido creada por el &6Personal de AllTheMods&r, o un &2contribuidor de la Comunidad&r para su uso en los Modpacks de AllTheMods.\\n\\nComo todos los packs de &6AllTheMods&r están licenciados bajo &eTodos los Derechos Reservados&r, esta Misión no puede ser utilizada en ningún pack público no lanzado por el &6Equipo de AllTheMods&r sin permiso explícito.\\n\\nEsta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición."]
 	quest.20B7FCF24B511687.quest_desc: ["Puedes usar esto para desempaquetar objetos, recuperando sus objetos. No funciona para todo, ¡pero puedes hacerlo con tus máquinas MI que ya no necesites!"]
 	quest.20C3AADEE2D4800D.quest_desc: [
 		"También puedes mover Fluidos de un Tanque a otro con &cMercurio&r. \\n\\nConecta el Extractor de Fluidos desde donde quieras tomar el Fluido, como un Fregadero. Luego pon el Insertador de Fluidos donde quieras que vaya el Fluido, como un Acumulador de &dSal Amoniacal&r. ¡Conecta ambos con Cables y debería estar moviéndose!"
@@ -2169,8 +2149,6 @@
 	quest.272CF280BAE6870E.title: "&6Armadura de Mago de Allthemodium"
 	quest.2745297337E13E9E.quest_desc: ["¡El &3Compresor de Aire Avanzado&r funciona de la misma manera que el Compresor de Aire, solo que mucho mejor!"]
 	quest.2745297337E13E9E.quest_subtitle: "¡Ya no se necesitan viejos y aburridos Compresores de Aire!"
-	quest.2746575C929B6C50.quest_desc: ["Los Cajones pueden ser 1x1, 2x1 o 2x2. Los Cajones pueden contener un montón de stacks de 1/2/4 objetos dependiendo del tipo de Cajón."]
-	quest.2746575C929B6C50.quest_subtitle: "Stacks sobre Stacks"
 	quest.275D97BF0CE9DCD4.quest_subtitle: "Tier: &b3"
 	quest.276863E70FBE7139.quest_desc: ["Felicidades, has logrado llegar más lejos que la mayoría de la gente con Modern Industrialization. Pero esto es solo el comienzo de tu viaje. Prepárate para abrazar la era de la electricidad temprana."]
 	quest.2777FEB022346947.quest_subtitle: "Tier: &a2"
@@ -2421,8 +2399,6 @@
 		"{image:atm:textures/questpics/theurgy/theurgy_incubator.png width:200 height:200 align:center}"
 	]
 	quest.2B31E6C1707D8195.quest_desc: ["Lo siguiente que hay que hacer para permitir el acceso a la red inalámbrica es el &bPunto de Acceso Inalámbrico ME&f. El Punto de Acceso se usa para abrir la red al acceso inalámbrico a través de un &eterminal inalámbrico&f, y tiene un rango establecido (finito) dependiendo de cuántos &bPotenciadores Inalámbricos&f se inserten en el punto de acceso."]
-	quest.2B422B7E0CE3590D.quest_desc: ["El Cajón Compactador puede convertir objetos colocados dentro a sus formas de pepita o bloque.\\n\\nPor ejemplo: Un Lingote de Hierro colocado en esto te permitirá sacar 9 pepitas, o si se coloca más Hierro, lo convertirá en Bloques de Hierro."]
-	quest.2B422B7E0CE3590D.quest_subtitle: "Compacta/Descompacta Automáticamente"
 	quest.2B4801CD3E90BD40.quest_desc: ["¡&l&3Handcrafted&r es para todo lo relacionado con la Decoración! \\n\\nHay Camas (¡que se ven lo suficientemente bien como para dormir en ellas, y soy un dormilón exigente!) y Mesitas de Noche para los Dormitorios. \\n\\nHay Sillas y Mesas para la Sala de Estar. \\n\\nHay un Horno, Platos y Cuencos para la Cocina. \\n\\n¡Demonios, incluso hay Estatuas solo para presumir!"]
 	quest.2B4801CD3E90BD40.title: "&l&3Handcrafted&r"
 	quest.2B4D4E741D855B5A.quest_desc: ["Combinando 2 &bLingotes de los Cielos&r, 2 &6Lingotes de Oro Contaminado&r y 1 &5Chatarra de Netherita&r juntos en una cuadrícula de fabricación hará &dLingotes de las Profundidades&r."]
@@ -2843,9 +2819,6 @@
 	quest.340CDF4357E22A43.title: "&e&lIron's Spells and Spellbooks"
 	quest.340F93695FFF8D76.quest_desc: ["Con esto el &b&lLanzador Químico&r será más un Tirador Químico. \\n\\nEl rango aumentará pero el ancho del rocío disminuirá. ¡Así que es más preciso!"]
 	quest.341486C9F277FEB7.title: "Reactor (Espiritual)"
-	quest.3416DB9F58D8AA2C.quest_desc: ["El &3Neptunio&r es una recompensa de la Recompensa de Neptuno ¡que se obtiene Pescando! \\n\\nTambién otorga buffs por estar Bajo el Agua."]
-	quest.3416DB9F58D8AA2C.quest_subtitle: "28"
-	quest.3416DB9F58D8AA2C.title: "&3Armadura de Neptunio"
 	quest.341BB1353A1E45EA.quest_desc: ["¡Las Torretas de Pistola actuarán como un &d&lRevólver&r con cerebro de Computadora! \\n\\nNecesitarán &cEnergía&r desde abajo, y una &4Señal de Redstone&r para encenderse. O usa un &6Destornillador de Ingeniero&r en ella para hacerla siempre encendida. \\n\\n¡Usa la misma Munición que un &d&lRevólver&r, eso incluye Proyectiles Especiales! Puedes &9Introducir&r Balas en ella y &6Expulsar&r los Casquillos, o simplemente hacer que se caigan con el Botón Expulsar Casquillo. \\n\\nAntes de que empiece a disparar, necesitaremos establecer su objetivo. Primero, no atacará a la persona que la colocó. También tenemos una Barra de Tipo donde podemos añadir cualquier nombre de Jugador o Mob para Añadir. ¡Esto hará que los perdone! \\n\\nEstá automáticamente configurada en Lista Negra, si está en Lista Negra significa que Disparará a lo que esté listado. Luego tenemos Animales que significa Mobs Pasivos. Jugadores significa solo Jugadores. Neutral representa cualquier Mob Neutral y Aldeanos. ¡No te preocupes, siempre apuntará a Mobs Hostiles!"]
 	quest.342D1FA0BCBB847A.quest_subtitle: "Tier: &b4"
 	quest.342EEB042DEC2B8C.quest_desc: ["Magma y Géiseres aparecen ambos en el fondo de El Abismo. \\n\\nEl Magma te ayudará a bajar y a mantener la respiración. ¡Los Géiseres simplemente se ven geniales!"]
@@ -3114,7 +3087,6 @@
 	quest.38CB5044AB3F859B.quest_desc: ["¡El &aSúper-Pegamento&r se usa para pegar Bloques! Para moverlos con &aArtilugios&r. \\n\\nPara &aPegar&r Bloques, Haz Click Derecho en dos Bloques diferentes y todo entre ellos quedará &aPegado&r. Si quieres &aDespegarlos&r, simplemente Haz Click Izquierdo en ellos con el &aSúper-Pegamento&r. \\n\\nSin embargo, hay algunos requisitos, cada Bloque debe estar conectado a los otros y no diagonalmente. \\n\\nTambién puedes combinar otros Bloques &aPegados&r a diferentes Bloques &aPegados&r. ¡Todos reciben &aPegamento&r! \\n\\nAdemás esto afectará a otros Bloques cerca del originalmente &aPegado&r. Los Bloques adyacentes a Bloques &aPegados&r se moverán con ellos. Lo mismo con Bloques que están unidos a Bloques &aPegados&r, ¡como Antorchas o Señales!"]
 	quest.38CB5044AB3F859B.title: "&aSúper-Pegamento"
 	quest.38F01BAEC74D5D68.quest_desc: ["Es lo mismo que el otro Precalentador solo quería que fuera simétrico :D."]
-	quest.38F9E9A830D3EA0C.quest_desc: ["Si pensabas que este mod era solo para almacenar objetos, te equivocabas, ¡también hay Cajones de Fluidos!\\n\\nFuncionan de la misma manera que los Cajones normales, pero almacenan fluidos en su lugar."]
 	quest.3907E68572324333.quest_desc: ["Para obtener a &4&lMorgan&r necesitas a &e&lCaliburn&r. \\n\\nPara obtener a &e&lCaliburn&r necesitas el &3Lago Mahou&r. \\n\\nPara obtener el &3Lago Mahou&r necesitarás el Ritual de Consolidación de Poder. \\n\\nQue puede hacerse como cualquier otro ritual solo que con 2 diamantes en polvo y 1 esmeralda en polvo. \\n\\nPor cierto, no lo hagas cerca de tu base, ¡el Ritual será el centro del &3Lago&r!"]
 	quest.3907E68572324333.title: "Ritual de Consolidación de Poder"
 	quest.3917DECAEF56A06A.quest_desc: ["El &fTier 2&r es el nivel de pico de piedra. Se usa casi exclusivamente para minar objetos de Hierro."]
@@ -3245,8 +3217,6 @@
 	quest.3B4BF42C55C8BBBF.quest_desc: ["¿No odias cuando estás rompiendo algo y los Bloques caen justo fuera de tu alcance! \\n\\n¡Bueno, no te preocupes más porque tenemos &4Imanes&r! Simplemente Haz Click Derecho mientras sostienes el &4Imán&r para encenderlo. Entonces, todos los Objetos y Bloques caídos en un Radio de 5 Bloques vendrán a ti. \\n\\n¡También puedes equipar el &4Imán&r en tus Curios para seguir usándolo! \\n\\nSi no deseas continuar usando el &4Imán&r (encuentro que esto sucede cerca de Granjas de Mobs) entonces simplemente Haz Click Derecho con él de nuevo para desactivarlo. \\n\\n¡También puede mejorarse para aumentar el rango!"]
 	quest.3B4BF42C55C8BBBF.title: "&l&9Imanes &4Simples"
 	quest.3B542DC05240242C.quest_subtitle: "&f6 &cDaño de Ataque"
-	quest.3B570B3DB5F6D2CB.quest_subtitle: "Mejora de Almacenamiento x16"
-	quest.3B570B3DB5F6D2CB.title: "&eMejora de Oro&r"
 	quest.3B577572FA7A413E.quest_desc: ["La &3Ira del &eDesierto&r es una combinación del &3Arco Maldito&r y la &eTormenta de Arena en una Botella&r. \\n\\n¡Este Arco no dispara Flechas como los normales, en cambio disparará &3Tormentas de Arena &eMalditas&r! ¡Tres de ellas para ser exactos! \\n\\nAdemás no necesita Flechas para disparar, lo cual también es agradable."]
 	quest.3B577572FA7A413E.title: "&3Ira del &eDesierto"
 	quest.3B6F1BD64C0C570F.quest_desc: ["Al igual que la generación eólica, esto te dará mucha energía sin darle ningún recurso. La única desventaja aquí es que tiene que ser de día. "]
@@ -3350,7 +3320,6 @@
 	quest.3D41D0092D94636B.title: "Las Llamas del &9Otro Mundo"
 	quest.3D4D88B8BE881351.quest_desc: ["Si quieres lanzar mejores hechizos, necesitarás una &6Mesa del Escriba&r para desbloquear nuevos glifos para tu libro de hechizos. \\n\\nHay 3 tiers de glifos para desbloquear, y cada uno requiere algo de experiencia y objetos. \\n\\nLa Mesa del Escriba también se usa para adjuntar hechizos a Pergaminos de Hechizo. Para hacer esto, coloca un Pergamino de Hechizo en la mesa, selecciona el hechizo en tu Libro de Hechizos, luego haz shift clic derecho con el libro en la mesa. \\n\\nPara crear un Glifo, haz clic derecho en la Mesa del Escriba con tu libro de hechizos. Busca el glifo que quieres hacer, luego haz clic en Seleccionar en la parte inferior. Haz clic derecho en la mesa con los objetos requeridos, y el glifo se creará. Usa el glifo para aprenderlo. \\n\\nNota: La mesa puede sacar objetos de inventarios cercanos."]
 	quest.3D4D88B8BE881351.quest_subtitle: "Mejorando Hechizos"
-	quest.3D5852E6D0ADF651.title: "Almacenamiento Dimensional"
 	quest.3D5F87F8E6B89C1B.quest_desc: ["El &7Furnator&r quemará objetos como carbón y madera para producir FE."]
 	quest.3D72E3E53E7306FA.quest_desc: ["¡&e&lIron's Spells&r &cArmadura de Fuego&r!"]
 	quest.3D72E3E53E7306FA.quest_subtitle: "20"
@@ -3415,7 +3384,6 @@
 	quest.3E301F3EEC8C763A.quest_subtitle: "Guardería de Abejas Bebé"
 	quest.3E32450DBB7529AA.quest_desc: ["El &eAgrupador de Objetos&r funciona un poco como la cola para una Montaña Rusa. \\n\\n¡La Montaña Rusa no saldrá hasta que todos los asientos estén llenos! De la misma manera el &eAgrupador&r no &6Expulsará&r &eObjetos&r hasta que el Filtro y Cantidad establecidos hayan sido igualados. \\n\\nPerfecto para cosas como el Procesamiento de Minerales de &5&lMekanism&r que necesita ciertas cantidades de &eObjetos&r &9Introducidos&r o de lo contrario se atascará."]
 	quest.3E32450DBB7529AA.title: "&eAgrupador de Objetos"
-	quest.3E33730DC2115D26.title: "&eCofre de Oro"
 	quest.3E3CBDCEAB0FF28F.quest_desc: ["El &9Aprendiz Profundo&r es uno de los componentes centrales de HNN.\\n\\nCon este objeto, puedes hacer clic derecho para abrir un HUD y almacenar &6Modelos de Datos&r para recolectar datos mientras matas mobs.\\n\\nCada Aprendiz puede contener 4 Modelos de Datos, y mientras tengas el Aprendiz en cualquier lugar de tu inventario, ¡recolectará datos para los modelos colocados dentro!\\n\\nNota: Puedes tener múltiples Aprendices Profundos en tu inventario, y contará las muertes para todos los Modelos de Datos dentro de todos los Aprendices."]
 	quest.3E3CBDCEAB0FF28F.quest_subtitle: "El HUD de Aprendizaje"
 	quest.3E3CBDCEAB0FF28F.title: "&aAprendiendo Mobs"
@@ -3531,8 +3499,6 @@
 	quest.3FF61A4D7A250AE1.title: "&l&cEnergy Cell &5(Creative)"
 	quest.3FF97A4B5029C0E7.quest_desc: ["Este necesita 2 &bPowdered Diamonds&r y 1 &ePowdered Gold&r, ¡lo opuesto al &c&lExplosive Staff&r! \\n\\n¡Usa estos en un &7Spell Cloth&r para obtener nuestro &7Scroll&r, luego podemos usar el &7Scroll&r para obtener nuestro &b&lBow&r!"]
 	quest.3FF97A4B5029C0E7.title: "&7Scroll of Weapon Projectiles"
-	quest.4007DFA7CC3A5FF2.quest_desc: ["Para evitarte tener &otoda esta sección de misiones&r cubierta de mejoras, echa un vistazo a las mejoras de Sophisticated Backpack\\n\\nNecesitarás hacer el equivalente de Sophisticated Storage, pero funcionan más o menos igual."]
-	quest.4007DFA7CC3A5FF2.quest_subtitle: "La Base para las Mejoras"
 	quest.40096ED0B04C3EC5.quest_desc: ["Lo imprescindible para todos los Spawners. Cuando dice que ignora todas las condiciones, significa la mayoría. Ignora los niveles de luz, los bloques necesarios para aparecer y los biomas. Sin embargo, las condiciones de espacio todavía son necesarias, como los slimes que necesitan un área de 3x3 para aparecer, y lo mismo ocurre con los jugadores que necesitan estar cerca."]
 	quest.40096ED0B04C3EC5.title: "Ignorar Todas las Condiciones"
 	quest.401BB95B740385B7.title: "&6Holy&r Upgrade Orb"
@@ -3954,8 +3920,6 @@
 	quest.483892F0A0F75B97.title: "&bTubería de Fluidos"
 	quest.484ABFF266C8791E.quest_desc: ["Las Orbflora son plantas que crecen desde el fondo del Mar. \\n\\n¡Se pueden cosechar en cualquier momento, pero si quieres las Luces de Orbflora tendrás que esperar! \\n\\nCuando crezcan hasta el Nivel del Mar florecerán. ¡Después de florecer crecerá la Luz!"]
 	quest.485AFAE5BBEF2FC7.title: "Animales"
-	quest.485D5664A17E16DF.quest_subtitle: "Mejora de Almacenamiento x8"
-	quest.485D5664A17E16DF.title: "&6Mejora de Cobre"
 	quest.486060882E507CF1.quest_subtitle: "Aparece de un Nido de Tierra"
 	quest.4869C413646CC4CC.quest_desc: [
 		"Transferir energía fuera de tus generadores es probablemente una buena idea, pero ¿cómo puedes hacerlo?"
@@ -4171,7 +4135,6 @@
 		"¡Asegúrate de consultar JEI y el &9Gran Libro de las Abejas&r para más información!"
 	]
 	quest.4C08862F47696F6F.quest_desc: ["Si ya tienes máquinas de Bronce, ¡puedes usar la Mejora de Acero para mejorarlas, en lugar de tener que craftear una máquina completamente nueva! Te ahorra algunos dolores de cabeza extra."]
-	quest.4C0BDD483CCB40C4.title: "&bCofre de Diamante"
 	quest.4C0D00B5305117A1.quest_desc: [
 		"La &3Torreta Centinela&r se puede colocar en algún lugar y configurarse para atacar mobs o jugadores cuando estén dentro del alcance. Solo necesita algo de Munición de Minigun."
 		""
@@ -4327,8 +4290,6 @@
 		"&lEdad del Vapor&l"
 	]
 	quest.4E4C4C962753B6AB.title: "Carcasa de Máquina de Bronce"
-	quest.4E4C8BCD45766F03.quest_desc: ["Este Cajón convertirá automáticamente el objeto colocado dentro en su forma compactada."]
-	quest.4E4C8BCD45766F03.quest_subtitle: "Compacta/Descompacta Automáticamente"
 	quest.4E5238F00CEED8B2.quest_desc: ["Fundir minerales crudos al principio es necesario, ¡pero te estás perdiendo recursos adicionales!\\n\\nHay varias formas de duplicar tu producción por mineral crudo, pero una de las formas más fáciles es creando y usando un &eMartillo de Mineral&r.\\n\\n¡Estos descompondrán 1 mineral crudo en 2 polvos que se pueden fundir en lingotes, duplicando efectivamente tu producción de lingotes!\\n\\n¿Quieres más por mineral crudo?\n¡Echa un vistazo al mod &5Occultism&r!"]
 	quest.4E5238F00CEED8B2.title: "&eDuplicación Básica de Minerales"
 	quest.4E737C490DCC5D6C.quest_desc: [
@@ -4462,15 +4423,11 @@
 	quest.50674FE3C6BE9990.title: "Bosque Starlight Denso"
 	quest.506F20AF8E857559.quest_desc: ["¡El Dinamo Cinético es un Generador que usa impulso para generar Energía!\n\\n¡Para empezar a generar Energía necesitarás una Rueda Hidráulica o un Molino de Viento unido al lado con el agujero gigante!\n\\nEl Dinamo Cinético no tiene almacenamiento interno de Energía, sino que proporciona Energía a Bloques conectados como Conectores o Acumuladores."]
 	quest.506F20AF8E857559.title: "¡Energía a partir de cosas en movimiento!"
-	quest.508A8366219175FE.quest_desc: ["La Herramienta de Configuración se usa para bloquear Cajones para que recuerden el objeto que tienen dentro.\\n\\nEsto puede ser útil siempre que configures un sistema para empujar y tirar desde Cajones.\n¡El Cajón bloqueado no reemplazará el objeto que fue bloqueado en él!"]
 	quest.50A286C268F38E09.quest_desc: ["Con esta Página de Misiones me tomé mucho tiempo coloreando los textos para intentar ayudarte a ti, el Jugador, a entender a qué me refiero.\n¡Solo para darme cuenta de que podría ser aún más confuso, así que aquí tienes una Leyenda!\n\\n&5Morado&r es cualquier Tren o Locomotora, así que tanto Locomotoras Eléctricas como de Vapor y Vagones unidos.\n\\n&6Dorado&r es cualquier Vía y Riel, incluye Rieles especiales pero no Kits de Vía. \\n&cRojo Claro&r representa cualquier Kit de Vía.\n\\n&4Rojo Oscuro&r es para Palancas. \\n&3Cian&r es solo para la Locomotora de Vapor. \\n&eAmarillo&r es solo para la Locomotora Eléctrica.\n\\n&9Azul&r es para la Perforadora de Túneles. \\n&7Gris&r es para Vagonetas y Vagones especiales."]
 	quest.50A286C268F38E09.title: "Leyenda de Colores"
 	quest.50A32AC6EDBC5854.quest_desc: ["La comida por sí sola puede volverse bastante aburrida, ¡pero mejora mucho cuando tienes una guarnición con tu plato!\nMás específicamente, ¡unos (un) &6Aros de Cebolla&r!\\n\\nCuando lleves puesto el &6Anillo de Cebolla&r, todo lo que comas te dará un ligero efecto de Prisa."]
 	quest.50A32AC6EDBC5854.quest_subtitle: "Manos"
 	quest.50A32AC6EDBC5854.title: "&6Anillo de Cebolla&r"
-	quest.50B127137AA9E660.quest_desc: ["¡Finalmente el &6Cobre&r tiene un uso real!"]
-	quest.50B127137AA9E660.quest_subtitle: "13"
-	quest.50B127137AA9E660.title: "&6Armadura de Cobre"
 	quest.50C9CB8FB16E453D.quest_desc: [
 		"La &bArena Ardiente&r es una Arena gigante estilo Coliseo dentro del &4Nether&r.\n\\nLlegarás al pacífico pero caliente 1er piso, en el 2º piso encontrarás &bRevenants Encendidos&r que necesitarás matar para obtener &bCenizas Ardientes&r.\n\\n¡Las cuales luego se pueden usar en el 3er piso, en el Altar para invocar al &b&lIgnis&r!\n\\n¡Ah sí, y si buscas Botín, revisa encima del 3er piso!"
 		"{image:atm:textures/questpics/cataclysm/cataclysm_arena.png width:200 height:100 align:center}"
@@ -4860,8 +4817,6 @@
 	quest.58495CFBF4F20CE9.quest_desc: ["Esto funciona igual que la encimera de la cocina, excepto en el aire.\\n\\nY no puedes poner cosas encima."]
 	quest.58495CFBF4F20CE9.quest_subtitle: "¡Tanto espacio para actividades!"
 	quest.58495CFBF4F20CE9.title: "Aún Más Almacenamiento"
-	quest.58514FDE153FD971.quest_subtitle: "¿Cofres de Hierro?"
-	quest.58514FDE153FD971.title: "&fCofre de Hierro"
 	quest.5869E198DA416346.quest_desc: ["El juego tardío de &5&lMekanism&r es simplemente una locura. Para 1 &5Pastilla de Antimateria&r necesitas cristalizar 1,000mb de &5Antimateria&r. \\n\\nPara 1mb de &5Antimateria&r necesitas energizar 1,000mb de &3Polonio&r a través del SPS. \\n\\nPara obtener 1mb de &3Polonio&r necesitarás activar los Neutrones de 5mb de &2Residuos Nucleares&r. \\n\\n¡Y los &2Residuos Nucleares&r los obtienes procesando &9Combustible Fisible&r a través de un Reactor de Fisión!"]
 	quest.5869E198DA416346.title: "2 &5Pastillas de Antimateria"
 	quest.586D5DE28EEC8014.quest_desc: ["&cQuanta&r ayuda a mezclar el Saco de &5Encantamientos&r, facilitando la obtención de un montón de &5Encantamientos&r diferentes. \\n\\nSin embargo, &cQuanta&r puede jugar en tu contra, cuanto más tengas, más comunes se volverán los Malos &5Encantamientos&r. ¡Malos &5Encantamientos&r como &5Maldición de Ligamento&r! \\n\\nAntes usábamos &eRectificación&r, ¡en su lugar ahora usamos &6Estanterías de Estabilidad Encapsuladas en Geoda&r! \\n\\nEl &cQuanta&r predeterminado es &c15%&r y su máximo es &c100%&r."]
@@ -5197,9 +5152,6 @@
 	quest.5E3263ACE170A8E3.title: "&dGuantelete de &eMaelstrom"
 	quest.5E41363F9AE243F3.quest_desc: ["¡No puedes alimentar tu base con Carbón para siempre! Si tienes una cantidad decente de recursos disponibles, ¡es hora de mejorar tu configuración de energía!\\n\\nEstas opciones generalmente requieren un poco de configuración, pero producen suficiente energía para llevarte lejos en tu partida."]
 	quest.5E41363F9AE243F3.title: "&b&lOpciones de Energía de Mitad de Juego"
-	quest.5E4BC0F59C90433A.quest_desc: ["¡Sophisticated Storage te permite mejorar tus Cofres y Barriles con metales para aumentar su almacenamiento! También puedes agregar mejoras para aumentar su funcionalidad.\\n\\n¡Estos cofres son como un Cofre o Barril de vainilla, pero tienen una ranura para una Mejora de Almacenamiento!"]
-	quest.5E4BC0F59C90433A.quest_subtitle: "\"Cofre de Vainilla\""
-	quest.5E4BC0F59C90433A.title: "Almacenamiento Sofisticado"
 	quest.5E4FE420B6D2C97F.quest_desc: ["Compacta objetos en la mochila a su receta de 3x3."]
 	quest.5E4FE420B6D2C97F.quest_subtitle: "Más Opciones de Filtrado"
 	quest.5E4FE420B6D2C97F.title: "&eMejora de Compactación Avanzada"
@@ -5389,7 +5341,6 @@
 	]
 	quest.61999669BDE127F9.quest_subtitle: "¡Tú lo rompes, &mNosotros&r los Demonios lo arreglamos!"
 	quest.61999669BDE127F9.title: "Reparación de Tiza"
-	quest.61A22707DBC83818.quest_desc: ["El Punto de Acceso de Almacenamiento actúa como un Controlador de Almacenamiento cuando se vincula a él, pudiendo ser empujado o extraído. Básicamente un punto de entrada para los Cajones."]
 	quest.61A8FAEC4FF18449.quest_desc: ["Estos se pueden usar para cargar objetos en tu inventario, o se pueden usar para aumentar la capacidad de energía general de un canal de &7Red Ender&r."]
 	quest.61AD2207E770CD7F.quest_desc: ["Te permite recoger objetos y experiencia desde más lejos."]
 	quest.61AD2207E770CD7F.quest_subtitle: "Máx: 6"
@@ -6086,8 +6037,6 @@
 		"{image:atm:textures/questpics/bees/bottler.png width:100 height:150 align:1}"
 	]
 	quest.6F978C4D561F35EC.quest_subtitle: "Cariño, Encogí a las Abejas"
-	quest.6FBAE89EE782DABA.quest_desc: ["Cuando se coloca y se conecta con la &aHerramienta de Vinculación&r a otros Cajones, el Controlador actúa como un \"Concentrador\".\\n\\nSi haces doble clic derecho en esto, todos los objetos de tu inventario que tengan una ranura en la red de Cajones serán extraídos.\\n\\nAl hacer clic derecho agachado en el controlador con una mano vacía, puedes abrir la pestaña de mejoras, agregar mejoras de almacenamiento normales a esas ranuras para aumentar el rango del Controlador. El rango máximo es de 40 bloques por todos los lados, o un cubo de 80x80x80."]
-	quest.6FBAE89EE782DABA.quest_subtitle: "El Cerebro de los Cajones"
 	quest.6FBE5B5D5027B32C.quest_desc: ["¡Usar este &7Sombrero&r hace que tus criaturas corran como el viento! \\n\\nTambién es muy bonito."]
 	quest.6FBE5B5D5027B32C.quest_subtitle: "Cabeza"
 	quest.6FBE5B5D5027B32C.title: "&7Sombrero de Vaquero"
@@ -6139,7 +6088,6 @@
 	quest.7040CA41C0A3C2F2.title: "&9Plano de PCB"
 	quest.7060290E107D92AB.quest_desc: ["¡Muchas cosas necesitarán &cEnergía&r, incluyendo algunos &eObjetos&r que no se pueden colocar, como el &5&lCañón de Riel&r! ¿Así que cómo los cargamos? \\n\\n¡La Estación de Carga es nuestro hombre para ese trabajo! \\n\\nSimplemente &6Ingresa &cEnergía&r desde la parte Trasera o Inferior, ¡y estará lista para cargar cualquier &eObjeto&r puesto dentro de ella! \\n\\n¡Esto incluye &5&lCañones de Riel&r, &cAcumuladores&r, y cosas de otros Mods! Sin embargo, no puede cargar Bloques cercanos..."]
 	quest.708129CB530BAC67.quest_subtitle: "Cereza Silvestre + Cacao"
-	quest.70902EF96F060672.quest_desc: ["Esta mejora hará que los Cajones emitan una señal de Redstone por todos los lados, la fuerza de la señal indicando qué tan lleno/vacío está.\\n\\nPara Cajones de múltiples ranuras, la mejora puede ser configurada para monitorear una ranura específica.\\n\\n0 - significa vacío.\\n15 - significa lleno."]
 	quest.70A4E2B0491634FA.quest_subtitle: "Anona + Plátano"
 	quest.70A82A5D17D558FB.quest_desc: ["La Espada de Energía solo puede ser soltada por el Gólem de Luz Estelar. \\n\\nFunciona como una Espada normal pero con Clic Derecho puedes lanzarte hacia ellos mientras la balanceas, ¡como Genji de Overwatch! "]
 	quest.70AD088336748892.quest_desc: ["Solo un simple generador de carbón."]
@@ -6476,7 +6424,6 @@
 	quest.76406EFFF8CBA6B4.quest_desc: ["¡Los diamantes son uno de los mejores materiales para fabricar herramientas, pero también te permiten visitar nuevas dimensiones como el Nether!"]
 	quest.76406EFFF8CBA6B4.title: "¡Hemos Encontrado &bDiamantes&r!"
 	quest.764609E41957DA69.quest_subtitle: "6,561 Bloques de Esmeralda"
-	quest.7649D648A3688D4A.quest_desc: ["La Mejora de Extracción permite a los Cajones extraer objetos de cualquier lado."]
 	quest.76516C997B63905A.quest_subtitle: "Nivel: &b4"
 	quest.76558D23A70AFF78.title: "Orbe de Mejora de &bHielo&r"
 	quest.7655E1C6C5E5469F.quest_subtitle: "Rango: &a18&r Bloques"
@@ -6548,9 +6495,6 @@
 	]
 	quest.77D3546953550E39.quest_subtitle: "Pino Toro + Pícea"
 	quest.77F2271C45DB49BA.quest_desc: ["Este Módulo, cuando se coloca en la Pechera del &aMekaTraje&r, te dará Vuelo Creativo. \\n¡Solo necesitas algunos de los Objetos más caros del juego para fabricarlo!"]
-	quest.77F241BEE9902751.quest_desc: ["El más grande de los cofres de Almacenamiento Sofisticado"]
-	quest.77F241BEE9902751.quest_subtitle: "¡Tanto espacio para actividades!"
-	quest.77F241BEE9902751.title: "&dCofre de Netherita"
 	quest.77FC692AC94D2EEF.title: "&l&9Recompensa del Mundo Principal:&r&e Creepers"
 	quest.780E0163033CCD9B.quest_subtitle: "Nivel: &b4"
 	quest.78202A1CF5D86B94.quest_desc: ["El &9Banco de Energía&r de Powah.\\n\\nEstos también se pueden usar para mejorar la capacidad total de almacenamiento de energía de tus &7Redes Ender&r inalámbricas."]
@@ -6596,7 +6540,6 @@
 	quest.78D8F40AA9568511.quest_desc: ["La Laminadora Motorizada es una versión mucho mejor de la Laminadora Manual. \\n\\nNo tienes que seguir mirando en la máquina para fabricar cosas y fabricará automáticamente todas ellas. \\n\\n¡El único problema es que necesita energía!"]
 	quest.78DA970F97002975.quest_desc: ["Los Barriles son formas simples de contener &bFluidos&r. \\n\\nHay Barriles de Madera y Barriles de Metal. Los de madera solo pueden contener &bFluidos&r fríos y a temperatura ambiente, no &bFluidos&r calientes o Gases. Mientras que los Barriles de Metal pueden contener todo tipo de &bFluidos&r y Gases. \\n\\nAmbos Barriles pueden contener 12 Cubos de &bFluido&r. Automáticamente &9Entran&r por el lado Superior y &6Salen&r por el Inferior, pero esto se puede cambiar."]
 	quest.78DA970F97002975.title: "Almacenando &bFluidos"
-	quest.78E51D22C16C4686.quest_desc: ["El Controlador de Almacenamiento también puede conectarse a otros almacenamientos de forma inalámbrica, esto es posible usando la Herramienta de Almacenamiento, simplemente haz clic derecho en el Controlador de Almacenamiento para vincularlo y haz clic derecho en los almacenamientos para enlazarlos.\\n\\nEl rango para el enlace inalámbrico es el mismo que el regular, 14 bloques de espacio."]
 	quest.78E66F1DE42C747A.quest_desc: ["Los &9Fragmentos de Eco&r pueden ser bastante molestos de farmear, ¡además necesitaremos muchos de ellos! Así que, ¿por qué no tener una forma más fácil de Farmearlos? \\n\\n¡Con &d&lInfusión&r podemos convertir 1 &9Fragmento de Eco&r en 4! \\n\\nNecesitaremos &a70 Eterna&r, &c50% Quanta&r, y &550% Arcana&r. \\n\\nPara obtener eso, podemos usar 12 &4Estanterías Infernales Brillantes&r y 2 &9Estanterías Profundas&r, ¡que no estén &9Inactivas&r!"]
 	quest.78E66F1DE42C747A.title: "¿&9Fragmentos de Eco&r Infinitos?"
 	quest.78ECC28DD4BA9696.quest_desc: [

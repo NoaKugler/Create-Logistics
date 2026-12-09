@@ -736,39 +736,6 @@
 			y: -7.5d
 		}
 		{
-			id: "3416DB9F58D8AA2C"
-			optional: true
-			rewards: [{
-				id: "52F86E32FB5B4D9A"
-				type: "xp_levels"
-				xp_levels: 5
-			}]
-			tasks: [
-				{
-					id: "5C3D57C3DC6389D6"
-					item: { components: { "ftbquests:missing_item": "aquaculture:neptunium_helmet" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-				{
-					id: "36A182140F11F8DA"
-					item: { components: { "ftbquests:missing_item": "aquaculture:neptunium_chestplate" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-				{
-					id: "447F6633FCB0F52F"
-					item: { components: { "ftbquests:missing_item": "aquaculture:neptunium_leggings" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-				{
-					id: "37A54B1EAC7AC3EC"
-					item: { components: { "ftbquests:missing_item": "aquaculture:neptunium_boots" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-			]
-			x: 14.5d
-			y: -6.5d
-		}
-		{
 			id: "79D3055DE0EEA6B0"
 			optional: true
 			rewards: [{
@@ -1196,39 +1163,6 @@
 			]
 			x: 0.0d
 			y: -2.5d
-		}
-		{
-			id: "50B127137AA9E660"
-			optional: true
-			rewards: [{
-				id: "732895E499080E61"
-				type: "xp_levels"
-				xp_levels: 2
-			}]
-			tasks: [
-				{
-					id: "2ACCBA73F15785AE"
-					item: { components: { "ftbquests:missing_item": "everythingcopper:copper_helmet" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-				{
-					id: "140EC910C2EAD46F"
-					item: { components: { "ftbquests:missing_item": "everythingcopper:copper_chestplate" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-				{
-					id: "6EB023B3AEF61518"
-					item: { components: { "ftbquests:missing_item": "everythingcopper:copper_leggings" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-				{
-					id: "5EE73B206A8A3021"
-					item: { components: { "ftbquests:missing_item": "everythingcopper:copper_boots" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-			]
-			x: -3.5d
-			y: -6.0d
 		}
 		{
 			id: "24A7B2902E7430A1"
@@ -2826,7 +2760,7 @@
 					type: "item"
 				}
 			]
-			x: 22.0d
+			x: 21.75d
 			y: -5.25d
 		}
 	]

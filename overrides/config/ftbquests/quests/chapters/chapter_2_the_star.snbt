@@ -1623,13 +1623,11 @@
 		{
 			hide_dependent_lines: true
 			id: "561B5FB009744D2B"
-			rewards: [
-				{
-					id: "2A9EABD6D87C3E63"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
+			rewards: [{
+				id: "2A9EABD6D87C3E63"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
 			size: 1.25d
 			tasks: [{
 				id: "45DCA38B3C6440DF"
@@ -3551,13 +3549,11 @@
 		{
 			hide_dependent_lines: true
 			id: "7D1A27CBF1508712"
-			rewards: [
-				{
-					id: "759830346524140B"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
+			rewards: [{
+				id: "759830346524140B"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
 			size: 1.25d
 			tasks: [{
 				id: "482F3627D0B36B10"
