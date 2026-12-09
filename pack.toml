@@ -20,4 +20,6 @@ exclude = [
     "config/iris.properties",
     "config/respackopts/_respackopts.conf",
     "config/ftbchunks-client.snbt",
+    "**/*.bak",
+    "**/*.old",
 ]
