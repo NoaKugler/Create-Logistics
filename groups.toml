@@ -3,115 +3,9 @@
 # new content of that kind.
 
 [[group]]
-name = "ATM"
-items = [
-    "mods/allthearcanistgear-1.21.1-21.3.2.pm.toml",
-    "mods/allthecompressed-1.21.1-4.4.0.pm.toml",
-    "mods/alltheleaks-1.1.7-1.21.1-neoforge.pm.toml",
-    "mods/allthemodium-3.0.0_mc_1.21.1.pm.toml",
-    "mods/alltheores-3.1.8_neoforge_1.21.1.pm.toml",
-    "mods/allthetweaks-1.21.1-2.9.1.pm.toml",
-    "mods/allthewizardgear-1.21.1-1.1.12.pm.toml",
-]
-
-[[group]]
-name = "Adventure"
-items = [
-    "mods/artifacts.pm.toml",
-    "mods/explorers-compass.pm.toml",
-    "mods/l_enders-cataclysm.pm.toml",
-    "mods/lootr.pm.toml",
-    "mods/mmmmmmmmmmmm.pm.toml",
-    "mods/natures-compass.pm.toml",
-    "mods/relics-mod.pm.toml",
-    "mods/reliquified-artifacts.pm.toml",
-    "mods/silents-gems.pm.toml",
-    "mods/tombstone-neoforge-1.21.1-9.4.8.pm.toml",
-    "mods/witherskeletontweaks-1.21.1-10.1.1.pm.toml",
-]
-
-[[group]]
-name = "Building"
-items = [
-    "mods/chipped.pm.toml",
-    "mods/connected-glass.pm.toml",
-    "mods/constructionsticks-1.21.1-1.3.0.pm.toml",
-    "mods/forgematica.pm.toml",
-    "mods/framedblocks.pm.toml",
-    "mods/mech-trowel.pm.toml",
-    "mods/rechiseled.pm.toml",
-    "mods/rechiseled-chipped.pm.toml",
-]
-
-[[group]]
-name = "Farming & Food"
-items = [
-    "mods/farmers-delight.pm.toml",
-    "mods/modularbees-1.21.1-2.10-neoforge.pm.toml",
-    "mods/mystical-agradditions.pm.toml",
-    "mods/mystical-agriculture.pm.toml",
-    "mods/mystical-customization.pm.toml",
-    "mods/productivebees-1.21.1-13.13.1.pm.toml",
-    "mods/productivetrees-1.21.1-0.8.1.pm.toml",
-    "mods/solcarrot-1.21.1-1.16.6.pm.toml",
-    "mods/storage-delight.pm.toml",
-    "mods/treetap-1.21.1-0.4.5.pm.toml",
-]
-
-[[group]]
-name = "Graphics"
-items = [
-    "mods/ambientsounds.pm.toml",
-    "mods/blueflame.pm.toml",
-    "mods/colorwheel.pm.toml",
-    "mods/colorwheel-patcher.pm.toml",
-    "mods/cool-rain-reforged.pm.toml",
-    "mods/distanthorizons.pm.toml",
-    "mods/entity-model-features.pm.toml",
-    "mods/entitytexturefeatures.pm.toml",
-    "mods/euphoria-patches.pm.toml",
-    "mods/foxified-dense-flowers.pm.toml",
-    "mods/fusion-connected-textures.pm.toml",
-    "mods/iris.pm.toml",
-    "mods/not-enough-animations.pm.toml",
-    "mods/particle-rain.pm.toml",
-    "mods/respackopts.pm.toml",
-    "mods/wakes-reforged.pm.toml",
-]
+name = "Helpers"
 
 [[group.group]]
-name = "Resource packs"
-kind = "resourcepack"
-items = [
-    "resourcepacks/3fresh-bflower-pots.pm.toml",
-    "resourcepacks/better-leaves-9.5.pm.toml",
-    "resourcepacks/etorches-8-ereimagined-0_-8-v1.7.2-0.pm.toml",
-    "resourcepacks/fa-classic_horses-v1.5.pm.toml",
-    "resourcepacks/fa-details-v2.2.1.pm.toml",
-    "resourcepacks/fa-emissive-v1.6.pm.toml",
-    "resourcepacks/fa-player-v1.1.pm.toml",
-    "resourcepacks/fa-quivers-v2.2.pm.toml",
-    "resourcepacks/fa-spiders-v2.2.pm.toml",
-    "resourcepacks/fancy-crops-v1.3.pm.toml",
-    "resourcepacks/fast-better-grass.pm.toml",
-    "resourcepacks/freshanimations_v1.10.4.pm.toml",
-    "resourcepacks/icons-effects-v.1.2.pm.toml",
-    "resourcepacks/icons-enchantments-v.1.2.pm.toml",
-    "resourcepacks/icons-tooltips-v.1.2.pm.toml",
-    "resourcepacks/rad-s-lush-foliage.pm.toml",
-    "resourcepacks/vanillatweaks_r242238_mc1.21.x.pm.toml",
-]
-
-[[group.group]]
-name = "Shaders"
-kind = "shaderpack"
-items = [
-    "shaderpacks/complementaryreimagined_r5.8.1.pm.toml",
-    "shaderpacks/photon_v1.2a-clrwl_1.0.4.pm.toml",
-    "shaderpacks/photon_v1.3b.pm.toml",
-]
-
-[[group]]
 name = "Libraries"
 items = [
     "mods/apothicattributes-1.21.1-2.9.1.pm.toml",
@@ -164,8 +58,8 @@ items = [
     "mods/patchouli.pm.toml",
     "mods/placebo.pm.toml",
     "mods/playeranimator.pm.toml",
-    "mods/polylib.pm.toml",
     "mods/polylib-2100.1.0-build.183-neoforge.pm.toml",
+    "mods/polylib.pm.toml",
     "mods/prickle.pm.toml",
     "mods/prism-lib.pm.toml",
     "mods/resourceful-lib.pm.toml",
@@ -184,44 +78,13 @@ items = [
     "mods/yungs-api.pm.toml",
 ]
 
-[[group]]
-name = "Magic"
-items = [
-    "mods/evilcraft-1.21.1-neoforge-1.2.83-824.pm.toml",
-    "mods/forbidden-arcanus.pm.toml",
-    "mods/irons_spellbooks-1.21.1-3.15.4.pm.toml",
-    "mods/natures-aura.pm.toml",
-    "mods/occultism-1.21.1-neoforge-1.206.0.pm.toml",
-    "mods/occultism-kubejs.pm.toml",
-    "mods/reliquary-1.21.1-2.0.66.1363.pm.toml",
-    "mods/theurgy.pm.toml",
-    "mods/theurgy-kubejs.pm.toml",
-]
-
 [[group.group]]
-name = "Ars Nouveau"
-items = [
-    "mods/ars-additions.pm.toml",
-    "mods/ars-controle.pm.toml",
-    "mods/ars-creo.pm.toml",
-    "mods/ars-energistique.pm.toml",
-    "mods/ars-nouveau.pm.toml",
-    "mods/ars-ocultas.pm.toml",
-    "mods/ars-polymorphia.pm.toml",
-    "mods/ars-unification.pm.toml",
-    "mods/ars_elemancy-1.21.1-1.15.pm.toml",
-    "mods/ars_elemental-1.21.1-0.7.8.6.pm.toml",
-    "mods/ars_technica-1.21.1-2.7.6.pm.toml",
-    "mods/not_enough_glyphs-1.21.1-4.2.9.pm.toml",
-    "mods/starbunclemania-1.21.1-1.5.6.pm.toml",
-]
-
-[[group]]
 name = "Pack tools"
 items = [
     "mods/almostunified.pm.toml",
     "mods/backup-manager.pm.toml",
     "mods/better-compatibility-checker.pm.toml",
+    "mods/biome-replacer.pm.toml",
     "mods/crash-assistant.pm.toml",
     "mods/crashutilities-9.0.4.pm.toml",
     "mods/ftb-chunks-neoforge-2101.1.14.pm.toml",
@@ -241,8 +104,217 @@ items = [
     "mods/rhino-2101.2.7-build.81.pm.toml",
     "mods/simple-backups.pm.toml",
     "mods/spark.pm.toml",
+    "mods/sparsestructures.pm.toml",
     "mods/wits.pm.toml",
     "mods/worldedit.pm.toml",
+]
+
+[[group]]
+name = "Progression"
+
+[[group.group]]
+name = "Adventure"
+items = [
+    "mods/artifacts.pm.toml",
+    "mods/eternal-starlight.pm.toml",
+    "mods/explorers-compass.pm.toml",
+    "mods/l_enders-cataclysm.pm.toml",
+    "mods/lootr.pm.toml",
+    "mods/mmmmmmmmmmmm.pm.toml",
+    "mods/natures-compass.pm.toml",
+    "mods/relics-mod.pm.toml",
+    "mods/reliquified-artifacts.pm.toml",
+    "mods/silents-gems.pm.toml",
+    "mods/tombstone-neoforge-1.21.1-9.4.8.pm.toml",
+    "mods/witherskeletontweaks-1.21.1-10.1.1.pm.toml",
+]
+
+[[group.group]]
+name = "ATM"
+items = [
+    "mods/allthearcanistgear-1.21.1-21.3.2.pm.toml",
+    "mods/allthecompressed-1.21.1-4.4.0.pm.toml",
+    "mods/alltheleaks-1.1.7-1.21.1-neoforge.pm.toml",
+    "mods/allthemodium-3.0.0_mc_1.21.1.pm.toml",
+    "mods/alltheores-3.1.8_neoforge_1.21.1.pm.toml",
+    "mods/allthetweaks-1.21.1-2.9.1.pm.toml",
+    "mods/allthewizardgear-1.21.1-1.1.12.pm.toml",
+]
+
+[[group.group]]
+name = "Farming & Food"
+items = [
+    "mods/farmers-delight.pm.toml",
+    "mods/modularbees-1.21.1-2.10-neoforge.pm.toml",
+    "mods/mystical-agradditions.pm.toml",
+    "mods/mystical-agriculture.pm.toml",
+    "mods/mystical-customization.pm.toml",
+    "mods/productivebees-1.21.1-13.13.1.pm.toml",
+    "mods/productivetrees-1.21.1-0.8.1.pm.toml",
+    "mods/solcarrot-1.21.1-1.16.6.pm.toml",
+    "mods/storage-delight.pm.toml",
+    "mods/treetap-1.21.1-0.4.5.pm.toml",
+]
+
+[[group.group]]
+name = "Magic"
+items = [
+    "mods/evilcraft-1.21.1-neoforge-1.2.83-824.pm.toml",
+    "mods/forbidden-arcanus.pm.toml",
+    "mods/irons_spellbooks-1.21.1-3.15.4.pm.toml",
+    "mods/natures-aura.pm.toml",
+    "mods/occultism-1.21.1-neoforge-1.206.0.pm.toml",
+    "mods/occultism-kubejs.pm.toml",
+    "mods/reliquary-1.21.1-2.0.66.1363.pm.toml",
+    "mods/theurgy-kubejs.pm.toml",
+    "mods/theurgy.pm.toml",
+]
+
+[[group.group.group]]
+name = "Ars Nouveau"
+items = [
+    "mods/ars-additions.pm.toml",
+    "mods/ars-controle.pm.toml",
+    "mods/ars-creo.pm.toml",
+    "mods/ars-energistique.pm.toml",
+    "mods/ars-nouveau.pm.toml",
+    "mods/ars-ocultas.pm.toml",
+    "mods/ars-polymorphia.pm.toml",
+    "mods/ars-unification.pm.toml",
+    "mods/ars_elemancy-1.21.1-1.15.pm.toml",
+    "mods/ars_elemental-1.21.1-0.7.8.6.pm.toml",
+    "mods/ars_technica-1.21.1-2.7.6.pm.toml",
+    "mods/not_enough_glyphs-1.21.1-4.2.9.pm.toml",
+    "mods/starbunclemania-1.21.1-1.5.6.pm.toml",
+]
+
+[[group.group]]
+name = "Tech"
+items = [
+    "mods/actually-additions.pm.toml",
+    "mods/advancedperipherals-1.21.1-0.7.60b.pm.toml",
+    "mods/cc-tweaked.pm.toml",
+    "mods/compactmachines-neoforge-7.0.81.pm.toml",
+    "mods/draconic-evolution.pm.toml",
+    "mods/enderio.pm.toml",
+    "mods/hostileneuralnetworks-1.21.1-6.3.0.pm.toml",
+    "mods/immersiveengineering.pm.toml",
+    "mods/justdirethings-1.5.7.pm.toml",
+    "mods/morered-1.21.1-6.0.0.3.pm.toml",
+    "mods/morered-cct-compat-1.21.1-1.3.0.pm.toml",
+    "mods/oritech.pm.toml",
+    "mods/pneumaticcraft-repressurized.pm.toml",
+    "mods/rangedpumps-1.3.0.pm.toml",
+]
+
+[[group.group.group]]
+name = "Create"
+items = [
+    "mods/blocks-bogies.pm.toml",
+    "mods/create-1.21.1-6.0.10.pm.toml",
+    "mods/create-aquatic-ambitions.pm.toml",
+    "mods/create-bits-n-bobs.pm.toml",
+    "mods/create-connected.pm.toml",
+    "mods/create-dragons-plus.pm.toml",
+    "mods/create-encased.pm.toml",
+    "mods/create-enchantment-industry.pm.toml",
+    "mods/create-food.pm.toml",
+    "mods/create-power-loader.pm.toml",
+    "mods/create-railways-navigator.pm.toml",
+    "mods/create-shuffle-filter.pm.toml",
+    "mods/create-steam-n-rails-1.21.1.pm.toml",
+    "mods/create-stuff-additions.pm.toml",
+    "mods/create-tfmg.pm.toml",
+    "mods/create-ultimine.pm.toml",
+    "mods/create-vibrant-vaults.pm.toml",
+    "mods/createaddition.pm.toml",
+    "mods/escalated.pm.toml",
+]
+
+[[group.group.group]]
+name = "Industrial Foregoing"
+items = [
+    "mods/industrial-foregoing-souls.pm.toml",
+    "mods/industrial-foregoing.pm.toml",
+    "mods/mifa.pm.toml",
+]
+
+[[group.group.group]]
+name = "ME System"
+
+[[group.group.group.group]]
+name = "Applied Energistics"
+items = [
+    "mods/advancedae.pm.toml",
+    "mods/ae2-import-export-card.pm.toml",
+    "mods/ae2.pm.toml",
+    "mods/ae2ct-1.21.1-1.1.1.pm.toml",
+    "mods/ae2jeiintegration-1.2.1.pm.toml",
+    "mods/ae2networkanalyzer-1.21-2.1.5-neoforge.pm.toml",
+    "mods/aeinfinitybooster.pm.toml",
+    "mods/appflux.pm.toml",
+    "mods/applied-energistics-2-wireless-terminals.pm.toml",
+    "mods/applied-mekanistics.pm.toml",
+    "mods/enderdrives-neoforge-1.21.1-1.4.4.pm.toml",
+    "mods/expanded-ae.pm.toml",
+    "mods/extendedae-1.21-2.2.30-neoforge.pm.toml",
+    "mods/immersive-energistics.pm.toml",
+    "mods/megacells-4.10.2.pm.toml",
+    "mods/merequester.pm.toml",
+    "mods/polymorphic-energistics.pm.toml",
+    "mods/soulplied_energistics-1.0.2.pm.toml",
+]
+
+[[group.group.group.group]]
+name = "Refined Storage"
+items = [
+    "mods/cable-tiers.pm.toml",
+    "mods/extra-disks.pm.toml",
+    "mods/extrastorage.pm.toml",
+    "mods/refined-types.pm.toml",
+    "mods/refinedstorage-curios-integration-1.0.0.pm.toml",
+    "mods/refinedstorage-jei-integration-neoforge-1.0.0.pm.toml",
+    "mods/refinedstorage-neoforge-2.0.1.pm.toml",
+    "mods/refinedstorage-quartz-arsenal-neoforge-1.0.6.pm.toml",
+    "mods/universal-grid.pm.toml",
+]
+
+[[group.group.group]]
+name = "Mekanism"
+items = [
+    "mods/gravitationalmodulatingadditionalunit-1.21.1-6.4.pm.toml",
+    "mods/justenoughmekanismmultiblocks-1.21.1-7.13.pm.toml",
+    "mods/mekanism-covers.pm.toml",
+    "mods/mekanism-generators.pm.toml",
+    "mods/mekanism.pm.toml",
+    "mods/mekanismmoremachine.pm.toml",
+    "mods/refinedstorage-mekanism-integration-1.1.1.pm.toml",
+]
+
+[[group.group.group]]
+name = "Modern Industrialization"
+items = [
+    "mods/extended-industrialization.pm.toml",
+    "mods/industrialization_overdrive-1.11.1-1.21.1.pm.toml",
+    "mods/modern-industrialization.pm.toml",
+]
+
+[[group.group.group]]
+name = "Power"
+items = [
+    "mods/dysoncubeproject-1.0.2.pm.toml",
+    "mods/fluxnetworks-1.21.1-8.0.0.pm.toml",
+    "mods/powah.pm.toml",
+]
+
+[[group.group.group]]
+name = "RFTools"
+items = [
+    "mods/rftoolsbase-1.21-6.0.10.pm.toml",
+    "mods/rftoolsbuilder-1.21-7.0.4.pm.toml",
+    "mods/rftoolspower-1.21-7.0.5.pm.toml",
+    "mods/rftoolsstorage-1.21-6.0.4.pm.toml",
+    "mods/rftoolsutility-1.21-7.0.11.pm.toml",
 ]
 
 [[group]]
@@ -253,11 +325,13 @@ items = [
     "mods/attributefix.pm.toml",
     "mods/bad-wither-no-cookie.pm.toml",
     "mods/better-advancements.pm.toml",
+    "mods/betterdays.pm.toml",
     "mods/betterf3.pm.toml",
     "mods/bridging-mod.pm.toml",
     "mods/cherished-worlds.pm.toml",
     "mods/cleanswing-1.9.pm.toml",
     "mods/colorful-hearts.pm.toml",
+    "mods/comforts.pm.toml",
     "mods/connectivity-1.21.1-7.6.pm.toml",
     "mods/controlling.pm.toml",
     "mods/cosmeticarmorreworked-1.21.1-v1-neoforge.pm.toml",
@@ -290,9 +364,17 @@ items = [
     "mods/reap-neoforge-1.21.1-1.1.2.pm.toml",
     "mods/rebind-narrator.pm.toml",
     "mods/resourcify.pm.toml",
+    "mods/restrictions-1.21-7.0.3.pm.toml",
     "mods/searchables.pm.toml",
+    "mods/sophisticatedbackpacks-1.21.1-3.25.34.1604.pm.toml",
+    "mods/sophisticatedbackpackscreateintegration-1.21.1-0.1.5.29.pm.toml",
+    "mods/time-in-a-bottle-universal.pm.toml",
     "mods/toastcontrol-1.21.1-9.0.1.pm.toml",
+    "mods/toolbelt-1.21.1-2.2.7.pm.toml",
+    "mods/torchmaster.pm.toml",
+    "mods/trash-cans.pm.toml",
     "mods/trashslot-neoforge-1.21.1-21.1.6.pm.toml",
+    "mods/utilityvest-1.2.5.pm.toml",
     "mods/wi-zoom-1.6-mc1.21.1-neoforge.pm.toml",
     "mods/xaeros-minimap.pm.toml",
     "mods/xaeros-world-map.pm.toml",
@@ -300,10 +382,80 @@ items = [
 ]
 
 [[group.group]]
+name = "Building"
+items = [
+    "mods/bellsandwhistles.pm.toml",
+    "mods/chipped.pm.toml",
+    "mods/connected-glass.pm.toml",
+    "mods/constructionsticks-1.21.1-1.3.0.pm.toml",
+    "mods/copycats.pm.toml",
+    "mods/create-deco.pm.toml",
+    "mods/forgematica.pm.toml",
+    "mods/framedblocks.pm.toml",
+    "mods/mech-trowel.pm.toml",
+    "mods/rechiseled-chipped.pm.toml",
+    "mods/rechiseled.pm.toml",
+]
+
+[[group.group]]
+name = "Graphics"
+items = [
+    "mods/ambientsounds.pm.toml",
+    "mods/blueflame.pm.toml",
+    "mods/colorwheel-patcher.pm.toml",
+    "mods/colorwheel.pm.toml",
+    "mods/cool-rain-reforged.pm.toml",
+    "mods/distanthorizons.pm.toml",
+    "mods/entity-model-features.pm.toml",
+    "mods/entitytexturefeatures.pm.toml",
+    "mods/euphoria-patches.pm.toml",
+    "mods/foxified-dense-flowers.pm.toml",
+    "mods/fusion-connected-textures.pm.toml",
+    "mods/iris.pm.toml",
+    "mods/not-enough-animations.pm.toml",
+    "mods/particle-rain.pm.toml",
+    "mods/respackopts.pm.toml",
+    "mods/wakes-reforged.pm.toml",
+]
+
+[[group.group.group]]
+name = "Resource packs"
+kind = "resourcepack"
+items = [
+    "resourcepacks/3fresh-bflower-pots.pm.toml",
+    "resourcepacks/better-leaves-9.5.pm.toml",
+    "resourcepacks/etorches-8-ereimagined-0_-8-v1.7.2-0.pm.toml",
+    "resourcepacks/fa-classic_horses-v1.5.pm.toml",
+    "resourcepacks/fa-details-v2.2.1.pm.toml",
+    "resourcepacks/fa-emissive-v1.6.pm.toml",
+    "resourcepacks/fa-player-v1.1.pm.toml",
+    "resourcepacks/fa-quivers-v2.2.pm.toml",
+    "resourcepacks/fa-spiders-v2.2.pm.toml",
+    "resourcepacks/fancy-crops-v1.3.pm.toml",
+    "resourcepacks/fast-better-grass.pm.toml",
+    "resourcepacks/freshanimations_v1.10.4.pm.toml",
+    "resourcepacks/icons-effects-v.1.2.pm.toml",
+    "resourcepacks/icons-enchantments-v.1.2.pm.toml",
+    "resourcepacks/icons-tooltips-v.1.2.pm.toml",
+    "resourcepacks/rad-s-lush-foliage.pm.toml",
+    "resourcepacks/vanillatweaks_r242238_mc1.21.x.pm.toml",
+]
+
+[[group.group.group]]
+name = "Shaders"
+kind = "shaderpack"
+items = [
+    "shaderpacks/complementaryreimagined_r5.8.1.pm.toml",
+    "shaderpacks/photon_v1.2a-clrwl_1.0.4.pm.toml",
+    "shaderpacks/photon_v1.3b.pm.toml",
+]
+
+[[group.group]]
 name = "Performance"
 items = [
     "mods/ai-improvements.pm.toml",
     "mods/clumps.pm.toml",
+    "mods/createbetterfps.pm.toml",
     "mods/entityculling.pm.toml",
     "mods/fastfurnace-1.21.1-9.0.1.pm.toml",
     "mods/fastsuite-1.21.1-6.0.7.pm.toml",
@@ -318,19 +470,19 @@ items = [
     "mods/modernfix.pm.toml",
     "mods/moreculling.pm.toml",
     "mods/reeses-sodium-options.pm.toml",
-    "mods/sodium.pm.toml",
     "mods/sodium-extra.pm.toml",
+    "mods/sodium.pm.toml",
 ]
 
 [[group.group]]
 name = "Recipe Viewer"
 items = [
     "mods/distraction-free-recipes.pm.toml",
-    "mods/emi.pm.toml",
     "mods/emi-enchanting.pm.toml",
     "mods/emi-loot.pm.toml",
     "mods/emi-ores.pm.toml",
     "mods/emi-professions-emip.pm.toml",
+    "mods/emi.pm.toml",
     "mods/emiffect.pm.toml",
     "mods/emixx.pm.toml",
     "mods/extra-mod-integrations.pm.toml",
@@ -343,157 +495,10 @@ items = [
 ]
 
 [[group]]
-name = "Tech"
-items = [
-    "mods/actually-additions.pm.toml",
-    "mods/advancedperipherals-1.21.1-0.7.60b.pm.toml",
-    "mods/cc-tweaked.pm.toml",
-    "mods/compactmachines-neoforge-7.0.81.pm.toml",
-    "mods/draconic-evolution.pm.toml",
-    "mods/enderio.pm.toml",
-    "mods/hostileneuralnetworks-1.21.1-6.3.0.pm.toml",
-    "mods/immersiveengineering.pm.toml",
-    "mods/justdirethings-1.5.7.pm.toml",
-    "mods/morered-1.21.1-6.0.0.3.pm.toml",
-    "mods/morered-cct-compat-1.21.1-1.3.0.pm.toml",
-    "mods/oritech.pm.toml",
-    "mods/pneumaticcraft-repressurized.pm.toml",
-    "mods/rangedpumps-1.3.0.pm.toml",
-]
-
-[[group.group]]
-name = "Create"
-items = [
-    "mods/bellsandwhistles.pm.toml",
-    "mods/blocks-bogies.pm.toml",
-    "mods/copycats.pm.toml",
-    "mods/create-1.21.1-6.0.10.pm.toml",
-    "mods/create-aquatic-ambitions.pm.toml",
-    "mods/create-bits-n-bobs.pm.toml",
-    "mods/create-connected.pm.toml",
-    "mods/create-deco.pm.toml",
-    "mods/create-dragons-plus.pm.toml",
-    "mods/create-encased.pm.toml",
-    "mods/create-enchantment-industry.pm.toml",
-    "mods/create-food.pm.toml",
-    "mods/create-power-loader.pm.toml",
-    "mods/create-railways-navigator.pm.toml",
-    "mods/create-shuffle-filter.pm.toml",
-    "mods/create-steam-n-rails-1.21.1.pm.toml",
-    "mods/create-stuff-additions.pm.toml",
-    "mods/create-tfmg.pm.toml",
-    "mods/create-ultimine.pm.toml",
-    "mods/create-vibrant-vaults.pm.toml",
-    "mods/createaddition.pm.toml",
-    "mods/createbetterfps.pm.toml",
-    "mods/escalated.pm.toml",
-]
-
-[[group.group]]
-name = "ME System"
-items = [
-    "mods/advancedae.pm.toml",
-    "mods/ae2.pm.toml",
-    "mods/ae2-import-export-card.pm.toml",
-    "mods/ae2ct-1.21.1-1.1.1.pm.toml",
-    "mods/ae2jeiintegration-1.2.1.pm.toml",
-    "mods/ae2networkanalyzer-1.21-2.1.5-neoforge.pm.toml",
-    "mods/aeinfinitybooster.pm.toml",
-    "mods/appflux.pm.toml",
-    "mods/applied-energistics-2-wireless-terminals.pm.toml",
-    "mods/applied-mekanistics.pm.toml",
-    "mods/enderdrives-neoforge-1.21.1-1.4.4.pm.toml",
-    "mods/expanded-ae.pm.toml",
-    "mods/extendedae-1.21-2.2.30-neoforge.pm.toml",
-    "mods/immersive-energistics.pm.toml",
-    "mods/megacells-4.10.2.pm.toml",
-    "mods/merequester.pm.toml",
-    "mods/polymorphic-energistics.pm.toml",
-    "mods/soulplied_energistics-1.0.2.pm.toml",
-]
-
-[[group.group]]
-name = "Refined Storage"
-items = [
-    "mods/cable-tiers.pm.toml",
-    "mods/extra-disks.pm.toml",
-    "mods/extrastorage.pm.toml",
-    "mods/refined-types.pm.toml",
-    "mods/refinedstorage-curios-integration-1.0.0.pm.toml",
-    "mods/refinedstorage-jei-integration-neoforge-1.0.0.pm.toml",
-    "mods/refinedstorage-neoforge-2.0.1.pm.toml",
-    "mods/refinedstorage-quartz-arsenal-neoforge-1.0.6.pm.toml",
-    "mods/universal-grid.pm.toml",
-]
-
-[[group.group]]
-name = "Mekanism"
-items = [
-    "mods/gravitationalmodulatingadditionalunit-1.21.1-6.4.pm.toml",
-    "mods/justenoughmekanismmultiblocks-1.21.1-7.13.pm.toml",
-    "mods/mekanism.pm.toml",
-    "mods/mekanism-covers.pm.toml",
-    "mods/mekanism-generators.pm.toml",
-    "mods/mekanismmoremachine.pm.toml",
-    "mods/refinedstorage-mekanism-integration-1.1.1.pm.toml",
-]
-
-[[group.group]]
-name = "Industrial Foregoing"
-items = [
-    "mods/industrial-foregoing.pm.toml",
-    "mods/industrial-foregoing-souls.pm.toml",
-    "mods/mifa.pm.toml",
-]
-
-[[group.group]]
-name = "Modern Industrialization"
-items = [
-    "mods/extended-industrialization.pm.toml",
-    "mods/industrialization_overdrive-1.11.1-1.21.1.pm.toml",
-    "mods/modern-industrialization.pm.toml",
-]
-
-[[group.group]]
-name = "RFTools"
-items = [
-    "mods/rftoolsbase-1.21-6.0.10.pm.toml",
-    "mods/rftoolsbuilder-1.21-7.0.4.pm.toml",
-    "mods/rftoolspower-1.21-7.0.5.pm.toml",
-    "mods/rftoolsstorage-1.21-6.0.4.pm.toml",
-    "mods/rftoolsutility-1.21-7.0.11.pm.toml",
-]
-
-[[group.group]]
-name = "Power"
-items = [
-    "mods/dysoncubeproject-1.0.2.pm.toml",
-    "mods/fluxnetworks-1.21.1-8.0.0.pm.toml",
-    "mods/powah.pm.toml",
-]
-
-[[group]]
-name = "Utility"
-items = [
-    "mods/comforts.pm.toml",
-    "mods/restrictions-1.21-7.0.3.pm.toml",
-    "mods/sophisticatedbackpacks-1.21.1-3.25.34.1604.pm.toml",
-    "mods/sophisticatedbackpackscreateintegration-1.21.1-0.1.5.29.pm.toml",
-    "mods/time-in-a-bottle-universal.pm.toml",
-    "mods/toolbelt-1.21.1-2.2.7.pm.toml",
-    "mods/torchmaster.pm.toml",
-    "mods/trash-cans.pm.toml",
-    "mods/utilityvest-1.2.5.pm.toml",
-]
-
-[[group]]
 name = "World"
 items = [
     "mods/aether-1.21.1-1.5.10-neoforge.pm.toml",
-    "mods/betterdays.pm.toml",
-    "mods/biome-replacer.pm.toml",
     "mods/deeperdarker-neoforge-1.21.1-1.3.5.pm.toml",
-    "mods/eternal-starlight.pm.toml",
     "mods/hellish-trials.pm.toml",
     "mods/lithosphere.pm.toml",
     "mods/living-things.pm.toml",
@@ -505,15 +510,6 @@ items = [
     "mods/repeatable-trial-vaults.pm.toml",
     "mods/scalable-cats-force.pm.toml",
     "mods/simple_weather-1.0.13-hotfix.pm.toml",
-    "mods/sparsestructures.pm.toml",
     "mods/still-life.pm.toml",
     "mods/sussysniffers-1.21.1-0.1.3.pm.toml",
-]
-
-[[group]]
-name = "Unordered"
-kind = "mod"
-items = [
-    "mods/camol-1.21.1-0.3.0.pm.toml",
-    "mods/shiny-1.21.1-1.2.5.pm.toml",
 ]
