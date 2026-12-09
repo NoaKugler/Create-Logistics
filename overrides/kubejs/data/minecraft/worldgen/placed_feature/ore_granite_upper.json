@@ -1,0 +1,43 @@
+{
+  "feature": "minecraft:ore_granite",
+  "placement": [
+    {
+      "count": {
+        "distribution": [
+          {
+            "data": 9,
+            "weight": 1
+          },
+          {
+            "data": 10,
+            "weight": 1
+          }
+        ],
+        "type": "minecraft:weighted_list"
+      },
+      "type": "minecraft:count"
+    },
+    {
+      "chance": 10000,
+      "type": "minecraft:rarity_filter"
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "height": {
+        "max_inclusive": {
+          "absolute": 128
+        },
+        "min_inclusive": {
+          "absolute": 64
+        },
+        "type": "minecraft:uniform"
+      },
+      "type": "minecraft:height_range"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

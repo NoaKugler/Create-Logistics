@@ -1,0 +1,65 @@
+{
+  "feature": "still_life:cf_foliage/groups/semiarid_bushes",
+  "placement": [
+    {
+      "count": 0,
+      "type": "minecraft:count"
+    },
+    {
+      "count": 3,
+      "type": "minecraft:count"
+    },
+    {
+      "chance": 2,
+      "type": "minecraft:rarity_filter"
+    },
+    {
+      "noise_factor": 70,
+      "noise_offset": -0.1,
+      "noise_to_count_ratio": 5,
+      "type": "minecraft:noise_based_count"
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "predicate": {
+        "predicates": [
+          {
+            "blocks": [
+              "minecraft:grass_block",
+              "minecraft:mud",
+              "minecraft:coarse_dirt",
+              "minecraft:snow_block",
+              "minecraft:dirt",
+              "minecraft:gravel",
+              "minecraft:moss_block",
+              "minecraft:clay",
+              "minecraft:podzol",
+              "minecraft:mycelium"
+            ],
+            "offset": [
+              0,
+              -1,
+              0
+            ],
+            "type": "minecraft:matching_blocks"
+          }
+        ],
+        "type": "minecraft:any_of"
+      },
+      "type": "minecraft:block_predicate_filter"
+    },
+    {
+      "max_water_depth": 0,
+      "type": "minecraft:surface_water_depth_filter"
+    },
+    {
+      "heightmap": "OCEAN_FLOOR",
+      "type": "minecraft:heightmap"
+    }
+  ]
+}
