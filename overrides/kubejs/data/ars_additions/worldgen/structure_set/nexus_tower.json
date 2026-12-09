@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "nexus_tower_enabled",
+      "type": "ars_additions:config"
+    }
+  ],
+  "placement": {
+    "salt": 72147935,
+    "separation": 20,
+    "spacing": 80,
+    "type": "minecraft:random_spread"
+  },
+  "structures": []
+}

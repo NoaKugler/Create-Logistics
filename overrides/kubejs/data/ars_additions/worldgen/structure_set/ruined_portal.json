@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "ruined_warp_portals_enabled",
+      "type": "ars_additions:config"
+    }
+  ],
+  "placement": {
+    "exclusion_zone": {
+      "chunk_count": 10,
+      "other_set": "minecraft:ruined_portals"
+    },
+    "salt": 30981980,
+    "separation": 15,
+    "spacing": 40,
+    "type": "minecraft:random_spread"
+  },
+  "structures": []
+}

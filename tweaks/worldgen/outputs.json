@@ -1,5 +1,9 @@
 {
   "files": {
+    "overrides/kubejs/data/ae2/worldgen/structure_set/meteorite.json": "9a69d4cd8ce568e5df8979388779b20a5dd4eb7a",
+    "overrides/kubejs/data/ars_additions/worldgen/structure_set/arcane_library.json": "de73deae9f7ef8d421d297a27b5ac5a63503f844",
+    "overrides/kubejs/data/ars_additions/worldgen/structure_set/nexus_tower.json": "d5ed7e531bbfb14c92dcaa55b32207481663eefa",
+    "overrides/kubejs/data/ars_additions/worldgen/structure_set/ruined_portal.json": "681e13faf8891c63102adbc69ead6e6fd8318e12",
     "overrides/kubejs/data/ars_elemental/worldgen/placed_feature/lava_pools.json": "a94fbdd6513d4590cfb80febfe06f2f04a952193",
     "overrides/kubejs/data/minecraft/worldgen/placed_feature/lake_lava_surface.json": "70b03299b08a18d668dc921f55f040254621de75",
     "overrides/kubejs/data/minecraft/worldgen/placed_feature/ore_andesite_upper.json": "0c3ef431107c3d656d8a2aead558a2a4d57c609e",
@@ -11,11 +15,13 @@
     "overrides/kubejs/data/still_life/worldgen/placed_feature/pf_foliage/ground/birch_leaves_bush.json": "d8568ba3165223e59f4d0995577e68c24e3bc6ff",
     "overrides/kubejs/data/still_life/worldgen/placed_feature/pf_foliage/ground/birch_leaves_bush_rare.json": "c2df31249d722a2491968d2ba1f062a0e0b42008",
     "overrides/kubejs/data/still_life/worldgen/placed_feature/pf_foliage/ground/oak_leaves_bush.json": "a7167e1c38c706d5a88568bb159eedb986dba56f",
+    "overrides/kubejs/data/still_life/worldgen/placed_feature/pf_foliage/ground/oak_leaves_bush_common.json": "3c117ec98a36168dbb0c91ccaa5675a4e77d5b26",
     "overrides/kubejs/data/still_life/worldgen/placed_feature/pf_foliage/groups/bog.json": "22dd9c3e9b60d6de60c2779171ffc65ef0e023be",
     "overrides/kubejs/data/still_life/worldgen/placed_feature/pf_foliage/groups/boreal_shrubs.json": "65eb7299cbd59ee720fea843828c2ec2500ac9bb",
     "overrides/kubejs/data/still_life/worldgen/placed_feature/pf_foliage/groups/cold_steppe_shrubs.json": "2ece4f83513ab3fcbe414cc25982ad47e66c8460",
     "overrides/kubejs/data/still_life/worldgen/placed_feature/pf_foliage/groups/heathlands_shrubs.json": "75eb497dbaba398c4ea17bab33d1ba79ca179af1",
     "overrides/kubejs/data/still_life/worldgen/placed_feature/pf_foliage/groups/mediterranean_shrubs.json": "f5b05176680a106325e952e4012147f9f7cab224",
+    "overrides/kubejs/data/still_life/worldgen/placed_feature/pf_foliage/groups/mediterranean_steppe_shrubs.json": "44d819c803523ec58a4109e2942e412a6cf3934c",
     "overrides/kubejs/data/still_life/worldgen/placed_feature/pf_foliage/groups/savanna_highlands.json": "21dbf9169f57094c35e994dba416dac511bb5fe2",
     "overrides/kubejs/data/still_life/worldgen/placed_feature/pf_foliage/groups/semiarid_bushes.json": "7fff5c019efb201e67e02e96dda640c4bebccc6b",
     "overrides/kubejs/data/still_life/worldgen/placed_feature/pf_foliage/groups/temperate_marsh_shrubs.json": "80d5332b11811b47977a854e12d4853433d3383c",
