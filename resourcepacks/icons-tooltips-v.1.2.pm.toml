@@ -1,0 +1,11 @@
+name = "Icons - Tooltips v.1.2"
+filename = "Icons - Tooltips v.1.2.zip"
+side = "client"
+
+[source]
+type = "local"
+path = "files/Icons - Tooltips v.1.2.zip"
+
+[hashes]
+sha1 = "66130be16ca40ca339d38e0b923724afa02f3fc4"
+sha512 = "d0d2f8599dd8634698f1e47b28709823728d60248c7271398fd4d8762460043bc15df66c994e43ea447c5799f75005a8acebe4f51603b8f87d2e8ed59d9ac22d"

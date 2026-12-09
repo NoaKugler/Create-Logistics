@@ -1,0 +1,16 @@
+name = "Create Ultimine"
+filename = "createultimine-1.21.1-neoforge-1.4.0.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "vUE54e5E"
+version_id = "wsQ3jCm7"
+
+[download]
+url = "https://cdn.modrinth.com/data/vUE54e5E/versions/wsQ3jCm7/createultimine-1.21.1-neoforge-1.4.0.jar"
+size = 111560
+
+[hashes]
+sha1 = "a7e4d9035a4b67d842a4fc8e548575cf10c29933"
+sha512 = "9b168a11e5f766cebe2fe94c1ea15015fb40d7d5d12e464a7a60293dd9453b3b8c0092b74597c9b367ff6d8b4df65896f1c1da91baf0be43f49dc4b28fb1ade4"

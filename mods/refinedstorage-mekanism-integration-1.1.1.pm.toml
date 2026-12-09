@@ -1,0 +1,11 @@
+name = "refinedstorage-mekanism-integration-1.1.1"
+filename = "refinedstorage-mekanism-integration-1.1.1.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/refinedstorage-mekanism-integration-1.1.1.jar"
+
+[hashes]
+sha1 = "06f908491b37b4df924376d3cf6524cdd58f507c"
+sha512 = "c5dd55bfe19621558899008f6eeda6e47feb10188893aa88a52dc21a593644f0fa87d4059e8a3ccb5ff09164aeb475c519db5fe35e54b16dc77271f7bbe02358"

@@ -1,0 +1,11 @@
+name = "allthemodium-3.0.0_mc_1.21.1"
+filename = "allthemodium-3.0.0_mc_1.21.1.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/allthemodium-3.0.0_mc_1.21.1.jar"
+
+[hashes]
+sha1 = "2956e0e6055c21e4b7fc1fc407dbeae30d7bb949"
+sha512 = "26ca0eb7f84cc2bcd57ea3e9055b1226c41ba195e1ddb026bfa85da43950abbf2389c989e10f6552db7d2a956608143713eeaa83fa7b37a3cdebaf638d939367"

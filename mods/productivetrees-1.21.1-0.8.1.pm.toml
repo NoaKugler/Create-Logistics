@@ -1,0 +1,11 @@
+name = "productivetrees-1.21.1-0.8.1"
+filename = "productivetrees-1.21.1-0.8.1.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/productivetrees-1.21.1-0.8.1.jar"
+
+[hashes]
+sha1 = "35e6e55dac1f1497068a71346c74aa3cfa0204a6"
+sha512 = "1d4671d7229b8a4b5f1ac9b32816d558fb9e5eb55480809e3e3a2c0c0fc701608a85fd1c040cf3999e8e5cffaa55a5f8a56f82e241120b60c721d9d7212ef993"

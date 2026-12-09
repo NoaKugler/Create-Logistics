@@ -1,0 +1,16 @@
+name = "MES - Moog's End Structures"
+filename = "MoogsEndStructures-1.21-2.0.1.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "r4PuRGfV"
+version_id = "66xhbndk"
+
+[download]
+url = "https://cdn.modrinth.com/data/r4PuRGfV/versions/66xhbndk/MoogsEndStructures-1.21-2.0.1.jar"
+size = 2458587
+
+[hashes]
+sha1 = "e44787b0d977a27a0367b76a09ba680487334671"
+sha512 = "bc6ebffe094c53dc4cdb1a0f7938ec679bdd3da4f2c47867ccc9195270fe8499afee052616e22d28493da13a53a71b6f1c34c3f12a6a7a02806a026c3b3b6e2f"

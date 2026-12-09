@@ -1,0 +1,11 @@
+name = "ftb-ultimine-neoforge-2101.1.15"
+filename = "ftb-ultimine-neoforge-2101.1.15.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/ftb-ultimine-neoforge-2101.1.15.jar"
+
+[hashes]
+sha1 = "c96a7cc0b52bf919660ea61c1536cebd9d5773b3"
+sha512 = "5938cf3f58b210769539de86e97769f84fe72d60eec6a6d13ecf9d26da5d24c9863c98b70ae688eea9433aef52d0226fd2c9b6f5196012a3a2cba0792e6e3985"

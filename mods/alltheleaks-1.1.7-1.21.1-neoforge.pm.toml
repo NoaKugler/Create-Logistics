@@ -1,0 +1,11 @@
+name = "alltheleaks-1.1.7+1.21.1-neoforge"
+filename = "alltheleaks-1.1.7+1.21.1-neoforge.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/alltheleaks-1.1.7+1.21.1-neoforge.jar"
+
+[hashes]
+sha1 = "a36da3b274d7612f3696788434cb5a717e065d70"
+sha512 = "fdf3c6e02fb83c08104ffbae3dffa05d29bb534b3ebf2eb068ce722f8ea2fd261d2dbb49f789cd560e0b425ba0627a356c3462cfed9c8c9c0691f322a4abd64e"

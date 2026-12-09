@@ -1,0 +1,16 @@
+name = "Bridging Mod"
+filename = "BridgingMod-2.6.2+1.21.1.neoforge-release.jar"
+side = "client"
+
+[source]
+type = "modrinth"
+project_id = "lO3s8hjs"
+version_id = "GiR8tHNc"
+
+[download]
+url = "https://cdn.modrinth.com/data/lO3s8hjs/versions/GiR8tHNc/BridgingMod-2.6.2%2B1.21.1.neoforge-release.jar"
+size = 5924051
+
+[hashes]
+sha1 = "18c4fdadf7d1b4632ae0e0914e4075847306b52f"
+sha512 = "315129fd67381cfc799aa51fcd6ee511fdb6959a8b60f33afc9ea48c7cc13c689d6d56fcd2c793d8ce9ba95f7a37a5fe94c4422baa8c011592153ad2bd47dbd5"

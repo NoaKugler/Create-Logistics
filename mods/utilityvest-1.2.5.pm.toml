@@ -1,0 +1,11 @@
+name = "utilityvest-1.2.5"
+filename = "utilityvest-1.2.5.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/utilityvest-1.2.5.jar"
+
+[hashes]
+sha1 = "d070584d34f0f612f3f8f2a8a4b3be8369313dc1"
+sha512 = "68f6c208617cedeea8a27d317a02016a694e77a85de9a1bf05247c35409cde6caaed1f19cae59ae69c378388beb7eeee20ded1fc65ccf4ceebf9dad1a136ee2e"

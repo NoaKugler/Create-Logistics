@@ -1,0 +1,11 @@
+name = "soulplied_energistics-1.0.2"
+filename = "soulplied_energistics-1.0.2.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/soulplied_energistics-1.0.2.jar"
+
+[hashes]
+sha1 = "526f45d5f110d23932d88ac12bf979f5c2f569b6"
+sha512 = "6ccf236d284d629652dc522bca83d6d75623eabc87eb14fd893d7f9cd2335aba7e86b241e3886035677f9f6b7416804b169bd9bbe0bf1113ad323ff4458abbc1"

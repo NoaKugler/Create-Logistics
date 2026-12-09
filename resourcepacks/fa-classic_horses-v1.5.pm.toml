@@ -1,0 +1,11 @@
+name = "FA+Classic_Horses-v1.5"
+filename = "FA+Classic_Horses-v1.5.zip"
+side = "client"
+
+[source]
+type = "local"
+path = "files/FA+Classic_Horses-v1.5.zip"
+
+[hashes]
+sha1 = "3d7eafac0e5f992755a2ba302e59e3f7e8845244"
+sha512 = "a882638b4edf60b72a71f765d3412a9b2dae800fa5bb547f314ce5812c64d66cc34a46e557ee1ec7258c286b42579f9cad352dede252ffd5648bd12be24a4bb7"

@@ -1,0 +1,11 @@
+name = "rftoolsbase-1.21-6.0.10"
+filename = "rftoolsbase-1.21-6.0.10.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/rftoolsbase-1.21-6.0.10.jar"
+
+[hashes]
+sha1 = "5c801c592a97ad7a4a0c33f186881d719eb06b9c"
+sha512 = "4fc0a3c9362cfdee0f8c32cb60b1e1cea9a9f7ab827812ad76528488fe3962011954efe41d67fb9ae74cd3c0e2e246c4691b806f3a512a7ffea8190329ef2f34"

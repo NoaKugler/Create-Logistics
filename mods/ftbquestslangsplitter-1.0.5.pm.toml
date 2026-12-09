@@ -1,0 +1,11 @@
+name = "ftbquestslangsplitter-1.0.5"
+filename = "ftbquestslangsplitter-1.0.5.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/ftbquestslangsplitter-1.0.5.jar"
+
+[hashes]
+sha1 = "74652f1f845c7a31f12b50163164eba06beebbd7"
+sha512 = "6036a14da08e2abbca3e12b95913611244a0490ca8217e8e298f2d9d6c9da4b374bebab9fd4fa22f1b7fd85570b566c3d9f377750e5019c4b84cf0ff853a858e"

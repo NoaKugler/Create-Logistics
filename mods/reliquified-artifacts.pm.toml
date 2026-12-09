@@ -1,0 +1,16 @@
+name = "Reliquified Artifacts"
+filename = "reliquified_artifacts-1.21.1-1.0.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "GnU07giL"
+version_id = "wuZGGuwz"
+
+[download]
+url = "https://cdn.modrinth.com/data/GnU07giL/versions/wuZGGuwz/reliquified_artifacts-1.21.1-1.0.jar"
+size = 652926
+
+[hashes]
+sha1 = "699866642536c6d95e0034b09921120f891672d7"
+sha512 = "0fb1075d87b822eeeee2811839454206fac9178388f72563272550a6e27e8bd4c4a9b8731db20b701362cc411e6f44bc30178c3ed0c942ec1fd5022bdc365956"

@@ -1,0 +1,16 @@
+name = "Moonlight Lib"
+filename = "moonlight-1.21-2.29.21-neoforge.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "twkfQtEc"
+version_id = "tXP9FWh2"
+
+[download]
+url = "https://cdn.modrinth.com/data/twkfQtEc/versions/tXP9FWh2/moonlight-1.21-2.29.21-neoforge.jar"
+size = 1585398
+
+[hashes]
+sha1 = "ce1af003066170ad6528a94244bc596eee90c3b8"
+sha512 = "4cf2f6e8a9a42ca22d1cc8a4322d0f1dd134611aa809976429aeda5fb3da08398b2bc22a3be7810db0a3b640b9692066e59d842abfcab3fa8ca37cd3c969f923"

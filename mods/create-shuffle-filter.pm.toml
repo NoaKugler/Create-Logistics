@@ -1,0 +1,16 @@
+name = "Create: Shuffle Filter"
+filename = "create-shufflefilter-2.2.0-neo.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "gv5RRavC"
+version_id = "NcJIZKwh"
+
+[download]
+url = "https://cdn.modrinth.com/data/gv5RRavC/versions/NcJIZKwh/create-shufflefilter-2.2.0-neo.jar"
+size = 222886
+
+[hashes]
+sha1 = "276936832a29272e00cac3bb4e188859e10455b1"
+sha512 = "ca71e9a54838244f4344b3d4767693b7689192200897c5bc35f70752d98c0b1e9c95949a85d62037a7686745703f922dd7eff2584fb0a37d02454ac11c64f865"

@@ -1,0 +1,16 @@
+name = "Oh The Trees You'll Grow"
+filename = "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.2.1.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "g8NOG5OR"
+version_id = "oKAgwPD0"
+
+[download]
+url = "https://cdn.modrinth.com/data/g8NOG5OR/versions/oKAgwPD0/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.2.1.jar"
+size = 165009
+
+[hashes]
+sha1 = "26ce6de922a81f3104e95a126cc948c46ef629b7"
+sha512 = "fee757648cfb577a3c5dca9217655d0ffa7467133d01e2f2b5e1aa0e098f385e55f2e294d425e7690a5bd77f41cda7aacdf07a2b0f5b863ec26bb23bae8285c0"

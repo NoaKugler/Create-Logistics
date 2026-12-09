@@ -1,0 +1,11 @@
+name = "aether-1.21.1-1.5.10-neoforge"
+filename = "aether-1.21.1-1.5.10-neoforge.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/aether-1.21.1-1.5.10-neoforge.jar"
+
+[hashes]
+sha1 = "5b5592989c6d2aabf80a9f100e18c258813db497"
+sha512 = "6265af9d4bb6595db11909bbe0c8a17898f6630e1ef98b1930d3d7d61a90921fa76f26422535242f284155c6301559312933453d3866b2f480f0110a8a1d07b1"

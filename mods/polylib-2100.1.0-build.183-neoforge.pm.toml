@@ -1,0 +1,11 @@
+name = "polylib-2100.1.0-build.183-neoforge"
+filename = "polylib-2100.1.0-build.183-neoforge.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/polylib-2100.1.0-build.183-neoforge.jar"
+
+[hashes]
+sha1 = "2e77cd8a795c3171d8327e6b1f1b6413565c8da1"
+sha512 = "475fa32bbd141102534a135f49f7617e851ff6c2ea9f4a7f96719d956101dfdcd9c0719afeebd4b3c638f628b001784f0910c83c31791cb36898962691e51dfe"

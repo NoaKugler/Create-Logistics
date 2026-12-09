@@ -1,0 +1,11 @@
+name = "ars_elemancy-1.21.1-1.15"
+filename = "ars_elemancy-1.21.1-1.15.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/ars_elemancy-1.21.1-1.15.jar"
+
+[hashes]
+sha1 = "143a49b906b65b0e0aed651858d181a0cf87ca46"
+sha512 = "010e5252a7eb73bb6106a1ab51952cb58c56e20bb9c941f018c8721af72d08d91ee4ef53528412852af5d9f2791c068a7970144d8b669900e8826f873586e5a6"

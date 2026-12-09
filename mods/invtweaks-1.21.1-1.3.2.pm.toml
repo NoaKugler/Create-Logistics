@@ -1,0 +1,11 @@
+name = "invtweaks-1.21.1-1.3.2"
+filename = "invtweaks-1.21.1-1.3.2.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/invtweaks-1.21.1-1.3.2.jar"
+
+[hashes]
+sha1 = "76969e26520ab060d51515757db25282bed71b10"
+sha512 = "c15a6445a8896b2afcf3ae35d904eed8276a8fd1fa5115d56bdbd2030d0361b976588c4a02ad4b0b4e79128ee6aee2c197ab8871f48da196571e416896d3e288"

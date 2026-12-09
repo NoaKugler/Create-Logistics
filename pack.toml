@@ -1,0 +1,23 @@
+format = 1
+name = "Create Logistics"
+version = "0.2.6"
+minecraft = "1.21.1"
+loader = "neoforge"
+loader_version = "21.1.259"
+
+[capture]
+include = ["config/**", "defaultconfigs/**", "kubejs/**"]
+exclude = [
+    "config/brandon3055/ResourceCache/**",
+    "config/ars_nouveau/search_index/**",
+    "config/jei/world/**",
+    "config/worldedit/sessions/**",
+    "config/worldedit/.archive-unpack/**",
+    "config/worldedit/worldedit.properties",
+    "config/litematica/area_selections_per_world/**",
+    "config/litematica/litematica_*.json",
+    "config/fabric/indigo-renderer.properties",
+    "config/iris.properties",
+    "config/respackopts/_respackopts.conf",
+    "config/ftbchunks-client.snbt",
+]

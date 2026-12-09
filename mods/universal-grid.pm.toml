@@ -1,0 +1,16 @@
+name = "Universal Grid"
+filename = "universalgrid-neoforge-1.21.1-0.2.4.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "kpMfA312"
+version_id = "iJM2DPiC"
+
+[download]
+url = "https://cdn.modrinth.com/data/kpMfA312/versions/iJM2DPiC/universalgrid-neoforge-1.21.1-0.2.4.jar"
+size = 76340
+
+[hashes]
+sha1 = "ec3913691c88bade111cf9f53b3b8b85c9594d59"
+sha512 = "084cd72de5d6e40ea8fbae3cd2d938ef261d5aeda1660de3794fdf1be4f5e88451316d18a4179e733f32b9515fa5d2ee98bd1a197b803770155bb1a12e84df38"

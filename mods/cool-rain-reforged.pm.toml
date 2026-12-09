@@ -1,0 +1,16 @@
+name = "Cool Rain Reforged"
+filename = "coolrain-1.21.1-NeoForge-1.0.1.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "IgftU6Mn"
+version_id = "8UlyMRh2"
+
+[download]
+url = "https://cdn.modrinth.com/data/IgftU6Mn/versions/8UlyMRh2/coolrain-1.21.1-NeoForge-1.0.1.jar"
+size = 4148178
+
+[hashes]
+sha1 = "a15df749534b7b2003282ffb5950dcf3767d1243"
+sha512 = "bfd5e797ec4584db7df08671cb5510b1ca41bf97df8302dc0c4344978c4453b4000c68d7f1fe8b0a09003528f04186a767f5e573918ab14a57c01adb658b8580"

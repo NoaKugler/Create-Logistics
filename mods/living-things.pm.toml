@@ -1,0 +1,16 @@
+name = "LivingThings"
+filename = "livingthings-neoforge-1.21.1-2.3.0.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "UKDLi1GJ"
+version_id = "71TJHMjN"
+
+[download]
+url = "https://cdn.modrinth.com/data/UKDLi1GJ/versions/71TJHMjN/livingthings-neoforge-1.21.1-2.3.0.jar"
+size = 962953
+
+[hashes]
+sha1 = "b5a54f8fd82c5e34558f3034e6c1fa00d3a3284c"
+sha512 = "61cacd1865d9d97d1e77afbeeddc9658684f663bb0b4926646b390b40b109b8f6282acf5c28e54fa115c949b02a5890cc7f7b6ace8a6d3f422c70d3cccce2cf3"

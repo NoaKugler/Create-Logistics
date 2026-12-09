@@ -1,0 +1,16 @@
+name = "Oritech"
+filename = "oritech-neoforge-1.21.1-1.1.0.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "4sYI62kA"
+version_id = "bhUtMn9S"
+
+[download]
+url = "https://cdn.modrinth.com/data/4sYI62kA/versions/bhUtMn9S/oritech-neoforge-1.21.1-1.1.0.jar"
+size = 10747980
+
+[hashes]
+sha1 = "fe04966ff230c307dd2ea2259f90468b77147e8d"
+sha512 = "08a36c543b617510010dc65205ebec498c59a2b32f0265d842c568fc5cf8154863a5a315fcc756876068c44a1d98ce466e92e94c0465427128a9670590f69c9c"

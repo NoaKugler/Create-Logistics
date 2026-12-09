@@ -1,0 +1,11 @@
+name = "ars_technica-1.21.1-2.7.6"
+filename = "ars_technica-1.21.1-2.7.6.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/ars_technica-1.21.1-2.7.6.jar"
+
+[hashes]
+sha1 = "adb2641d538375f6eff6a22f0196bb330ab0b171"
+sha512 = "5b2e8f46fde75912e5e83fd1871b4d7fad1b020794939b1f564e3d55bc11593074a362d34866be71788524d8fe544b4fb39bd92eab5da1bf9f55c8f517dcc281"

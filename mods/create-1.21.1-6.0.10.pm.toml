@@ -1,0 +1,11 @@
+name = "create-1.21.1-6.0.10"
+filename = "create-1.21.1-6.0.10.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/create-1.21.1-6.0.10.jar"
+
+[hashes]
+sha1 = "b32c36b6fa81b964d64aa851356716fda09ff221"
+sha512 = "b485b8d0e1ce7956b4bf0c4c29e7669c9c973761250635141702b78b407afeb6037a68a80912ee99c868c9b11e03e0908cb628eb57ea173efb197602683ca184"

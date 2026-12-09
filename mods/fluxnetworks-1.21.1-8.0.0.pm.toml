@@ -1,0 +1,11 @@
+name = "FluxNetworks-1.21.1-8.0.0"
+filename = "FluxNetworks-1.21.1-8.0.0.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/FluxNetworks-1.21.1-8.0.0.jar"
+
+[hashes]
+sha1 = "183342f454428084748f2784c8efd748664a9f9c"
+sha512 = "24c3ecae0e49a4e8fa9ca9cf3f99af36d185f95970249f414c8feb2f18fc2e5b3ad2700e17714c1bc5ebadf440de5dbc98fd4113a85fb9364aa2c5922a8366bf"

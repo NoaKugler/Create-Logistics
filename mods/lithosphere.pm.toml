@@ -1,0 +1,16 @@
+name = "Lithosphere"
+filename = "lithosphere-1.7.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "iv9jp2k9"
+version_id = "wqHGyD4G"
+
+[download]
+url = "https://cdn.modrinth.com/data/iv9jp2k9/versions/wqHGyD4G/lithosphere-1.7.jar"
+size = 527182
+
+[hashes]
+sha1 = "a77a7fb21336f7dc16de8ee51986de7ee1c7fc81"
+sha512 = "d021f81f98bafdd696b9de02bbe165ce594b79966d9783e657ef30b9c508059e17fac3df74d14db340056cd6dfa1873d1ee7757c195b32312745c38cd90111d0"

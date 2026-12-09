@@ -1,0 +1,11 @@
+name = "ModularBees-1.21.1-2.10-neoforge"
+filename = "ModularBees-1.21.1-2.10-neoforge.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/ModularBees-1.21.1-2.10-neoforge.jar"
+
+[hashes]
+sha1 = "fac1d0fafa9161a13ea3b28d09e947ea644e035e"
+sha512 = "e2375494f35a72a7d7360d1587e911ce5b499bdc23f2ff45df148d41856ff5092a54449db0284dbfef30647a60f579ff886eb8b56b53f653840479c38d5d436c"

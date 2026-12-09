@@ -1,0 +1,11 @@
+name = "netherportalfix-neoforge-1.21.1-21.1.1"
+filename = "netherportalfix-neoforge-1.21.1-21.1.1.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/netherportalfix-neoforge-1.21.1-21.1.1.jar"
+
+[hashes]
+sha1 = "7cf40ec774392823e709da7659a6d4a5a04c8c9d"
+sha512 = "582d46878a66f4d41792acfc767dc22edf0e05c58c45dbee8c3953d4fa39366862301ee4c8a8097fdf77dda288147635d3304c57870fc03ea931ca90b43c332d"

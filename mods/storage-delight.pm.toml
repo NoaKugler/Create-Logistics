@@ -1,0 +1,16 @@
+name = "Storage Delight"
+filename = "storagedelight-25.12.09-1.21-neoforge.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "LTTvOp5L"
+version_id = "EqOVv3RL"
+
+[download]
+url = "https://cdn.modrinth.com/data/LTTvOp5L/versions/EqOVv3RL/storagedelight-25.12.09-1.21-neoforge.jar"
+size = 649502
+
+[hashes]
+sha1 = "b61e8454f99d4e18730ac3e2a2c51c618c4c548a"
+sha512 = "e19fcc9d8e0b4e3b6131da89f8f59afa5fbcd3b8ac0226b15703198fdc2d5a82bd4166459df887f07921609435aa9ad3351c2854a171eeb8b5dd52a55d6fda6f"

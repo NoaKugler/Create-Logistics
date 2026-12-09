@@ -1,0 +1,11 @@
+name = "sophisticatedcore-1.21.1-1.4.11.1553"
+filename = "sophisticatedcore-1.21.1-1.4.11.1553.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/sophisticatedcore-1.21.1-1.4.11.1553.jar"
+
+[hashes]
+sha1 = "5de17c4f6826484aeacbeff3d20941ffe476b2d3"
+sha512 = "3dcd24ba07a9797e417b92ce088792ea92aea9a5a5d4aefad37b86c52c9bdd7ef58a0de0f2357577dcac03968cbc862d724ef289c54430bdffbf5f39b26db6ce"

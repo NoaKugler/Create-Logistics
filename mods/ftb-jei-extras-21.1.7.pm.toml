@@ -1,0 +1,11 @@
+name = "ftb-jei-extras-21.1.7"
+filename = "ftb-jei-extras-21.1.7.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/ftb-jei-extras-21.1.7.jar"
+
+[hashes]
+sha1 = "ef01126201a805991bbfe5351cff7d0a9e3a077b"
+sha512 = "6c389021ee6eacc0a94d7a8236d6a21b52e8409e3f5245cce67c6f68eced3419252b02ef5e5d67c5fab3b970ecf07edc21f17146b084114ad412144905d1bba1"

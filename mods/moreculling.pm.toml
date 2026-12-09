@@ -1,0 +1,16 @@
+name = "More Culling"
+filename = "moreculling-neoforge-1.21.1-1.0.7.jar"
+side = "client"
+
+[source]
+type = "modrinth"
+project_id = "51shyZVL"
+version_id = "BvOuEhk4"
+
+[download]
+url = "https://cdn.modrinth.com/data/51shyZVL/versions/BvOuEhk4/moreculling-neoforge-1.21.1-1.0.7.jar"
+size = 344279
+
+[hashes]
+sha1 = "834cc35294be3bb514bc0ba571ab7337961af383"
+sha512 = "c0a41b5a8238fcb21bc82cc31e09089f4659a567bcbb632fa033c36b5834a84420245cb54921b7787df38589ccf08783641e0a98c456a9b26dbdc1d2b9053619"

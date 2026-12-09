@@ -1,0 +1,16 @@
+name = "Cristel Lib"
+filename = "cristellib-neoforge-1.21.1-3.0.3.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "cl223EMc"
+version_id = "JiCAbUWP"
+
+[download]
+url = "https://cdn.modrinth.com/data/cl223EMc/versions/JiCAbUWP/cristellib-neoforge-1.21.1-3.0.3.jar"
+size = 539899
+
+[hashes]
+sha1 = "8e61459df2c76caa19d3f1e218522389ad812f6c"
+sha512 = "b1408d22adeb6d113ddaba0c5d1f24aa5193d565f4f94dae6b81867f17859f2204c438d26977625aaed614c58fbf08860195154a179c9fb62798d2d629a07877"

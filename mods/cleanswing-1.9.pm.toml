@@ -1,0 +1,11 @@
+name = "cleanswing-1.9"
+filename = "cleanswing-1.9.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/cleanswing-1.9.jar"
+
+[hashes]
+sha1 = "c4746d331a9a73158da1c330f0d46ce8714ce5d8"
+sha512 = "ffb7de39a77e8ef804fa0b6c6bd195d4d0302750b9fd1e5370863e9491fc2b08334c2d050202c7670268890e6f0195df9abcaef1bfed4775656805ced8c54bdb"

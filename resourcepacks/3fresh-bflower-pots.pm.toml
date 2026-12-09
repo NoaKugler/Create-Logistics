@@ -1,0 +1,11 @@
+name = "§3Fresh §bFlower Pots"
+filename = "§3Fresh §bFlower Pots.zip"
+side = "client"
+
+[source]
+type = "local"
+path = "files/§3Fresh §bFlower Pots.zip"
+
+[hashes]
+sha1 = "c3d7376e0bf680bed2d6221853faf926f384aaea"
+sha512 = "7548f249fab8caba76d18947620d54729a849107126f2de8a14c3ee31036aaa9dc8806d28968abf8544fe836fc6a15e3bd19bf2ef85eadd92da9ae94d961dc54"

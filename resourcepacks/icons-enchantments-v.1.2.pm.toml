@@ -1,0 +1,11 @@
+name = "Icons - Enchantments v.1.2"
+filename = "Icons - Enchantments v.1.2.zip"
+side = "client"
+
+[source]
+type = "local"
+path = "files/Icons - Enchantments v.1.2.zip"
+
+[hashes]
+sha1 = "b5d593533143fbdf1770a6274d4652e4b0153eba"
+sha512 = "f334d1a1978d777fdcc5644cb262e16a4aab94dfd967f9b828ffda3605beeb7668b8e51a67e242f0de9f43eec724ad6f5098b5dd2e2b6b6191f2d1ee753043de"

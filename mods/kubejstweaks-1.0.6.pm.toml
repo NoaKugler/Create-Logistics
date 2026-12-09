@@ -1,0 +1,11 @@
+name = "kubejstweaks-1.0.6"
+filename = "kubejstweaks-1.0.6.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/kubejstweaks-1.0.6.jar"
+
+[hashes]
+sha1 = "6548ec47aa6b0498c3018cde40d9d0a203b67446"
+sha512 = "a88236cb80a30cbaf0b4503111afd136383638f14a36db09f2b7235cf60243aa547b8972b0e28ba3fe823f62a8038a2a46704374c21e60599d78bb10079b245c"

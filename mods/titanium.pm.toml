@@ -1,0 +1,16 @@
+name = "Titanium"
+filename = "titanium-1.21-4.0.42.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "1Ro7m06l"
+version_id = "LmipxHTo"
+
+[download]
+url = "https://cdn.modrinth.com/data/1Ro7m06l/versions/LmipxHTo/titanium-1.21-4.0.42.jar"
+size = 605755
+
+[hashes]
+sha1 = "aa71953b17a0a3618c6a44be428cf98e6885665b"
+sha512 = "34e7ee1e63e6b87bc44df1273f452ebdb2772de58b551b1ff32eb2dbfe19a9bd2514e37c262c8e4799c8712c49172f68a164545368f2816ca1b1009e913d2668"

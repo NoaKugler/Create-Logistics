@@ -1,0 +1,16 @@
+name = "Moog's Structure Lib (moogs_structures)"
+filename = "moogs_structures-1.1.0-1.21-1.21.1-neoforge.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "1oUDhxuy"
+version_id = "mu01uYir"
+
+[download]
+url = "https://cdn.modrinth.com/data/1oUDhxuy/versions/mu01uYir/moogs_structures-1.1.0-1.21-1.21.1-neoforge.jar"
+size = 250067
+
+[hashes]
+sha1 = "cde9ef5e7d4d74bb6d5725367398a6dc4d02ee99"
+sha512 = "3f1a22fff74805dbe1cc1ad2eaa9e4c4bbe3eddb77ed99bd873bdf9b8b6d0b55c12bf0064e5459816d4429250483e24978db816100a9b71462daaf1cdfe92af1"

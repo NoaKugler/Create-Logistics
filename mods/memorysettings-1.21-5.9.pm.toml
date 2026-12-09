@@ -1,0 +1,11 @@
+name = "memorysettings-1.21-5.9"
+filename = "memorysettings-1.21-5.9.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/memorysettings-1.21-5.9.jar"
+
+[hashes]
+sha1 = "46358f0310ea43fb23de2f831ddba6628dcb5f94"
+sha512 = "da390d20d34de7a69380566a1c02e1806202dc26b6b78a7ddcdde65cc91de87786e53a865629e50e5d1d1109a6694c613df1149a2ba749eeb4507ba1ff75fcc5"

@@ -1,0 +1,11 @@
+name = "moredragoneggs-5.0"
+filename = "moredragoneggs-5.0.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/moredragoneggs-5.0.jar"
+
+[hashes]
+sha1 = "c9b26ad977aaa6c2d1bd1ad681edd77cf466537d"
+sha512 = "432866e2490191ffe53ea1f19665c5dc40668306787a4d75bb46299950ebb9ab0dcd1301f27a8d5994ee824ad630a7b3ffd53cf5129d88e57ba79e3044db0f47"

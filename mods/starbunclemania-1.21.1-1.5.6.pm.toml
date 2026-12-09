@@ -1,0 +1,11 @@
+name = "starbunclemania-1.21.1-1.5.6"
+filename = "starbunclemania-1.21.1-1.5.6.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/starbunclemania-1.21.1-1.5.6.jar"
+
+[hashes]
+sha1 = "9e1c635c3d2ea1fd014368adc704f49a3f004e3f"
+sha512 = "de358b8d31aa5ae74f5f9c8a7113ba97ca4b196a271396e5c39b7dbbe83860f51c2e6ceaa38f8c2f79258260bdc991f37f0974d3c166ed4020731813b716e397"

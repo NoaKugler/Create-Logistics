@@ -1,0 +1,16 @@
+name = "Repeatable Trial Vaults"
+filename = "repeatable_trial_vaults-neoforge-1.21-1.0.2.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "5RO5CdUY"
+version_id = "U1U8o9Qf"
+
+[download]
+url = "https://cdn.modrinth.com/data/5RO5CdUY/versions/U1U8o9Qf/repeatable_trial_vaults-neoforge-1.21-1.0.2.jar"
+size = 12734
+
+[hashes]
+sha1 = "6559a203e264afacc40af5010ad6a85b21e20a17"
+sha512 = "fe9fa045949f5929704c97a1b91bc21917a4b6b929e791233967ae4b5eb4f96015c949fbf68a18ab76c8f944d7147e6f2eb55809086991b2173a3cdb1e8639c7"

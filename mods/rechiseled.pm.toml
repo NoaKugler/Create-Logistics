@@ -1,0 +1,16 @@
+name = "Rechiseled"
+filename = "rechiseled-1.2.5-neoforge-mc1.21.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "B0g2vT6l"
+version_id = "S5FnErRw"
+
+[download]
+url = "https://cdn.modrinth.com/data/B0g2vT6l/versions/S5FnErRw/rechiseled-1.2.5-neoforge-mc1.21.jar"
+size = 11498611
+
+[hashes]
+sha1 = "ed2973c6952caa3173259314276b5b9d72880494"
+sha512 = "d849bc3e775577978bbf96dccee11b0904fa928c556a12e05adf759edab9479bd757f490380475e974eaa137c566ffe8bfb62d5df19f966dfd99b67a2fe0ee9b"

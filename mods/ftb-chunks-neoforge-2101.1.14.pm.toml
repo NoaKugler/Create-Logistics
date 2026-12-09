@@ -1,0 +1,11 @@
+name = "ftb-chunks-neoforge-2101.1.14"
+filename = "ftb-chunks-neoforge-2101.1.14.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/ftb-chunks-neoforge-2101.1.14.jar"
+
+[hashes]
+sha1 = "908b63b11d0e00ae6c9557d3fe6440bdbcf21bb7"
+sha512 = "c06580f8eb2a61da6fbe1459bb85d375991467d9b205da739787b15a17634fbd993575a5d978c4f478d27bf1b4fe09b194eca02a577aa6e8951b2a9472e36446"

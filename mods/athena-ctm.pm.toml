@@ -1,0 +1,16 @@
+name = "Athena"
+filename = "athena-neoforge-1.21-4.0.2.jar"
+side = "client"
+
+[source]
+type = "modrinth"
+project_id = "b1ZV3DIJ"
+version_id = "SVhR1m5N"
+
+[download]
+url = "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/SVhR1m5N/athena-neoforge-1.21-4.0.2.jar"
+size = 92698
+
+[hashes]
+sha1 = "069f397f1b3a30b3d5f5a98cac76304dfe345d76"
+sha512 = "c1756365b28d4c6c62416f0332a0e2d591142ae9ea5e5c1e0ae640eb9ae172565c08ef6c11e29c062f4db78a3dd187dba6837fbca1e0f38e12a2b4e48ec5ed88"

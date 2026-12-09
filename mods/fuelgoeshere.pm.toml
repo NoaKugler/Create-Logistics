@@ -1,0 +1,16 @@
+name = "Fuel Goes Here"
+filename = "fuelgoeshere-1.21.1-1.2.0.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "Nw1znDUQ"
+version_id = "nm7QzYW5"
+
+[download]
+url = "https://cdn.modrinth.com/data/Nw1znDUQ/versions/nm7QzYW5/fuelgoeshere-1.21.1-1.2.0.jar"
+size = 7564
+
+[hashes]
+sha1 = "8b5f1c77adb52641189961896e10aa47399eccde"
+sha512 = "bbd0906d1314e6536b880e5097dca5c22258002d09aa47a06a070bfb37841b612733188e3ceded26ba9f90f88df60d04e854e357d60eef7d326c1f881a2dc7e2"

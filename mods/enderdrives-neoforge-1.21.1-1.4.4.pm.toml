@@ -1,0 +1,11 @@
+name = "enderdrives-neoforge-1.21.1-1.4.4"
+filename = "enderdrives-neoforge-1.21.1-1.4.4.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/enderdrives-neoforge-1.21.1-1.4.4.jar"
+
+[hashes]
+sha1 = "910f3c970434f0def3250e77226b6e3201a3f687"
+sha512 = "e39df998c74823003126503afb1c9eeeb8c464128b57fefee4050fb0133e9834cddf8ed0f41cc0fcb6d2de63292eb6f85e303415f87afc178f194e2384fde415"

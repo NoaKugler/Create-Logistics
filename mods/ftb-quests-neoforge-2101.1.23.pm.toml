@@ -1,0 +1,11 @@
+name = "ftb-quests-neoforge-2101.1.23"
+filename = "ftb-quests-neoforge-2101.1.23.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/ftb-quests-neoforge-2101.1.23.jar"
+
+[hashes]
+sha1 = "49ead4db72ab59c129021f0f0b532263650f819e"
+sha512 = "2369154a41b1463d79e678b25c5d7bdbe767a77d4baf0a9bfac53e5419962e19d7cb2aecdf31ae1238806afd06f0b55d3ebc34196a6168eb0bd29c355b68ed77"

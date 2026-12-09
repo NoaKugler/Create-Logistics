@@ -1,0 +1,16 @@
+name = "Simple Backups"
+filename = "SimpleBackups-1.21-4.0.29.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "fzSKSXVK"
+version_id = "RTp9wiNL"
+
+[download]
+url = "https://cdn.modrinth.com/data/fzSKSXVK/versions/RTp9wiNL/SimpleBackups-1.21-4.0.29.jar"
+size = 70247
+
+[hashes]
+sha1 = "df19ea0a4d1b42697f30b8ae057ad689948a511c"
+sha512 = "c88b22fc351f9647b4e0b088acb7f062e3bddd9c098e41eecd8b3c6678ee33837e0a074e062c1078d8d36859a2b918bdd96512f8b78046ab2388fcd2ba450bc6"

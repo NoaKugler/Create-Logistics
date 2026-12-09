@@ -1,0 +1,16 @@
+name = "Refined Types"
+filename = "refined-types-1.21.1-0.2.9.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "WvQIise1"
+version_id = "7M2IXZLd"
+
+[download]
+url = "https://cdn.modrinth.com/data/WvQIise1/versions/7M2IXZLd/refined-types-1.21.1-0.2.9.jar"
+size = 735329
+
+[hashes]
+sha1 = "9c5e8fa5b9fde13b42868d1a6612cde446418467"
+sha512 = "ef59906f8d64f354f9a6ae68117a057143cb0028682dd11c189374fb3adffb4d1084cee527953450961522af5a8227d116a7326f14537a095378ba68da89c5d2"

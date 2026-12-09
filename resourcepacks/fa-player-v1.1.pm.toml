@@ -1,0 +1,11 @@
+name = "FA+Player-v1.1"
+filename = "FA+Player-v1.1.zip"
+side = "client"
+
+[source]
+type = "local"
+path = "files/FA+Player-v1.1.zip"
+
+[hashes]
+sha1 = "122e397af111e3dc5fb6b60004aad9464980f13a"
+sha512 = "d2a5c46ae53e4bb6355604a1ade253ab49f1deb205f5ee69085014965241d3c9623204951ab174a5dbdaf24d9b25ecae9a1638cc6a13d780b398a6d70d157a4e"

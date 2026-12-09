@@ -1,0 +1,11 @@
+name = "allthewizardgear-1.21.1-1.1.12"
+filename = "allthewizardgear-1.21.1-1.1.12.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/allthewizardgear-1.21.1-1.1.12.jar"
+
+[hashes]
+sha1 = "be5da938ae2e57a4bac2b50e11737260e20b4364"
+sha512 = "79688e971861ddbe47fc7465e8909d576bec959e260713224ac0ecc9250f33a9195ef99ee5e60f8ff6417365929564bcf1c4645562ffed2d7def85cb8d6e5467"

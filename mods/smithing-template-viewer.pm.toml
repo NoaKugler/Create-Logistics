@@ -1,0 +1,16 @@
+name = "Smithing Template Viewer"
+filename = "smithingtemplateviewer-1.0.4.jar"
+side = "client"
+
+[source]
+type = "modrinth"
+project_id = "oJsYTCP3"
+version_id = "qVMQM4xq"
+
+[download]
+url = "https://cdn.modrinth.com/data/oJsYTCP3/versions/qVMQM4xq/smithingtemplateviewer-1.0.4.jar"
+size = 39702
+
+[hashes]
+sha1 = "4fea33926fafbd59f7434d1e4e64938ddee5d5db"
+sha512 = "1f84361f7bfe955e8ff47f64c785bd84510b75d549937340034945fe99e177f23e074f9f20604e863dc4ff2c596392b0b6289b57636f02507da563bb6e6e5666"

@@ -1,0 +1,11 @@
+name = "photon_v1.2a + Clrwl_1.0.4"
+filename = "photon_v1.2a + Clrwl_1.0.4.zip"
+side = "client"
+
+[source]
+type = "local"
+path = "files/photon_v1.2a + Clrwl_1.0.4.zip"
+
+[hashes]
+sha1 = "0a8dc14944249679104a554f87bb0949bd9ae6a3"
+sha512 = "60ec444361b74cab6d9a06f1fce4811d4ea92dc03e9dde25ff291fcf68343bd1c45082dd942205c4358f10e6c2f8f973d2cfb7f1f7e05b104966d85b30e8e6ae"

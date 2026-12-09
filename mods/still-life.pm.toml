@@ -1,0 +1,16 @@
+name = "Still Life"
+filename = "still-life-0.1.1.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "fK6aflho"
+version_id = "Jerfht2T"
+
+[download]
+url = "https://cdn.modrinth.com/data/fK6aflho/versions/Jerfht2T/still-life-0.1.1.jar"
+size = 4714182
+
+[hashes]
+sha1 = "7e066d72ebc4e78f42f49ea9bd899b89b8fc5105"
+sha512 = "eef8f96c268f697040fa92d95abe0c7860d9e594ee8fc195a1644a97c7c0248ad9ce189abc530ef63c6a31622bc2ce27c63d2b6ddd9cce29f0b2628797bc307e"

@@ -1,0 +1,16 @@
+name = "Crash Assistant"
+filename = "CrashAssistant-neoforge-1.20.6-1.21.4-1.11.3.jar"
+side = "client"
+
+[source]
+type = "modrinth"
+project_id = "ix1qq8Ux"
+version_id = "GfoNBiik"
+
+[download]
+url = "https://cdn.modrinth.com/data/ix1qq8Ux/versions/GfoNBiik/CrashAssistant-neoforge-1.20.6-1.21.4-1.11.3.jar"
+size = 3026953
+
+[hashes]
+sha1 = "066f8a15b88d37380fe76c58b57c1b041e152d10"
+sha512 = "972f7820ba983757a93a923dcf20359f4295600d2fa4ece21ad40a749d4a2e65b851da855d6d1517e423d1f5f7180d2dc4662e756e5ec1dd8a6bf57ded6b2982"

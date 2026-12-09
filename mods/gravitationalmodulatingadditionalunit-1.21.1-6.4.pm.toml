@@ -1,0 +1,11 @@
+name = "GravitationalModulatingAdditionalUnit-1.21.1-6.4"
+filename = "GravitationalModulatingAdditionalUnit-1.21.1-6.4.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/GravitationalModulatingAdditionalUnit-1.21.1-6.4.jar"
+
+[hashes]
+sha1 = "244d8b57aa7d34e247f3dd09cacf647a9ba1cfab"
+sha512 = "a0ccff0a5901dde4a62a3dcc9288206ec478b3aba1f4cf0061b596692a0c54726a477fb4b3159dcb405f79796a4d9e6117496ad44cf6528a69fde7db42254c95"

@@ -1,0 +1,11 @@
+name = "megacells-4.10.2"
+filename = "megacells-4.10.2.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/megacells-4.10.2.jar"
+
+[hashes]
+sha1 = "ae82f2784d1c620db31e651ac03259eec0a6765c"
+sha512 = "beb9bfa76d74ea8278e9642d5481cdbc848bcab17da0045f1e785c039531f24fded1e103bde5ab2bb64345694a801b3acd661cdc08ee538a4cdc1e2e2eee9ea7"

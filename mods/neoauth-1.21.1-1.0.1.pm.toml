@@ -1,0 +1,11 @@
+name = "NeoAuth-1.21.1-1.0.1"
+filename = "NeoAuth-1.21.1-1.0.1.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/NeoAuth-1.21.1-1.0.1.jar"
+
+[hashes]
+sha1 = "1eeb2aad79e2d9bac1b1d793768eb0d3483358fe"
+sha512 = "7b2bd93de09efce1ac514bf680d049efecc38b7ef3d21e6cce31f349f4d180e4c46270db748ba7a0e71c44eb6bbfea7d71912b1def65fa10b65a7afc08381d8c"

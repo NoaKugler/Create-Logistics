@@ -1,0 +1,16 @@
+name = "Create: Bells & Whistles"
+filename = "bellsandwhistles-0.4.7-1.21.1.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "gJ5afkVv"
+version_id = "w0mifib8"
+
+[download]
+url = "https://cdn.modrinth.com/data/gJ5afkVv/versions/w0mifib8/bellsandwhistles-0.4.7-1.21.1.jar"
+size = 193619
+
+[hashes]
+sha1 = "85944080f8bd47dad64a8193a70662cd9ddbb200"
+sha512 = "482ee096477b89ed8ec5ce008a4a8ac0ae853079a4f5ce16ad0e0dd9b2eb12b3326f17acaaca1eae0bc51ad238f4e51c8d5b93ded71fe7240717ac8600041c59"

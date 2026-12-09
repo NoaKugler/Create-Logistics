@@ -1,0 +1,11 @@
+name = "omegaconfig-neoforge-1.5.1"
+filename = "omegaconfig-neoforge-1.5.1.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/omegaconfig-neoforge-1.5.1.jar"
+
+[hashes]
+sha1 = "0840af96e66e88d4322ce4bb5c11c1b05a28ea56"
+sha512 = "9a08bd695e97a72c635dd2366b71f6347cf7806642c41763e1fbe73949d86e0088f11d759b2d1907926a4082a08dfe49356ff7fc3f937dce4aac922f2ca6a320"

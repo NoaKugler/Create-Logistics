@@ -1,0 +1,11 @@
+name = "keybindbundles-1.4.0"
+filename = "keybindbundles-1.4.0.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/keybindbundles-1.4.0.jar"
+
+[hashes]
+sha1 = "02a9c2a3faf06eb46a0ec56cc2df7302e568ce27"
+sha512 = "7520e5668241b1930109685daba6d563a60218909a2ab8737f6cd767118c35f37ddd60328bc7470d182aeb96a4e94124a11862cca5b4d18031c3775343c18a7c"

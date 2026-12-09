@@ -1,0 +1,16 @@
+name = "Relics"
+filename = "relics-1.21.1-0.11.9.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "OCJRPujW"
+version_id = "J10JHkhg"
+
+[download]
+url = "https://cdn.modrinth.com/data/OCJRPujW/versions/J10JHkhg/relics-1.21.1-0.11.9.jar"
+size = 4056051
+
+[hashes]
+sha1 = "ae707b431d1386cfd246fdc59607f87c8ba28385"
+sha512 = "7d752ecad1687f162530136f8ad49512c62c0a980987fdfabe3e0dd682a046aa60e344c067aabcb49e9d02a8c9fb99f919c080ee36b29c71573e0e9926535797"

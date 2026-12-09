@@ -1,0 +1,11 @@
+name = "deeperdarker-neoforge-1.21.1-1.3.5"
+filename = "deeperdarker-neoforge-1.21.1-1.3.5.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/deeperdarker-neoforge-1.21.1-1.3.5.jar"
+
+[hashes]
+sha1 = "d73626e3d6623db55f37bedb9d48216b23c4fe07"
+sha512 = "5fe15b475cdbd87df76f97d8be4708417630a4045b2e362998b15a2dc39e92ab007d7c06659394a5bc0fc00e5c5a450fed3d131af8b5b2fdd15023cae73b2715"

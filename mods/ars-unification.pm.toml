@@ -1,0 +1,16 @@
+name = "Ars Unification"
+filename = "ars_unification-1.2.18.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "fRdwEsp6"
+version_id = "kpJzIWJr"
+
+[download]
+url = "https://cdn.modrinth.com/data/fRdwEsp6/versions/kpJzIWJr/ars_unification-1.2.18.jar"
+size = 105429
+
+[hashes]
+sha1 = "7e1ed50f6f29dcbf04c08363c5b2174adcb205e4"
+sha512 = "0ceee8e0bf30c8cce99df1ae767a6696c1839500eaed70f132d62aeea1cefdbfb7e59a024bf053834f1d3eab368dfbb289093982fac1eccf2eef1211693bf4f6"

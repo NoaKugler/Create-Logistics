@@ -1,0 +1,16 @@
+name = "Leaf Me Alone"
+filename = "leafmealone-1.1.0.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "ppMUvsIg"
+version_id = "XKudEdyS"
+
+[download]
+url = "https://cdn.modrinth.com/data/ppMUvsIg/versions/XKudEdyS/leafmealone-1.1.0.jar"
+size = 25529
+
+[hashes]
+sha1 = "809bbf3a36a15916f66997ad09df6130c6f63e5a"
+sha512 = "8ce2ed05afa345ebdfe41793f6c378714dbc8545754287029ea73a78ec87a8be5d89a0c5aa726fcd30fc47ec2c3875a6cd1fb5d90c996d2ca094db201d53d4e6"

@@ -1,0 +1,11 @@
+name = "tombstone-neoforge-1.21.1-9.4.8"
+filename = "tombstone-neoforge-1.21.1-9.4.8.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/tombstone-neoforge-1.21.1-9.4.8.jar"
+
+[hashes]
+sha1 = "759633541e96254f4dd73ac1af936d9df2328b76"
+sha512 = "5e19ee167760224e1e687fa7d8e9070ef586fc142c7f4db6453e5e1c95fa7b51a437d74213dd495b3e3f00bf15007a6afa06bc02b57c31fcde5e9e97b3c173c6"

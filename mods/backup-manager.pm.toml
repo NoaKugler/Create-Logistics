@@ -1,0 +1,16 @@
+name = "Backup Manager"
+filename = "BackupManager-neoforge-1.21-1.0.0.jar"
+side = "client"
+
+[source]
+type = "modrinth"
+project_id = "GS5Qkj3H"
+version_id = "WIexdGGR"
+
+[download]
+url = "https://cdn.modrinth.com/data/GS5Qkj3H/versions/WIexdGGR/BackupManager-neoforge-1.21-1.0.0.jar"
+size = 55485
+
+[hashes]
+sha1 = "eee7a3cbeaf6b13f44187fa4ce49eef76ac6b099"
+sha512 = "a5fe8dd8e4e43749ce6262ce128ed99a65475ae953f8adfc1bcbe5524b7fc51467c8a28704f3ddc0c5f64af7a40cc17ec1d30ec078f2de040ae9184da4763c64"

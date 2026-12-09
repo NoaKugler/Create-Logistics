@@ -1,0 +1,16 @@
+name = "KeybindsPurger"
+filename = "KeybindsPurger-1.4.0-neoforge-1.21.1.jar"
+side = "client"
+
+[source]
+type = "modrinth"
+project_id = "iaH7LvLy"
+version_id = "ESbW1CqD"
+
+[download]
+url = "https://cdn.modrinth.com/data/iaH7LvLy/versions/ESbW1CqD/KeybindsPurger-1.4.0-neoforge-1.21.1.jar"
+size = 39710
+
+[hashes]
+sha1 = "8e1baa9ab8aa4b2efaefd39df54b241bd64533df"
+sha512 = "6620077c2131e60984f31c3636c7b6887284d4f89582b92a55a6e165ac72e18c6235f032fc208d433dad140fd664f67410e95179e6e8e5a24f3d5bfa1ffe3a95"

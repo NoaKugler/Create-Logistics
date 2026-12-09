@@ -1,0 +1,16 @@
+name = "Forgematica"
+filename = "forgematica-0.4.1+mc1.21.1.jar"
+side = "client"
+
+[source]
+type = "modrinth"
+project_id = "dCKRaeBC"
+version_id = "bNQ9lJbg"
+
+[download]
+url = "https://cdn.modrinth.com/data/dCKRaeBC/versions/bNQ9lJbg/forgematica-0.4.1%2Bmc1.21.1.jar"
+size = 1383228
+
+[hashes]
+sha1 = "5ef9d8fd67791217a10f3243ed66764e254cd470"
+sha512 = "3a69b9664541c2ac34f7940a031271a4d8e713288060594a5563ac079f07eba8d2d3868f0243c0a5d44f0bde50d787b32efb97a7ae7ea16075bfc6bb7f577a5d"

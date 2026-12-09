@@ -1,0 +1,11 @@
+name = "trashslot-neoforge-1.21.1-21.1.6"
+filename = "trashslot-neoforge-1.21.1-21.1.6.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/trashslot-neoforge-1.21.1-21.1.6.jar"
+
+[hashes]
+sha1 = "b977a4df7de826ac7a56aeb10fbd4185394e6ae7"
+sha512 = "b8b258c7928f5c0fb83f2d6e8993968f40289827a96199084945d2d9f6e73f34a0f53ee0c231def26bb2908efe30daa415a7f5a466d97dbb367a73c8363af5d8"

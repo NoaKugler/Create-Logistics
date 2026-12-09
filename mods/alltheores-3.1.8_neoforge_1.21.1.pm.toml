@@ -1,0 +1,11 @@
+name = "alltheores-3.1.8_neoforge_1.21.1"
+filename = "alltheores-3.1.8_neoforge_1.21.1.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/alltheores-3.1.8_neoforge_1.21.1.jar"
+
+[hashes]
+sha1 = "3185b3c8c5853797ca0e33d8b0837d67122d1f8a"
+sha512 = "0842012b297c5ae9f0ed8ebfe208713556303fe2c2d734043a36bd7dd89e5d7f09b4e79ec851e883d6c4608f9ebb732ba40a2a72c37fe021d6a8239e9c24eee5"

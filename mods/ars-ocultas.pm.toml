@@ -1,0 +1,16 @@
+name = "Ars Ocultas"
+filename = "ars_ocultas-1.21.1-2.4.0.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "Tsw8vbks"
+version_id = "InCVH6Q9"
+
+[download]
+url = "https://cdn.modrinth.com/data/Tsw8vbks/versions/InCVH6Q9/ars_ocultas-1.21.1-2.4.0.jar"
+size = 78505
+
+[hashes]
+sha1 = "c9eacfed1170c07bd1bd239548a034a7a4256011"
+sha512 = "438473a0d638d479de9e8a434de092ccff73328d78d258aa72c39bf3f5bdb8081d5e9c23d406eef06466d761d2dca47960430c7992babb06b051011319819bb8"

@@ -1,0 +1,16 @@
+name = "Lithostitched"
+filename = "lithostitched-1.6.1-neoforge-1.21.1.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "XaDC71GB"
+version_id = "bVdEj2PN"
+
+[download]
+url = "https://cdn.modrinth.com/data/XaDC71GB/versions/bVdEj2PN/lithostitched-1.6.1-neoforge-1.21.1.jar"
+size = 791070
+
+[hashes]
+sha1 = "dfb387c23106f07ed58d2d3f7682663aa7aac53a"
+sha512 = "0ac4dbd5d2fbe5fbc2413b101ca4353363923ac14de74743a32509874f08eeb42a839bbd0c57da85a4143e0c35ebe87acec027620b6e040dddaff9a770bae0cd"

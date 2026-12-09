@@ -1,0 +1,16 @@
+name = "AmbientSounds"
+filename = "AmbientSounds_NEOFORGE_v6.3.8_mc1.21.1.jar"
+side = "client"
+
+[source]
+type = "modrinth"
+project_id = "fM515JnW"
+version_id = "RZyxhsqY"
+
+[download]
+url = "https://cdn.modrinth.com/data/fM515JnW/versions/RZyxhsqY/AmbientSounds_NEOFORGE_v6.3.8_mc1.21.1.jar"
+size = 84811632
+
+[hashes]
+sha1 = "c79ab328b2c46068effebdcb3f26e98dc4404cb0"
+sha512 = "292a7a61836eb6db31ec225ae4a0dc838416638618635ff60c07740bdc327df44ac0be7788c0ed44912935eb4d85b987fb6c594d11e4604f2d24fa21eabc672a"

@@ -1,0 +1,11 @@
+name = "industrialization_overdrive-1.11.1+1.21.1"
+filename = "industrialization_overdrive-1.11.1+1.21.1.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/industrialization_overdrive-1.11.1+1.21.1.jar"
+
+[hashes]
+sha1 = "c8cceb3aff9c39375b11baf7a1628501384cfafc"
+sha512 = "677015bc946847ffadbc91be0a98df809af42100d33fa2eab5d0c2db160c78fb8f1337cb794fe93b038170ecdb393d9decdea8ad34a5ecc52234dba396a3f37e"

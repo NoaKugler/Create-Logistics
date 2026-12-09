@@ -1,0 +1,11 @@
+name = "allthearcanistgear-1.21.1-21.3.2"
+filename = "allthearcanistgear-1.21.1-21.3.2.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/allthearcanistgear-1.21.1-21.3.2.jar"
+
+[hashes]
+sha1 = "00298152fb92d382e1659e9c21235ecc44a03433"
+sha512 = "69060be66c93211afa747c16ddbd66ffe9b3e02b84dcdf6b1f3c87218b5715bad2302645e416014dff546f24c45c0d617268d10c071257337a7ef5323c3f540c"

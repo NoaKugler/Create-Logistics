@@ -1,0 +1,16 @@
+name = "Euphoria Patches"
+filename = "EuphoriaPatcher-1.8.6-r5.7.1-neoforge.jar"
+side = "client"
+
+[source]
+type = "modrinth"
+project_id = "4H6sumDB"
+version_id = "m7RqzZJP"
+
+[download]
+url = "https://cdn.modrinth.com/data/4H6sumDB/versions/m7RqzZJP/EuphoriaPatcher-1.8.6-r5.7.1-neoforge.jar"
+size = 2773488
+
+[hashes]
+sha1 = "48e7c3aa59315069b79025f09bc2f291569c8a2a"
+sha512 = "da27371209629901a2e01d3413f08677119a5a9aa8deda8dc787b6124d2240e2ea748865a6b3a3065cca81428d57ffe4a8db855d19517aa6c3ec41c14535fd7e"

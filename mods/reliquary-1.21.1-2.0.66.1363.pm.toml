@@ -1,0 +1,11 @@
+name = "reliquary-1.21.1-2.0.66.1363"
+filename = "reliquary-1.21.1-2.0.66.1363.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/reliquary-1.21.1-2.0.66.1363.jar"
+
+[hashes]
+sha1 = "7ed5611cd15685d30bc9c54a56636cda24998736"
+sha512 = "c2cf04fd8cc1057f11f92bf33bdad209eaca4298a027854437332ab98af86dba83d03312bdbb92e147f98d6e6643f0babef77a7d3bce74963312cb9984f743d7"

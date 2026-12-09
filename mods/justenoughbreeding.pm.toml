@@ -1,0 +1,16 @@
+name = "Just Enough Breeding (JEBr)"
+filename = "justenoughbreeding-neoforge-1.21-1.21.1-1.6.2.jar"
+side = "client"
+
+[source]
+type = "modrinth"
+project_id = "9Pk89J3g"
+version_id = "t8zTu5aD"
+
+[download]
+url = "https://cdn.modrinth.com/data/9Pk89J3g/versions/t8zTu5aD/justenoughbreeding-neoforge-1.21-1.21.1-1.6.2.jar"
+size = 134388
+
+[hashes]
+sha1 = "4f47678f57e2cadebd42484897bf5417d7fa344a"
+sha512 = "6fcd93644ac9ed4cde25752bfc74839bf0055f3bc6661e9af4101b7b634ff666bec784fe263cb89a7f7ff6ac74b2f487957134520c3f23987aa6d2b06a6d77f4"

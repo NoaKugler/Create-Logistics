@@ -1,0 +1,11 @@
+name = "connectivity-1.21.1-7.6"
+filename = "connectivity-1.21.1-7.6.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/connectivity-1.21.1-7.6.jar"
+
+[hashes]
+sha1 = "6adebe84f745dec8fa33bc3982383bc1cc24d49e"
+sha512 = "a2210b4dadf3ccdbfd835fe6ce504a211c8c27ce68ee34610bb3acf60cfc7ed9ab57ac0465db10bc5ad937aab08beb79afd25dc163af0c153830e93a28d62b0d"

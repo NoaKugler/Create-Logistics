@@ -1,0 +1,16 @@
+name = "Packed Packs"
+filename = "packed_packs-neoforge-2.1.2+1.21.1.jar"
+side = "client"
+
+[source]
+type = "modrinth"
+project_id = "8Pq6Exn2"
+version_id = "KpfaUKex"
+
+[download]
+url = "https://cdn.modrinth.com/data/8Pq6Exn2/versions/KpfaUKex/packed_packs-neoforge-2.1.2%2B1.21.1.jar"
+size = 662663
+
+[hashes]
+sha1 = "1c43e0cdfcd127391ef365b6123b6cc1d43dbf15"
+sha512 = "bb52b047b0c178b1d5c605b4abccb9b43002e1c80038c38ccc9fe4a8acbb3b079be152b9f494e85e4ee67556b1977e4a2e17992943ff38707c96d2ef9db167c8"

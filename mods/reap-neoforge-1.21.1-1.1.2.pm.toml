@@ -1,0 +1,11 @@
+name = "reap-neoforge-1.21.1-1.1.2"
+filename = "reap-neoforge-1.21.1-1.1.2.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/reap-neoforge-1.21.1-1.1.2.jar"
+
+[hashes]
+sha1 = "c57c3bcfdaf55e4719cc785b72631a794e5381fc"
+sha512 = "24f1daccc7fd8730048c6694032456c5582a6d790cf696cc48ea0160a54a1726d9433ab2a23eba740fd01408cdc4ce4fece69bbfc30c04c7b2591c9cda37e280"

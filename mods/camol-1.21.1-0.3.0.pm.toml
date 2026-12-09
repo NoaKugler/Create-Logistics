@@ -1,0 +1,11 @@
+name = "camol-1.21.1-0.3.0"
+filename = "camol-1.21.1-0.3.0.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/camol-1.21.1-0.3.0.jar"
+
+[hashes]
+sha1 = "d87f56e5722b39ba1a20b968e5104feaaec9690f"
+sha512 = "a014779691d362f64dd1c6d03cbbb10310be71c23a79beb073d70163b6fe51ff1cad9e48a6915aa6d6bea3a0ea04c2989b728b590b137e9b0f8f0a786759bc44"

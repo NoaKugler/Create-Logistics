@@ -1,0 +1,11 @@
+name = "evilcraft-1.21.1-neoforge-1.2.83-824"
+filename = "evilcraft-1.21.1-neoforge-1.2.83-824.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/evilcraft-1.21.1-neoforge-1.2.83-824.jar"
+
+[hashes]
+sha1 = "e7d94c0c735c070f47f04b7aadcafdedb074977b"
+sha512 = "813c9396ecf3a4d3e826a171d555c63f0c84b51e713b1cab009b9b97d4414ce82ff87f91dc651eee5843f668ec91c733f9ff462712766eab4ec9207616123583"

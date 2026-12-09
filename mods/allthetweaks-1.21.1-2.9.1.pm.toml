@@ -1,0 +1,11 @@
+name = "allthetweaks-1.21.1-2.9.1"
+filename = "allthetweaks-1.21.1-2.9.1.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/allthetweaks-1.21.1-2.9.1.jar"
+
+[hashes]
+sha1 = "d0fcebdb449840c020671a10eb4e51fd7346c28b"
+sha512 = "57cbf4cceff5c5867b5407abca22960d5e9e614d3fbef7295a2c16d7c8cc9e7f19e89fa8c3011a9d031bece2fc98db46a2d781114440c024dfe70ad4f7a131c7"

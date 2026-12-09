@@ -1,0 +1,11 @@
+name = "§eTorches§8-§eReimagined§0_§8[v1.7.2]§0"
+filename = "§eTorches§8-§eReimagined§0_§8[v1.7.2]§0.zip"
+side = "client"
+
+[source]
+type = "local"
+path = "files/§eTorches§8-§eReimagined§0_§8[v1.7.2]§0.zip"
+
+[hashes]
+sha1 = "6ee5b7b3cff0ade20b340ef55f6261e1f82c4b34"
+sha512 = "185162550a21d221445fe427fecfc19abba5671e1f06f52ffb545b28319e30a666d24c54a3dd9ef98a90b6235355f18771d723f9cf5fc553991503ca791f87cb"

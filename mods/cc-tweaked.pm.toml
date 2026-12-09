@@ -1,0 +1,16 @@
+name = "CC: Tweaked"
+filename = "cc-tweaked-1.21.1-forge-1.117.1.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "gu7yAYhd"
+version_id = "ZlZHN512"
+
+[download]
+url = "https://cdn.modrinth.com/data/gu7yAYhd/versions/ZlZHN512/cc-tweaked-1.21.1-forge-1.117.1.jar"
+size = 3120277
+
+[hashes]
+sha1 = "aaf6233b23e1ff01ed286824ba359aaa5eed0918"
+sha512 = "b258aa6aeeaabd93d999a2ab039c4c216cae88b50ab08aab4dae94e5380275da9f6722e70b635951be71cf90b48e14ea4b53756fc670731e8817caca819d8f1d"

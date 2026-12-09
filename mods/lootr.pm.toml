@@ -1,0 +1,16 @@
+name = "Lootr"
+filename = "lootr-neoforge-1.21.1-1.11.37.118.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "EltpO5cN"
+version_id = "EB2B27qh"
+
+[download]
+url = "https://cdn.modrinth.com/data/EltpO5cN/versions/EB2B27qh/lootr-neoforge-1.21.1-1.11.37.118.jar"
+size = 970642
+
+[hashes]
+sha1 = "95058da06c16441211619ce46950502fd5ac1f64"
+sha512 = "c813ee83be96ab72674e75ac080b2a412bd523540cff6d6d71f40ed4a906b9631f77cdfadef89e3161f408dfc2450a10fe9654ef421a87366fe2b739e0174d81"

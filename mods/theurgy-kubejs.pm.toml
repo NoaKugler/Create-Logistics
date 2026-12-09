@@ -1,0 +1,16 @@
+name = "Theurgy KubeJS"
+filename = "theurgy_kubejs-1.21.1-neoforge-1.5.1.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "oXj2r26F"
+version_id = "th8ZgKbB"
+
+[download]
+url = "https://cdn.modrinth.com/data/oXj2r26F/versions/th8ZgKbB/theurgy_kubejs-1.21.1-neoforge-1.5.1.jar"
+size = 25203
+
+[hashes]
+sha1 = "f65ff740fd866275c1e9b3e10c7bee895025bd5e"
+sha512 = "fda165ffc5699898e22762a90e8ce0bddfbc9b1a6f51d25aad5c8f2d22702f3aa60eafdfe8e9d4493e5a98a802201300589cae6eee21e53579dbe2a4c64813f9"

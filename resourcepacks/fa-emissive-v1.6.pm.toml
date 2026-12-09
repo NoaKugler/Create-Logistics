@@ -1,0 +1,11 @@
+name = "FA+Emissive-v1.6"
+filename = "FA+Emissive-v1.6.zip"
+side = "client"
+
+[source]
+type = "local"
+path = "files/FA+Emissive-v1.6.zip"
+
+[hashes]
+sha1 = "9ded93d65124d02bdccd0c5700271da69e283c7f"
+sha512 = "e3909b72828c27838ba262e91e5fc035bd5553d0053f82f322d4af5f956d024b38d24706e866f8ad62d08a423f899339abefc0584c2e2a11b1f2f9c703032c2d"

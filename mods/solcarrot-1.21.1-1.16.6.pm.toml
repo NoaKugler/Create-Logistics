@@ -1,0 +1,11 @@
+name = "solcarrot-1.21.1-1.16.6"
+filename = "solcarrot-1.21.1-1.16.6.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/solcarrot-1.21.1-1.16.6.jar"
+
+[hashes]
+sha1 = "32e9bbe18ae1f2f7f672ce08af51ec1928599182"
+sha512 = "41a98cbc3bce02d66c448496af853c351cb669e97ffb31b12d52c7ef84cbf8aa5a85d59e100b49d4c939d2ca093d96f413d8a6a155db43ab1d6f62f41f7289b3"

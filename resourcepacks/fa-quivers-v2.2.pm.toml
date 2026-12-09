@@ -1,0 +1,11 @@
+name = "FA+Quivers-v2.2"
+filename = "FA+Quivers-v2.2.zip"
+side = "client"
+
+[source]
+type = "local"
+path = "files/FA+Quivers-v2.2.zip"
+
+[hashes]
+sha1 = "b6307c2c7c0196298ccf53afff844d068e9805ac"
+sha512 = "7414d6207279ee34cabc30d847e550c158d361131e401bc7b4d70fe4aceec226aeff07bc9f2e27afc9daa9945d651e9dacdb0d84df1d4b4d94964b10c62dccd5"

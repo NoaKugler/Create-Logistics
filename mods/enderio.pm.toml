@@ -1,0 +1,16 @@
+name = "Ender IO"
+filename = "enderio-8.2.3-beta.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "49ZofO4f"
+version_id = "j7hVMHNk"
+
+[download]
+url = "https://cdn.modrinth.com/data/49ZofO4f/versions/j7hVMHNk/enderio-8.2.3-beta.jar"
+size = 5705448
+
+[hashes]
+sha1 = "1bbca21faa06f921309dbc57ee5dc5cc23369773"
+sha512 = "9057d8312ec226d4d8c240dc047f8277fb8322049cbaa3a1c5abc73bae6b1deea9f6de4cc2fa0e649a13a2103055be24d1e31866b0f410892e5b93a84d10ab20"

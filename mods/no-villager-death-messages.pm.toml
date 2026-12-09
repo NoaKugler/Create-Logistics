@@ -1,0 +1,16 @@
+name = "No Villager Death Messages"
+filename = "novillagerdm-1.21.1-6.0.0.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "NEipHNYm"
+version_id = "aL4vZ1jM"
+
+[download]
+url = "https://cdn.modrinth.com/data/NEipHNYm/versions/aL4vZ1jM/novillagerdm-1.21.1-6.0.0.jar"
+size = 4884
+
+[hashes]
+sha1 = "284694712ae9c5a17dfff4c0830048574996a229"
+sha512 = "9f1ef027cbc6d7f173c1209dc0efdf664e405b112e73558fe16db97e14a1470b0815288651bed881ba4b8bc54cff07d9d0456f096d5725cf5113b0ee4039c6f8"

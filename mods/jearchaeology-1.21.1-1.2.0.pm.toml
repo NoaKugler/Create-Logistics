@@ -1,0 +1,11 @@
+name = "jearchaeology-1.21.1-1.2.0"
+filename = "jearchaeology-1.21.1-1.2.0.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/jearchaeology-1.21.1-1.2.0.jar"
+
+[hashes]
+sha1 = "385e4937144b20c6cbf103945a73066f8dc1bc74"
+sha512 = "c4218c790abf2125eb3c96606096795bab66814b7f9e4aa44f0b7dc15580faf5ddbf5497af05043ab02b7c4674f47185c7e63c403d08de862471dbb4fb49b782"

@@ -1,0 +1,11 @@
+name = "compactmachines-neoforge-7.0.81"
+filename = "compactmachines-neoforge-7.0.81.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/compactmachines-neoforge-7.0.81.jar"
+
+[hashes]
+sha1 = "dcffc21e62a82c5d870ab13dc5c92687430d65b5"
+sha512 = "871851d65e45ed4772485a496e6cf6eeb47e42dcf98297b6bb85622c541ccd36879730da6020803337478337a8f70f8175e8653be187e8ab6ef8c2684dce0b50"

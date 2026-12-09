@@ -1,0 +1,16 @@
+name = "Artifacts"
+filename = "artifacts-neoforge-13.2.0.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "P0Mu4wcQ"
+version_id = "bYbUZqGA"
+
+[download]
+url = "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/bYbUZqGA/artifacts-neoforge-13.2.0.jar"
+size = 1022570
+
+[hashes]
+sha1 = "01e4df6f6a0d8d73190c0fc4a5493db79fa5386c"
+sha512 = "cd7132ed680ee73cc08b4058e3e1cb658eec8df9236780bf8315f2400ec3e5c8c734e0b7ae20cf08385f074599ffc93283152926aad5231220805144526f3801"

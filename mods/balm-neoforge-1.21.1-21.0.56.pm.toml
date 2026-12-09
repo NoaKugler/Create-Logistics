@@ -1,0 +1,11 @@
+name = "balm-neoforge-1.21.1-21.0.56"
+filename = "balm-neoforge-1.21.1-21.0.56.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/balm-neoforge-1.21.1-21.0.56.jar"
+
+[hashes]
+sha1 = "c1c1d4859c7943c7d1c181c07fa7273a1d56df15"
+sha512 = "2f4dd5668a2963d41f72dd176ebd59faf5baa754b544de9742e897f464fe508aeaedf9bb66bd0d8e5ec3ce94509bc126fe4e2b2799895da3c7577ddbb7fcee60"

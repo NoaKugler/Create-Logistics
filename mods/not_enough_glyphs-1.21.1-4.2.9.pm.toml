@@ -1,0 +1,11 @@
+name = "not_enough_glyphs-1.21.1-4.2.9"
+filename = "not_enough_glyphs-1.21.1-4.2.9.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/not_enough_glyphs-1.21.1-4.2.9.jar"
+
+[hashes]
+sha1 = "0dd4622a559ec362eb7139b30258a6d8a2c6bdf2"
+sha512 = "dc3cac7c0b68ce0e54b37b54ee2d35c5abc8e57e0be283b840f2741e6183bcd62c69fb1ca1084ab7565ec37fd5a74b7cff453f6e9e0aab0d5018b17732adbd2f"

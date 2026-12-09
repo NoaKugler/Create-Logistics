@@ -1,0 +1,11 @@
+name = "productivebees-1.21.1-13.13.1"
+filename = "productivebees-1.21.1-13.13.1.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/productivebees-1.21.1-13.13.1.jar"
+
+[hashes]
+sha1 = "d63d63bc0709b8187df2a69a669462f01f813a93"
+sha512 = "bf68cf99033a6f83744ef5f9bcc8a4adf6ce0201065e4036f391c8b50df44c7e4a2064a44a4641199b74991316b1b6616dabf5a4c0f39c03ba925e6911f7ec6a"

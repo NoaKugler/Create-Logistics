@@ -1,0 +1,11 @@
+name = "VanillaTweaks_r242238_MC1.21.x"
+filename = "VanillaTweaks_r242238_MC1.21.x.zip"
+side = "client"
+
+[source]
+type = "local"
+path = "files/VanillaTweaks_r242238_MC1.21.x.zip"
+
+[hashes]
+sha1 = "e9d4107bff35390cb342b270ec12c2e29b5c2e03"
+sha512 = "d1f1e32a9db496b56b3bf41dc6cc01a79886b9278e97298d07b1ed877102dc3062fcf8e21a13c2d4bb527b7988fc33c3391353b15195f7791f3bf166038d1d2e"

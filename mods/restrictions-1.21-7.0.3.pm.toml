@@ -1,0 +1,11 @@
+name = "restrictions-1.21-7.0.3"
+filename = "restrictions-1.21-7.0.3.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/restrictions-1.21-7.0.3.jar"
+
+[hashes]
+sha1 = "168de074e62aee003f2eac2c15c42b896e1f589d"
+sha512 = "3b13be414a6f55b82ab5d657172dce21023d82467e6ca8c3ea5e6f5a18b7cd840d710b65d1f86c2692a131fbccb713161083ae7d4366ba5e4c1e7cf645767fa2"

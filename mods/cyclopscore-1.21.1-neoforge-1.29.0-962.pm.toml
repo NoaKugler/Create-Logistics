@@ -1,0 +1,11 @@
+name = "cyclopscore-1.21.1-neoforge-1.29.0-962"
+filename = "cyclopscore-1.21.1-neoforge-1.29.0-962.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/cyclopscore-1.21.1-neoforge-1.29.0-962.jar"
+
+[hashes]
+sha1 = "88c8d319a362337c98a5fc810826aaa179c20463"
+sha512 = "ab6006aa7093704a659caae3c19b44e546ccb20a0bd4ca99e16270ab31578d87102ac430364a8734af799637190b983a40ba450f9c740c0e87659e443c4cc0da"

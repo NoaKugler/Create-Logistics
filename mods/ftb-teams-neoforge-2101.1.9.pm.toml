@@ -1,0 +1,11 @@
+name = "ftb-teams-neoforge-2101.1.9"
+filename = "ftb-teams-neoforge-2101.1.9.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/ftb-teams-neoforge-2101.1.9.jar"
+
+[hashes]
+sha1 = "328e04bf1a445870aacea8fe7637670f84272a8f"
+sha512 = "f1542136eb2c857c9f278a2fe5b605186f2e1307c1b217812ed3f677b9ef5af01d86cb8269a5ce039325312f7d3f5d2ccb94c364a5aea52c28455de86e1cff9d"

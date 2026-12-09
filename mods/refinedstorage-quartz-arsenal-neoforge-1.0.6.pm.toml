@@ -1,0 +1,11 @@
+name = "refinedstorage-quartz-arsenal-neoforge-1.0.6"
+filename = "refinedstorage-quartz-arsenal-neoforge-1.0.6.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/refinedstorage-quartz-arsenal-neoforge-1.0.6.jar"
+
+[hashes]
+sha1 = "c57ad724432171156c38682c4ba0882f1a7e63df"
+sha512 = "b03b2df6f89ea19e4f62eae45adc822e48f828a7bc217baf1248c4ffb23deeffcfff9f79cd22d4ac4c81e019cdb4ad6820f99bcf7957ff484c09c796fb4fc0da"

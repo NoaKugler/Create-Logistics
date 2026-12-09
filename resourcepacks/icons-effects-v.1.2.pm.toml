@@ -1,0 +1,11 @@
+name = "Icons - Effects v.1.2"
+filename = "Icons - Effects v.1.2.zip"
+side = "client"
+
+[source]
+type = "local"
+path = "files/Icons - Effects v.1.2.zip"
+
+[hashes]
+sha1 = "44fc434eb03b9d7a77c62e34861cdb0ab12be61e"
+sha512 = "188df95624004039177a8855920d5a3a85e112a6c916d80f985e371613f55eb7f8316bcd4d4e5ff7a410864ae7475706882c37cf6195711920ad95f517225342"

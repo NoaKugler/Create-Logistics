@@ -1,0 +1,11 @@
+name = "allthecompressed-1.21.1-4.4.0"
+filename = "allthecompressed-1.21.1-4.4.0.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/allthecompressed-1.21.1-4.4.0.jar"
+
+[hashes]
+sha1 = "265ef9d825d217e4dd6bf9b0c0824da982cc5c22"
+sha512 = "13f826303ec194850d9af2648c2509077177b7700a5755b8c215e66bfed136d0ad873c2435b52ac36ecfd65166b21fa85361b682a1f277a6c5fc7fefdf8191a8"

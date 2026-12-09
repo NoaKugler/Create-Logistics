@@ -1,0 +1,11 @@
+name = "WitherSkeletonTweaks-1.21.1-10.1.1"
+filename = "WitherSkeletonTweaks-1.21.1-10.1.1.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/WitherSkeletonTweaks-1.21.1-10.1.1.jar"
+
+[hashes]
+sha1 = "eda07efc2f5e47492abe205295b182c219c6199f"
+sha512 = "9cb659da72576e02529e198d659680836cd4119613e936553bec818d07cfabca0a4bee98678ac72a0026b59efeaeb5cdcb1541f70d05ce776a06875f2086e8c8"

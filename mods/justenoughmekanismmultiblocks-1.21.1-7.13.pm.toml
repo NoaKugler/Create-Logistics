@@ -1,0 +1,11 @@
+name = "JustEnoughMekanismMultiblocks-1.21.1-7.13"
+filename = "JustEnoughMekanismMultiblocks-1.21.1-7.13.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/JustEnoughMekanismMultiblocks-1.21.1-7.13.jar"
+
+[hashes]
+sha1 = "a46cd77ef3e2c8137c1f0bbd4824a3c75787bf9d"
+sha512 = "83056d64d5b0c612f575aa85339ecce858f9cd70a0575b3725dc8d5cadec34716c34d56af0614f685676f276dcaf1420595cfef9dcb6fd4170a0c08095cacb51"

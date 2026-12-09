@@ -1,0 +1,16 @@
+name = "Observable"
+filename = "observable-5.4.4.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "VYRu7qmG"
+version_id = "f8lSH3bs"
+
+[download]
+url = "https://cdn.modrinth.com/data/VYRu7qmG/versions/f8lSH3bs/observable-5.4.4.jar"
+size = 388133
+
+[hashes]
+sha1 = "e17417eee213aac8291ff8bad1c6a5f710636b72"
+sha512 = "e594ed3a4a211158db1282202a48ded9b824d2f326e985d86116ad1709b6111cf41eba3f6ad9a4a84a8053bc8a641f955c1d4090b5776bfb9448580c26816185"

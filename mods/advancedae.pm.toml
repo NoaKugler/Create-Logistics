@@ -1,0 +1,16 @@
+name = "AdvancedAE"
+filename = "AdvancedAE-1.6.10-1.21.1.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "rxYaglEe"
+version_id = "hsQjcNSg"
+
+[download]
+url = "https://cdn.modrinth.com/data/rxYaglEe/versions/hsQjcNSg/AdvancedAE-1.6.10-1.21.1.jar"
+size = 4796780
+
+[hashes]
+sha1 = "1b2269a2e2c9fbe465295f9cc50d1cefbd7b1414"
+sha512 = "e1455c5a2ce80e0f9526e4a454a652ad7956dc949f5c8427996308f5bd988e69e4d6de24724689c355afd0bcd4f81d6c7fda9d4ea76f17b74d1d69fc36672371"

@@ -1,0 +1,11 @@
+name = "Rad's Lush Foliage"
+filename = "Rad's Lush Foliage.zip"
+side = "client"
+
+[source]
+type = "local"
+path = "files/Rad's Lush Foliage.zip"
+
+[hashes]
+sha1 = "9a9aef6c055d3303bf95c4e808efb745167a1563"
+sha512 = "842e6bd781d2d88ffd9e0398cda6ecf4e4010787d912f400a1f25429699f1e540f2df7cbd658c10b7407950eacc7c67b5278de154b86be84d78404f3a4cb70b1"

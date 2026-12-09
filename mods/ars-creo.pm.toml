@@ -1,0 +1,16 @@
+name = "Ars Creo"
+filename = "ars_creo-1.21.1-5.2.0.jar"
+side = "both"
+
+[source]
+type = "modrinth"
+project_id = "fZ324GMc"
+version_id = "97dAXuzS"
+
+[download]
+url = "https://cdn.modrinth.com/data/fZ324GMc/versions/97dAXuzS/ars_creo-1.21.1-5.2.0.jar"
+size = 74550
+
+[hashes]
+sha1 = "87e08998db6d6dc269db890416c9a05c3bfe941f"
+sha512 = "d053d9a341d58b0bed5b18e90186e3a54d7c11ca2d05e3b67b32f6c25f6373076782b12932454c5a76f37b736162005976e32e2317ad034622e9516e638fde78"

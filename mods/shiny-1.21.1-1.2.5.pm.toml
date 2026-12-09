@@ -1,0 +1,11 @@
+name = "shiny-1.21.1-1.2.5"
+filename = "shiny-1.21.1-1.2.5.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/shiny-1.21.1-1.2.5.jar"
+
+[hashes]
+sha1 = "cb5572e9f23795065e45883accf10c82b42d70b8"
+sha512 = "4364fce28712ad5e432bb8016852b872554f88a2ff63f2876dad808c1add3064a6f1d8adc9ac410b6ccf57ad1401388668d61fd2f155edbbdc6dc36cd405fd5c"

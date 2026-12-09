@@ -1,0 +1,11 @@
+name = "sophisticatedbackpackscreateintegration-1.21.1-0.1.5.29"
+filename = "sophisticatedbackpackscreateintegration-1.21.1-0.1.5.29.jar"
+side = "both"
+
+[source]
+type = "local"
+path = "files/sophisticatedbackpackscreateintegration-1.21.1-0.1.5.29.jar"
+
+[hashes]
+sha1 = "51851c61e8be5b799b5ad8aa109b3416509605b7"
+sha512 = "a4beca70049a6615f70363b1fb60d01f0a8ec5784fe00adfbfe1c72a5cf7a671471e6f4da0c2c063d3d83279346e5cfddae1ebe49153b528837c0dfbc27db103"

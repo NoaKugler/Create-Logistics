@@ -1,0 +1,16 @@
+name = "Nolijium"
+filename = "nolijium-0.5.6.jar"
+side = "client"
+
+[source]
+type = "modrinth"
+project_id = "KstN3eSL"
+version_id = "zbYZJRDt"
+
+[download]
+url = "https://cdn.modrinth.com/data/KstN3eSL/versions/zbYZJRDt/nolijium-0.5.6.jar"
+size = 362983
+
+[hashes]
+sha1 = "7074fda15f70440eb1e30f74a7dc70feadd49592"
+sha512 = "180434401b01bedb219a9e2f350a6b7b6f9ae9749ef2e72961516f0519de249bf6d3caf48f4bb4536706a48e99162f4bcfea18b76cecdba64e791b440ba52ea1"

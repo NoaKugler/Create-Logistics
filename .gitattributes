@@ -1,3 +1,4 @@
 # Store every file exactly as-is. Mods read their configs byte-for-byte;
 # git must never convert line endings.
 * -text
+files/** binary
