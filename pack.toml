@@ -1,6 +1,6 @@
 format = 1
 name = "Create Logistics"
-version = "v0.2.66"
+version = "v0.2.7"
 minecraft = "1.21.1"
 loader = "neoforge"
 loader_version = "21.1.259"
