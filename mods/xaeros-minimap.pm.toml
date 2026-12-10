@@ -1,6 +1,7 @@
 name = "Xaero's Minimap"
 filename = "xaerominimap-neoforge-1.21.1-26.6.0.jar"
 side = "both"
+disabled = true
 
 [source]
 type = "modrinth"

@@ -1,6 +1,7 @@
 name = "Xaero's World Map"
 filename = "xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
 side = "both"
+disabled = true
 
 [source]
 type = "modrinth"

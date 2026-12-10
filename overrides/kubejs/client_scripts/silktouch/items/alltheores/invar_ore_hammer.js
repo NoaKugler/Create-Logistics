@@ -1,5 +1,5 @@
 // Silktouch item removal: hide alltheores:invar_ore_hammer from recipe viewers (EMI, JEI, REI).
-// Generated from tweaks/items/alltheores/invar_ore_hammer.json. Do not edit: Silktouch rewrites this file. Change it in Silktouch's Recipes tab.
+// Generated from tweaks/items/alltheores/invar_ore_hammer.json. Do not edit: Silktouch rewrites this file. Change it in Silktouch's Items tab.
 RecipeViewerEvents.removeEntriesCompletely('item', event => {
   event.remove("alltheores:invar_ore_hammer")
 })

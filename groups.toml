@@ -342,6 +342,7 @@ items = [
     "mods/cosmeticarmorreworked-1.21.1-v1-neoforge.pm.toml",
     "mods/craftingtweaks-neoforge-1.21.1-21.1.7.pm.toml",
     "mods/cubes-without-borders.pm.toml",
+    "mods/diorama-map.pm.toml",
     "mods/enchantment-descriptions.pm.toml",
     "mods/essential.pm.toml",
     "mods/freecam.pm.toml",
