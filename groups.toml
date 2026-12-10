@@ -422,6 +422,7 @@ items = [
     "mods/particle-rain.pm.toml",
     "mods/respackopts.pm.toml",
     "mods/wakes-reforged.pm.toml",
+    "mods/weatherglass-0.6.2-1.21.1-neoforge.pm.toml",
 ]
 
 [[group.group.group]]
