@@ -776,8 +776,8 @@
 				item: { count: 1, id: "allthetweaks:withers_compass" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -2.0d
+			x: 3.75d
+			y: -2.5d
 		}
 		{
 			dependencies: [

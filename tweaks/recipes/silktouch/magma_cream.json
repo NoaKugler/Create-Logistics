@@ -1,0 +1,23 @@
+{
+  "action": "add",
+  "format": 1,
+  "json": {
+    "ingredients": [
+      {
+        "amount": 250,
+        "fluid": "minecraft:lava",
+        "type": "neoforge:single"
+      },
+      {
+        "item": "minecraft:slime_ball"
+      }
+    ],
+    "results": [
+      {
+        "id": "minecraft:magma_cream"
+      }
+    ],
+    "type": "create:filling"
+  },
+  "recipe": "silktouch:magma_cream"
+}
