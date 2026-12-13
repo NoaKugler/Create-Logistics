@@ -404,7 +404,51 @@ items = [
 ]
 
 [[group.group]]
-name = "Graphics"
+name = "Performance"
+items = [
+    "mods/ai-improvements.pm.toml",
+    "mods/clumps.pm.toml",
+    "mods/createbetterfps.pm.toml",
+    "mods/entityculling.pm.toml",
+    "mods/fastfurnace-1.21.1-9.0.1.pm.toml",
+    "mods/fastsuite-1.21.1-6.0.7.pm.toml",
+    "mods/fastworkbench-1.21.1-9.1.3.pm.toml",
+    "mods/ferrite-core.pm.toml",
+    "mods/flickerfix-1.21.1-6.1.0.pm.toml",
+    "mods/im-fast.pm.toml",
+    "mods/immediatelyfast.pm.toml",
+    "mods/lithium.pm.toml",
+    "mods/memorysettings-1.21-5.9.pm.toml",
+    "mods/modelfix.pm.toml",
+    "mods/modernfix.pm.toml",
+    "mods/moreculling.pm.toml",
+    "mods/reeses-sodium-options.pm.toml",
+    "mods/sodium-extra.pm.toml",
+    "mods/sodium.pm.toml",
+]
+
+[[group.group]]
+name = "Recipe Viewer"
+items = [
+    "mods/distraction-free-recipes.pm.toml",
+    "mods/emi-enchanting.pm.toml",
+    "mods/emi-loot.pm.toml",
+    "mods/emi-ores.pm.toml",
+    "mods/emi-professions-emip.pm.toml",
+    "mods/emi.pm.toml",
+    "mods/emiffect.pm.toml",
+    "mods/emixx.pm.toml",
+    "mods/extra-mod-integrations.pm.toml",
+    "mods/ftb-jei-extras-21.1.7.pm.toml",
+    "mods/jearchaeology-1.21.1-1.2.0.pm.toml",
+    "mods/jei.pm.toml",
+    "mods/justenoughbreeding.pm.toml",
+    "mods/justenoughprofessions-neoforge-1.21.1-4.0.4.pm.toml",
+    "mods/smithing-template-viewer.pm.toml",
+]
+
+[[group.group]]
+name = "Visuals"
 items = [
     "mods/ambientsounds.pm.toml",
     "mods/blueflame.pm.toml",
@@ -455,50 +499,6 @@ items = [
     "shaderpacks/complementaryreimagined_r5.8.1.pm.toml",
     "shaderpacks/photon_v1.2a-clrwl_1.0.4.pm.toml",
     "shaderpacks/photon_v1.3b.pm.toml",
-]
-
-[[group.group]]
-name = "Performance"
-items = [
-    "mods/ai-improvements.pm.toml",
-    "mods/clumps.pm.toml",
-    "mods/createbetterfps.pm.toml",
-    "mods/entityculling.pm.toml",
-    "mods/fastfurnace-1.21.1-9.0.1.pm.toml",
-    "mods/fastsuite-1.21.1-6.0.7.pm.toml",
-    "mods/fastworkbench-1.21.1-9.1.3.pm.toml",
-    "mods/ferrite-core.pm.toml",
-    "mods/flickerfix-1.21.1-6.1.0.pm.toml",
-    "mods/im-fast.pm.toml",
-    "mods/immediatelyfast.pm.toml",
-    "mods/lithium.pm.toml",
-    "mods/memorysettings-1.21-5.9.pm.toml",
-    "mods/modelfix.pm.toml",
-    "mods/modernfix.pm.toml",
-    "mods/moreculling.pm.toml",
-    "mods/reeses-sodium-options.pm.toml",
-    "mods/sodium-extra.pm.toml",
-    "mods/sodium.pm.toml",
-]
-
-[[group.group]]
-name = "Recipe Viewer"
-items = [
-    "mods/distraction-free-recipes.pm.toml",
-    "mods/emi-enchanting.pm.toml",
-    "mods/emi-loot.pm.toml",
-    "mods/emi-ores.pm.toml",
-    "mods/emi-professions-emip.pm.toml",
-    "mods/emi.pm.toml",
-    "mods/emiffect.pm.toml",
-    "mods/emixx.pm.toml",
-    "mods/extra-mod-integrations.pm.toml",
-    "mods/ftb-jei-extras-21.1.7.pm.toml",
-    "mods/jearchaeology-1.21.1-1.2.0.pm.toml",
-    "mods/jei.pm.toml",
-    "mods/justenoughbreeding.pm.toml",
-    "mods/justenoughprofessions-neoforge-1.21.1-4.0.4.pm.toml",
-    "mods/smithing-template-viewer.pm.toml",
 ]
 
 [[group]]
