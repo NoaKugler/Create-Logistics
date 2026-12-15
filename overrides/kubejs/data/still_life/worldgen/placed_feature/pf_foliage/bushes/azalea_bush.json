@@ -1,0 +1,21 @@
+{
+  "feature": "still_life:cf_foliage/bushes/azalea_bush",
+  "placement": [
+    {
+      "count": 0,
+      "type": "minecraft:count"
+    },
+    {
+      "predicate": {
+        "state": {
+          "Name": "minecraft:jungle_sapling",
+          "Properties": {
+            "stage": "0"
+          }
+        },
+        "type": "minecraft:would_survive"
+      },
+      "type": "minecraft:block_predicate_filter"
+    }
+  ]
+}

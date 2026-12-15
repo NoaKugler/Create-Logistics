@@ -1,0 +1,29 @@
+{
+  "feature": "still_life:cf_foliage/bushes/oak_bush",
+  "placement": [
+    {
+      "count": 0,
+      "type": "minecraft:count"
+    },
+    {
+      "chance": 2,
+      "type": "minecraft:rarity_filter"
+    },
+    {
+      "count": 7,
+      "type": "minecraft:count"
+    },
+    {
+      "predicate": {
+        "state": {
+          "Name": "minecraft:jungle_sapling",
+          "Properties": {
+            "stage": "0"
+          }
+        },
+        "type": "minecraft:would_survive"
+      },
+      "type": "minecraft:block_predicate_filter"
+    }
+  ]
+}
