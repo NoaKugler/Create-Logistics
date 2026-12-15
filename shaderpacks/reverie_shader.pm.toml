@@ -1,0 +1,17 @@
+name = "Reverie"
+filename = "Reverie v1.0.zip"
+side = "client"
+version_number = "v1.0"
+
+[source]
+type = "modrinth"
+project_id = "frac8sks"
+version_id = "ivhRImBT"
+
+[download]
+url = "https://cdn.modrinth.com/data/frac8sks/versions/ivhRImBT/Reverie%20v1.0.zip"
+size = 4122898
+
+[hashes]
+sha1 = "fe13061a2ead8ce3ca71122b9a5043a24c101e9b"
+sha512 = "cf21f7bb2abdf60b3fd5af9a3da641c6081cedee47b3a55626ee846f450318a45069e3698dcf349e6017b0b5a7bf265c06b33829442c3fa737acf86932137586"
